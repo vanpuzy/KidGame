@@ -1,0 +1,21 @@
+name: be_thong_minh_tts
+description: Text-to-speech server for the Bé Thông Minh app.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  # 1.12.x still includes espeak-ng (2.x needs an external phonemizer).
+  sherpa_onnx: 1.12.40
+
+dependency_overrides:
+  sherpa_onnx_android_arm64: 1.12.40
+  sherpa_onnx_android_armeabi: 1.12.40
+  sherpa_onnx_android_x86: 1.12.40
+  sherpa_onnx_android_x86_64: 1.12.40
+  sherpa_onnx_ios: 1.12.40
+  sherpa_onnx_macos: 1.12.40
+  sherpa_onnx_linux: 1.12.40
+  sherpa_onnx_windows: 1.12.40

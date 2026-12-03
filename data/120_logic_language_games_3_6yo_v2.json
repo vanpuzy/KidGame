@@ -1,0 +1,1545 @@
+{
+  "metadata": {
+    "title": "Lộ trình 120 Game Quan Sát, Ngôn Ngữ Tiếng Việt & Tư Duy Logic cho trẻ từ 3-6 tuổi (12 cấp độ)",
+    "target_age": "3-6 tuổi (Tiền tiểu học, phạm vi toán học dưới 100 & tiếng Việt cơ bản)",
+    "total_levels": 12,
+    "total_games": 120,
+    "chapters": [
+      {
+        "icon": "🦊",
+        "name": "Mắt tinh tường",
+        "focus": "Hình khác loại, xếp nhóm, hình xuất hiện nhiều nhất, tìm bóng, điểm khác biệt"
+      },
+      {
+        "icon": "🐼",
+        "name": "Tìm quy luật",
+        "focus": "Dãy hình, dãy số, bảng chữ cái tiếng Việt, ma trận quy luật"
+      },
+      {
+        "icon": "🐨",
+        "name": "Đếm và so sánh",
+        "focus": "Đếm, cộng trừ trực quan, so sánh số, điền dấu >, <, = trong phạm vi 100"
+      },
+      {
+        "icon": "🐰",
+        "name": "Bé học từ",
+        "focus": "Gọi tên sự vật, nhận diện chữ cái tiếng Việt, ghép hình với từ, đánh vần"
+      },
+      {
+        "icon": "🐧",
+        "name": "Từ và câu",
+        "focus": "Ghép câu, từ trái nghĩa, điền từ, phân loại từ chỉ hoạt động/sự vật"
+      },
+      {
+        "icon": "🐯",
+        "name": "Tư duy logic",
+        "focus": "Đúng/sai, sắp xếp trình tự, câu đố mẹo, suy luận ai cao nhất/nặng nhất"
+      }
+    ],
+    "description": "Bộ dữ liệu mở rộng kết hợp tư duy toán học, quan sát trực quan và ngôn ngữ tiếng Việt theo 6 chương chủ đề động vật."
+  },
+  "levels": [
+    {
+      "level": 1,
+      "name": "Nhận diện Trực quan Cơ bản (Chưa biết chữ, chưa biết số)",
+      "target_skill": "Quan sát màu sắc, đường nét cơ bản, nhận diện sự vật quen thuộc",
+      "math_scope": "Không sử dụng số",
+      "games": [
+        {
+          "id": 1,
+          "code": "L1_G01",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm con vật theo tiếng kêu hoặc tên gọi",
+          "mechanic": "Chỉ/chạm vào đúng con vật trong tranh nông trại",
+          "example": "Tìm chú bò sữa đang ăn cỏ trong bức tranh",
+          "ui_elements": [
+            "Background scene",
+            "Clickable sprites"
+          ]
+        },
+        {
+          "id": 2,
+          "code": "L1_G02",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Ghép màu tương ứng",
+          "mechanic": "Kéo thả đồ vật vào giỏ cùng màu",
+          "example": "Kéo quả táo đỏ, dâu tây vào giỏ màu đỏ",
+          "ui_elements": [
+            "Draggable items",
+            "Color bins"
+          ]
+        },
+        {
+          "id": 3,
+          "code": "L1_G03",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm bóng đơn giản (Hình dáng khác biệt rõ)",
+          "mechanic": "Nối hình màu với bóng đen tương ứng",
+          "example": "Nối bóng con voi, con rắn và quả bóng tròn",
+          "ui_elements": [
+            "Colored objects",
+            "Silhouettes",
+            "Line connector"
+          ]
+        },
+        {
+          "id": 4,
+          "code": "L1_G04",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Ghép nửa hình hoàn chỉnh (2 mảnh)",
+          "mechanic": "Kéo nửa bên phải ghép với nửa bên trái",
+          "example": "Ghép hai nửa của quả dưa hấu hoặc chiếc ô tô",
+          "ui_elements": [
+            "Split sprites",
+            "Snap targets"
+          ]
+        },
+        {
+          "id": 5,
+          "code": "L1_G05",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Nhận diện hình khối cơ bản",
+          "mechanic": "Tìm đồ vật có hình dạng giống hình mẫu",
+          "example": "Tìm các đồ vật có dạng hình tròn (bánh xe, đồng hồ, quả cam)",
+          "ui_elements": [
+            "Reference shape",
+            "Mixed object grid"
+          ]
+        },
+        {
+          "id": 6,
+          "code": "L1_G06",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "So sánh To - Nhỏ trực quan",
+          "mechanic": "Chọn vật to nhất hoặc nhỏ nhất",
+          "example": "Chọn quả bóng to nhất trong 3 quả bóng",
+          "ui_elements": [
+            "Scaled sprites"
+          ]
+        },
+        {
+          "id": 7,
+          "code": "L1_G07",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "So sánh Dài - Ngắn / Cao - Thấp",
+          "mechanic": "Khoanh tròn đối tượng dài hơn hoặc cao hơn",
+          "example": "Chọn chú hươu cao cổ cao hơn",
+          "ui_elements": [
+            "Comparison pair"
+          ]
+        },
+        {
+          "id": 8,
+          "code": "L1_G08",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm vật khác loại (Cấp độ màu sắc/hình khối)",
+          "mechanic": "Chọn 1 hình khác biệt hoàn toàn trong 4 hình",
+          "example": "3 quả chuối vàng và 1 chiếc xe đạp xanh",
+          "ui_elements": [
+            "4-item grid"
+          ]
+        },
+        {
+          "id": 9,
+          "code": "L1_G09",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Ghép đôi liên tưởng đời sống",
+          "mechanic": "Nối 2 vật có công dụng đi kèm nhau",
+          "example": "Nối bàn chải với kem đánh răng, ổ khóa với chìa khóa",
+          "ui_elements": [
+            "2-column matching"
+          ]
+        },
+        {
+          "id": 10,
+          "code": "L1_G10",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm hình ẩn trong khung cảnh đơn giản",
+          "mechanic": "Tìm 3 đồ vật bị giấu lộ một phần trong phòng",
+          "example": "Tìm chiếc mũ, quả bóng và chú gấu bông trong phòng ngủ",
+          "ui_elements": [
+            "Hidden object scene",
+            "Target checklist icons"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Quan sát Chi tiết & Phân loại Nhóm (Chưa biết chữ, chưa biết số)",
+      "target_skill": "Tách lọc chi tiết nhỏ, định hướng không gian, tìm hình xuất hiện nhiều nhất",
+      "math_scope": "Không sử dụng số",
+      "games": [
+        {
+          "id": 11,
+          "code": "L2_G01",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm điểm khác biệt (3 chi tiết)",
+          "mechanic": "So sánh 2 tranh cạnh nhau và chạm vào điểm khác",
+          "example": "Tranh 1 con mèo có nơ, tranh 2 con mèo mất nơ",
+          "ui_elements": [
+            "Side-by-side images",
+            "Hitboxes"
+          ]
+        },
+        {
+          "id": 12,
+          "code": "L2_G02",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm hình xuất hiện nhiều nhất (Trực quan)",
+          "mechanic": "Quan sát đám đông các hình và chọn loại hình chiếm số lượng áp đảo",
+          "example": "Trong giỏ có 6 quả táo, 2 quả cam, 1 quả chuối -> chọn quả táo",
+          "ui_elements": [
+            "Clustered icon pool",
+            "Option buttons"
+          ]
+        },
+        {
+          "id": 13,
+          "code": "L2_G03",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Ghép mảnh tranh khuyết (Puzzle 1 ô vuông)",
+          "mechanic": "Chọn 1 trong 3 mảnh ghép để lấp vào ô trống giữa tranh",
+          "example": "Hoàn thiện bức tranh đoàn tàu bị thiếu 1 ô ở toa giữa",
+          "ui_elements": [
+            "Main artwork with cutout",
+            "3-4 option tiles"
+          ]
+        },
+        {
+          "id": 14,
+          "code": "L2_G04",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm hình chồng chéo (3 nét vẽ đè nhau)",
+          "mechanic": "Chọn đúng các vật thể xuất hiện trong đám nét vẽ rối",
+          "example": "Nhận diện cái cốc, chiếc lá và ngôi sao vẽ đè lên nhau",
+          "ui_elements": [
+            "Overlapping line-art",
+            "Icon selection bar"
+          ]
+        },
+        {
+          "id": 15,
+          "code": "L2_G05",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Xếp nhóm theo thuộc tính (2 tiêu chí)",
+          "mechanic": "Chia nhóm đồ vật theo môi trường sống hoặc công dụng",
+          "example": "Xếp nhóm động vật biết bay và động vật bơi dưới nước",
+          "ui_elements": [
+            "2-zone sorting board",
+            "Draggable cards"
+          ]
+        },
+        {
+          "id": 16,
+          "code": "L2_G06",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm hình khác loại (Cùng nhóm nhưng khác đặc điểm)",
+          "mechanic": "Loại trừ 1 vật dựa trên chi tiết tinh tế",
+          "example": "4 con chim nhưng 1 con không có mào, hoặc 4 chiếc xe nhưng 1 chiếc thiếu bánh",
+          "ui_elements": [
+            "4-item detailed grid"
+          ]
+        },
+        {
+          "id": 17,
+          "code": "L2_G07",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Mê cung đường thẳng & ít ngã rẽ",
+          "mechanic": "Vẽ đường dẫn nhân vật tới đích không chạm tường",
+          "example": "Giúp chú thỏ đi tới củ cà rốt qua mê cung 2 ngã rẽ",
+          "ui_elements": [
+            "Maze path",
+            "Touch/drag trail"
+          ]
+        },
+        {
+          "id": 18,
+          "code": "L2_G08",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Xác định vị trí không gian (Trên - Dưới - Trong - Ngoài)",
+          "mechanic": "Chọn vật theo mô tả vị trí",
+          "example": "Chọn chú chim đang đậu Ở TRÊN mái nhà",
+          "ui_elements": [
+            "Spatial scene",
+            "Interactive objects"
+          ]
+        },
+        {
+          "id": 19,
+          "code": "L2_G09",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm họa tiết da/lông động vật",
+          "mechanic": "Nối mảng họa tiết phóng to với con vật tương ứng",
+          "example": "Nối họa tiết vằn đen trắng với ngựa vằn, đốm cam với hươu cao cổ",
+          "ui_elements": [
+            "Texture swatches",
+            "Animal portraits"
+          ]
+        },
+        {
+          "id": 20,
+          "code": "L2_G10",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Ghép hình đối xứng qua trục dọc",
+          "mechanic": "Chọn nửa còn lại bị lật ngược của hình",
+          "example": "Hoàn thiện đôi cánh bướm có họa tiết đối xứng",
+          "ui_elements": [
+            "Half-butterfly art",
+            "Mirrored options"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Làm quen Mặt chữ cái Tiếng Việt & Gọi tên Sự vật (Tiền ngôn ngữ)",
+      "target_skill": "Nhận diện mặt chữ cái tiếng Việt (a, ă, â, b, c...), gọi tên sự vật qua âm thanh/hình ảnh",
+      "math_scope": "Không sử dụng số",
+      "games": [
+        {
+          "id": 21,
+          "code": "L3_G01",
+          "chapter": "🐰 Bé học từ",
+          "title": "Nghe gọi tên & chạm đúng sự vật",
+          "mechanic": "Nghe phát âm tên đồ vật/con vật và chạm vào hình tương ứng",
+          "example": "Loa đọc 'Quả dưa hấu' -> bé chạm vào hình quả dưa hấu",
+          "ui_elements": [
+            "Audio button",
+            "4 picture cards"
+          ]
+        },
+        {
+          "id": 22,
+          "code": "L3_G02",
+          "chapter": "🐰 Bé học từ",
+          "title": "Truy tìm chữ cái ẩn trong tranh (a, ă, â, o, ô, ơ)",
+          "mechanic": "Tìm các chữ cái tiếng Việt đang trốn trong khu rừng",
+          "example": "Tìm tất cả chữ 'ă' có dấu trăng khuyết trên tán cây",
+          "ui_elements": [
+            "Scenic background",
+            "Hidden letter sprites"
+          ]
+        },
+        {
+          "id": 23,
+          "code": "L3_G03",
+          "chapter": "🐰 Bé học từ",
+          "title": "Ghép đôi chữ in hoa và chữ in thường",
+          "mechanic": "Nối chữ cái in hoa với chữ in thường tương ứng",
+          "example": "Nối chữ 'A' với 'a', 'B' với 'b', 'Đ' với 'đ'",
+          "ui_elements": [
+            "Uppercase column",
+            "Lowercase column"
+          ]
+        },
+        {
+          "id": 24,
+          "code": "L3_G04",
+          "chapter": "🐰 Bé học từ",
+          "title": "Phân biệt nhóm chữ có mũ/dấu (o - ô - ơ, u - ư)",
+          "mechanic": "Kéo chữ cái vào đúng giỏ theo hình dáng dấu mũ",
+          "example": "Phân loại chữ 'o' trơn, 'ô' đội mũ, 'ơ' có râu",
+          "ui_elements": [
+            "Letter cards",
+            "3 sorting baskets"
+          ]
+        },
+        {
+          "id": 25,
+          "code": "L3_G05",
+          "chapter": "🐰 Bé học từ",
+          "title": "Tìm sự vật bắt đầu bằng chữ cái cho trước",
+          "mechanic": "Chọn hình ảnh có tiếng bắt đầu bằng âm/chữ cái mẫu",
+          "example": "Chữ 'C' -> chọn hình 'Con Cá' (bỏ qua Quả Táo, Xe Đạp)",
+          "ui_elements": [
+            "Target letter card",
+            "3 object choices"
+          ]
+        },
+        {
+          "id": 26,
+          "code": "L3_G06",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Nối điểm theo thứ tự bảng chữ cái (A - B - C - D - Đ - E)",
+          "mechanic": "Nối các chấm theo đúng thứ tự bảng chữ cái tiếng Việt để hiện hình",
+          "example": "Nối từ A đến G tạo thành hình ngôi nhà",
+          "ui_elements": [
+            "Alphabet dots",
+            "Line renderer"
+          ]
+        },
+        {
+          "id": 27,
+          "code": "L3_G07",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Điền chữ cái còn thiếu trên đoàn tàu ABC",
+          "mechanic": "Quan sát thứ tự bảng chữ cái và kéo chữ bị thiếu vào toa trống",
+          "example": "a - ă - [ ? ] - b - c - [ ? ] - đ",
+          "ui_elements": [
+            "Alphabet train",
+            "Letter tiles"
+          ]
+        },
+        {
+          "id": 28,
+          "code": "L3_G08",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm chữ cái khác loại trong dãy",
+          "mechanic": "Khoanh tròn chữ cái bị lẫn vào hàng toàn chữ giống nhau",
+          "example": "Tìm chữ 'd' lẫn trong hàng toàn chữ 'đ' (d - đ - đ - đ - đ)",
+          "ui_elements": [
+            "Row of similar letters"
+          ]
+        },
+        {
+          "id": 29,
+          "code": "L3_G09",
+          "chapter": "🐰 Bé học từ",
+          "title": "Ghép mảnh chữ cái tiếng Việt bị cắt đôi",
+          "mechanic": "Ghép nửa trên và nửa dưới của chữ cái để hoàn thiện",
+          "example": "Ghép phần dấu mũ với thân chữ 'â' hoặc 'ê'",
+          "ui_elements": [
+            "Split letter tiles"
+          ]
+        },
+        {
+          "id": 30,
+          "code": "L3_G10",
+          "chapter": "🐰 Bé học từ",
+          "title": "Lật thẻ trí nhớ Chữ cái & Hình đại diện",
+          "mechanic": "Lật 2 thẻ để ghép chữ cái với con vật tương ứng",
+          "example": "Thẻ chữ 'M' khớp với thẻ 'Con Mèo'",
+          "ui_elements": [
+            "Memory flip grid"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Nhận biết Mặt số Cơ bản (Phạm vi 1–10, coi số như ký hiệu)",
+      "target_skill": "Ghi nhớ hình dạng chữ số 0-10, phân biệt số với chữ cái, tô màu theo mã số",
+      "math_scope": "Nhận diện ký hiệu số 0 đến 10",
+      "games": [
+        {
+          "id": 31,
+          "code": "L4_G01",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Truy tìm chữ số ẩn trong tranh (Số 1-10)",
+          "mechanic": "Tìm tất cả các số '5' đang trốn trong bức tranh công viên",
+          "example": "Số 5 giấu trên cầu trượt, xích đu và đám mây",
+          "ui_elements": [
+            "Scenic background",
+            "Hidden number sprites"
+          ]
+        },
+        {
+          "id": 32,
+          "code": "L4_G02",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Phân loại Số và Chữ cái Tiếng Việt",
+          "mechanic": "Kéo chữ số vào giỏ Số, chữ cái vào giỏ Chữ",
+          "example": "Phân biệt số '0' với chữ 'O', số '1' với chữ 'I'",
+          "ui_elements": [
+            "Mixed characters",
+            "2 sorting bins"
+          ]
+        },
+        {
+          "id": 33,
+          "code": "L4_G03",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Phân biệt cặp số dễ nhầm (6 và 9, 2 và 5)",
+          "mechanic": "Kéo số 6 vào ô trái, số 9 vào ô phải",
+          "example": "Sắp xếp 10 thẻ số 6 và 9 xoay nhiều góc độ",
+          "ui_elements": [
+            "Rotated digit cards",
+            "2 target zones"
+          ]
+        },
+        {
+          "id": 34,
+          "code": "L4_G04",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Tô màu theo mã số (Phạm vi 1-10)",
+          "mechanic": "Quan sát bảng quy ước màu và tô đúng vùng có chữ số tương ứng",
+          "example": "Ô số 1 tô vàng, số 2 tô đỏ để hiện ra chú khủng long",
+          "ui_elements": [
+            "Segmented line-art",
+            "Color palette"
+          ]
+        },
+        {
+          "id": 35,
+          "code": "L4_G05",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Nối điểm hoàn thiện tranh (1 đến 10)",
+          "mechanic": "Quan sát tìm vị trí số kế tiếp từ 1 đến 10",
+          "example": "Nối từ 1 đến 10 để vẽ hình chiếc thuyền buồm",
+          "ui_elements": [
+            "10 numbered nodes"
+          ]
+        },
+        {
+          "id": 36,
+          "code": "L4_G06",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Điền số còn thiếu trên dãy liên tiếp (1-10)",
+          "mechanic": "Quan sát toa tàu và kéo số bị thiếu vào chỗ trống",
+          "example": "1 - 2 - [ ? ] - 4 - 5 - [ ? ] - 7",
+          "ui_elements": [
+            "Train cars",
+            "Digit bank"
+          ]
+        },
+        {
+          "id": 37,
+          "code": "L4_G07",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Mê cung chuỗi số 1-2-3-4-5 lặp lại",
+          "mechanic": "Tìm đường đi tuân theo đúng thứ tự ký hiệu 1->2->3->4->5",
+          "example": "Đi từ đầu đến cuối bảng lưới theo nhịp 1-2-3-4-5",
+          "ui_elements": [
+            "Number matrix"
+          ]
+        },
+        {
+          "id": 38,
+          "code": "L4_G08",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Ma trận truy tìm số (Number Search 1-10)",
+          "mechanic": "Khoanh tròn tất cả số '7' trong bảng 5x5 đầy các số ngẫu nhiên",
+          "example": "Tìm đủ 4 số 7 ẩn trong bảng chữ số",
+          "ui_elements": [
+            "5x5 digit grid"
+          ]
+        },
+        {
+          "id": 39,
+          "code": "L4_G09",
+          "chapter": "🐰 Bé học từ",
+          "title": "Ghép số với hình dạng liên tưởng",
+          "mechanic": "Quan sát sự liên tưởng hình ảnh của chữ số",
+          "example": "Số 0 giống quả trứng, số 1 giống cây bút, số 2 giống con vịt",
+          "ui_elements": [
+            "Digit sprites",
+            "Metaphor illustrations"
+          ]
+        },
+        {
+          "id": 40,
+          "code": "L4_G10",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm số xuất hiện nhiều nhất trong bảng ký hiệu",
+          "mechanic": "Quan sát bảng 12 ô số và chọn con số lặp lại nhiều lần nhất",
+          "example": "Bảng có 5 số 8, 3 số 4, 2 số 1 -> chọn số 8",
+          "ui_elements": [
+            "Symbol grid",
+            "Digit choices"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Ghép Hình với Từ & Đánh vần Tiếng Việt Cơ bản",
+      "target_skill": "Nhận diện từ đơn có nghĩa, ghép âm đầu - vần - thanh điệu đơn giản",
+      "math_scope": "Không sử dụng số",
+      "games": [
+        {
+          "id": 41,
+          "code": "L5_G01",
+          "chapter": "🐰 Bé học từ",
+          "title": "Ghép hình với từ đơn tương ứng",
+          "mechanic": "Nối bức tranh sự vật với thẻ từ tiếng Việt đúng",
+          "example": "Hình 'Con Cá' nối với chữ 'cá', hình 'Cái Bàn' nối với 'bàn'",
+          "ui_elements": [
+            "Picture cards",
+            "Word labels"
+          ]
+        },
+        {
+          "id": 42,
+          "code": "L5_G02",
+          "chapter": "🐰 Bé học từ",
+          "title": "Điền chữ cái đầu còn thiếu của từ",
+          "mechanic": "Quan sát hình minh họa và kéo chữ cái đầu vào ô trống",
+          "example": "Hình con gà: [ ? ] à -> kéo chữ 'g' để thành 'gà'",
+          "ui_elements": [
+            "Illustration",
+            "Incomplete word",
+            "Letter bank"
+          ]
+        },
+        {
+          "id": 43,
+          "code": "L5_G03",
+          "chapter": "🐰 Bé học từ",
+          "title": "Đánh vần ghép âm đầu và vần (2 mảnh)",
+          "mechanic": "Kéo thẻ phụ âm đầu ghép với thẻ vần để tạo tiếng có nghĩa",
+          "example": "Ghép 'b' + 'a' -> 'ba' (kèm hình ảnh người bố)",
+          "ui_elements": [
+            "Onset tile",
+            "Rime tile",
+            "Result preview"
+          ]
+        },
+        {
+          "id": 44,
+          "code": "L5_G04",
+          "chapter": "🐰 Bé học từ",
+          "title": "Thêm dấu thanh điệu phù hợp (Sắc, Huyền, Hỏi, Ngã, Nặng)",
+          "mechanic": "Quan sát hình ảnh và đặt đúng dấu thanh lên chữ cái",
+          "example": "Hình con bò -> chọn dấu huyền đặt lên 'bo' thành 'bò'",
+          "ui_elements": [
+            "Base word",
+            "5 tone mark buttons"
+          ]
+        },
+        {
+          "id": 45,
+          "code": "L5_G05",
+          "chapter": "🐰 Bé học từ",
+          "title": "Tìm từ viết đúng chính tả (Phân biệt c/k, g/gh)",
+          "mechanic": "Chọn thẻ từ đúng mô tả bức tranh trong 2 lựa chọn",
+          "example": "Hình cái kéo -> chọn 'kéo' (loại bỏ 'céo')",
+          "ui_elements": [
+            "Illustration",
+            "2 word options"
+          ]
+        },
+        {
+          "id": 46,
+          "code": "L5_G06",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Ô chữ hình ảnh đơn giản (Crossword 3-4 chữ)",
+          "mechanic": "Điền các chữ cái vào hàng ngang theo gợi ý hình ảnh bên cạnh",
+          "example": "Hình con mèo -> điền M - È - O vào 3 ô trống",
+          "ui_elements": [
+            "Mini crossword grid",
+            "Keyboard tiles"
+          ]
+        },
+        {
+          "id": 47,
+          "code": "L5_G07",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Nối vần gieo điệu (Từ cùng vần)",
+          "mechanic": "Nối 2 hình có tên gọi chứa vần giống nhau",
+          "example": "Nối 'con mèo' với 'cái kéo' (cùng vần eo), 'quả cam' với 'con sam'",
+          "ui_elements": [
+            "2-column picture cards"
+          ]
+        },
+        {
+          "id": 48,
+          "code": "L5_G08",
+          "chapter": "🐰 Bé học từ",
+          "title": "Sắp xếp chữ cái xáo trộn thành từ có nghĩa",
+          "mechanic": "Kéo các chữ cái bị đảo vị trí về đúng thứ tự theo hình mẫu",
+          "example": "Hình quyển vở, các chữ: 'ở', 'v' -> xếp thành 'vở'",
+          "ui_elements": [
+            "Scrambled letter tiles",
+            "Target slots"
+          ]
+        },
+        {
+          "id": 49,
+          "code": "L5_G09",
+          "chapter": "🐧 Từ và câu",
+          "title": "Phân loại từ chỉ Sự vật (Đồ vật / Con vật / Cây cối)",
+          "mechanic": "Kéo thẻ từ có kèm hình nhỏ vào đúng nhóm từ loại",
+          "example": "Từ 'cái ghế', 'con chó', 'bông hoa' vào giỏ Từ chỉ sự vật",
+          "ui_elements": [
+            "Word+icon cards",
+            "Category bins"
+          ]
+        },
+        {
+          "id": 50,
+          "code": "L5_G10",
+          "chapter": "🐧 Từ và câu",
+          "title": "Phân loại từ chỉ Hoạt động",
+          "mechanic": "Chọn các thẻ từ mô tả hành động đang diễn ra",
+          "example": "Chọn các từ: 'chạy', 'nhảy', 'ăn', 'ngủ' (loại bỏ 'cái bàn')",
+          "ui_elements": [
+            "Action GIFs/sprites",
+            "Word cards"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "name": "Đếm Tương ứng 1–1 & So sánh Lượng (Phạm vi 1–10)",
+      "target_skill": "Hiểu bản chất số lượng, đếm tách lọc trong tranh, sử dụng dấu >, <, =",
+      "math_scope": "Đếm, so sánh và điền dấu >, <, = trong phạm vi 10",
+      "games": [
+        {
+          "id": 51,
+          "code": "L6_G01",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Đếm đồ vật & nối với chữ số (1-10)",
+          "mechanic": "Đếm số lượng quả trong giỏ và nối với số tương ứng",
+          "example": "Giỏ có 7 quả táo nối với số 7",
+          "ui_elements": [
+            "Object groups",
+            "Digit column"
+          ]
+        },
+        {
+          "id": 52,
+          "code": "L6_G02",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Đếm vật thể trong tranh hỗn hợp (I Spy 1-10)",
+          "mechanic": "Quan sát tranh lớn, đếm từng loại con vật và điền số",
+          "example": "Đếm xem có bao nhiêu con bướm, bao nhiêu bông hoa trong vườn",
+          "ui_elements": [
+            "Dense illustration",
+            "Counter boxes"
+          ]
+        },
+        {
+          "id": 53,
+          "code": "L6_G03",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Nhận diện lượng nhanh không cần đếm (Subitizing 1-6)",
+          "mechanic": "Nhìn thoáng mặt xúc xắc hoặc chấm tròn và chọn số ngay",
+          "example": "Thẻ hiện 5 chấm tròn xếp như xúc xắc -> chọn số 5",
+          "ui_elements": [
+            "Dot cards / Dice",
+            "Quick choice buttons"
+          ]
+        },
+        {
+          "id": 54,
+          "code": "L6_G04",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Điền dấu >, <, = qua quan sát nhóm hình",
+          "mechanic": "Đếm số lượng 2 bên và kéo dấu lớn hơn, bé hơn, bằng nhau vào giữa",
+          "example": "5 ngôi sao [ < ] 8 ngôi sao",
+          "ui_elements": [
+            "2 item groups",
+            "Operator tiles (>, <, =)"
+          ]
+        },
+        {
+          "id": 55,
+          "code": "L6_G05",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Cá sấu há miệng ăn số lớn (So sánh 2 số 1-10)",
+          "mechanic": "Xoay chiều miệng cá sấu (dấu > hoặc <) về phía con số lớn hơn",
+          "example": "Số 9 [ > ] Số 4",
+          "ui_elements": [
+            "Alligator operator sprite",
+            "2 number cards"
+          ]
+        },
+        {
+          "id": 56,
+          "code": "L6_G06",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Thêm hoặc bớt để 2 nhóm bằng nhau (=)",
+          "mechanic": "Quan sát 2 hàng đồ vật và kéo thêm/bỏ bớt cho đạt dấu '='",
+          "example": "Hàng trên 7 chiếc mũ, hàng dưới 5 chiếc -> kéo thêm 2 chiếc mũ",
+          "ui_elements": [
+            "Aligned rows",
+            "Item bank"
+          ]
+        },
+        {
+          "id": 57,
+          "code": "L6_G07",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Lấy đủ số lượng theo yêu cầu",
+          "mechanic": "Kéo đúng số lượng bánh cho vào đĩa theo con số ghi trên đĩa",
+          "example": "Đĩa ghi số 6 -> bé kéo đúng 6 chiếc bánh quy đặt lên",
+          "ui_elements": [
+            "Numbered plate",
+            "Infinite item stack"
+          ]
+        },
+        {
+          "id": 58,
+          "code": "L6_G08",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Đếm ngón tay & khung 10 ô (Ten-frame)",
+          "mechanic": "Quan sát bàn tay giơ ngón hoặc khung 10 ô và chọn số",
+          "example": "Bàn tay giơ 8 ngón -> chọn số 8",
+          "ui_elements": [
+            "Hand illustrations / Ten-frames"
+          ]
+        },
+        {
+          "id": 59,
+          "code": "L6_G09",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Đếm hình chồng chéo & điền số",
+          "mechanic": "Quan sát cụm hình vẽ đè lên nhau và đếm xem có mấy hình tam giác",
+          "example": "Có 4 hình tam giác kích thước khác nhau đè lên nhau",
+          "ui_elements": [
+            "Overlapping geometry"
+          ]
+        },
+        {
+          "id": 60,
+          "code": "L6_G10",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Sắp xếp các số từ bé đến lớn (Phạm vi 10)",
+          "mechanic": "Kéo 4 thẻ số xếp theo chiều tăng dần",
+          "example": "Số 2 -> Số 5 -> Số 7 -> Số 10",
+          "ui_elements": [
+            "4 sortable number cards"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "name": "Tư duy Quy luật Hình ảnh, Số & Bảng Chữ Cái (Pattern & Sequence)",
+      "target_skill": "Phát hiện quy luật lặp, quy luật tăng tiến, quy luật bảng chữ cái tiếng Việt",
+      "math_scope": "Quy luật dãy số trong phạm vi 20",
+      "games": [
+        {
+          "id": 61,
+          "code": "L7_G01",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Hoàn thành chuỗi quy luật đơn (ABAB)",
+          "mechanic": "Quan sát dãy xen kẽ 2 đối tượng và chọn hình tiếp theo",
+          "example": "Táo - Chuối - Táo - Chuối - [ ? ]",
+          "ui_elements": [
+            "Pattern strip",
+            "Option bank"
+          ]
+        },
+        {
+          "id": 62,
+          "code": "L7_G02",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Hoàn thành chuỗi quy luật kép (AAB / ABB / ABC)",
+          "mechanic": "Phân tích cụm lặp 3 phần tử để điền vào chỗ trống",
+          "example": "Đỏ - Đỏ - Xanh - Đỏ - Đỏ - [ ? ]",
+          "ui_elements": [
+            "Multi-step pattern strip"
+          ]
+        },
+        {
+          "id": 63,
+          "code": "L7_G03",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Quy luật bảng chữ cái tiếng Việt (Nhảy cóc 1 chữ)",
+          "mechanic": "Quan sát dãy chữ cái cách đều và chọn chữ tiếp theo",
+          "example": "a - b - c - [ ? ] hoặc a - c - đ - [ ? ]",
+          "ui_elements": [
+            "Alphabet sequence bar"
+          ]
+        },
+        {
+          "id": 64,
+          "code": "L7_G04",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Quy luật kết hợp Chữ cái & Số (A1 - B2 - C3)",
+          "mechanic": "Quan sát cặp ký tự tăng tiến đồng thời để điền cặp tiếp theo",
+          "example": "A1 - B2 - C3 - [ ? ] (Đáp án: D4)",
+          "ui_elements": [
+            "Alphanumeric cards"
+          ]
+        },
+        {
+          "id": 65,
+          "code": "L7_G05",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Quy luật tăng tiến hình học (Growing Pattern)",
+          "mechanic": "Quan sát số lượng chấm/khối tăng thêm 1 sau mỗi bước",
+          "example": "1 chấm -> 2 chấm -> 3 chấm -> [ ? ] chấm",
+          "ui_elements": [
+            "Progressive visual frames"
+          ]
+        },
+        {
+          "id": 66,
+          "code": "L7_G06",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Tìm lỗi sai trong chuỗi quy luật",
+          "mechanic": "Quan sát một dãy dài có quy luật và chỉ ra 1 hình bị đặt sai chỗ",
+          "example": "Tròn - Vuông - Tròn - Vuông - Tam giác - Vuông",
+          "ui_elements": [
+            "Interactive sequence"
+          ]
+        },
+        {
+          "id": 67,
+          "code": "L7_G07",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Quy luật xoay hướng (Rotation Pattern)",
+          "mechanic": "Quan sát mũi tên hoặc kim đồng hồ xoay theo góc 90 độ",
+          "example": "Mũi tên chỉ Lên -> Phải -> Xuống -> [ ? ]",
+          "ui_elements": [
+            "Directional arrows"
+          ]
+        },
+        {
+          "id": 68,
+          "code": "L7_G08",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Điền số còn thiếu theo quy luật đếm lùi (10 về 1)",
+          "mechanic": "Quan sát tên lửa đếm ngược và điền số bị khuyết",
+          "example": "10 - 9 - [ ? ] - 7 - 6 - [ ? ]",
+          "ui_elements": [
+            "Countdown display"
+          ]
+        },
+        {
+          "id": 69,
+          "code": "L7_G09",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Quy luật dãy số cách đều (+2)",
+          "mechanic": "Quan sát bước nhảy trên các lá súng và điền số tiếp theo",
+          "example": "2 - 4 - 6 - [ ? ] - 10",
+          "ui_elements": [
+            "Stepping stones"
+          ]
+        },
+        {
+          "id": 70,
+          "code": "L7_G10",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Hoàn thành ma trận quy luật 2x2",
+          "mechanic": "Quan sát sự biến đổi theo hàng ngang và cột dọc để chọn hình thứ 4",
+          "example": "Hàng 1: Mũ đỏ - Áo đỏ; Hàng 2: Mũ xanh - [ ? ]",
+          "ui_elements": [
+            "2x2 matrix grid"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "name": "Tư duy Từ và Câu Tiếng Việt (Ghép câu, Trái nghĩa & Ngữ cảnh)",
+      "target_skill": "Hiểu nghĩa từ trái nghĩa, ghép từ thành câu hoàn chỉnh, điền từ phù hợp ngữ cảnh tranh",
+      "math_scope": "Không sử dụng số",
+      "games": [
+        {
+          "id": 71,
+          "code": "L8_G01",
+          "chapter": "🐧 Từ và câu",
+          "title": "Nối cặp từ trái nghĩa qua hình ảnh",
+          "mechanic": "Quan sát 2 trạng thái đối lập và nối cặp từ tương ứng",
+          "example": "Nối 'Nóng' (cốc nước bốc khói) với 'Lạnh' (viên đá), 'Cao' với 'Thấp'",
+          "ui_elements": [
+            "Opposites illustration pairs",
+            "Word tags"
+          ]
+        },
+        {
+          "id": 72,
+          "code": "L8_G02",
+          "chapter": "🐧 Từ và câu",
+          "title": "Điền từ còn thiếu vào câu mô tả tranh",
+          "mechanic": "Quan sát bức tranh và chọn từ đúng điền vào chỗ trống",
+          "example": "Tranh chú mèo trèo cây: 'Chú mèo đang [ trèo / bơi ] lên cây cau.'",
+          "ui_elements": [
+            "Scene illustration",
+            "Sentence with blank",
+            "2-3 word choices"
+          ]
+        },
+        {
+          "id": 73,
+          "code": "L8_G03",
+          "chapter": "🐧 Từ và câu",
+          "title": "Ghép 3-4 thẻ từ thành câu hoàn chỉnh",
+          "mechanic": "Sắp xếp các thẻ từ xáo trộn thành câu có nghĩa đúng với bức tranh",
+          "example": "Thẻ: [Bé] [tưới] [hoa] -> 'Bé tưới hoa.'",
+          "ui_elements": [
+            "Word blocks",
+            "Sentence drop zone"
+          ]
+        },
+        {
+          "id": 74,
+          "code": "L8_G04",
+          "chapter": "🐧 Từ và câu",
+          "title": "Chọn từ chỉ hoạt động phù hợp với nhân vật",
+          "mechanic": "Nối nhân vật với hành động đặc trưng trong tranh",
+          "example": "Con cá -> 'bơi lội'; Con chim -> 'bay lượn'; Em bé -> 'tập đi'",
+          "ui_elements": [
+            "Subject cards",
+            "Verb cards"
+          ]
+        },
+        {
+          "id": 75,
+          "code": "L8_G05",
+          "chapter": "🐧 Từ và câu",
+          "title": "Tìm từ không cùng nhóm nghĩa",
+          "mechanic": "Đọc/nghe 4 từ kèm hình nhỏ và chọn 1 từ khác nhóm",
+          "example": "Cái bàn, cái ghế, cái tủ, con mèo -> chọn 'con mèo'",
+          "ui_elements": [
+            "4 illustrated word cards"
+          ]
+        },
+        {
+          "id": 76,
+          "code": "L8_G06",
+          "chapter": "🐧 Từ và câu",
+          "title": "Ghép vế câu Nguyên nhân - Kết quả",
+          "mechanic": "Nối nửa đầu câu với nửa sau câu sao cho hợp lý",
+          "example": "'Trời đổ mưa to' nối với 'nên bé phải mặc áo mưa.'",
+          "ui_elements": [
+            "2-column sentence halves"
+          ]
+        },
+        {
+          "id": 77,
+          "code": "L8_G07",
+          "chapter": "🐧 Từ và câu",
+          "title": "Chọn tính từ miêu tả đặc điểm sự vật",
+          "mechanic": "Quan sát hình và chọn từ miêu tả đúng màu sắc/hình dáng/cảm giác",
+          "example": "Quả chanh có vị gì? -> chọn từ 'chua' (loại bỏ 'ngọt', 'cay')",
+          "ui_elements": [
+            "Object image",
+            "Adjective buttons"
+          ]
+        },
+        {
+          "id": 78,
+          "code": "L8_G08",
+          "chapter": "🐧 Từ và câu",
+          "title": "Sửa lỗi từ sai trong câu (Câu ngây ngô)",
+          "mechanic": "Phát hiện từ bị dùng sai vô lý trong câu và thay bằng từ đúng",
+          "example": "'Con cá đang bay trên bầu trời' -> thay 'bay' bằng 'bơi'",
+          "ui_elements": [
+            "Interactive sentence words"
+          ]
+        },
+        {
+          "id": 79,
+          "code": "L8_G09",
+          "chapter": "🐰 Bé học từ",
+          "title": "Giải câu đố dân gian đoán tên sự vật",
+          "mechanic": "Nghe/đọc 2 câu thơ đố ngắn và chọn hình đáp án đúng",
+          "example": "'Con gì kêu meo meo, thích bắt chuột?' -> chọn hình Con Mèo",
+          "ui_elements": [
+            "Riddle text + audio",
+            "3 picture answers"
+          ]
+        },
+        {
+          "id": 80,
+          "code": "L8_G10",
+          "chapter": "🐧 Từ và câu",
+          "title": "Phân biệt Từ chỉ sự vật và Từ chỉ hoạt động (Bảng 2 cột)",
+          "mechanic": "Kéo 6 thẻ từ vào đúng cột Sự vật hoặc Hoạt động",
+          "example": "Cột Sự vật: quyển sách, quả bóng; Cột Hoạt động: đọc sách, đá bóng",
+          "ui_elements": [
+            "2-column sorting table"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "name": "Tư duy Logic, Suy luận & Đố Mẹo Trực quan",
+      "target_skill": "Đánh giá Đúng/Sai, sắp xếp trình tự thời gian, suy luận bắc cầu (ai cao nhất/nặng nhất), câu đố mẹo",
+      "math_scope": "Tư duy logic & không gian 3D",
+      "games": [
+        {
+          "id": 81,
+          "code": "L9_G01",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Quan sát tranh chọn Đúng / Sai",
+          "mechanic": "Nhìn bức tranh và đánh dấu Tích (Đúng) hoặc Chéo (Sai) cho phát biểu",
+          "example": "Tranh vẽ 3 con vịt dưới ao. Câu hỏi: 'Có 4 con vịt đang bơi' -> Chọn Sai",
+          "ui_elements": [
+            "Scene illustration",
+            "True/False buttons"
+          ]
+        },
+        {
+          "id": 82,
+          "code": "L9_G02",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Sắp xếp trình tự thời gian (4 bước)",
+          "mechanic": "Đánh số 1-2-3-4 cho các bức tranh diễn tả quá trình phát triển",
+          "example": "Quả trứng -> Trứng nứt vỏ -> Gà con -> Gà trống trưởng thành",
+          "ui_elements": [
+            "4 shuffled story panels",
+            "Number badges"
+          ]
+        },
+        {
+          "id": 83,
+          "code": "L9_G03",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Suy luận bắc cầu: Ai cao nhất? Ai thấp nhất?",
+          "mechanic": "Quan sát 2 gợi ý so sánh chiều cao từng cặp để tìm ra người cao nhất",
+          "example": "Hình 1: Lan cao hơn Minh. Hình 2: Hùng cao hơn Lan. Hỏi ai cao nhất?",
+          "ui_elements": [
+            "2 comparison vignettes",
+            "Character selection"
+          ]
+        },
+        {
+          "id": 84,
+          "code": "L9_G04",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Suy luận bắc cầu qua cán cân (Ai nặng nhất?)",
+          "mechanic": "Quan sát 2 bập bênh/cán cân để suy ra vật nặng nhất hoặc nhẹ nhất",
+          "example": "Gấu > Chó, Chó > Thỏ -> Hỏi con nào nhẹ nhất?",
+          "ui_elements": [
+            "2 balance scale drawings"
+          ]
+        },
+        {
+          "id": 85,
+          "code": "L9_G05",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Câu đố mẹo quan sát (Visual Brain Teasers)",
+          "mechanic": "Quan sát kỹ chi tiết đánh lừa thị giác để trả lời câu hỏi mẹo",
+          "example": "Hình vẽ 1 cái cốc úp ngược -> Hỏi đổ nước vào cốc có đựng được không?",
+          "ui_elements": [
+            "Trick illustration",
+            "Choice options"
+          ]
+        },
+        {
+          "id": 86,
+          "code": "L9_G06",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Câu đố mẹo tư duy đời sống",
+          "mechanic": "Suy luận logic đơn giản dựa trên hiện tượng tự nhiên",
+          "example": "Cái gì càng lau càng ướt? (Đáp án: Cái khăn lau)",
+          "ui_elements": [
+            "Illustrated riddle",
+            "3 visual choices"
+          ]
+        },
+        {
+          "id": 87,
+          "code": "L9_G07",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Sudoku hình ảnh 3x3",
+          "mechanic": "Điền 3 loại quả vào bảng 3x3 sao cho mỗi hàng/cột không trùng nhau",
+          "example": "Mỗi hàng và cột phải có đủ 1 Táo, 1 Cam, 1 Nho",
+          "ui_elements": [
+            "3x3 Sudoku grid",
+            "3 stamps"
+          ]
+        },
+        {
+          "id": 88,
+          "code": "L9_G08",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Đếm khối lập phương xếp chồng 3D",
+          "mechanic": "Quan sát tháp khối gỗ và suy luận cả các khối bị khuất ở tầng dưới",
+          "example": "Tháp 2 tầng gồm 3 khối dưới và 1 khối trên -> tổng 4 khối",
+          "ui_elements": [
+            "Isometric 3D blocks"
+          ]
+        },
+        {
+          "id": 89,
+          "code": "L9_G09",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Mật mã mũi tên điều hướng (Coding cơ bản)",
+          "mechanic": "Quan sát chuỗi mũi tên (Phải, Phải, Lên) để tìm ô đích của robot",
+          "example": "Robot xuất phát từ ô A1, đi theo lệnh -> -> ↑ sẽ dừng ở đâu?",
+          "ui_elements": [
+            "Grid map",
+            "Arrow sequence"
+          ]
+        },
+        {
+          "id": 90,
+          "code": "L9_G10",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Suy luận loại trừ tìm chủ nhân đồ vật",
+          "mechanic": "Đọc 2 gợi ý đơn giản để nối đúng đồ vật với từng bạn nhỏ",
+          "example": "An không thích màu đỏ. Bình đội mũ xanh. Hỏi ai đội mũ đỏ?",
+          "ui_elements": [
+            "Character portraits",
+            "Clue bubbles"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "name": "Tiền Tính toán Trực quan: Cộng & Trừ trong phạm vi 10–20",
+      "target_skill": "Hiểu bản chất phép cộng (gộp) và phép trừ (tách) qua hình ảnh trực quan",
+      "math_scope": "Cộng trừ trong phạm vi 20",
+      "games": [
+        {
+          "id": 91,
+          "code": "L10_G01",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Sơ đồ Tách - Gộp trực quan (Number Bonds)",
+          "mechanic": "Quan sát nhóm lớn tách thành 2 nhóm nhỏ để điền số còn thiếu",
+          "example": "Có 7 quả cam, chia sang đĩa trái 3 quả -> đĩa phải có mấy quả?",
+          "ui_elements": [
+            "Number bond tree",
+            "Visual counters"
+          ]
+        },
+        {
+          "id": 92,
+          "code": "L10_G02",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Quan sát hành động Thêm vào (Phép cộng)",
+          "mechanic": "Đếm số chim trên cành và số chim đang bay tới để tìm tổng",
+          "example": "4 con chim đậu + 3 con bay tới = 7 con chim",
+          "ui_elements": [
+            "Action scene",
+            "Equation template"
+          ]
+        },
+        {
+          "id": 93,
+          "code": "L10_G03",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Quan sát hành động Bớt đi (Phép trừ)",
+          "mechanic": "Đếm tổng số bóng ban đầu và số bóng bị nổ/bay mất",
+          "example": "8 quả bóng bay, 2 quả bị nổ -> còn lại 6 quả",
+          "ui_elements": [
+            "Before/After visual",
+            "Number input"
+          ]
+        },
+        {
+          "id": 94,
+          "code": "L10_G04",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Cân bằng cán cân số học (Phạm vi 10)",
+          "mechanic": "Kéo quả cân mang số vào đĩa bên phải để cân thăng bằng với bên trái",
+          "example": "Bên trái có số 7, bên phải có số 4 -> kéo thêm quả cân số 3",
+          "ui_elements": [
+            "Interactive balance scale",
+            "Number weights"
+          ]
+        },
+        {
+          "id": 95,
+          "code": "L10_G05",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Làm tròn chục với khung 10 ô (Make 10)",
+          "mechanic": "Quan sát khung 10 ô đã có sẵn một số chấm, tìm số chấm cần thêm cho đầy",
+          "example": "Khung có 6 chấm đỏ -> cần thêm 4 chấm xanh để đủ 10",
+          "ui_elements": [
+            "Ten-frame grid",
+            "Digit choices"
+          ]
+        },
+        {
+          "id": 96,
+          "code": "L10_G06",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "So sánh kết quả phép tính với số (Điền dấu >, <, =)",
+          "mechanic": "Tính nhẩm/đếm hình bên trái rồi so sánh với con số bên phải",
+          "example": "3 + 4 [ > ] 5",
+          "ui_elements": [
+            "Visual equation",
+            "Operator tiles (>, <, =)"
+          ]
+        },
+        {
+          "id": 97,
+          "code": "L10_G07",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Mật mã hình ảnh đơn giản (Picture Algebra)",
+          "mechanic": "Thay thế hình ảnh bằng giá trị số cho trước để tính tổng",
+          "example": "Táo = 2, Cam = 3 -> Hỏi [Táo + Cam] bằng mấy?",
+          "ui_elements": [
+            "Legend box",
+            "Visual equation"
+          ]
+        },
+        {
+          "id": 98,
+          "code": "L10_G08",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Đếm nhóm 10 và lẻ (Phạm vi 11–20)",
+          "mechanic": "Quan sát 1 bó 10 que tính và các que lẻ để đọc số",
+          "example": "1 bó 10 + 4 que lẻ = 14",
+          "ui_elements": [
+            "Grouped ten-bundles",
+            "Single units"
+          ]
+        },
+        {
+          "id": 99,
+          "code": "L10_G09",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Chia đều cho các bạn (Tiền phép chia)",
+          "mechanic": "Kéo lần lượt từng chiếc bánh chia đều vào 2 hoặc 3 đĩa",
+          "example": "Chia đều 6 củ cà rốt cho 3 chú thỏ -> mỗi chú được 2 củ",
+          "ui_elements": [
+            "Distributor pool",
+            "Character plates"
+          ]
+        },
+        {
+          "id": 100,
+          "code": "L10_G10",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Bắn bóng tạo tổng bằng 10",
+          "mechanic": "Nối 2 quả bóng có tổng bằng 10 để làm biến mất chúng",
+          "example": "Nối bóng số 8 với số 2, bóng số 7 với số 3",
+          "ui_elements": [
+            "Bubble cluster"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 11,
+      "name": "Mở rộng Số học & Quan sát Bảng số (Phạm vi đến 50)",
+      "target_skill": "Nhận diện cấu tạo số có 2 chữ số (chục - đơn vị), so sánh số 2 chữ số, đếm cách 5/10",
+      "math_scope": "Đếm, so sánh và cộng trừ tròn chục trong phạm vi 50",
+      "games": [
+        {
+          "id": 101,
+          "code": "L11_G01",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Đếm nhóm 10 và đơn vị (Phạm vi 50)",
+          "mechanic": "Quan sát các thanh chục (10 khối) và khối lẻ để ghép thành số",
+          "example": "3 thanh chục và 5 khối lẻ -> chọn số 35",
+          "ui_elements": [
+            "Base-10 blocks",
+            "2-digit selector"
+          ]
+        },
+        {
+          "id": 102,
+          "code": "L11_G02",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "So sánh số có 2 chữ số (Điền dấu >, <, = phạm vi 50)",
+          "mechanic": "So sánh hàng chục trước, hàng đơn vị sau để điền dấu đúng",
+          "example": "28 [ < ] 32 ; 45 [ > ] 41",
+          "ui_elements": [
+            "2-digit number cards",
+            "Operator buttons"
+          ]
+        },
+        {
+          "id": 103,
+          "code": "L11_G03",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Đếm cách 5 trên bàn tay (5 - 10 - 15 ... 50)",
+          "mechanic": "Đếm số ngón tay theo từng bàn tay 5 ngón để điền số tiếp theo",
+          "example": "5 - 10 - 15 - [ ? ] - 25",
+          "ui_elements": [
+            "5-finger hand icons"
+          ]
+        },
+        {
+          "id": 104,
+          "code": "L11_G04",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Mảnh ghép bảng số 1-50 (Số liền trước, liền sau)",
+          "mechanic": "Quan sát ô số ở giữa và điền số trên (-10), dưới (+10), trái (-1), phải (+1)",
+          "example": "Ô giữa là 24 -> trái là 23, phải là 25",
+          "ui_elements": [
+            "Chart cutout"
+          ]
+        },
+        {
+          "id": 105,
+          "code": "L11_G05",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Cộng trừ các số tròn chục (10, 20, 30, 40, 50)",
+          "mechanic": "Gộp hoặc bớt các bó 10 que tính để tìm kết quả",
+          "example": "20 + 30 = 50 (2 bó chục + 3 bó chục = 5 bó chục)",
+          "ui_elements": [
+            "Ten-bundles visual",
+            "Equation"
+          ]
+        },
+        {
+          "id": 106,
+          "code": "L11_G06",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm số lớn nhất / bé nhất trong đám mây số (Phạm vi 50)",
+          "mechanic": "Quan sát 6 con số ngẫu nhiên và khoanh tròn số lớn nhất",
+          "example": "19, 42, 37, 25, 48, 12 -> chọn 48",
+          "ui_elements": [
+            "Floating number cloud"
+          ]
+        },
+        {
+          "id": 107,
+          "code": "L11_G07",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Đọc biểu đồ tranh đơn giản (Pictograph)",
+          "mechanic": "Quan sát biểu đồ cột bằng hình ảnh để so sánh nhiều nhất/ít nhất",
+          "example": "Biểu đồ số quả các bạn hái được -> Ai hái được nhiều táo nhất?",
+          "ui_elements": [
+            "Visual bar chart"
+          ]
+        },
+        {
+          "id": 108,
+          "code": "L11_G08",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Xem đồng hồ giờ đúng (1 giờ đến 12 giờ)",
+          "mechanic": "Quan sát vị trí kim ngắn và kim dài trên mặt đồng hồ",
+          "example": "Kim ngắn chỉ số 4, kim dài chỉ số 12 -> chọn 4:00",
+          "ui_elements": [
+            "Analog clock",
+            "Time choices"
+          ]
+        },
+        {
+          "id": 109,
+          "code": "L11_G09",
+          "chapter": "🐧 Từ và câu",
+          "title": "Đọc đề toán bằng tranh và câu ngắn (Phạm vi 20)",
+          "mechanic": "Đọc câu ngắn mô tả tình huống và chọn phép tính đúng",
+          "example": "'Lan có 10 cái kẹo, Lan cho Mai 3 cái. Hỏi Lan còn mấy cái?' -> 10 - 3 = 7",
+          "ui_elements": [
+            "Story illustration",
+            "Short text",
+            "Equation options"
+          ]
+        },
+        {
+          "id": 110,
+          "code": "L11_G10",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Nối điểm bức tranh lớn (1 đến 50)",
+          "mechanic": "Quan sát tìm các số liên tiếp từ 1 đến 50 để hoàn thiện tranh",
+          "example": "Nối từ 1 đến 50 tạo hình chú cá voi khổng lồ",
+          "ui_elements": [
+            "50-point canvas"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 12,
+      "name": "Tổng hợp Tư duy Toàn diện & Tiền Tiểu học (Phạm vi đến 100)",
+      "target_skill": "Thành thạo bảng số 100, suy luận đa bước, kết hợp đọc hiểu câu ngắn & tư duy logic",
+      "math_scope": "Phạm vi 100 (không vượt quá 100)",
+      "games": [
+        {
+          "id": 111,
+          "code": "L12_G01",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Cấu tạo số có 2 chữ số (Phạm vi 100)",
+          "mechanic": "Quan sát số lượng thanh chục và khối lẻ để viết số đến 99",
+          "example": "7 thanh chục và 8 khối lẻ -> số 78",
+          "ui_elements": [
+            "Base-10 blocks",
+            "2-digit input"
+          ]
+        },
+        {
+          "id": 112,
+          "code": "L12_G02",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Mảnh ghép bảng số 100 (Hundred Chart Puzzle)",
+          "mechanic": "Quan sát quy luật hàng ngang (+1) và cột dọc (+10) để điền ô trống",
+          "example": "Ô giữa là 65 -> ô trên là 55, ô dưới là 75, ô trái 64, ô phải 66",
+          "ui_elements": [
+            "Cross-shaped chart cutout"
+          ]
+        },
+        {
+          "id": 113,
+          "code": "L12_G03",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tô màu ẩn hình trên bảng 100 (Pixel Art)",
+          "mechanic": "Tìm và tô màu các số được liệt kê trên lưới 1-100 để hiện ra hình bí mật",
+          "example": "Tô các ô 23, 24, 33, 34... để hiện ra hình trái tim",
+          "ui_elements": [
+            "10x10 Hundred grid",
+            "Target number list"
+          ]
+        },
+        {
+          "id": 114,
+          "code": "L12_G04",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "So sánh số có 2 chữ số (Điền dấu >, <, = phạm vi 100)",
+          "mechanic": "Điền dấu >, <, = giữa hai số bất kỳ dưới 100",
+          "example": "67 [ < ] 76 ; 89 [ > ] 85 ; 50 [ = ] 50",
+          "ui_elements": [
+            "2-digit number cards",
+            "Operator buttons"
+          ]
+        },
+        {
+          "id": 115,
+          "code": "L12_G05",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Siêu thị nhí (Cộng tiền tròn chục phạm vi 100)",
+          "mechanic": "Quan sát giá tiền món đồ và chọn đúng tờ tiền tương ứng",
+          "example": "Mua gấu bông giá 50k và bóng giá 30k -> chọn tờ 80k (50k + 30k)",
+          "ui_elements": [
+            "Shop shelf with price tags",
+            "Play money"
+          ]
+        },
+        {
+          "id": 116,
+          "code": "L12_G06",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Tìm đường mê cung theo điều kiện số (> 50)",
+          "mechanic": "Chỉ bước qua các ô có số lớn hơn 50 để thoát khỏi mê cung",
+          "example": "Lưới các số ngẫu nhiên từ 10 đến 99, chỉ đi ô > 50",
+          "ui_elements": [
+            "Number grid maze"
+          ]
+        },
+        {
+          "id": 117,
+          "code": "L12_G07",
+          "chapter": "🐼 Tìm quy luật",
+          "title": "Mật mã hình ảnh nâng cao (Tìm giá trị ẩn)",
+          "mechanic": "Quan sát 2 phương trình hình ảnh để suy ra giá trị từng hình",
+          "example": "Táo + Táo = 10 -> Táo = 5; Táo + Chuối = 8 -> Chuối = 3",
+          "ui_elements": [
+            "2-row visual system"
+          ]
+        },
+        {
+          "id": 118,
+          "code": "L12_G08",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Sudoku số 4x4",
+          "mechanic": "Điền các số 1, 2, 3, 4 vào lưới 4x4 sao cho hàng ngang, cột dọc không trùng",
+          "example": "Bảng 4x4 khuyết 6 ô trống",
+          "ui_elements": [
+            "4x4 Sudoku board",
+            "Digits 1-4"
+          ]
+        },
+        {
+          "id": 119,
+          "code": "L12_G09",
+          "chapter": "🐧 Từ và câu",
+          "title": "Đọc hiểu đoạn văn ngắn 2-3 câu & chọn Đúng/Sai",
+          "mechanic": "Đọc đoạn mô tả ngắn kèm tranh và trả lời câu hỏi logic",
+          "example": "'Hôm nay trời nắng đẹp. Nam mặc áo phông đi đá bóng cùng Minh.' -> Câu hỏi: Trời đang mưa đúng hay sai?",
+          "ui_elements": [
+            "Short story card",
+            "True/False buttons"
+          ]
+        },
+        {
+          "id": 120,
+          "code": "L12_G10",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Thử thách Thám tử Tổng hợp (Escape Room nhí)",
+          "mechanic": "Kết hợp 4 kỹ năng: Tìm hình khác loại -> Giải quy luật chữ/số -> So sánh >/< -> Mở khóa rương",
+          "example": "Giải 3 mật mã nhỏ để tìm ra bộ số 3 chữ số mở kho báu",
+          "ui_elements": [
+            "Multi-step puzzle interface",
+            "Combination lock"
+          ]
+        }
+      ]
+    }
+  ]
+}
