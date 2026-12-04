@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 10,
+    "ten_tro_choi": "Quan sát hành động Bớt đi (Phép trừ)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Đếm tổng số bóng ban đầu và số bóng bị nổ/bay mất",
+    "vi_du": "8 quả bóng bay, 2 quả bị nổ -> còn lại 6 quả",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L10_G03",
+  "mode": "generated",
+  "questions": []
+}

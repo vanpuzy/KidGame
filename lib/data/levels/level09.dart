@@ -3,6 +3,7 @@ import '../../models/question.dart';
 import '../../theme.dart';
 import '../content.dart';
 import '../gen.dart';
+import 'level02.dart' show maze;
 
 // L9: Tư duy logic, suy luận & đố mẹo
 
@@ -210,5 +211,9 @@ final level09 = LevelDef(
     GameDef(code: 'L9_G08', title: 'Đếm khối lập phương', chapter: chapterLogic, how: 'Đếm cả khối bị che khuất', make: _cubes),
     GameDef(code: 'L9_G09', title: 'Mật mã mũi tên', chapter: chapterLogic, how: 'Đi theo mũi tên tìm ô đích', make: _robot),
     GameDef(code: 'L9_G10', title: 'Suy luận loại trừ', chapter: chapterLogic, how: 'Đọc gợi ý để tìm ra chủ nhân', make: _elimination),
+    GameDef(code: 'L9_G11', title: 'Sắp xếp theo mẫu', chapter: chapterLogic, how: 'Xếp các hình đúng thứ tự như mẫu', make: _timeline),
+    GameDef(code: 'L9_G12', title: 'Sudoku hình 4×4', chapter: chapterLogic, how: 'Mỗi hàng, mỗi cột có đủ 4 hình khác nhau', make: (g) => sudoku(g, n: 4), count: 2),
+    GameDef(code: 'L9_G13', title: 'Ghép tranh 4 mảnh', chapter: chapterLogic, how: 'Xếp 4 mảnh theo thứ tự thành bức tranh', make: _timeline),
+    GameDef(code: 'L9_G14', title: 'Mê cung lớn', chapter: chapterLogic, how: 'Tìm đường đi trong mê cung 6×6', make: (g) => maze(g, rows: 6, cols: 6), count: 3),
   ],
 );

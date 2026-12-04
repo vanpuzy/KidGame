@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 5,
+    "ten_tro_choi": "Điền chữ cái đầu còn thiếu của từ",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Quan sát hình minh họa và kéo chữ cái đầu vào ô trống",
+    "vi_du": "Hình con gà: [ ? ] à -> kéo chữ 'g' để thành 'gà'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L5_G02",
+  "mode": "generated",
+  "questions": []
+}

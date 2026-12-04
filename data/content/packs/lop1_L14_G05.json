@@ -1,0 +1,1204 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L14_G05",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "❄️ Trời rét. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🌧️ Trời mưa. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "☀️ Trời nắng nóng. Bé nên mặc hoặc mang gì?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Mùa nào trời nóng nực, có nhiều ve kêu, học sinh được nghỉ hè?",
+   "options": [
+    "Mùa hè",
+    "Mùa đông",
+    "Mùa thu",
+    "Mùa xuân"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Mùa nào trời lạnh, mọi người mặc áo ấm?",
+   "options": [
+    "Mùa đông",
+    "Mùa thu",
+    "Mùa xuân",
+    "Mùa hè"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Mùa nào cây cối đâm chồi nảy lộc, có Tết Nguyên đán?",
+   "options": [
+    "Mùa xuân",
+    "Mùa đông",
+    "Mùa hè",
+    "Mùa thu"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Mùa nào lá vàng rơi, trời mát mẻ, có Tết Trung thu?",
+   "options": [
+    "Mùa thu",
+    "Mùa đông",
+    "Mùa hè",
+    "Mùa xuân"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Mùa nào bé hay đi tắm biển?",
+   "options": [
+    "Mùa hè",
+    "Mùa xuân",
+    "Mùa thu",
+    "Mùa đông"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Mùa nào hoa đào, hoa mai nở?",
+   "options": [
+    "Mùa xuân",
+    "Mùa đông",
+    "Mùa hè",
+    "Mùa thu"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trời có nhiều mây đen, sấm chớp. Sắp có gì?",
+   "options": [
+    "Trời mưa",
+    "Trời nắng",
+    "Có tuyết"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi trời mưa, bé cần mang gì khi ra ngoài?",
+   "options": [
+    "Áo mưa, ô",
+    "Kính râm",
+    "Quạt"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi trời nắng to, bé nên làm gì?",
+   "options": [
+    "Đội mũ, uống nhiều nước",
+    "Mặc áo len",
+    "Đi chân đất ngoài nắng"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cầu vồng thường xuất hiện khi nào?",
+   "options": [
+    "Sau cơn mưa có nắng",
+    "Ban đêm",
+    "Khi trời có tuyết"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi có sấm sét, bé nên làm gì?",
+   "options": [
+    "Vào trong nhà",
+    "Đứng dưới gốc cây to",
+    "Chơi ngoài sân"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mùa theo thứ tự, bắt đầu từ mùa xuân",
+   "answer": [
+    "Mùa xuân",
+    "Mùa hè",
+    "Mùa thu",
+    "Mùa đông"
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  }
+ ]
+}

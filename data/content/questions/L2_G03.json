@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Ghép mảnh tranh khuyết (Puzzle 1 ô vuông)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Chọn 1 trong 3 mảnh ghép để lấp vào ô trống giữa tranh",
+    "vi_du": "Hoàn thiện bức tranh đoàn tàu bị thiếu 1 ô ở toa giữa",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G03",
+  "mode": "generated",
+  "questions": []
+}

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 12,
+    "ten_tro_choi": "Đọc hiểu đoạn văn ngắn 2-3 câu & chọn Đúng/Sai",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Đọc đoạn mô tả ngắn kèm tranh và trả lời câu hỏi logic",
+    "vi_du": "'Hôm nay trời nắng đẹp. Nam mặc áo phông đi đá bóng cùng Minh.' -> Câu hỏi: Trời đang mưa đúng hay sai?",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L12_G09",
+  "mode": "generated",
+  "questions": []
+}

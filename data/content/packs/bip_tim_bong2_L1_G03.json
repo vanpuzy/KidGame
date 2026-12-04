@@ -1,0 +1,2156 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Tìm bóng - nhiều sách (BIP KIDS)",
+  "nguon": [
+   "Nối bóng 1.pdf",
+   "Nối bóng 6.pdf",
+   "Nối bóng động vật.pdf",
+   "ShadowMatchingWorksheetFree-1.pdf",
+   "Bóc dán Bóng động vật trên tàu hỏa- BIP KIDS- Lã Thu Hà ( Mẹ Bíp).pdf",
+   "Bóc dán nối bóng Mèo - BIP KIDS - Lã Thu Hà ( Mẹ Bíp).pdf",
+   "Bóc dán Tìm bóng 1.pdf",
+   "Bóc dán Tìm bóng 3.pdf",
+   "Bóc dán Bóng hình dạng tương ứng- BIP KIDS- Lã Thu Hà ( Mẹ Bíp).pdf",
+   "Bóng hình dạng- BIP KIDS- Lã Thu Hà ( Mẹ Bíp).pdf",
+   "Tìm bóng con vật - BIP KIDS- Lã Thu Hà ( Mẹ Bíp) (1).pdf",
+   "Tìm bóng con vật - BIP KIDS- Lã Thu Hà ( Mẹ Bíp).pdf"
+  ],
+  "ghi_chu": "Bóng = hình một màu tối; ghép với hình màu cùng đường viền (khớp >= 90% và hơn hẳn các hình khác).",
+  "tao_boi": "tool/bip/extract.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L1_G03",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/00_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/00_bong.webp",
+    "img:images/bip/tim_bong2/00_1/32_bong.webp",
+    "img:images/bip/tim_bong2/00_1/33_bong.webp",
+    "img:images/bip/tim_bong2/00_1/37_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/01_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/01_bong.webp",
+    "img:images/bip/tim_bong2/00_1/27_bong.webp",
+    "img:images/bip/tim_bong2/00_1/05_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/02_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_bong.webp",
+    "img:images/bip/tim_bong2/00_1/10_bong.webp",
+    "img:images/bip/tim_bong2/00_1/11_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/03_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/03_bong.webp",
+    "img:images/bip/tim_bong2/00_1/06_bong.webp",
+    "img:images/bip/tim_bong2/00_1/29_bong.webp",
+    "img:images/bip/tim_bong2/00_1/05_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/04_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/04_bong.webp",
+    "img:images/bip/tim_bong2/00_1/05_bong.webp",
+    "img:images/bip/tim_bong2/00_1/07_bong.webp",
+    "img:images/bip/tim_bong2/00_1/11_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/05_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/05_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp",
+    "img:images/bip/tim_bong2/00_1/30_bong.webp",
+    "img:images/bip/tim_bong2/00_1/31_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/06_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_bong.webp",
+    "img:images/bip/tim_bong2/00_1/03_bong.webp",
+    "img:images/bip/tim_bong2/00_1/29_bong.webp",
+    "img:images/bip/tim_bong2/00_1/09_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/07_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/07_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp",
+    "img:images/bip/tim_bong2/00_1/13_bong.webp",
+    "img:images/bip/tim_bong2/00_1/27_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/08_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/08_bong.webp",
+    "img:images/bip/tim_bong2/00_1/01_bong.webp",
+    "img:images/bip/tim_bong2/00_1/17_bong.webp",
+    "img:images/bip/tim_bong2/00_1/40_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/09_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/09_bong.webp",
+    "img:images/bip/tim_bong2/00_1/06_bong.webp",
+    "img:images/bip/tim_bong2/00_1/03_bong.webp",
+    "img:images/bip/tim_bong2/00_1/30_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/10_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/10_bong.webp",
+    "img:images/bip/tim_bong2/00_1/07_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp",
+    "img:images/bip/tim_bong2/00_1/27_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/11_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/11_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp",
+    "img:images/bip/tim_bong2/00_1/13_bong.webp",
+    "img:images/bip/tim_bong2/00_1/19_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/12_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/12_bong.webp",
+    "img:images/bip/tim_bong2/00_1/10_bong.webp",
+    "img:images/bip/tim_bong2/00_1/37_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/13_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/13_bong.webp",
+    "img:images/bip/tim_bong2/00_1/27_bong.webp",
+    "img:images/bip/tim_bong2/00_1/11_bong.webp",
+    "img:images/bip/tim_bong2/00_1/07_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/14_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/14_bong.webp",
+    "img:images/bip/tim_bong2/00_1/34_bong.webp",
+    "img:images/bip/tim_bong2/00_1/52_bong.webp",
+    "img:images/bip/tim_bong2/00_1/35_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/15_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/15_bong.webp",
+    "img:images/bip/tim_bong2/00_1/05_bong.webp",
+    "img:images/bip/tim_bong2/00_1/31_bong.webp",
+    "img:images/bip/tim_bong2/00_1/27_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/16_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/16_bong.webp",
+    "img:images/bip/tim_bong2/00_1/09_bong.webp",
+    "img:images/bip/tim_bong2/00_1/20_bong.webp",
+    "img:images/bip/tim_bong2/00_1/03_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/17_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/17_bong.webp",
+    "img:images/bip/tim_bong2/00_1/27_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp",
+    "img:images/bip/tim_bong2/00_1/11_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/18_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/18_bong.webp",
+    "img:images/bip/tim_bong2/00_1/11_bong.webp",
+    "img:images/bip/tim_bong2/00_1/17_bong.webp",
+    "img:images/bip/tim_bong2/00_1/13_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/19_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/19_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp",
+    "img:images/bip/tim_bong2/00_1/11_bong.webp",
+    "img:images/bip/tim_bong2/00_1/17_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/20_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/20_bong.webp",
+    "img:images/bip/tim_bong2/00_1/29_bong.webp",
+    "img:images/bip/tim_bong2/00_1/03_bong.webp",
+    "img:images/bip/tim_bong2/00_1/01_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/21_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/21_bong.webp",
+    "img:images/bip/tim_bong2/00_1/23_bong.webp",
+    "img:images/bip/tim_bong2/00_1/03_bong.webp",
+    "img:images/bip/tim_bong2/00_1/28_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/22_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/22_bong.webp",
+    "img:images/bip/tim_bong2/00_1/02_bong.webp",
+    "img:images/bip/tim_bong2/00_1/13_bong.webp",
+    "img:images/bip/tim_bong2/00_1/05_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/23_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_bong.webp",
+    "img:images/bip/tim_bong2/00_1/06_bong.webp",
+    "img:images/bip/tim_bong2/00_1/21_bong.webp",
+    "img:images/bip/tim_bong2/00_1/19_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/24_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/24_bong.webp",
+    "img:images/bip/tim_bong2/00_1/02_bong.webp",
+    "img:images/bip/tim_bong2/00_1/10_bong.webp",
+    "img:images/bip/tim_bong2/00_1/07_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/25_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/25_bong.webp",
+    "img:images/bip/tim_bong2/00_1/46_bong.webp",
+    "img:images/bip/tim_bong2/00_1/09_bong.webp",
+    "img:images/bip/tim_bong2/00_1/16_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/26_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/26_bong.webp",
+    "img:images/bip/tim_bong2/00_1/31_bong.webp",
+    "img:images/bip/tim_bong2/00_1/38_bong.webp",
+    "img:images/bip/tim_bong2/00_1/22_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/27_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/27_bong.webp",
+    "img:images/bip/tim_bong2/00_1/13_bong.webp",
+    "img:images/bip/tim_bong2/00_1/17_bong.webp",
+    "img:images/bip/tim_bong2/00_1/01_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/28_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/28_bong.webp",
+    "img:images/bip/tim_bong2/00_1/30_bong.webp",
+    "img:images/bip/tim_bong2/00_1/06_bong.webp",
+    "img:images/bip/tim_bong2/00_1/05_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/29_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/29_bong.webp",
+    "img:images/bip/tim_bong2/00_1/03_bong.webp",
+    "img:images/bip/tim_bong2/00_1/06_bong.webp",
+    "img:images/bip/tim_bong2/00_1/05_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/30_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/30_bong.webp",
+    "img:images/bip/tim_bong2/00_1/05_bong.webp",
+    "img:images/bip/tim_bong2/00_1/27_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/31_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/31_bong.webp",
+    "img:images/bip/tim_bong2/00_1/27_bong.webp",
+    "img:images/bip/tim_bong2/00_1/05_bong.webp",
+    "img:images/bip/tim_bong2/00_1/15_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/32_bong.webp",
+    "img:images/bip/tim_bong2/00_1/37_bong.webp",
+    "img:images/bip/tim_bong2/00_1/15_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/33_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/33_bong.webp",
+    "img:images/bip/tim_bong2/00_1/03_bong.webp",
+    "img:images/bip/tim_bong2/00_1/07_bong.webp",
+    "img:images/bip/tim_bong2/00_1/13_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/34_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/34_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp",
+    "img:images/bip/tim_bong2/00_1/27_bong.webp",
+    "img:images/bip/tim_bong2/00_1/29_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/35_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/35_bong.webp",
+    "img:images/bip/tim_bong2/00_1/16_bong.webp",
+    "img:images/bip/tim_bong2/00_1/20_bong.webp",
+    "img:images/bip/tim_bong2/00_1/29_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/36_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/36_bong.webp",
+    "img:images/bip/tim_bong2/00_1/05_bong.webp",
+    "img:images/bip/tim_bong2/00_1/03_bong.webp",
+    "img:images/bip/tim_bong2/00_1/10_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/37_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/37_bong.webp",
+    "img:images/bip/tim_bong2/00_1/27_bong.webp",
+    "img:images/bip/tim_bong2/00_1/04_bong.webp",
+    "img:images/bip/tim_bong2/00_1/19_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/38_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/38_bong.webp",
+    "img:images/bip/tim_bong2/00_1/18_bong.webp",
+    "img:images/bip/tim_bong2/00_1/11_bong.webp",
+    "img:images/bip/tim_bong2/00_1/17_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/39_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/39_bong.webp",
+    "img:images/bip/tim_bong2/00_1/42_bong.webp",
+    "img:images/bip/tim_bong2/00_1/03_bong.webp",
+    "img:images/bip/tim_bong2/00_1/09_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/40_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_bong.webp",
+    "img:images/bip/tim_bong2/00_1/43_bong.webp",
+    "img:images/bip/tim_bong2/00_1/08_bong.webp",
+    "img:images/bip/tim_bong2/00_1/19_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/41_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/41_bong.webp",
+    "img:images/bip/tim_bong2/00_1/10_bong.webp",
+    "img:images/bip/tim_bong2/00_1/28_bong.webp",
+    "img:images/bip/tim_bong2/00_1/24_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/42_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/42_bong.webp",
+    "img:images/bip/tim_bong2/00_1/39_bong.webp",
+    "img:images/bip/tim_bong2/00_1/03_bong.webp",
+    "img:images/bip/tim_bong2/00_1/07_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/43_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/43_bong.webp",
+    "img:images/bip/tim_bong2/00_1/19_bong.webp",
+    "img:images/bip/tim_bong2/00_1/40_bong.webp",
+    "img:images/bip/tim_bong2/00_1/05_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/44_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/44_bong.webp",
+    "img:images/bip/tim_bong2/00_1/39_bong.webp",
+    "img:images/bip/tim_bong2/00_1/21_bong.webp",
+    "img:images/bip/tim_bong2/00_1/07_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/45_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/45_bong.webp",
+    "img:images/bip/tim_bong2/00_1/03_bong.webp",
+    "img:images/bip/tim_bong2/00_1/20_bong.webp",
+    "img:images/bip/tim_bong2/00_1/42_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/46_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/46_bong.webp",
+    "img:images/bip/tim_bong2/00_1/30_bong.webp",
+    "img:images/bip/tim_bong2/00_1/15_bong.webp",
+    "img:images/bip/tim_bong2/00_1/09_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/47_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/47_bong.webp",
+    "img:images/bip/tim_bong2/00_1/06_bong.webp",
+    "img:images/bip/tim_bong2/00_1/17_bong.webp",
+    "img:images/bip/tim_bong2/00_1/13_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/48_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/48_bong.webp",
+    "img:images/bip/tim_bong2/00_1/39_bong.webp",
+    "img:images/bip/tim_bong2/00_1/42_bong.webp",
+    "img:images/bip/tim_bong2/00_1/09_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/49_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/49_bong.webp",
+    "img:images/bip/tim_bong2/00_1/16_bong.webp",
+    "img:images/bip/tim_bong2/00_1/39_bong.webp",
+    "img:images/bip/tim_bong2/00_1/42_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/50_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/50_bong.webp",
+    "img:images/bip/tim_bong2/00_1/14_bong.webp",
+    "img:images/bip/tim_bong2/00_1/25_bong.webp",
+    "img:images/bip/tim_bong2/00_1/35_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/51_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/51_bong.webp",
+    "img:images/bip/tim_bong2/00_1/02_bong.webp",
+    "img:images/bip/tim_bong2/00_1/24_bong.webp",
+    "img:images/bip/tim_bong2/00_1/10_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/00_1/52_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/52_bong.webp",
+    "img:images/bip/tim_bong2/00_1/15_bong.webp",
+    "img:images/bip/tim_bong2/00_1/11_bong.webp",
+    "img:images/bip/tim_bong2/00_1/31_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/02_3/00_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/00_bong.webp",
+    "img:images/bip/tim_bong2/02_3/03_bong.webp",
+    "img:images/bip/tim_bong2/02_3/05_bong.webp",
+    "img:images/bip/tim_bong2/02_3/07_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/02_3/01_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/01_bong.webp",
+    "img:images/bip/tim_bong2/02_3/03_bong.webp",
+    "img:images/bip/tim_bong2/02_3/02_bong.webp",
+    "img:images/bip/tim_bong2/02_3/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/02_3/02_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/02_bong.webp",
+    "img:images/bip/tim_bong2/02_3/03_bong.webp",
+    "img:images/bip/tim_bong2/02_3/01_bong.webp",
+    "img:images/bip/tim_bong2/02_3/07_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/02_3/03_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/03_bong.webp",
+    "img:images/bip/tim_bong2/02_3/02_bong.webp",
+    "img:images/bip/tim_bong2/02_3/01_bong.webp",
+    "img:images/bip/tim_bong2/02_3/00_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/02_3/04_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/04_bong.webp",
+    "img:images/bip/tim_bong2/02_3/01_bong.webp",
+    "img:images/bip/tim_bong2/02_3/02_bong.webp",
+    "img:images/bip/tim_bong2/02_3/03_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/02_3/05_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/05_bong.webp",
+    "img:images/bip/tim_bong2/02_3/00_bong.webp",
+    "img:images/bip/tim_bong2/02_3/03_bong.webp",
+    "img:images/bip/tim_bong2/02_3/01_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/02_3/06_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/06_bong.webp",
+    "img:images/bip/tim_bong2/02_3/02_bong.webp",
+    "img:images/bip/tim_bong2/02_3/01_bong.webp",
+    "img:images/bip/tim_bong2/02_3/03_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/02_3/07_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/07_bong.webp",
+    "img:images/bip/tim_bong2/02_3/03_bong.webp",
+    "img:images/bip/tim_bong2/02_3/02_bong.webp",
+    "img:images/bip/tim_bong2/02_3/00_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/02_3/08_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/08_bong.webp",
+    "img:images/bip/tim_bong2/02_3/01_bong.webp",
+    "img:images/bip/tim_bong2/02_3/03_bong.webp",
+    "img:images/bip/tim_bong2/02_3/02_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/02_3/09_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/09_bong.webp",
+    "img:images/bip/tim_bong2/02_3/00_bong.webp",
+    "img:images/bip/tim_bong2/02_3/05_bong.webp",
+    "img:images/bip/tim_bong2/02_3/03_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/03_4/00_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/00_bong.webp",
+    "img:images/bip/tim_bong2/03_4/05_bong.webp",
+    "img:images/bip/tim_bong2/03_4/01_bong.webp",
+    "img:images/bip/tim_bong2/03_4/02_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/03_4/01_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/01_bong.webp",
+    "img:images/bip/tim_bong2/03_4/00_bong.webp",
+    "img:images/bip/tim_bong2/03_4/03_bong.webp",
+    "img:images/bip/tim_bong2/03_4/06_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/03_4/02_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/02_bong.webp",
+    "img:images/bip/tim_bong2/03_4/06_bong.webp",
+    "img:images/bip/tim_bong2/03_4/03_bong.webp",
+    "img:images/bip/tim_bong2/03_4/05_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/03_4/03_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/03_bong.webp",
+    "img:images/bip/tim_bong2/03_4/05_bong.webp",
+    "img:images/bip/tim_bong2/03_4/01_bong.webp",
+    "img:images/bip/tim_bong2/03_4/02_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/03_4/04_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/04_bong.webp",
+    "img:images/bip/tim_bong2/03_4/01_bong.webp",
+    "img:images/bip/tim_bong2/03_4/00_bong.webp",
+    "img:images/bip/tim_bong2/03_4/03_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/03_4/05_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/05_bong.webp",
+    "img:images/bip/tim_bong2/03_4/06_bong.webp",
+    "img:images/bip/tim_bong2/03_4/00_bong.webp",
+    "img:images/bip/tim_bong2/03_4/03_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/03_4/06_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/06_bong.webp",
+    "img:images/bip/tim_bong2/03_4/05_bong.webp",
+    "img:images/bip/tim_bong2/03_4/01_bong.webp",
+    "img:images/bip/tim_bong2/03_4/02_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/00_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/00_bong.webp",
+    "img:images/bip/tim_bong2/04_5/11_bong.webp",
+    "img:images/bip/tim_bong2/04_5/02_bong.webp",
+    "img:images/bip/tim_bong2/04_5/01_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/01_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/01_bong.webp",
+    "img:images/bip/tim_bong2/04_5/00_bong.webp",
+    "img:images/bip/tim_bong2/04_5/05_bong.webp",
+    "img:images/bip/tim_bong2/04_5/11_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/02_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/02_bong.webp",
+    "img:images/bip/tim_bong2/04_5/00_bong.webp",
+    "img:images/bip/tim_bong2/04_5/03_bong.webp",
+    "img:images/bip/tim_bong2/04_5/11_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/03_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/03_bong.webp",
+    "img:images/bip/tim_bong2/04_5/02_bong.webp",
+    "img:images/bip/tim_bong2/04_5/07_bong.webp",
+    "img:images/bip/tim_bong2/04_5/06_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/04_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/04_bong.webp",
+    "img:images/bip/tim_bong2/04_5/08_bong.webp",
+    "img:images/bip/tim_bong2/04_5/05_bong.webp",
+    "img:images/bip/tim_bong2/04_5/00_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/05_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/05_bong.webp",
+    "img:images/bip/tim_bong2/04_5/15_bong.webp",
+    "img:images/bip/tim_bong2/04_5/00_bong.webp",
+    "img:images/bip/tim_bong2/04_5/14_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/06_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/06_bong.webp",
+    "img:images/bip/tim_bong2/04_5/03_bong.webp",
+    "img:images/bip/tim_bong2/04_5/00_bong.webp",
+    "img:images/bip/tim_bong2/04_5/11_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/07_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/07_bong.webp",
+    "img:images/bip/tim_bong2/04_5/03_bong.webp",
+    "img:images/bip/tim_bong2/04_5/06_bong.webp",
+    "img:images/bip/tim_bong2/04_5/11_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/08_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/08_bong.webp",
+    "img:images/bip/tim_bong2/04_5/04_bong.webp",
+    "img:images/bip/tim_bong2/04_5/00_bong.webp",
+    "img:images/bip/tim_bong2/04_5/01_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/09_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/09_bong.webp",
+    "img:images/bip/tim_bong2/04_5/11_bong.webp",
+    "img:images/bip/tim_bong2/04_5/14_bong.webp",
+    "img:images/bip/tim_bong2/04_5/05_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/10_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/10_bong.webp",
+    "img:images/bip/tim_bong2/04_5/00_bong.webp",
+    "img:images/bip/tim_bong2/04_5/11_bong.webp",
+    "img:images/bip/tim_bong2/04_5/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/11_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/11_bong.webp",
+    "img:images/bip/tim_bong2/04_5/00_bong.webp",
+    "img:images/bip/tim_bong2/04_5/09_bong.webp",
+    "img:images/bip/tim_bong2/04_5/02_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/12_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/12_bong.webp",
+    "img:images/bip/tim_bong2/04_5/04_bong.webp",
+    "img:images/bip/tim_bong2/04_5/14_bong.webp",
+    "img:images/bip/tim_bong2/04_5/05_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/13_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/13_bong.webp",
+    "img:images/bip/tim_bong2/04_5/04_bong.webp",
+    "img:images/bip/tim_bong2/04_5/08_bong.webp",
+    "img:images/bip/tim_bong2/04_5/15_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/14_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/14_bong.webp",
+    "img:images/bip/tim_bong2/04_5/05_bong.webp",
+    "img:images/bip/tim_bong2/04_5/00_bong.webp",
+    "img:images/bip/tim_bong2/04_5/09_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/15_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/15_bong.webp",
+    "img:images/bip/tim_bong2/04_5/05_bong.webp",
+    "img:images/bip/tim_bong2/04_5/00_bong.webp",
+    "img:images/bip/tim_bong2/04_5/11_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/04_5/16_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/16_bong.webp",
+    "img:images/bip/tim_bong2/04_5/02_bong.webp",
+    "img:images/bip/tim_bong2/04_5/07_bong.webp",
+    "img:images/bip/tim_bong2/04_5/03_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/00_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/00_bong.webp",
+    "img:images/bip/tim_bong2/05_6/03_bong.webp",
+    "img:images/bip/tim_bong2/05_6/08_bong.webp",
+    "img:images/bip/tim_bong2/05_6/11_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/01_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/01_bong.webp",
+    "img:images/bip/tim_bong2/05_6/10_bong.webp",
+    "img:images/bip/tim_bong2/05_6/04_bong.webp",
+    "img:images/bip/tim_bong2/05_6/02_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/02_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/02_bong.webp",
+    "img:images/bip/tim_bong2/05_6/06_bong.webp",
+    "img:images/bip/tim_bong2/05_6/10_bong.webp",
+    "img:images/bip/tim_bong2/05_6/01_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/03_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/03_bong.webp",
+    "img:images/bip/tim_bong2/05_6/00_bong.webp",
+    "img:images/bip/tim_bong2/05_6/08_bong.webp",
+    "img:images/bip/tim_bong2/05_6/02_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/04_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/04_bong.webp",
+    "img:images/bip/tim_bong2/05_6/01_bong.webp",
+    "img:images/bip/tim_bong2/05_6/02_bong.webp",
+    "img:images/bip/tim_bong2/05_6/10_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/05_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/05_bong.webp",
+    "img:images/bip/tim_bong2/05_6/02_bong.webp",
+    "img:images/bip/tim_bong2/05_6/06_bong.webp",
+    "img:images/bip/tim_bong2/05_6/01_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/06_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/06_bong.webp",
+    "img:images/bip/tim_bong2/05_6/02_bong.webp",
+    "img:images/bip/tim_bong2/05_6/08_bong.webp",
+    "img:images/bip/tim_bong2/05_6/05_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/07_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/07_bong.webp",
+    "img:images/bip/tim_bong2/05_6/11_bong.webp",
+    "img:images/bip/tim_bong2/05_6/02_bong.webp",
+    "img:images/bip/tim_bong2/05_6/10_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/08_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/08_bong.webp",
+    "img:images/bip/tim_bong2/05_6/06_bong.webp",
+    "img:images/bip/tim_bong2/05_6/03_bong.webp",
+    "img:images/bip/tim_bong2/05_6/00_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/09_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/09_bong.webp",
+    "img:images/bip/tim_bong2/05_6/02_bong.webp",
+    "img:images/bip/tim_bong2/05_6/10_bong.webp",
+    "img:images/bip/tim_bong2/05_6/05_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/10_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/10_bong.webp",
+    "img:images/bip/tim_bong2/05_6/01_bong.webp",
+    "img:images/bip/tim_bong2/05_6/02_bong.webp",
+    "img:images/bip/tim_bong2/05_6/09_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/05_6/11_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/11_bong.webp",
+    "img:images/bip/tim_bong2/05_6/00_bong.webp",
+    "img:images/bip/tim_bong2/05_6/08_bong.webp",
+    "img:images/bip/tim_bong2/05_6/06_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/00_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/00_bong.webp",
+    "img:images/bip/tim_bong2/06_7/01_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp",
+    "img:images/bip/tim_bong2/06_7/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/01_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/01_bong.webp",
+    "img:images/bip/tim_bong2/06_7/04_bong.webp",
+    "img:images/bip/tim_bong2/06_7/14_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/02_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/02_bong.webp",
+    "img:images/bip/tim_bong2/06_7/24_bong.webp",
+    "img:images/bip/tim_bong2/06_7/05_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/03_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/03_bong.webp",
+    "img:images/bip/tim_bong2/06_7/25_bong.webp",
+    "img:images/bip/tim_bong2/06_7/00_bong.webp",
+    "img:images/bip/tim_bong2/06_7/23_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/04_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/04_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp",
+    "img:images/bip/tim_bong2/06_7/14_bong.webp",
+    "img:images/bip/tim_bong2/06_7/01_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/05_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/05_bong.webp",
+    "img:images/bip/tim_bong2/06_7/04_bong.webp",
+    "img:images/bip/tim_bong2/06_7/01_bong.webp",
+    "img:images/bip/tim_bong2/06_7/02_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/06_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/06_bong.webp",
+    "img:images/bip/tim_bong2/06_7/04_bong.webp",
+    "img:images/bip/tim_bong2/06_7/01_bong.webp",
+    "img:images/bip/tim_bong2/06_7/16_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/07_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/07_bong.webp",
+    "img:images/bip/tim_bong2/06_7/04_bong.webp",
+    "img:images/bip/tim_bong2/06_7/01_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/08_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/08_bong.webp",
+    "img:images/bip/tim_bong2/06_7/14_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp",
+    "img:images/bip/tim_bong2/06_7/10_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/09_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/09_bong.webp",
+    "img:images/bip/tim_bong2/06_7/00_bong.webp",
+    "img:images/bip/tim_bong2/06_7/05_bong.webp",
+    "img:images/bip/tim_bong2/06_7/01_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/10_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/10_bong.webp",
+    "img:images/bip/tim_bong2/06_7/23_bong.webp",
+    "img:images/bip/tim_bong2/06_7/08_bong.webp",
+    "img:images/bip/tim_bong2/06_7/24_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/11_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/11_bong.webp",
+    "img:images/bip/tim_bong2/06_7/12_bong.webp",
+    "img:images/bip/tim_bong2/06_7/27_bong.webp",
+    "img:images/bip/tim_bong2/06_7/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/12_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/12_bong.webp",
+    "img:images/bip/tim_bong2/06_7/11_bong.webp",
+    "img:images/bip/tim_bong2/06_7/16_bong.webp",
+    "img:images/bip/tim_bong2/06_7/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/13_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/13_bong.webp",
+    "img:images/bip/tim_bong2/06_7/21_bong.webp",
+    "img:images/bip/tim_bong2/06_7/01_bong.webp",
+    "img:images/bip/tim_bong2/06_7/27_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/14_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/14_bong.webp",
+    "img:images/bip/tim_bong2/06_7/04_bong.webp",
+    "img:images/bip/tim_bong2/06_7/01_bong.webp",
+    "img:images/bip/tim_bong2/06_7/16_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/15_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/15_bong.webp",
+    "img:images/bip/tim_bong2/06_7/16_bong.webp",
+    "img:images/bip/tim_bong2/06_7/14_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/16_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/16_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp",
+    "img:images/bip/tim_bong2/06_7/14_bong.webp",
+    "img:images/bip/tim_bong2/06_7/01_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/17_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/17_bong.webp",
+    "img:images/bip/tim_bong2/06_7/08_bong.webp",
+    "img:images/bip/tim_bong2/06_7/20_bong.webp",
+    "img:images/bip/tim_bong2/06_7/10_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/18_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/18_bong.webp",
+    "img:images/bip/tim_bong2/06_7/08_bong.webp",
+    "img:images/bip/tim_bong2/06_7/07_bong.webp",
+    "img:images/bip/tim_bong2/06_7/14_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/19_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/19_bong.webp",
+    "img:images/bip/tim_bong2/06_7/25_bong.webp",
+    "img:images/bip/tim_bong2/06_7/21_bong.webp",
+    "img:images/bip/tim_bong2/06_7/16_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/20_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/20_bong.webp",
+    "img:images/bip/tim_bong2/06_7/08_bong.webp",
+    "img:images/bip/tim_bong2/06_7/14_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/21_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/21_bong.webp",
+    "img:images/bip/tim_bong2/06_7/01_bong.webp",
+    "img:images/bip/tim_bong2/06_7/16_bong.webp",
+    "img:images/bip/tim_bong2/06_7/23_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/22_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/22_bong.webp",
+    "img:images/bip/tim_bong2/06_7/05_bong.webp",
+    "img:images/bip/tim_bong2/06_7/00_bong.webp",
+    "img:images/bip/tim_bong2/06_7/24_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/23_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/23_bong.webp",
+    "img:images/bip/tim_bong2/06_7/10_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp",
+    "img:images/bip/tim_bong2/06_7/24_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/24_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/24_bong.webp",
+    "img:images/bip/tim_bong2/06_7/23_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp",
+    "img:images/bip/tim_bong2/06_7/08_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/25_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/25_bong.webp",
+    "img:images/bip/tim_bong2/06_7/16_bong.webp",
+    "img:images/bip/tim_bong2/06_7/06_bong.webp",
+    "img:images/bip/tim_bong2/06_7/14_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/26_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/26_bong.webp",
+    "img:images/bip/tim_bong2/06_7/23_bong.webp",
+    "img:images/bip/tim_bong2/06_7/10_bong.webp",
+    "img:images/bip/tim_bong2/06_7/07_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/06_7/27_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/27_bong.webp",
+    "img:images/bip/tim_bong2/06_7/07_bong.webp",
+    "img:images/bip/tim_bong2/06_7/13_bong.webp",
+    "img:images/bip/tim_bong2/06_7/01_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/00_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/00_bong.webp",
+    "img:images/bip/tim_bong2/07_8/04_bong.webp",
+    "img:images/bip/tim_bong2/07_8/14_bong.webp",
+    "img:images/bip/tim_bong2/07_8/07_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/01_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/01_bong.webp",
+    "img:images/bip/tim_bong2/07_8/14_bong.webp",
+    "img:images/bip/tim_bong2/07_8/04_bong.webp",
+    "img:images/bip/tim_bong2/07_8/03_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/02_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/02_bong.webp",
+    "img:images/bip/tim_bong2/07_8/04_bong.webp",
+    "img:images/bip/tim_bong2/07_8/14_bong.webp",
+    "img:images/bip/tim_bong2/07_8/07_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/03_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/03_bong.webp",
+    "img:images/bip/tim_bong2/07_8/01_bong.webp",
+    "img:images/bip/tim_bong2/07_8/05_bong.webp",
+    "img:images/bip/tim_bong2/07_8/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/04_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/04_bong.webp",
+    "img:images/bip/tim_bong2/07_8/00_bong.webp",
+    "img:images/bip/tim_bong2/07_8/02_bong.webp",
+    "img:images/bip/tim_bong2/07_8/13_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/05_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/05_bong.webp",
+    "img:images/bip/tim_bong2/07_8/09_bong.webp",
+    "img:images/bip/tim_bong2/07_8/01_bong.webp",
+    "img:images/bip/tim_bong2/07_8/03_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/06_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/06_bong.webp",
+    "img:images/bip/tim_bong2/07_8/08_bong.webp",
+    "img:images/bip/tim_bong2/07_8/02_bong.webp",
+    "img:images/bip/tim_bong2/07_8/13_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/07_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/07_bong.webp",
+    "img:images/bip/tim_bong2/07_8/02_bong.webp",
+    "img:images/bip/tim_bong2/07_8/13_bong.webp",
+    "img:images/bip/tim_bong2/07_8/00_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/08_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/08_bong.webp",
+    "img:images/bip/tim_bong2/07_8/06_bong.webp",
+    "img:images/bip/tim_bong2/07_8/02_bong.webp",
+    "img:images/bip/tim_bong2/07_8/13_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/09_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/09_bong.webp",
+    "img:images/bip/tim_bong2/07_8/05_bong.webp",
+    "img:images/bip/tim_bong2/07_8/00_bong.webp",
+    "img:images/bip/tim_bong2/07_8/10_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/10_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/10_bong.webp",
+    "img:images/bip/tim_bong2/07_8/03_bong.webp",
+    "img:images/bip/tim_bong2/07_8/00_bong.webp",
+    "img:images/bip/tim_bong2/07_8/07_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/11_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/11_bong.webp",
+    "img:images/bip/tim_bong2/07_8/12_bong.webp",
+    "img:images/bip/tim_bong2/07_8/02_bong.webp",
+    "img:images/bip/tim_bong2/07_8/04_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/12_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/12_bong.webp",
+    "img:images/bip/tim_bong2/07_8/02_bong.webp",
+    "img:images/bip/tim_bong2/07_8/00_bong.webp",
+    "img:images/bip/tim_bong2/07_8/11_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/13_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/13_bong.webp",
+    "img:images/bip/tim_bong2/07_8/07_bong.webp",
+    "img:images/bip/tim_bong2/07_8/04_bong.webp",
+    "img:images/bip/tim_bong2/07_8/14_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/bip/tim_bong2/07_8/14_hinh.webp",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/14_bong.webp",
+    "img:images/bip/tim_bong2/07_8/00_bong.webp",
+    "img:images/bip/tim_bong2/07_8/02_bong.webp",
+    "img:images/bip/tim_bong2/07_8/13_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hình màu.",
+   "do_kho": 1
+  }
+ ]
+}

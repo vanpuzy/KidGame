@@ -198,5 +198,7 @@ final level03 = LevelDef(
     GameDef(code: 'L3_G08', title: 'Chữ cái khác loại', chapter: chapterObserve, how: 'Chạm chữ bị lẫn vào hàng', make: _oddLetter),
     GameDef(code: 'L3_G09', title: 'Ghép mảnh chữ cái', chapter: chapterWords, how: 'Ghép thân chữ với dấu để thành chữ mới', make: _assembleLetter),
     GameDef(code: 'L3_G10', title: 'Lật thẻ trí nhớ', chapter: chapterWords, how: 'Lật 2 thẻ để ghép chữ với hình', make: _memoryLetters, count: 2),
+    GameDef(code: 'L3_G11', title: 'Lật thẻ trí nhớ hình ảnh', chapter: chapterWords, how: 'Lật 2 thẻ giống nhau, nhớ vị trí các thẻ', make: _memoryLetters, count: 2),
+    GameDef(code: 'L3_G12', title: 'Nghe tên, chạm hình (khó)', chapter: chapterWords, how: 'Nghe tên rồi chọn đúng hình giữa các hình cùng nhóm', make: _listenTap),
   ],
 );

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 10,
+    "ten_tro_choi": "Đếm nhóm 10 và lẻ (Phạm vi 11–20)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Quan sát 1 bó 10 que tính và các que lẻ để đọc số",
+    "vi_du": "1 bó 10 + 4 que lẻ = 14",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L10_G08",
+  "mode": "generated",
+  "questions": []
+}

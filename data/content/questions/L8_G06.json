@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 8,
+    "ten_tro_choi": "Ghép vế câu Nguyên nhân - Kết quả",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Nối nửa đầu câu với nửa sau câu sao cho hợp lý",
+    "vi_du": "'Trời đổ mưa to' nối với 'nên bé phải mặc áo mưa.'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L8_G06",
+  "mode": "generated",
+  "questions": []
+}

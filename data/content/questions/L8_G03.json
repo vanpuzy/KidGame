@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 8,
+    "ten_tro_choi": "Ghép 3-4 thẻ từ thành câu hoàn chỉnh",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Sắp xếp các thẻ từ xáo trộn thành câu có nghĩa đúng với bức tranh",
+    "vi_du": "Thẻ: [Bé] [tưới] [hoa] -> 'Bé tưới hoa.'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L8_G03",
+  "mode": "generated",
+  "questions": []
+}

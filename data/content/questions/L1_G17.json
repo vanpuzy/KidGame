@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Sắp xếp theo mẫu",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Xếp các hình màu đúng thứ tự như hàng mẫu",
+    "vi_du": "Mẫu: trứng đỏ - vàng - xanh; bé xếp lại y như vậy",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G17",
+  "mode": "generated",
+  "questions": []
+}

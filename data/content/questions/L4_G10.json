@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 4,
+    "ten_tro_choi": "Tìm số xuất hiện nhiều nhất trong bảng ký hiệu",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Quan sát bảng 12 ô số và chọn con số lặp lại nhiều lần nhất",
+    "vi_du": "Bảng có 5 số 8, 3 số 4, 2 số 1 -> chọn số 8",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L4_G10",
+  "mode": "generated",
+  "questions": []
+}

@@ -1,0 +1,1465 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình sách (BIP KIDS)",
+  "nguon": [
+   "tool/bip/library.json"
+  ],
+  "ghi_chu": "Hình cắt từ các sách tìm bóng, gán nhóm/tên bằng tay; câu hỏi dựng lại theo các dạng bài trong thư mục sách.",
+  "tao_boi": "tool/bip/extract.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L1_G08",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/21_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/19_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn con chim thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+    "img:images/bip/tim_bong/do_an/14_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/14_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con bướm thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/do_an/19_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn áo mưa thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn con mèo thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/05_hinh.webp",
+    "img:images/bip/tim_bong/do_an/19_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn cá voi thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong/do_an/19_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/14_hinh.webp",
+    "img:images/bip/tim_bong/do_an/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn áo khoác thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn đôi ủng thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/20_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/11_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn bánh flan thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/18_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn bánh cupcake thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/con_ong/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/17_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn con ong thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/13_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn quả táo thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/10_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/10_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn chậu cây thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/09_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn con mèo thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/07_hinh.webp",
+    "img:images/bip/tim_bong/do_an/04_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/31_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn bộ liền thân thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/17_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn ngôi nhà thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp",
+    "img:images/bip/tim_bong/do_an/19_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn quần đùi thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/con_ong/11_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn con ong thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/con_ong/02_hinh.webp",
+    "img:images/bip/tim_bong/do_an/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/27_hinh.webp",
+    "img:images/bip/tim_bong/do_an/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con ong thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn cú tuyết thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/17_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/18_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn ngôi nhà thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/18_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/16_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn cái ô thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/09_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/52_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn quả dứa thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn kem que thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/13_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/13_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn cái ô thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/07_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn bánh hamburger thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/09_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/24_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn quả bí ngô thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/14_hinh.webp",
+    "img:images/bip/tim_bong/do_an/06_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn váy thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/49_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/43_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn quần thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong/do_an/22_hinh.webp",
+    "img:images/bip/tim_bong/do_an/08_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn nhà kho thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/37_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/09_hinh.webp",
+    "img:images/bip/tim_bong/do_an/04_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn máy cày thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/03_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn quả cà chua thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/do_an/08_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn búp bê thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn con chuột thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/11_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/13_hinh.webp",
+    "img:images/bip/tim_bong/do_an/05_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con mèo thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/14_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/20_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/04_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn váy thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/con_ong/12_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/05_hinh.webp",
+    "img:images/bip/tim_bong/do_an/01_hinh.webp",
+    "img:images/bip/tim_bong/do_an/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con ong thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/11_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/51_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn ngôi nhà thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/48_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn đôi tất thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/08_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn kem ốc quế thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/31_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/19_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/36_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn quả táo thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/14_hinh.webp",
+    "img:images/bip/tim_bong/do_an/05_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn váy thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/10_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/01_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn quả anh đào thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/09_hinh.webp",
+    "img:images/bip/tim_bong/do_an/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/30_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn kỳ nhông thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/08_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/09_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/11_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/52_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn kem ốc quế thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/19_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn con hổ thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/04_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/51_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn áo sơ mi thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/09_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/04_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn quần đùi thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/36_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn con ếch thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/09_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/07_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/08_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn quả bí ngô thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/22_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn vượn cáo thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/17_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/14_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn ngôi nhà thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/21_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn áo khoác thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/20_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/04_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/25_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn bánh flan thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/07_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/13_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/00_hinh.webp",
+    "img:images/bip/tim_bong/do_an/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn mũ lông thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/03_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/19_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn bọ rùa thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/do_an/13_hinh.webp",
+    "img:images/bip/tim_bong/do_an/12_hinh.webp",
+    "img:images/bip/tim_bong/do_an/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn áo mưa thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/46_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn cá heo thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/17_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/14_hinh.webp",
+    "img:images/bip/tim_bong/do_an/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn ngôi nhà thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/06_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/19_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn con hổ thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn tuần lộc thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/16_hinh.webp",
+    "img:images/bip/tim_bong/do_an/01_hinh.webp",
+    "img:images/bip/tim_bong/do_an/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con khỉ thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/do_an/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn cái ô thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn cái ô thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/21_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn bánh mì thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/16_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/19_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn quả mâm xôi thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/do_an/12_hinh.webp",
+    "img:images/bip/tim_bong/do_an/03_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn đôi ủng thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/09_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/30_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con cáo thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/11_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/05_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/07_hinh.webp",
+    "img:images/bip/tim_bong/do_an/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con mèo thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/28_hinh.webp",
+    "img:images/bip/tim_bong/do_an/15_hinh.webp",
+    "img:images/bip/tim_bong/do_an/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con ong thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/05_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn bánh donut thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/21_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/49_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn quần thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/07_hinh.webp",
+    "img:images/bip/tim_bong/do_an/04_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/04_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn mũ lông thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/16_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn quả lê thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong/do_an/15_hinh.webp",
+    "img:images/bip/tim_bong/do_an/08_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con quay thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn con vịt thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/05_6/04_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/09_hinh.webp",
+    "img:images/bip/tim_bong/do_an/18_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con mèo thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/21_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn quả bí ngô thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong/do_an/09_hinh.webp",
+    "img:images/bip/tim_bong/do_an/20_hinh.webp",
+    "img:images/bip/tim_bong/do_an/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn nhà kho thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/04_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn kẹo mút thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/03_hinh.webp",
+    "img:images/bip/tim_bong/do_an/05_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/31_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/27_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn chim hải âu thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/con_ong/01_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/08_hinh.webp",
+    "img:images/bip/tim_bong/do_an/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con ong thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/27_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/46_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/04_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn bánh cupcake thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn cá voi thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn chậu cây thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/01_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/15_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con cú thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/34_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn bắp ngô thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/03_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn phô mai thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/14_hinh.webp",
+    "img:images/bip/tim_bong/do_an/07_hinh.webp",
+    "img:images/bip/tim_bong/do_an/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/34_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn váy thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/08_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn quả dưa chuột thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/05_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn quả cà chua thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/29_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn đại bàng thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/04_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn ô tô thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/05_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn khăn quàng thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/15_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/03_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/09_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con cua thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/27_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn bánh cupcake thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
+    "img:images/bip/tim_bong/do_an/15_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/30_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn áo mưa thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/20_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/19_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ vật, còn bánh flan thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/09_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là đồ ăn, còn con rắn thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/08_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/28_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là con vật, còn mũ len thì không.",
+   "do_kho": 1,
+   "loai": "phan_loai"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào khác nhóm?",
+   "options": [
+    "img:images/bip/tim_bong/con_ong/04_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Các hình kia là quần áo, còn con ong thì không.",
+   "do_kho": 2,
+   "loai": "phan_loai"
+  }
+ ]
+}

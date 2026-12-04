@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 11,
+    "ten_tro_choi": "Cộng trừ các số tròn chục (10, 20, 30, 40, 50)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Gộp hoặc bớt các bó 10 que tính để tìm kết quả",
+    "vi_du": "20 + 30 = 50 (2 bó chục + 3 bó chục = 5 bó chục)",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L11_G05",
+  "mode": "generated",
+  "questions": []
+}

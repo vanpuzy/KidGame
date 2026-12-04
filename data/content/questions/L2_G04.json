@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Tìm hình chồng chéo (3 nét vẽ đè nhau)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Chọn đúng các vật thể xuất hiện trong đám nét vẽ rối",
+    "vi_du": "Nhận diện cái cốc, chiếc lá và ngôi sao vẽ đè lên nhau",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G04",
+  "mode": "generated",
+  "questions": []
+}

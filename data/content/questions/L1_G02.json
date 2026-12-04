@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Ghép màu tương ứng",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Kéo thả đồ vật vào giỏ cùng màu",
+    "vi_du": "Kéo quả táo đỏ, dâu tây vào giỏ màu đỏ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G02",
+  "mode": "generated",
+  "questions": []
+}

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 10,
+    "ten_tro_choi": "Sơ đồ Tách - Gộp trực quan (Number Bonds)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Quan sát nhóm lớn tách thành 2 nhóm nhỏ để điền số còn thiếu",
+    "vi_du": "Có 7 quả cam, chia sang đĩa trái 3 quả -> đĩa phải có mấy quả?",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L10_G01",
+  "mode": "generated",
+  "questions": []
+}

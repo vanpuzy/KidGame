@@ -1,0 +1,974 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L13_G01",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/000.webp",
+   "prompt": "Bạn ếch đứng ở số 4, nhảy tới 3 bước. 4 + 3 = ?",
+   "options": [
+    "4",
+    "5",
+    "7",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "4 + 3 = 7",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/002.webp",
+   "prompt": "Bạn ếch đứng ở số 0, nhảy tới 3 bước. 0 + 3 = ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "0 + 3 = 3",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/004.webp",
+   "prompt": "Bạn ếch đứng ở số 5, nhảy tới 3 bước. 5 + 3 = ?",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "5 + 3 = 8",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/006.webp",
+   "prompt": "Bạn ếch đứng ở số 10, nhảy tới 6 bước. 10 + 6 = ?",
+   "options": [
+    "13",
+    "15",
+    "16",
+    "18"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "10 + 6 = 16",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/008.webp",
+   "prompt": "Bạn ếch đứng ở số 5, nhảy tới 4 bước. 5 + 4 = ?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "5 + 4 = 9",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/010.webp",
+   "prompt": "Bạn ếch đứng ở số 11, nhảy tới 5 bước. 11 + 5 = ?",
+   "options": [
+    "15",
+    "16",
+    "17",
+    "18"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "11 + 5 = 16",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/012.webp",
+   "prompt": "Bạn ếch đứng ở số 1, nhảy tới 5 bước. 1 + 5 = ?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "1 + 5 = 6",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/014.webp",
+   "prompt": "Bạn ếch đứng ở số 6, nhảy tới 8 bước. 6 + 8 = ?",
+   "options": [
+    "11",
+    "14",
+    "15",
+    "17"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "6 + 8 = 14",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/016.webp",
+   "prompt": "Bạn ếch đứng ở số 5, nhảy tới 4 bước. 5 + 4 = ?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "12"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "5 + 4 = 9",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/018.webp",
+   "prompt": "Bạn ếch đứng ở số 8, nhảy tới 6 bước. 8 + 6 = ?",
+   "options": [
+    "12",
+    "14",
+    "16",
+    "17"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "8 + 6 = 14",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/020.webp",
+   "prompt": "Bạn ếch đứng ở số 5, nhảy tới 5 bước. 5 + 5 = ?",
+   "options": [
+    "7",
+    "9",
+    "10",
+    "12"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "5 + 5 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/022.webp",
+   "prompt": "Bạn ếch đứng ở số 6, nhảy tới 5 bước. 6 + 5 = ?",
+   "options": [
+    "9",
+    "11",
+    "13",
+    "14"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "6 + 5 = 11",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/024.webp",
+   "prompt": "Bạn ếch đứng ở số 4, nhảy tới 5 bước. 4 + 5 = ?",
+   "options": [
+    "6",
+    "9",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "4 + 5 = 9",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/026.webp",
+   "prompt": "Bạn ếch đứng ở số 4, nhảy tới 1 bước. 4 + 1 = ?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "4 + 1 = 5",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/028.webp",
+   "prompt": "Bạn ếch đứng ở số 4, nhảy tới 4 bước. 4 + 4 = ?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "4 + 4 = 8",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/030.webp",
+   "prompt": "Bạn ếch đứng ở số 9, nhảy tới 4 bước. 9 + 4 = ?",
+   "options": [
+    "10",
+    "13",
+    "14",
+    "15"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "9 + 4 = 13",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/032.webp",
+   "prompt": "Bạn ếch đứng ở số 4, nhảy tới 2 bước. 4 + 2 = ?",
+   "options": [
+    "4",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "4 + 2 = 6",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/034.webp",
+   "prompt": "Bạn ếch đứng ở số 11, nhảy tới 4 bước. 11 + 4 = ?",
+   "options": [
+    "12",
+    "14",
+    "15",
+    "16"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "11 + 4 = 15",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/036.webp",
+   "prompt": "Bạn ếch đứng ở số 3, nhảy tới 3 bước. 3 + 3 = ?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "3 + 3 = 6",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/038.webp",
+   "prompt": "Bạn ếch đứng ở số 1, nhảy tới 3 bước. 1 + 3 = ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "1 + 3 = 4",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/040.webp",
+   "prompt": "Bạn ếch đứng ở số 0, nhảy tới 3 bước. 0 + 3 = ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "0 + 3 = 3",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/042.webp",
+   "prompt": "Bạn ếch đứng ở số 8, nhảy tới 6 bước. 8 + 6 = ?",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "8 + 6 = 14",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/044.webp",
+   "prompt": "Bạn ếch đứng ở số 3, nhảy tới 1 bước. 3 + 1 = ?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "7"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "3 + 1 = 4",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/046.webp",
+   "prompt": "Bạn ếch đứng ở số 7, nhảy tới 4 bước. 7 + 4 = ?",
+   "options": [
+    "9",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "7 + 4 = 11",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/048.webp",
+   "prompt": "Bạn ếch đứng ở số 2, nhảy tới 5 bước. 2 + 5 = ?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "2 + 5 = 7",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/050.webp",
+   "prompt": "Bạn ếch đứng ở số 3, nhảy tới 1 bước. 3 + 1 = ?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "3 + 1 = 4",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/052.webp",
+   "prompt": "Bạn ếch đứng ở số 5, nhảy tới 5 bước. 5 + 5 = ?",
+   "options": [
+    "7",
+    "9",
+    "10",
+    "13"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "5 + 5 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/054.webp",
+   "prompt": "Bạn ếch đứng ở số 17, nhảy tới 1 bước. 17 + 1 = ?",
+   "options": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "17 + 1 = 18",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/056.webp",
+   "prompt": "Bạn ếch đứng ở số 4, nhảy tới 4 bước. 4 + 4 = ?",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "4 + 4 = 8",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/058.webp",
+   "prompt": "Bạn ếch đứng ở số 15, nhảy tới 1 bước. 15 + 1 = ?",
+   "options": [
+    "13",
+    "14",
+    "16",
+    "18"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "15 + 1 = 16",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/060.webp",
+   "prompt": "Bạn ếch đứng ở số 4, nhảy tới 4 bước. 4 + 4 = ?",
+   "options": [
+    "5",
+    "8",
+    "10",
+    "11"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "4 + 4 = 8",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/062.webp",
+   "prompt": "Bạn ếch đứng ở số 9, nhảy tới 3 bước. 9 + 3 = ?",
+   "options": [
+    "10",
+    "12",
+    "14",
+    "15"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "9 + 3 = 12",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/064.webp",
+   "prompt": "Bạn ếch đứng ở số 0, nhảy tới 4 bước. 0 + 4 = ?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "0 + 4 = 4",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/066.webp",
+   "prompt": "Bạn ếch đứng ở số 1, nhảy tới 4 bước. 1 + 4 = ?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "1 + 4 = 5",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/068.webp",
+   "prompt": "Bạn ếch đứng ở số 7, nhảy tới 2 bước. 7 + 2 = ?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "12"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "7 + 2 = 9",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/070.webp",
+   "prompt": "Bạn ếch đứng ở số 8, nhảy tới 2 bước. 8 + 2 = ?",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "8 + 2 = 10",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/072.webp",
+   "prompt": "Bạn ếch đứng ở số 5, nhảy tới 5 bước. 5 + 5 = ?",
+   "options": [
+    "7",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "5 + 5 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/074.webp",
+   "prompt": "Bạn ếch đứng ở số 8, nhảy tới 8 bước. 8 + 8 = ?",
+   "options": [
+    "15",
+    "16",
+    "17",
+    "19"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "8 + 8 = 16",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/076.webp",
+   "prompt": "Bạn ếch đứng ở số 0, nhảy tới 5 bước. 0 + 5 = ?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "0 + 5 = 5",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/078.webp",
+   "prompt": "Bạn ếch đứng ở số 2, nhảy tới 1 bước. 2 + 1 = ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "2 + 1 = 3",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/080.webp",
+   "prompt": "Bạn ếch đứng ở số 4, nhảy tới 4 bước. 4 + 4 = ?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "4 + 4 = 8",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/082.webp",
+   "prompt": "Bạn ếch đứng ở số 10, nhảy tới 7 bước. 10 + 7 = ?",
+   "options": [
+    "14",
+    "15",
+    "16",
+    "17"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "10 + 7 = 17",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/084.webp",
+   "prompt": "Bạn ếch đứng ở số 1, nhảy tới 5 bước. 1 + 5 = ?",
+   "options": [
+    "3",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "1 + 5 = 6",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/086.webp",
+   "prompt": "Bạn ếch đứng ở số 11, nhảy tới 1 bước. 11 + 1 = ?",
+   "options": [
+    "9",
+    "12",
+    "14",
+    "15"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "11 + 1 = 12",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/088.webp",
+   "prompt": "Bạn ếch đứng ở số 2, nhảy tới 4 bước. 2 + 4 = ?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "2 + 4 = 6",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/090.webp",
+   "prompt": "Bạn ếch đứng ở số 2, nhảy tới 2 bước. 2 + 2 = ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "2 + 2 = 4",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/092.webp",
+   "prompt": "Bạn ếch đứng ở số 7, nhảy tới 1 bước. 7 + 1 = ?",
+   "options": [
+    "5",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "7 + 1 = 8",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/094.webp",
+   "prompt": "Bạn ếch đứng ở số 3, nhảy tới 8 bước. 3 + 8 = ?",
+   "options": [
+    "8",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "3 + 8 = 11",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/096.webp",
+   "prompt": "Bạn ếch đứng ở số 0, nhảy tới 4 bước. 0 + 4 = ?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "0 + 4 = 4",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/098.webp",
+   "prompt": "Bạn ếch đứng ở số 0, nhảy tới 7 bước. 0 + 7 = ?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "0 + 7 = 7",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/100.webp",
+   "prompt": "Bạn ếch đứng ở số 6, nhảy tới 2 bước. 6 + 2 = ?",
+   "options": [
+    "5",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "6 + 2 = 8",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/102.webp",
+   "prompt": "Bạn ếch đứng ở số 12, nhảy tới 3 bước. 12 + 3 = ?",
+   "options": [
+    "12",
+    "14",
+    "15",
+    "16"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "12 + 3 = 15",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/104.webp",
+   "prompt": "Bạn ếch đứng ở số 6, nhảy tới 2 bước. 6 + 2 = ?",
+   "options": [
+    "5",
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "6 + 2 = 8",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/106.webp",
+   "prompt": "Bạn ếch đứng ở số 11, nhảy tới 8 bước. 11 + 8 = ?",
+   "options": [
+    "16",
+    "17",
+    "19",
+    "21"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "11 + 8 = 19",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/108.webp",
+   "prompt": "Bạn ếch đứng ở số 7, nhảy tới 2 bước. 7 + 2 = ?",
+   "options": [
+    "7",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "7 + 2 = 9",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/110.webp",
+   "prompt": "Bạn ếch đứng ở số 3, nhảy tới 7 bước. 3 + 7 = ?",
+   "options": [
+    "7",
+    "10",
+    "11",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "3 + 7 = 10",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/112.webp",
+   "prompt": "Bạn ếch đứng ở số 7, nhảy tới 1 bước. 7 + 1 = ?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "7 + 1 = 8",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/114.webp",
+   "prompt": "Bạn ếch đứng ở số 7, nhảy tới 3 bước. 7 + 3 = ?",
+   "options": [
+    "7",
+    "10",
+    "11",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "7 + 3 = 10",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/116.webp",
+   "prompt": "Bạn ếch đứng ở số 7, nhảy tới 3 bước. 7 + 3 = ?",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "7 + 3 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/tia_so/118.webp",
+   "prompt": "Bạn ếch đứng ở số 15, nhảy tới 3 bước. 15 + 3 = ?",
+   "options": [
+    "16",
+    "18",
+    "19",
+    "21"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "15 + 3 = 18",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  }
+ ]
+}

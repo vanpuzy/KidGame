@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Mật mã mũi tên điều hướng (Coding cơ bản)",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Quan sát chuỗi mũi tên (Phải, Phải, Lên) để tìm ô đích của robot",
+    "vi_du": "Robot xuất phát từ ô A1, đi theo lệnh -> -> ↑ sẽ dừng ở đâu?",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G09",
+  "mode": "generated",
+  "questions": []
+}

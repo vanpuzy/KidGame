@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Chạm đúng hình theo tên",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Nghe gọi tên rồi chạm vào hình đúng trong 3–4 hình",
+    "vi_du": "\"Chạm vào con voi\" – bé chạm hình con voi",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G12",
+  "mode": "generated",
+  "questions": []
+}

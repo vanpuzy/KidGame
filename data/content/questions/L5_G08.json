@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 5,
+    "ten_tro_choi": "Sắp xếp chữ cái xáo trộn thành từ có nghĩa",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Kéo các chữ cái bị đảo vị trí về đúng thứ tự theo hình mẫu",
+    "vi_du": "Hình quyển vở, các chữ: 'ở', 'v' -> xếp thành 'vở'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L5_G08",
+  "mode": "generated",
+  "questions": []
+}

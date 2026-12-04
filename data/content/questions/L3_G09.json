@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Ghép mảnh chữ cái tiếng Việt bị cắt đôi",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Ghép nửa trên và nửa dưới của chữ cái để hoàn thiện",
+    "vi_du": "Ghép phần dấu mũ với thân chữ 'â' hoặc 'ê'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G09",
+  "mode": "generated",
+  "questions": []
+}

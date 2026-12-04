@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Lật thẻ trí nhớ Chữ cái & Hình đại diện",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Lật 2 thẻ để ghép chữ cái với con vật tương ứng",
+    "vi_du": "Thẻ chữ 'M' khớp với thẻ 'Con Mèo'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G10",
+  "mode": "generated",
+  "questions": []
+}

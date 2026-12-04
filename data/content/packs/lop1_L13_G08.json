@@ -1,0 +1,1967 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L13_G08",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Hai. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Thứ Hai",
+    "Thứ Bảy",
+    "Thứ Sáu"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Năm. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Chủ nhật",
+    "Thứ Hai",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Bảy. 3 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Thứ Sáu",
+    "Thứ Bảy",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Chủ nhật. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Tư",
+    "Thứ Năm",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Sáu. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Thứ Hai",
+    "Thứ Ba",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Ba. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Tư",
+    "Chủ nhật",
+    "Thứ Năm"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Ba. 2 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Năm",
+    "Thứ Bảy",
+    "Thứ Tư",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Tư. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Năm",
+    "Chủ nhật",
+    "Thứ Sáu"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Hai. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Thứ Năm",
+    "Thứ Bảy",
+    "Thứ Sáu"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Hai. Hôm qua là thứ mấy?",
+   "options": [
+    "Chủ nhật",
+    "Thứ Tư",
+    "Thứ Hai",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Hai. 3 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Năm",
+    "Thứ Tư",
+    "Thứ Ba",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Hai. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Thứ Sáu",
+    "Thứ Ba",
+    "Thứ Năm"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Tư. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Năm",
+    "Chủ nhật",
+    "Thứ Sáu",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Bảy. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Bảy",
+    "Thứ Hai",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Hai. 3 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Năm",
+    "Thứ Hai",
+    "Thứ Sáu",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Chủ nhật. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Hai",
+    "Thứ Tư",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Chủ nhật. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Năm",
+    "Chủ nhật",
+    "Thứ Sáu"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Tư. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Chủ nhật",
+    "Thứ Sáu",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Hai. 2 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Thứ Năm",
+    "Thứ Ba",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Ba. Hôm nay là thứ mấy?",
+   "options": [
+    "Chủ nhật",
+    "Thứ Năm",
+    "Thứ Sáu",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Chủ nhật. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Sáu",
+    "Thứ Tư",
+    "Thứ Năm"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Chủ nhật. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Chủ nhật",
+    "Thứ Tư",
+    "Thứ Năm"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Hai. 2 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Thứ Ba",
+    "Thứ Bảy",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Tư. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Bảy",
+    "Chủ nhật",
+    "Thứ Sáu"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Năm. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Hai",
+    "Thứ Ba",
+    "Thứ Năm"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Năm. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Thứ Hai",
+    "Thứ Sáu",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Ba. 3 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Tư",
+    "Thứ Hai",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Tư. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Bảy",
+    "Thứ Sáu",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Sáu. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Thứ Tư",
+    "Chủ nhật",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Ba. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Chủ nhật",
+    "Thứ Ba",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Hai. 2 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Thứ Hai",
+    "Thứ Bảy",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Năm. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Thứ Tư",
+    "Chủ nhật",
+    "Thứ Năm"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Sáu. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Thứ Tư",
+    "Thứ Sáu",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Ba. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Chủ nhật",
+    "Thứ Bảy",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Bảy. 2 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Tư",
+    "Thứ Năm",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Hai. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Chủ nhật",
+    "Thứ Sáu",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Hai. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Thứ Năm",
+    "Thứ Hai",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Sáu. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Năm",
+    "Chủ nhật",
+    "Thứ Ba",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Tư. 3 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Chủ nhật",
+    "Thứ Sáu",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Hai. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Thứ Hai",
+    "Thứ Sáu",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Hai. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Thứ Tư",
+    "Thứ Năm",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Tư. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Thứ Năm",
+    "Thứ Bảy",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Chủ nhật. 3 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Chủ nhật",
+    "Thứ Sáu",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Chủ nhật. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Hai",
+    "Thứ Năm",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Năm. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Tư",
+    "Thứ Năm",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Ba. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Sáu",
+    "Thứ Bảy",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Tư. 3 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Thứ Hai",
+    "Thứ Năm",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Tư. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Năm",
+    "Thứ Ba",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Bảy. Ngày mai là thứ mấy?",
+   "options": [
+    "Chủ nhật",
+    "Thứ Tư",
+    "Thứ Sáu",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Năm. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Thứ Sáu",
+    "Chủ nhật",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Chủ nhật. 2 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Thứ Bảy",
+    "Thứ Sáu",
+    "Thứ Năm"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Sáu. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Thứ Bảy",
+    "Thứ Sáu",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Năm. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Hai",
+    "Thứ Bảy",
+    "Thứ Năm"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Ba. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Sáu",
+    "Thứ Tư",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Năm. 3 ngày nữa là thứ mấy?",
+   "options": [
+    "Chủ nhật",
+    "Thứ Hai",
+    "Thứ Ba",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Ba. Hôm nay là thứ mấy?",
+   "options": [
+    "Chủ nhật",
+    "Thứ Ba",
+    "Thứ Sáu",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Hai. Ngày mai là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Thứ Tư",
+    "Thứ Sáu",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Thứ Ba. Hôm qua là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Chủ nhật",
+    "Thứ Tư",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hôm nay là Chủ nhật. 3 ngày nữa là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Thứ Ba",
+    "Thứ Năm",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày kia là Thứ Sáu. Hôm nay là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Thứ Hai",
+    "Thứ Năm",
+    "Thứ Sáu"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Một tuần có mấy ngày?",
+   "options": [
+    "7",
+    "5",
+    "6",
+    "10"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Một năm có mấy tháng?",
+   "options": [
+    "12",
+    "10",
+    "7",
+    "30"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày cuối tuần là những ngày nào?",
+   "options": [
+    "Thứ Bảy, Chủ nhật",
+    "Thứ Hai, Thứ Ba",
+    "Thứ Tư, Thứ Năm"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tháng nào đến ngay sau tháng 1?",
+   "options": [
+    "Tháng 2",
+    "Tháng 3",
+    "Tháng 12"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tháng cuối cùng của năm là tháng mấy?",
+   "options": [
+    "Tháng 12",
+    "Tháng 10",
+    "Tháng 1"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tết Nguyên đán thường vào mùa nào?",
+   "options": [
+    "Mùa xuân",
+    "Mùa hè",
+    "Mùa thu"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "prompt": "Ngày Quốc tế Thiếu nhi là ngày nào?",
+   "options": [
+    "1 tháng 6",
+    "1 tháng 1",
+    "20 tháng 11"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/000.webp",
+   "prompt": "Nhìn tờ lịch tháng 10. Ngày 30 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Năm",
+    "Thứ Hai",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/001.webp",
+   "prompt": "Tháng 8 này có mấy ngày Thứ Ba?",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/002.webp",
+   "prompt": "Thứ Sáu đầu tiên của tháng 2 là ngày mấy?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/003.webp",
+   "prompt": "Nhìn tờ lịch tháng 4. Ngày 21 (được khoanh) là thứ mấy?",
+   "options": [
+    "Chủ nhật",
+    "Thứ Sáu",
+    "Thứ Bảy",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/004.webp",
+   "prompt": "Tháng 6 này có mấy ngày Thứ Sáu?",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/005.webp",
+   "prompt": "Thứ Bảy đầu tiên của tháng 11 là ngày mấy?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/006.webp",
+   "prompt": "Nhìn tờ lịch tháng 9. Ngày 1 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Chủ nhật",
+    "Thứ Sáu",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/007.webp",
+   "prompt": "Tháng 3 này có mấy ngày Chủ nhật?",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/008.webp",
+   "prompt": "Thứ Tư đầu tiên của tháng 5 là ngày mấy?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/009.webp",
+   "prompt": "Nhìn tờ lịch tháng 2. Ngày 5 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Thứ Năm",
+    "Chủ nhật",
+    "Thứ Sáu"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/010.webp",
+   "prompt": "Tháng 4 này có mấy ngày Thứ Sáu?",
+   "options": [
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/011.webp",
+   "prompt": "Thứ Ba đầu tiên của tháng 5 là ngày mấy?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/012.webp",
+   "prompt": "Nhìn tờ lịch tháng 8. Ngày 2 (được khoanh) là thứ mấy?",
+   "options": [
+    "Chủ nhật",
+    "Thứ Hai",
+    "Thứ Tư",
+    "Thứ Năm"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/013.webp",
+   "prompt": "Tháng 2 này có mấy ngày Thứ Tư?",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/014.webp",
+   "prompt": "Thứ Tư đầu tiên của tháng 11 là ngày mấy?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/015.webp",
+   "prompt": "Nhìn tờ lịch tháng 3. Ngày 25 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Ba",
+    "Thứ Năm",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/016.webp",
+   "prompt": "Tháng 9 này có mấy ngày Thứ Năm?",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/017.webp",
+   "prompt": "Thứ Ba đầu tiên của tháng 6 là ngày mấy?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/018.webp",
+   "prompt": "Nhìn tờ lịch tháng 9. Ngày 8 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Ba",
+    "Chủ nhật",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/019.webp",
+   "prompt": "Tháng 8 này có mấy ngày Thứ Ba?",
+   "options": [
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/020.webp",
+   "prompt": "Thứ Hai đầu tiên của tháng 6 là ngày mấy?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/021.webp",
+   "prompt": "Nhìn tờ lịch tháng 3. Ngày 8 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Chủ nhật",
+    "Thứ Sáu",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/022.webp",
+   "prompt": "Tháng 3 này có mấy ngày Thứ Tư?",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/023.webp",
+   "prompt": "Thứ Năm đầu tiên của tháng 2 là ngày mấy?",
+   "options": [
+    "5",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/024.webp",
+   "prompt": "Nhìn tờ lịch tháng 5. Ngày 15 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Năm",
+    "Thứ Tư",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/025.webp",
+   "prompt": "Tháng 11 này có mấy ngày Thứ Bảy?",
+   "options": [
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/026.webp",
+   "prompt": "Chủ nhật đầu tiên của tháng 4 là ngày mấy?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/027.webp",
+   "prompt": "Nhìn tờ lịch tháng 7. Ngày 27 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Ba",
+    "Thứ Bảy",
+    "Thứ Năm"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/028.webp",
+   "prompt": "Tháng 1 này có mấy ngày Thứ Bảy?",
+   "options": [
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/029.webp",
+   "prompt": "Thứ Năm đầu tiên của tháng 4 là ngày mấy?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/030.webp",
+   "prompt": "Nhìn tờ lịch tháng 5. Ngày 26 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Hai",
+    "Thứ Tư",
+    "Thứ Năm",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/031.webp",
+   "prompt": "Tháng 6 này có mấy ngày Thứ Sáu?",
+   "options": [
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/032.webp",
+   "prompt": "Thứ Hai đầu tiên của tháng 2 là ngày mấy?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/033.webp",
+   "prompt": "Nhìn tờ lịch tháng 2. Ngày 4 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Thứ Năm",
+    "Thứ Tư",
+    "Thứ Sáu"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/034.webp",
+   "prompt": "Tháng 8 này có mấy ngày Thứ Sáu?",
+   "options": [
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/035.webp",
+   "prompt": "Thứ Sáu đầu tiên của tháng 9 là ngày mấy?",
+   "options": [
+    "3",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/036.webp",
+   "prompt": "Nhìn tờ lịch tháng 7. Ngày 25 (được khoanh) là thứ mấy?",
+   "options": [
+    "Chủ nhật",
+    "Thứ Bảy",
+    "Thứ Tư",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/037.webp",
+   "prompt": "Tháng 6 này có mấy ngày Thứ Ba?",
+   "options": [
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/038.webp",
+   "prompt": "Thứ Tư đầu tiên của tháng 3 là ngày mấy?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/039.webp",
+   "prompt": "Nhìn tờ lịch tháng 10. Ngày 14 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Sáu",
+    "Thứ Năm",
+    "Thứ Bảy",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/040.webp",
+   "prompt": "Tháng 8 này có mấy ngày Thứ Năm?",
+   "options": [
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/041.webp",
+   "prompt": "Thứ Năm đầu tiên của tháng 10 là ngày mấy?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/042.webp",
+   "prompt": "Nhìn tờ lịch tháng 2. Ngày 11 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Thứ Bảy",
+    "Thứ Hai",
+    "Thứ Sáu"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/043.webp",
+   "prompt": "Tháng 7 này có mấy ngày Thứ Ba?",
+   "options": [
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/044.webp",
+   "prompt": "Thứ Tư đầu tiên của tháng 11 là ngày mấy?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/045.webp",
+   "prompt": "Nhìn tờ lịch tháng 5. Ngày 10 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Tư",
+    "Chủ nhật",
+    "Thứ Ba",
+    "Thứ Năm"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/046.webp",
+   "prompt": "Tháng 2 này có mấy ngày Chủ nhật?",
+   "options": [
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/047.webp",
+   "prompt": "Thứ Năm đầu tiên của tháng 2 là ngày mấy?",
+   "options": [
+    "5",
+    "7",
+    "8",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/048.webp",
+   "prompt": "Nhìn tờ lịch tháng 4. Ngày 10 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Ba",
+    "Chủ nhật",
+    "Thứ Năm",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/049.webp",
+   "prompt": "Tháng 5 này có mấy ngày Thứ Bảy?",
+   "options": [
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/050.webp",
+   "prompt": "Thứ Ba đầu tiên của tháng 11 là ngày mấy?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/051.webp",
+   "prompt": "Nhìn tờ lịch tháng 12. Ngày 30 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Năm",
+    "Thứ Hai",
+    "Thứ Bảy",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/052.webp",
+   "prompt": "Tháng 1 này có mấy ngày Thứ Tư?",
+   "options": [
+    "3",
+    "5",
+    "8"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/053.webp",
+   "prompt": "Thứ Ba đầu tiên của tháng 4 là ngày mấy?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/054.webp",
+   "prompt": "Nhìn tờ lịch tháng 3. Ngày 1 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Thứ Sáu",
+    "Thứ Hai",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/055.webp",
+   "prompt": "Tháng 12 này có mấy ngày Thứ Ba?",
+   "options": [
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/056.webp",
+   "prompt": "Thứ Tư đầu tiên của tháng 6 là ngày mấy?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/057.webp",
+   "prompt": "Nhìn tờ lịch tháng 10. Ngày 30 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Năm",
+    "Chủ nhật",
+    "Thứ Tư",
+    "Thứ Ba"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/058.webp",
+   "prompt": "Tháng 1 này có mấy ngày Thứ Tư?",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/059.webp",
+   "prompt": "Thứ Bảy đầu tiên của tháng 3 là ngày mấy?",
+   "options": [
+    "4",
+    "5",
+    "7",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/060.webp",
+   "prompt": "Nhìn tờ lịch tháng 5. Ngày 7 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Năm",
+    "Chủ nhật",
+    "Thứ Sáu",
+    "Thứ Hai"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/061.webp",
+   "prompt": "Tháng 7 này có mấy ngày Thứ Tư?",
+   "options": [
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/062.webp",
+   "prompt": "Thứ Năm đầu tiên của tháng 5 là ngày mấy?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/063.webp",
+   "prompt": "Nhìn tờ lịch tháng 1. Ngày 12 (được khoanh) là thứ mấy?",
+   "options": [
+    "Chủ nhật",
+    "Thứ Sáu",
+    "Thứ Năm",
+    "Thứ Bảy"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/064.webp",
+   "prompt": "Tháng 8 này có mấy ngày Thứ Năm?",
+   "options": [
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/065.webp",
+   "prompt": "Chủ nhật đầu tiên của tháng 2 là ngày mấy?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "8"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/066.webp",
+   "prompt": "Nhìn tờ lịch tháng 3. Ngày 28 (được khoanh) là thứ mấy?",
+   "options": [
+    "Chủ nhật",
+    "Thứ Sáu",
+    "Thứ Hai",
+    "Thứ Tư"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/067.webp",
+   "prompt": "Tháng 4 này có mấy ngày Thứ Năm?",
+   "options": [
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/068.webp",
+   "prompt": "Thứ Sáu đầu tiên của tháng 2 là ngày mấy?",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/lich/069.webp",
+   "prompt": "Nhìn tờ lịch tháng 8. Ngày 19 (được khoanh) là thứ mấy?",
+   "options": [
+    "Thứ Bảy",
+    "Thứ Hai",
+    "Thứ Sáu",
+    "Chủ nhật"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  }
+ ]
+}

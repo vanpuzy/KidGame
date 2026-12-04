@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 11,
+    "ten_tro_choi": "Xem đồng hồ giờ đúng (1 giờ đến 12 giờ)",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Quan sát vị trí kim ngắn và kim dài trên mặt đồng hồ",
+    "vi_du": "Kim ngắn chỉ số 4, kim dài chỉ số 12 -> chọn 4:00",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L11_G08",
+  "mode": "generated",
+  "questions": []
+}

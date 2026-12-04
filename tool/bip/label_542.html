@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Chấm đáp án - 542 câu tư duy</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #f6f6f6; color: #333; }
+  header { position: sticky; top: 0; background: #fff; padding: 10px 16px; border-bottom: 2px solid #e5e5e5; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; z-index: 2; }
+  header b { font-size: 18px; }
+  main { max-width: 760px; margin: 16px auto; padding: 0 12px; }
+  .card { background: #fff; border-radius: 14px; padding: 14px; box-shadow: 0 1px 3px #0002; }
+  .de { width: 100%; max-height: 420px; object-fit: contain; }
+  .opts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 10px; }
+  .opts button { border: 3px solid #ddd; border-radius: 12px; background: #fff; padding: 4px; cursor: pointer; }
+  .opts button img { width: 100%; }
+  .opts button.on { border-color: #58cc02; background: #d7ffb8; }
+  .row { display: flex; gap: 10px; align-items: center; margin-top: 12px; flex-wrap: wrap; }
+  button.nav { padding: 8px 14px; border-radius: 10px; border: 2px solid #ccc; background: #fff; cursor: pointer; font-size: 15px; }
+  button.unsure.on { border-color: #ff9600; background: #fff1dd; }
+  input[type=number] { width: 70px; font-size: 15px; }
+  .hint { color: #777; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <b>542 câu tư duy</b>
+  <span id="stat"></span>
+  <label>Đến câu <input type="number" id="goto" min="1" max="542"></label>
+  <button class="nav" id="nextTodo">Câu chưa chấm tiếp theo</button>
+  <label class="nav">Mở answers_542.json <input type="file" id="load" accept=".json" hidden></label>
+  <button class="nav" id="save">⬇ Tải answers_542.json</button>
+</header>
+<main>
+  <div class="card">
+    <div class="row"><b id="title"></b><span class="hint">Phím tắt: A B C D chọn · ? không chắc · ← → chuyển câu</span></div>
+    <img class="de" id="de" alt="">
+    <div class="opts" id="opts"></div>
+    <div class="row">
+      <button class="nav unsure" id="unsure">? Không chắc (bỏ qua câu này)</button>
+      <label>Cấp độ / trò:
+        <select id="game"></select>
+      </label>
+      <label>Giải thích: <input id="explain" size="36" placeholder="(không bắt buộc)"></label>
+    </div>
+    <div class="row">
+      <button class="nav" id="prev">← Câu trước</button>
+      <button class="nav" id="next">Câu sau →</button>
+    </div>
+  </div>
+  <p class="hint">Mở file này trong trình duyệt từ thư mục tool/bip của dự án (ảnh nằm ở data/content/images/bip/iq542).
+  Chấm xong, tải file về và chép đè lên tool/bip/answers_542.json, rồi chạy:
+  <code>.venv-tools/Scripts/python tool/bip/extract.py "data/3. Tư duy, IQ- BIP KIDS- Lã Thu Hà ( Mẹ Bíp)" iq542</code></p>
+</main>
+<script>
+const IMG = '../../data/content/images/bip/iq542/';
+const GAMES = [
+  ['L7_G10', 'Cấp 7 · Ma trận quy luật'],
+  ['L7_G06', 'Cấp 7 · Tìm lỗi sai trong dãy'],
+  ['L7_G07', 'Cấp 7 · Quy luật xoay hướng'],
+  ['L2_G10', 'Cấp 2 · Đối xứng'],
+  ['L2_G03', 'Cấp 2 · Ghép mảnh tranh khuyết'],
+  ['L9_G05', 'Cấp 9 · Đố mẹo quan sát'],
+  ['L9_G08', 'Cấp 9 · Khối lập phương 3D'],
+  ['L12_G10', 'Cấp 12 · Thám tử tổng hợp'],
+];
+const N = 542;
+let data = JSON.parse(localStorage.getItem('answers542') || '{}');
+let page = +(localStorage.getItem('page542') || 1);
+const $ = id => document.getElementById(id);
+for (const [code, name] of GAMES) $('game').add(new Option(name, code));
+
+function pad(n) { return String(n).padStart(3, '0'); }
+function store() { localStorage.setItem('answers542', JSON.stringify(data)); localStorage.setItem('page542', page); stat(); }
+function stat() {
+  const v = Object.values(data);
+  $('stat').textContent = `Đã chấm ${v.filter(x => 'ABCD'.includes(x.answer)).length}/${N} · không chắc ${v.filter(x => x.answer === '?').length}`;
+}
+function show() {
+  const e = data[page] || {};
+  $('title').textContent = `Câu ${page}/${N}`;
+  $('de').src = IMG + pad(page) + '_de.webp';
+  $('opts').innerHTML = '';
+  for (const L of 'ABCD') {
+    const b = document.createElement('button');
+    b.innerHTML = `<img src="${IMG}${pad(page)}_${L}.webp" alt="${L}">`;
+    b.className = e.answer === L ? 'on' : '';
+    b.onclick = () => choose(L);
+    $('opts').append(b);
+  }
+  $('unsure').classList.toggle('on', e.answer === '?');
+  $('game').value = e.game || lastGame();
+  $('explain').value = e.explain || '';
+  $('goto').value = page;
+  store();
+}
+function lastGame() {
+  for (let p = page - 1; p > 0; p--) if (data[p] && data[p].game) return data[p].game;
+  return 'L7_G10';
+}
+function choose(L) {
+  data[page] = { ...(data[page] || {}), answer: L, game: $('game').value };
+  if (!$('explain').value) delete data[page].explain;
+  store();
+  go(page + 1);
+}
+function go(p) { page = Math.min(N, Math.max(1, p)); show(); }
+$('unsure').onclick = () => choose('?');
+$('prev').onclick = () => go(page - 1);
+$('next').onclick = () => go(page + 1);
+$('goto').onchange = () => go(+$('goto').value);
+$('game').onchange = () => { if (data[page]) { data[page].game = $('game').value; store(); } };
+$('explain').onchange = () => { data[page] = { ...(data[page] || {}), explain: $('explain').value, game: $('game').value }; store(); };
+$('nextTodo').onclick = () => { for (let p = 1; p <= N; p++) if (!data[p] || !data[p].answer) return go(p); };
+$('save').onclick = () => {
+  const sorted = Object.fromEntries(Object.entries(data).sort((a, b) => a[0] - b[0]));
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(sorted, null, 1)], { type: 'application/json' }));
+  a.download = 'answers_542.json';
+  a.click();
+};
+$('load').onchange = async ev => {
+  const f = ev.target.files[0];
+  if (!f) return;
+  data = { ...data, ...JSON.parse(await f.text()) };
+  show();
+};
+document.addEventListener('keydown', ev => {
+  if (ev.target.tagName === 'INPUT') return;
+  const k = ev.key.toUpperCase();
+  if ('ABCD'.includes(k) && k.length === 1) choose(k);
+  else if (ev.key === '?') choose('?');
+  else if (ev.key === 'ArrowLeft') go(page - 1);
+  else if (ev.key === 'ArrowRight') go(page + 1);
+});
+show();
+</script>
+</body>
+</html>

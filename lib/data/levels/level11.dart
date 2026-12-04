@@ -163,6 +163,11 @@ final level11 = LevelDef(
     GameDef(code: 'L11_G07', title: 'Đọc biểu đồ tranh', chapter: chapterNumbers, how: 'So sánh nhiều nhất, ít nhất', make: _pictograph),
     GameDef(code: 'L11_G08', title: 'Xem đồng hồ', chapter: chapterLogic, how: 'Kim ngắn chỉ giờ, kim dài chỉ phút', make: _clock),
     GameDef(code: 'L11_G09', title: 'Đề toán bằng lời', chapter: chapterSentences, how: 'Đọc đề và chọn phép tính đúng', make: _wordProblem),
-    GameDef(code: 'L11_G10', title: 'Nối điểm bức tranh lớn', chapter: chapterPattern, how: 'Chạm các số liên tiếp để vẽ hình', make: (g) => dotsNumbers(g, n: 24, shape: g.pick(['fish', 'heart']), pic: g.pick(['🐳', '💖'])), count: 2),
+    GameDef(code: 'L11_G10', title: 'Nối điểm bức tranh lớn', chapter: chapterPattern, how: 'Chạm các số liên tiếp để vẽ hình', make: (g) => dotsNumbers(g, n: 25, shape: g.pick(['fish', 'heart']), pic: g.pick(['🐳', '💖'])),
+        // 1 → 50 in two pictures so the dots stay big enough to tap.
+        lesson: (g) => [
+              dotsNumbers(g, n: 25, shape: 'fish', pic: '🐳'),
+              dotsNumbers(g, n: 25, from: 26, shape: 'heart', pic: '💖'),
+            ]),
   ],
 );

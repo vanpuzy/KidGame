@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 5,
+    "ten_tro_choi": "Ô chữ hình ảnh đơn giản (Crossword 3-4 chữ)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Điền các chữ cái vào hàng ngang theo gợi ý hình ảnh bên cạnh",
+    "vi_du": "Hình con mèo -> điền M - È - O vào 3 ô trống",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L5_G06",
+  "mode": "generated",
+  "questions": []
+}

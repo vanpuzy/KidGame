@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 5,
+    "ten_tro_choi": "Đánh vần ghép âm đầu và vần (2 mảnh)",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Kéo thẻ phụ âm đầu ghép với thẻ vần để tạo tiếng có nghĩa",
+    "vi_du": "Ghép 'b' + 'a' -> 'ba' (kèm hình ảnh người bố)",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L5_G03",
+  "mode": "generated",
+  "questions": []
+}

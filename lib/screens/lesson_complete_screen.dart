@@ -4,7 +4,9 @@ import 'package:flutter/material.dart';
 
 import '../models/game.dart';
 import '../services/audio.dart';
+import '../state/app_state.dart';
 import '../theme.dart';
+import '../widgets/buddy.dart';
 import '../widgets/pressable.dart';
 import 'lesson_screen.dart' show StarBurst;
 
@@ -12,6 +14,8 @@ class LessonCompleteScreen extends StatefulWidget {
   const LessonCompleteScreen({
     super.key,
     required this.xp,
+    this.gems = 0,
+    this.combo = 0,
     required this.stars,
     required this.accuracy,
     required this.time,
@@ -20,6 +24,8 @@ class LessonCompleteScreen extends StatefulWidget {
   });
 
   final int xp;
+  final int gems;
+  final int combo;
   final int stars;
   final double accuracy;
   final Duration time;
@@ -79,9 +85,16 @@ class _LessonCompleteScreenState extends State<LessonCompleteScreen> with Single
                       Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          ScaleTransition(
-                            scale: CurvedAnimation(parent: _c, curve: const Interval(0, 0.5, curve: Curves.elasticOut)),
-                            child: Text(widget.stars == 3 ? '🏆' : '🎉', style: const TextStyle(fontSize: 100)),
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            crossAxisAlignment: CrossAxisAlignment.end,
+                            children: [
+                              Buddy(kind: BuddyKind.byName(AppScope.of(context).buddy), size: 130, mood: BuddyMood.happy, party: true),
+                              ScaleTransition(
+                                scale: CurvedAnimation(parent: _c, curve: const Interval(0.2, 0.7, curve: Curves.elasticOut)),
+                                child: Text(widget.stars == 3 ? '🏆' : '🎉', style: const TextStyle(fontSize: 64)),
+                              ),
+                            ],
                           ),
                           const SizedBox(height: 10),
                           StarBurst(stars: widget.stars, size: 54),
@@ -92,6 +105,17 @@ class _LessonCompleteScreenState extends State<LessonCompleteScreen> with Single
                             Text(widget.title, textAlign: TextAlign.center, style: const TextStyle(fontSize: 17, color: AppColors.textLight)),
                           if (widget.practice)
                             const Text('Bé được thưởng thêm 1 ❤️', style: TextStyle(fontSize: 17, color: AppColors.textLight)),
+                          if (widget.gems > 0 || widget.combo >= 3) ...[
+                            const SizedBox(height: 8),
+                            Text(
+                              [
+                                if (widget.gems > 0) '💎 +${widget.gems}',
+                                if (widget.combo >= 3) '🔥 ${widget.combo} câu đúng liên tiếp',
+                              ].join('   '),
+                              textAlign: TextAlign.center,
+                              style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800, color: AppColors.blue),
+                            ),
+                          ],
                           const SizedBox(height: 28),
                           Row(
                             children: [

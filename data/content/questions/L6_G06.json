@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 6,
+    "ten_tro_choi": "Thêm hoặc bớt để 2 nhóm bằng nhau (=)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Quan sát 2 hàng đồ vật và kéo thêm/bỏ bớt cho đạt dấu '='",
+    "vi_du": "Hàng trên 7 chiếc mũ, hàng dưới 5 chiếc -> kéo thêm 2 chiếc mũ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L6_G06",
+  "mode": "generated",
+  "questions": []
+}

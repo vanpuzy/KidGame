@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Sudoku hình 4×4",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Điền hình vào ô trống sao cho mỗi hàng, mỗi cột có đủ 4 hình",
+    "vi_du": "Hàng đã có táo, cam, nho thì ô còn lại là chuối",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G12",
+  "mode": "generated",
+  "questions": []
+}

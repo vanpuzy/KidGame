@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 7,
+    "ten_tro_choi": "Quy luật xoay hướng (Rotation Pattern)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát mũi tên hoặc kim đồng hồ xoay theo góc 90 độ",
+    "vi_du": "Mũi tên chỉ Lên -> Phải -> Xuống -> [ ? ]",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L7_G07",
+  "mode": "generated",
+  "questions": []
+}

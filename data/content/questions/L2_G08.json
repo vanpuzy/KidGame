@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Xác định vị trí không gian (Trên - Dưới - Trong - Ngoài)",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Chọn vật theo mô tả vị trí",
+    "vi_du": "Chọn chú chim đang đậu Ở TRÊN mái nhà",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G08",
+  "mode": "generated",
+  "questions": []
+}

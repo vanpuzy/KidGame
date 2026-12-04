@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Ghép tranh 2–3 mảnh",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Xếp các mảnh tranh theo thứ tự từ trái sang phải",
+    "vi_du": "Ghép 3 mảnh thành hình con gà",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G11",
+  "mode": "generated",
+  "questions": []
+}

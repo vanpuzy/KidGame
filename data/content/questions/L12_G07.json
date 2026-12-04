@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 12,
+    "ten_tro_choi": "Mật mã hình ảnh nâng cao (Tìm giá trị ẩn)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát 2 phương trình hình ảnh để suy ra giá trị từng hình",
+    "vi_du": "Táo + Táo = 10 -> Táo = 5; Táo + Chuối = 8 -> Chuối = 3",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L12_G07",
+  "mode": "generated",
+  "questions": []
+}

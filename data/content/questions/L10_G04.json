@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 10,
+    "ten_tro_choi": "Cân bằng cán cân số học (Phạm vi 10)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Kéo quả cân mang số vào đĩa bên phải để cân thăng bằng với bên trái",
+    "vi_du": "Bên trái có số 7, bên phải có số 4 -> kéo thêm quả cân số 3",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L10_G04",
+  "mode": "generated",
+  "questions": []
+}

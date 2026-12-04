@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Tìm hình xuất hiện nhiều nhất (Trực quan)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Quan sát đám đông các hình và chọn loại hình chiếm số lượng áp đảo",
+    "vi_du": "Trong giỏ có 6 quả táo, 2 quả cam, 1 quả chuối -> chọn quả táo",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G02",
+  "mode": "generated",
+  "questions": []
+}

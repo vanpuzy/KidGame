@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 4,
+    "ten_tro_choi": "Mê cung chuỗi số 1-2-3-4-5 lặp lại",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Tìm đường đi tuân theo đúng thứ tự ký hiệu 1->2->3->4->5",
+    "vi_du": "Đi từ đầu đến cuối bảng lưới theo nhịp 1-2-3-4-5",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L4_G07",
+  "mode": "generated",
+  "questions": []
+}

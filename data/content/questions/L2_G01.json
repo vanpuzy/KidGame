@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Tìm điểm khác biệt (3 chi tiết)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "So sánh 2 tranh cạnh nhau và chạm vào điểm khác",
+    "vi_du": "Tranh 1 con mèo có nơ, tranh 2 con mèo mất nơ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G01",
+  "mode": "generated",
+  "questions": []
+}

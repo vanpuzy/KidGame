@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 13,
+    "ten_tro_choi": "Khối hình 3D",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Khối cầu, lập phương, hộp, trụ, nón",
+    "vi_du": "Quả bóng có dạng khối cầu",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L13_G07",
+  "mode": "generated",
+  "questions": []
+}

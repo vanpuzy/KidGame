@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Tìm hình ẩn trong khung cảnh đơn giản",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Tìm 3 đồ vật bị giấu lộ một phần trong phòng",
+    "vi_du": "Tìm chiếc mũ, quả bóng và chú gấu bông trong phòng ngủ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G10",
+  "mode": "generated",
+  "questions": []
+}

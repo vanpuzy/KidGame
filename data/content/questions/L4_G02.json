@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 4,
+    "ten_tro_choi": "Phân loại Số và Chữ cái Tiếng Việt",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Kéo chữ số vào giỏ Số, chữ cái vào giỏ Chữ",
+    "vi_du": "Phân biệt số '0' với chữ 'O', số '1' với chữ 'I'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L4_G02",
+  "mode": "generated",
+  "questions": []
+}

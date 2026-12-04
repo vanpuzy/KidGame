@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 6,
+    "ten_tro_choi": "Lấy đủ số lượng theo yêu cầu",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Kéo đúng số lượng bánh cho vào đĩa theo con số ghi trên đĩa",
+    "vi_du": "Đĩa ghi số 6 -> bé kéo đúng 6 chiếc bánh quy đặt lên",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L6_G07",
+  "mode": "generated",
+  "questions": []
+}

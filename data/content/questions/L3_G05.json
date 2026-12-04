@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Tìm sự vật bắt đầu bằng chữ cái cho trước",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Chọn hình ảnh có tiếng bắt đầu bằng âm/chữ cái mẫu",
+    "vi_du": "Chữ 'C' -> chọn hình 'Con Cá' (bỏ qua Quả Táo, Xe Đạp)",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G05",
+  "mode": "generated",
+  "questions": []
+}

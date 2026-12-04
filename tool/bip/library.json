@@ -1,0 +1,1053 @@
+{
+ "_ghi_chu": "Nhãn nhóm/tên cho hình cắt từ sách (gán tay). Đường dẫn dưới data/content/.",
+ "hinh": {
+  "images/bip/tim_bong/con_ong/00_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/01_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/02_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/03_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/04_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/05_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/06_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/07_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/08_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/09_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/10_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/11_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/12_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/13_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_ong/14_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong/con_vat/00_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con bọ"
+  },
+  "images/bip/tim_bong/con_vat/01_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "chim công"
+  },
+  "images/bip/tim_bong/con_vat/02_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con dơi"
+  },
+  "images/bip/tim_bong/con_vat/03_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "gấu trúc"
+  },
+  "images/bip/tim_bong/con_vat/04_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con gà"
+  },
+  "images/bip/tim_bong/con_vat/05_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "gấu koala"
+  },
+  "images/bip/tim_bong/con_vat/06_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con cáo"
+  },
+  "images/bip/tim_bong/con_vat/07_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ếch"
+  },
+  "images/bip/tim_bong/con_vat/08_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con voi"
+  },
+  "images/bip/tim_bong/con_vat/09_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con hươu"
+  },
+  "images/bip/tim_bong/con_vat/10_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ngựa"
+  },
+  "images/bip/tim_bong/con_vat/11_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con thỏ"
+  },
+  "images/bip/tim_bong/con_vat/12_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con cừu"
+  },
+  "images/bip/tim_bong/con_vat/13_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "chim cánh cụt"
+  },
+  "images/bip/tim_bong/con_vat/14_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con cú"
+  },
+  "images/bip/tim_bong/con_vat/15_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con gấu"
+  },
+  "images/bip/tim_bong/con_vat/16_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con khỉ"
+  },
+  "images/bip/tim_bong/con_vat/17_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con bọ"
+  },
+  "images/bip/tim_bong/con_vat/18_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ếch"
+  },
+  "images/bip/tim_bong/con_vat/19_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con chuột"
+  },
+  "images/bip/tim_bong/con_vat/20_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con hổ"
+  },
+  "images/bip/tim_bong/con_vat/21_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "cá heo"
+  },
+  "images/bip/tim_bong/con_vat/22_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong/con_vat/23_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "hà mã"
+  },
+  "images/bip/tim_bong/do_an/00_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "dưa hấu"
+  },
+  "images/bip/tim_bong/do_an/01_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "bánh mì"
+  },
+  "images/bip/tim_bong/do_an/03_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "phô mai"
+  },
+  "images/bip/tim_bong/do_an/04_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "nước cam"
+  },
+  "images/bip/tim_bong/do_an/05_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "bánh donut"
+  },
+  "images/bip/tim_bong/do_an/06_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "khoai tây chiên"
+  },
+  "images/bip/tim_bong/do_an/07_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "bánh hamburger"
+  },
+  "images/bip/tim_bong/do_an/08_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "kem ốc quế"
+  },
+  "images/bip/tim_bong/do_an/09_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "bánh pizza"
+  },
+  "images/bip/tim_bong/do_an/10_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "cốc cà phê"
+  },
+  "images/bip/tim_bong/do_an/11_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "bánh quy"
+  },
+  "images/bip/tim_bong/do_an/12_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "tách trà"
+  },
+  "images/bip/tim_bong/do_an/13_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả cà chua"
+  },
+  "images/bip/tim_bong/do_an/14_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "hũ mứt"
+  },
+  "images/bip/tim_bong/do_an/15_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "xúc xích"
+  },
+  "images/bip/tim_bong/do_an/16_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả mâm xôi"
+  },
+  "images/bip/tim_bong/do_an/17_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "bỏng ngô"
+  },
+  "images/bip/tim_bong/do_an/18_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "bánh cupcake"
+  },
+  "images/bip/tim_bong/do_an/19_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả dưa chuột"
+  },
+  "images/bip/tim_bong/do_an/20_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "bánh flan"
+  },
+  "images/bip/tim_bong/do_an/21_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả dâu tây"
+  },
+  "images/bip/tim_bong/do_an/22_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "sữa"
+  },
+  "images/bip/tim_bong/do_an/23_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "mật ong"
+  },
+  "images/bip/tim_bong/dong_vat/00_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "tuần lộc"
+  },
+  "images/bip/tim_bong/dong_vat/01_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "thỏ trắng"
+  },
+  "images/bip/tim_bong/dong_vat/02_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "bò xạ hương"
+  },
+  "images/bip/tim_bong/dong_vat/03_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "chim hải âu"
+  },
+  "images/bip/tim_bong/dong_vat/04_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "cú tuyết"
+  },
+  "images/bip/tim_bong/dong_vat/05_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "cá voi"
+  },
+  "images/bip/tim_bong/dong_vat/06_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "hải mã"
+  },
+  "images/bip/tim_bong/dong_vat/07_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "chim cánh cụt"
+  },
+  "images/bip/tim_bong/dong_vat/08_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "cáo tuyết"
+  },
+  "images/bip/tim_bong/dong_vat/09_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "gấu bắc cực"
+  },
+  "images/bip/tim_bong/dong_vat/10_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "cáo tuyết"
+  },
+  "images/bip/tim_bong/dong_vat/11_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "chim hải âu"
+  },
+  "images/bip/tim_bong/dong_vat/12_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "cá voi"
+  },
+  "images/bip/tim_bong/dong_vat/13_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "hải cẩu"
+  },
+  "images/bip/tim_bong/dong_vat/14_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "chim cánh cụt"
+  },
+  "images/bip/tim_bong/noi_bong/00_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "cây"
+  },
+  "images/bip/tim_bong/noi_bong/01_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "cái ô"
+  },
+  "images/bip/tim_bong/noi_bong/02_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả lê"
+  },
+  "images/bip/tim_bong/noi_bong/03_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "chùm quả"
+  },
+  "images/bip/tim_bong/noi_bong/04_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "đám mây"
+  },
+  "images/bip/tim_bong/noi_bong/05_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả táo"
+  },
+  "images/bip/tim_bong/noi_bong/06_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "quả sồi"
+  },
+  "images/bip/tim_bong/noi_bong/07_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "chiếc lá"
+  },
+  "images/bip/tim_bong/noi_bong/08_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con nhím"
+  },
+  "images/bip/tim_bong/noi_bong/09_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả bí ngô"
+  },
+  "images/bip/tim_bong/noi_bong/10_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "hũ mứt"
+  },
+  "images/bip/tim_bong/noi_bong/11_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "lá phong"
+  },
+  "images/bip/tim_bong/noi_bong/12_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "cây nấm"
+  },
+  "images/bip/tim_bong/noi_bong/13_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "cây nấm"
+  },
+  "images/bip/tim_bong/noi_bong/14_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con sóc"
+  },
+  "images/bip/tim_bong/noi_bong/15_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "đôi ủng"
+  },
+  "images/bip/tim_bong/noi_bong/16_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "cái ô"
+  },
+  "images/bip/tim_bong/noi_bong/17_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "áo mưa"
+  },
+  "images/bip/tim_bong/noi_bong/18_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "hạt dẻ"
+  },
+  "images/bip/tim_bong/noi_bong/19_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "ấm trà"
+  },
+  "images/bip/tim_bong/quan_ao/00_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "váy"
+  },
+  "images/bip/tim_bong/quan_ao/01_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "áo phông"
+  },
+  "images/bip/tim_bong/quan_ao/02_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "quần yếm"
+  },
+  "images/bip/tim_bong/quan_ao/03_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "áo gile"
+  },
+  "images/bip/tim_bong/quan_ao/04_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "mũ"
+  },
+  "images/bip/tim_bong/quan_ao/05_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "găng tay"
+  },
+  "images/bip/tim_bong/quan_ao/06_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "quần"
+  },
+  "images/bip/tim_bong/quan_ao/07_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "mũ lông"
+  },
+  "images/bip/tim_bong/quan_ao/08_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "mũ len"
+  },
+  "images/bip/tim_bong/quan_ao/09_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "chụp tai"
+  },
+  "images/bip/tim_bong/quan_ao/10_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "áo sơ mi"
+  },
+  "images/bip/tim_bong/quan_ao/11_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "áo len"
+  },
+  "images/bip/tim_bong/quan_ao/12_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "quần đùi"
+  },
+  "images/bip/tim_bong/quan_ao/13_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "cái ô"
+  },
+  "images/bip/tim_bong/quan_ao/14_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "váy"
+  },
+  "images/bip/tim_bong/quan_ao/15_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "váy"
+  },
+  "images/bip/tim_bong/quan_ao/16_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "đôi tất"
+  },
+  "images/bip/tim_bong/quan_ao/17_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "áo khoác"
+  },
+  "images/bip/tim_bong/quan_ao/18_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "bộ liền thân"
+  },
+  "images/bip/tim_bong/quan_ao/19_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "mũ"
+  },
+  "images/bip/tim_bong/quan_ao/20_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "khăn quàng"
+  },
+  "images/bip/tim_bong/quan_ao/21_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "quần"
+  },
+  "images/bip/tim_bong/quan_ao/22_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "mũ len"
+  },
+  "images/bip/tim_bong/quan_ao/23_hinh.webp": {
+   "nhom": "quan_ao",
+   "ten": "áo phao"
+  },
+  "images/bip/tim_bong2/00_1/01_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "bông hoa"
+  },
+  "images/bip/tim_bong2/00_1/02_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "con tàu"
+  },
+  "images/bip/tim_bong2/00_1/03_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con voi"
+  },
+  "images/bip/tim_bong2/00_1/04_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "nhà kho"
+  },
+  "images/bip/tim_bong2/00_1/05_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả cà chua"
+  },
+  "images/bip/tim_bong2/00_1/06_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "chậu cây"
+  },
+  "images/bip/tim_bong2/00_1/07_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "chùm nho"
+  },
+  "images/bip/tim_bong2/00_1/08_hinh.webp": {
+   "nhom": "hinh",
+   "ten": "ngôi sao"
+  },
+  "images/bip/tim_bong2/00_1/09_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "kem que"
+  },
+  "images/bip/tim_bong2/00_1/10_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "ô tô"
+  },
+  "images/bip/tim_bong2/00_1/11_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "ngôi nhà"
+  },
+  "images/bip/tim_bong2/00_1/12_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "gấu bông"
+  },
+  "images/bip/tim_bong2/00_1/13_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "trường học"
+  },
+  "images/bip/tim_bong2/00_1/14_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "củ cà rốt"
+  },
+  "images/bip/tim_bong2/00_1/15_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "củ khoai tây"
+  },
+  "images/bip/tim_bong2/00_1/16_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "chiếc lá"
+  },
+  "images/bip/tim_bong2/00_1/17_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "ngôi nhà"
+  },
+  "images/bip/tim_bong2/00_1/18_hinh.webp": {
+   "nhom": "hinh",
+   "ten": "hình tam giác"
+  },
+  "images/bip/tim_bong2/00_1/19_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "chim cánh cụt"
+  },
+  "images/bip/tim_bong2/00_1/20_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con cừu"
+  },
+  "images/bip/tim_bong2/00_1/21_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con rùa"
+  },
+  "images/bip/tim_bong2/00_1/22_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "cá voi"
+  },
+  "images/bip/tim_bong2/00_1/23_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "búp bê"
+  },
+  "images/bip/tim_bong2/00_1/24_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con thỏ"
+  },
+  "images/bip/tim_bong2/00_1/25_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "kẹo mút"
+  },
+  "images/bip/tim_bong2/00_1/26_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả chuối"
+  },
+  "images/bip/tim_bong2/00_1/27_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "bánh cupcake"
+  },
+  "images/bip/tim_bong2/00_1/28_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong2/00_1/29_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "khoai tây chiên"
+  },
+  "images/bip/tim_bong2/00_1/30_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả cam"
+  },
+  "images/bip/tim_bong2/00_1/31_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả táo"
+  },
+  "images/bip/tim_bong2/00_1/32_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con rắn"
+  },
+  "images/bip/tim_bong2/00_1/33_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "tàu hỏa"
+  },
+  "images/bip/tim_bong2/00_1/34_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "bắp ngô"
+  },
+  "images/bip/tim_bong2/00_1/35_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con bò"
+  },
+  "images/bip/tim_bong2/00_1/36_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "trực thăng"
+  },
+  "images/bip/tim_bong2/00_1/37_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "máy cày"
+  },
+  "images/bip/tim_bong2/00_1/38_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "ốc sên"
+  },
+  "images/bip/tim_bong2/00_1/39_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "chiếc lá"
+  },
+  "images/bip/tim_bong2/00_1/40_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "con quay"
+  },
+  "images/bip/tim_bong2/00_1/41_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả dứa"
+  },
+  "images/bip/tim_bong2/00_1/42_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con bướm"
+  },
+  "images/bip/tim_bong2/00_1/43_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con cá"
+  },
+  "images/bip/tim_bong2/00_1/44_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ngựa"
+  },
+  "images/bip/tim_bong2/00_1/45_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con cua"
+  },
+  "images/bip/tim_bong2/00_1/46_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "cá heo"
+  },
+  "images/bip/tim_bong2/00_1/47_hinh.webp": {
+   "nhom": "thien_nhien",
+   "ten": "mầm cây"
+  },
+  "images/bip/tim_bong2/00_1/48_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con gà"
+  },
+  "images/bip/tim_bong2/00_1/49_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "gà trống"
+  },
+  "images/bip/tim_bong2/00_1/50_hinh.webp": {
+   "nhom": "do_vat",
+   "ten": "gậy bóng chày"
+  },
+  "images/bip/tim_bong2/00_1/51_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "sâu xanh"
+  },
+  "images/bip/tim_bong2/00_1/52_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "bọ rùa"
+  },
+  "images/bip/tim_bong2/02_3/00_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "kền kền"
+  },
+  "images/bip/tim_bong2/02_3/01_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ếch"
+  },
+  "images/bip/tim_bong2/02_3/02_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "gà tây"
+  },
+  "images/bip/tim_bong2/02_3/03_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con cóc"
+  },
+  "images/bip/tim_bong2/02_3/04_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "cá sấu"
+  },
+  "images/bip/tim_bong2/02_3/05_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "kỳ nhông"
+  },
+  "images/bip/tim_bong2/02_3/06_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "vẹt"
+  },
+  "images/bip/tim_bong2/02_3/07_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "đại bàng"
+  },
+  "images/bip/tim_bong2/02_3/08_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con cú"
+  },
+  "images/bip/tim_bong2/02_3/09_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "kỳ nhông"
+  },
+  "images/bip/tim_bong2/03_4/00_hinh.webp": {
+   "nhom": "hinh",
+   "ten": "hình lục giác"
+  },
+  "images/bip/tim_bong2/03_4/01_hinh.webp": {
+   "nhom": "hinh",
+   "ten": "mũi tên"
+  },
+  "images/bip/tim_bong2/03_4/02_hinh.webp": {
+   "nhom": "hinh",
+   "ten": "mũi tên"
+  },
+  "images/bip/tim_bong2/03_4/03_hinh.webp": {
+   "nhom": "hinh",
+   "ten": "hình tròn"
+  },
+  "images/bip/tim_bong2/03_4/04_hinh.webp": {
+   "nhom": "hinh",
+   "ten": "hình tam giác"
+  },
+  "images/bip/tim_bong2/03_4/05_hinh.webp": {
+   "nhom": "hinh",
+   "ten": "trái tim"
+  },
+  "images/bip/tim_bong2/03_4/06_hinh.webp": {
+   "nhom": "hinh",
+   "ten": "hình bầu dục"
+  },
+  "images/bip/tim_bong2/04_5/00_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "ốc sên"
+  },
+  "images/bip/tim_bong2/04_5/01_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con cú"
+  },
+  "images/bip/tim_bong2/04_5/02_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "khỉ đột"
+  },
+  "images/bip/tim_bong2/04_5/03_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "sư tử"
+  },
+  "images/bip/tim_bong2/04_5/04_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con gà"
+  },
+  "images/bip/tim_bong2/04_5/05_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong2/04_5/06_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con hổ"
+  },
+  "images/bip/tim_bong2/04_5/07_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "sư tử"
+  },
+  "images/bip/tim_bong2/04_5/08_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con rắn"
+  },
+  "images/bip/tim_bong2/04_5/09_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con chuột"
+  },
+  "images/bip/tim_bong2/04_5/10_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "chuột túi"
+  },
+  "images/bip/tim_bong2/04_5/11_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con voi"
+  },
+  "images/bip/tim_bong2/04_5/12_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con rùa"
+  },
+  "images/bip/tim_bong2/04_5/13_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con vịt"
+  },
+  "images/bip/tim_bong2/04_5/14_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con sói"
+  },
+  "images/bip/tim_bong2/04_5/15_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "chuồn chuồn"
+  },
+  "images/bip/tim_bong2/04_5/16_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "châu chấu"
+  },
+  "images/bip/tim_bong2/05_6/00_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/05_6/01_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/05_6/02_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/05_6/03_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/05_6/04_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/05_6/05_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/05_6/06_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/05_6/07_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/05_6/08_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/05_6/09_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/05_6/10_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/05_6/11_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con mèo"
+  },
+  "images/bip/tim_bong2/06_7/00_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con bò"
+  },
+  "images/bip/tim_bong2/06_7/01_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con voi"
+  },
+  "images/bip/tim_bong2/06_7/02_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con khỉ"
+  },
+  "images/bip/tim_bong2/06_7/03_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "bọ cánh cứng"
+  },
+  "images/bip/tim_bong2/06_7/04_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con hổ"
+  },
+  "images/bip/tim_bong2/06_7/05_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "gấu trúc"
+  },
+  "images/bip/tim_bong2/06_7/06_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "bọ rùa"
+  },
+  "images/bip/tim_bong2/06_7/07_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con lợn"
+  },
+  "images/bip/tim_bong2/06_7/08_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "sóc chuột"
+  },
+  "images/bip/tim_bong2/06_7/09_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con rắn"
+  },
+  "images/bip/tim_bong2/06_7/10_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "cá sấu"
+  },
+  "images/bip/tim_bong2/06_7/11_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con kiến"
+  },
+  "images/bip/tim_bong2/06_7/12_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "hươu cao cổ"
+  },
+  "images/bip/tim_bong2/06_7/13_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "tắc kè hoa"
+  },
+  "images/bip/tim_bong2/06_7/14_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "ốc sên"
+  },
+  "images/bip/tim_bong2/06_7/15_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con cua"
+  },
+  "images/bip/tim_bong2/06_7/16_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con rùa"
+  },
+  "images/bip/tim_bong2/06_7/17_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con sâu"
+  },
+  "images/bip/tim_bong2/06_7/18_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con cá"
+  },
+  "images/bip/tim_bong2/06_7/19_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "bạch tuộc"
+  },
+  "images/bip/tim_bong2/06_7/20_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con thỏ"
+  },
+  "images/bip/tim_bong2/06_7/21_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con chim"
+  },
+  "images/bip/tim_bong2/06_7/22_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "vượn cáo"
+  },
+  "images/bip/tim_bong2/06_7/23_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "tê giác"
+  },
+  "images/bip/tim_bong2/06_7/24_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "cá voi"
+  },
+  "images/bip/tim_bong2/06_7/25_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con ong"
+  },
+  "images/bip/tim_bong2/06_7/26_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con dê"
+  },
+  "images/bip/tim_bong2/06_7/27_hinh.webp": {
+   "nhom": "dong_vat",
+   "ten": "con hổ"
+  },
+  "images/bip/tim_bong2/07_8/00_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả cam"
+  },
+  "images/bip/tim_bong2/07_8/01_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "dưa hấu"
+  },
+  "images/bip/tim_bong2/07_8/02_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "củ khoai tây"
+  },
+  "images/bip/tim_bong2/07_8/03_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả chuối"
+  },
+  "images/bip/tim_bong2/07_8/04_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả cà chua"
+  },
+  "images/bip/tim_bong2/07_8/05_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả cà tím"
+  },
+  "images/bip/tim_bong2/07_8/06_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả dưa chuột"
+  },
+  "images/bip/tim_bong2/07_8/07_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "ớt chuông"
+  },
+  "images/bip/tim_bong2/07_8/08_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "củ cà rốt"
+  },
+  "images/bip/tim_bong2/07_8/09_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả dứa"
+  },
+  "images/bip/tim_bong2/07_8/10_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả anh đào"
+  },
+  "images/bip/tim_bong2/07_8/11_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "đậu Hà Lan"
+  },
+  "images/bip/tim_bong2/07_8/12_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "súp lơ xanh"
+  },
+  "images/bip/tim_bong2/07_8/13_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả dâu tây"
+  },
+  "images/bip/tim_bong2/07_8/14_hinh.webp": {
+   "nhom": "do_an",
+   "ten": "quả táo"
+  }
+ }
+}

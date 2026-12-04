@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Đếm khối lập phương xếp chồng 3D",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Quan sát tháp khối gỗ và suy luận cả các khối bị khuất ở tầng dưới",
+    "vi_du": "Tháp 2 tầng gồm 3 khối dưới và 1 khối trên -> tổng 4 khối",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G08",
+  "mode": "generated",
+  "questions": []
+}

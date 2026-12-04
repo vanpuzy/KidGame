@@ -1,13 +1,17 @@
 import 'package:flutter/material.dart';
 
+import '../data/curriculum.dart';
 import '../data/levels.dart';
 import '../models/game.dart';
+import '../models/quests.dart';
 import '../services/audio.dart';
 import '../services/piper/piper.dart';
 import '../state/app_state.dart';
 import '../theme.dart';
+import '../widgets/buddy.dart';
 import '../widgets/pressable.dart';
 import '../widgets/stats_bar.dart';
+import 'age_screen.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -32,11 +36,36 @@ class ProfileScreen extends StatelessWidget {
                     shape: BoxShape.circle,
                     border: Border.all(color: AppColors.blueBorder, width: 4),
                   ),
-                  child: const Text('🧒', style: TextStyle(fontSize: 64)),
+                  child: Text(s.avatar, style: const TextStyle(fontSize: 64)),
                 ),
               ),
               const SizedBox(height: 12),
               const Center(child: Text('Nhà thông thái nhí', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800))),
+              const SizedBox(height: 16),
+              OptionTile(
+                key: const ValueKey('changeAge'),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const AgeScreen(fromProfile: true))),
+                child: Row(
+                  children: [
+                    Text(s.age?.icon ?? '👶', style: const TextStyle(fontSize: 32)),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(s.age == null ? 'Chọn tuổi của bé' : 'Bé ${s.age!.ages} · ${s.age!.name}',
+                              style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),
+                          const Text('Chạm để đổi tuổi', style: TextStyle(fontSize: 13, color: AppColors.textLight)),
+                        ],
+                      ),
+                    ),
+                    const Icon(Icons.chevron_right_rounded, color: AppColors.blue, size: 30),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 24),
+              const _Title('Bạn đồng hành'),
+              const _BuddyPicker(),
               const SizedBox(height: 24),
               const _Title('Âm thanh & ngôn ngữ'),
               _Box(child: _AudioSettings(state: s)),
@@ -51,40 +80,22 @@ class ProfileScreen extends StatelessWidget {
                 childAspectRatio: 1.9,
                 children: [
                   _Tile(icon: '🔥', value: '${s.streak}', label: 'Ngày liên tiếp'),
+                  _Tile(icon: '🏅', value: '${s.bestStreak}', label: 'Chuỗi dài nhất'),
                   _Tile(icon: '⭐', value: '${s.totalStars}', label: 'Ngôi sao'),
                   _Tile(icon: '⚡', value: '${s.xp}', label: 'Tổng XP'),
                   _Tile(icon: '💎', value: '${s.gems}', label: 'Kim cương'),
+                  _Tile(icon: '🏆', value: '${s.perfectLessons}', label: 'Lần đạt 3 sao'),
                 ],
               ),
               const SizedBox(height: 24),
-              const _Title('Mục tiêu hôm nay'),
-              _Box(
-                child: Row(
-                  children: [
-                    const Text('🎯', style: TextStyle(fontSize: 36)),
-                    const SizedBox(width: 14),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text('Đạt ${AppState.dailyGoal} XP', style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),
-                          const SizedBox(height: 8),
-                          Row(
-                            children: [
-                              Expanded(child: ChunkyProgress(value: s.todayXp / AppState.dailyGoal, color: AppColors.yellow)),
-                              const SizedBox(width: 10),
-                              Text('${s.todayXp}/${AppState.dailyGoal}',
-                                  style: const TextStyle(color: AppColors.textLight, fontWeight: FontWeight.w700)),
-                            ],
-                          ),
-                        ],
-                      ),
-                    ),
-                  ],
+              const _Title('Thành tích'),
+              for (final a in achievements)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: _Achievement(a: a, value: _achievementValue(s, a)),
                 ),
-              ),
-              const SizedBox(height: 24),
-              const _Title('Tiến độ 12 cấp độ'),
+              const SizedBox(height: 14),
+              _Title('Tiến độ ${allLevels.length} cấp độ'),
               for (final l in allLevels)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 10),
@@ -101,7 +112,7 @@ class ProfileScreen extends StatelessWidget {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Text(l.name, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800)),
+                              Text(l.displayName, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800)),
                               const SizedBox(height: 6),
                               ChunkyProgress(value: s.completed(l.id) / l.games.length, color: l.color, height: 12),
                             ],
@@ -142,6 +153,124 @@ class ProfileScreen extends StatelessWidget {
           ),
         ),
       ],
+    );
+  }
+}
+
+int _achievementValue(AppState s, Achievement a) => switch (a.stat) {
+      AchievementStat.streak => s.bestStreak,
+      AchievementStat.xp => s.xp,
+      AchievementStat.stars => s.totalStars,
+      AchievementStat.perfect => s.perfectLessons,
+      AchievementStat.levels => allLevels.where((l) => s.completed(l.id) >= l.games.length).length,
+    };
+
+/// The cartoon friend who reads the questions and plays along.
+class _BuddyPicker extends StatelessWidget {
+  const _BuddyPicker();
+
+  @override
+  Widget build(BuildContext context) {
+    final s = AppScope.of(context);
+    return Wrap(
+      alignment: WrapAlignment.center,
+      spacing: 10,
+      runSpacing: 10,
+      children: [
+        for (final k in BuddyKind.values)
+          GestureDetector(
+            key: ValueKey('buddy_${k.name}'),
+            onTap: () {
+              s.chooseBuddy(k.name);
+              Audio.instance.say(s.lang == Lang.en ? 'Hi! I am ${k.en}!' : 'Chào bé! Mình là ${k.vi}!');
+            },
+            child: Container(
+              width: 104,
+              padding: const EdgeInsets.fromLTRB(4, 6, 4, 8),
+              decoration: BoxDecoration(
+                color: s.buddy == k.name ? AppColors.blueLight : Colors.white,
+                borderRadius: BorderRadius.circular(18),
+                border: Border.all(color: s.buddy == k.name ? AppColors.blue : AppColors.grey, width: 3),
+              ),
+              child: Column(
+                children: [
+                  // A new key when chosen, so the buddy waves hello.
+                  Buddy(
+                    key: ValueKey('${k.name}_${s.buddy == k.name}'),
+                    kind: k,
+                    size: 80,
+                    wave: s.buddy == k.name,
+                    mood: s.buddy == k.name ? BuddyMood.happy : BuddyMood.idle,
+                    listenToVoice: s.buddy == k.name,
+                  ),
+                  Text(k.vi,
+                      textAlign: TextAlign.center,
+                      style: TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: s.buddy == k.name ? AppColors.blueDark : AppColors.text)),
+                ],
+              ),
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+class _Achievement extends StatelessWidget {
+  const _Achievement({required this.a, required this.value});
+  final Achievement a;
+  final int value;
+
+  @override
+  Widget build(BuildContext context) {
+    final lv = a.level(value);
+    final next = a.next(value);
+    final prev = lv == 0 ? 0 : a.tiers[lv - 1];
+    final color = [AppColors.greyDark, AppColors.orange, AppColors.purple, AppColors.yellow][lv];
+    return _Box(
+      child: Row(
+        children: [
+          Container(
+            width: 56,
+            height: 56,
+            alignment: Alignment.center,
+            decoration: BoxDecoration(
+              color: color.withValues(alpha: lv == 0 ? 0.15 : 0.25),
+              borderRadius: BorderRadius.circular(14),
+              border: Border.all(color: color, width: 2),
+            ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Opacity(opacity: lv == 0 ? 0.4 : 1, child: Text(a.icon, style: const TextStyle(fontSize: 26))),
+                Text('Cấp $lv', style: TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: color)),
+              ],
+            ),
+          ),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(a.name, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),
+                Text(next == null ? 'Đã đạt cấp cao nhất!' : 'Đạt $next ${a.unit}',
+                    style: const TextStyle(fontSize: 14, color: AppColors.textLight, fontWeight: FontWeight.w600)),
+                if (next != null) ...[
+                  const SizedBox(height: 6),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: ChunkyProgress(value: (value - prev) / (next - prev), color: AppColors.yellow, height: 12),
+                      ),
+                      const SizedBox(width: 8),
+                      Text('$value/$next', style: const TextStyle(color: AppColors.textLight, fontWeight: FontWeight.w700)),
+                    ],
+                  ),
+                ],
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

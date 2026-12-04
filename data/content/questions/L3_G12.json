@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Nghe tên, chạm hình (khó)",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Nghe tên rồi chọn đúng hình giữa các hình cùng nhóm",
+    "vi_du": "\"Chạm vào quả cà tím\" giữa nhiều loại rau củ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G12",
+  "mode": "generated",
+  "questions": []
+}

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 14,
+    "ten_tro_choi": "Bộ phận của cây",
+    "chuong": "🦉 Thế giới quanh bé",
+    "cach_choi": "Rễ, thân, lá, hoa, quả",
+    "vi_du": "Rễ hút nước từ đất",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L14_G04",
+  "mode": "generated",
+  "questions": []
+}

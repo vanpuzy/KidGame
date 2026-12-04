@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 4,
+    "ten_tro_choi": "Phân biệt cặp số dễ nhầm (6 và 9, 2 và 5)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Kéo số 6 vào ô trái, số 9 vào ô phải",
+    "vi_du": "Sắp xếp 10 thẻ số 6 và 9 xoay nhiều góc độ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L4_G03",
+  "mode": "generated",
+  "questions": []
+}

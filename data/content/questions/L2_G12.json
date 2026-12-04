@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Tìm 2 hình giống hệt nhau",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Chạm vào 2 hình giống hệt nhau, có hình bị lật ngược để đánh lừa",
+    "vi_du": "Hai chú chim cùng quay sang phải là giống nhau",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G12",
+  "mode": "generated",
+  "questions": []
+}

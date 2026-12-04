@@ -110,10 +110,13 @@ Question _takeN(G g) {
 
 Question _tenFrame(G g) {
   final n = g.range(1, 10);
+  final hands = g.chance(0.5);
   return choice(
     g,
-    prompt: g.t('Khung 10 ô có mấy chấm?', 'How many dots are in the ten-frame?'),
-    stimulus: 'tf:$n',
+    prompt: hands
+        ? g.t('Bạn nhỏ giơ mấy ngón tay?', 'How many fingers are up?')
+        : g.t('Khung 10 ô có mấy chấm?', 'How many dots are in the ten-frame?'),
+    stimulus: hands ? 'hands:$n' : 'tf:$n',
     correct: '$n',
     wrong: numberWrongs(g, n, 3, min: 1),
     grid: true,
@@ -164,7 +167,7 @@ final level06 = LevelDef(
     GameDef(code: 'L6_G05', title: 'Cá sấu ăn số lớn', chapter: chapterNumbers, how: 'Miệng cá sấu há về số lớn hơn', make: _crocodile),
     GameDef(code: 'L6_G06', title: 'Thêm bớt cho bằng nhau', chapter: chapterNumbers, how: 'Thêm/bớt để 2 hàng bằng nhau', make: _makeEqual, count: 3),
     GameDef(code: 'L6_G07', title: 'Lấy đủ số lượng', chapter: chapterNumbers, how: 'Đặt đúng số bánh lên đĩa', make: _takeN, count: 4),
-    GameDef(code: 'L6_G08', title: 'Khung 10 ô', chapter: chapterNumbers, how: 'Đếm chấm trong khung 10 ô', make: _tenFrame),
+    GameDef(code: 'L6_G08', title: 'Ngón tay & khung 10 ô', chapter: chapterNumbers, how: 'Đếm ngón tay hoặc chấm trong khung 10 ô', make: _tenFrame),
     GameDef(code: 'L6_G09', title: 'Đếm hình chồng nhau', chapter: chapterObserve, how: 'Đếm các hình vẽ đè lên nhau', make: _overlapShapes),
     GameDef(code: 'L6_G10', title: 'Xếp số từ bé đến lớn', chapter: chapterNumbers, how: 'Kéo thẻ số theo thứ tự', make: (g) => orderNumbers(g, ascending: true)),
   ],

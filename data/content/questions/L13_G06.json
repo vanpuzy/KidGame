@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 13,
+    "ten_tro_choi": "Cái cân: nặng hay nhẹ?",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Nhìn đĩa cân để biết vật nặng hơn",
+    "vi_du": "Đĩa cân có quả dưa hấu bị kéo xuống: dưa hấu nặng hơn",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L13_G06",
+  "mode": "generated",
+  "questions": []
+}

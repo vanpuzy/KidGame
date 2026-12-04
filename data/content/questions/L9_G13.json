@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Ghép tranh 4 mảnh",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Xếp 4 mảnh tranh theo thứ tự thành bức tranh hoàn chỉnh",
+    "vi_du": "Ghép 4 mảnh thành hình con hổ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G13",
+  "mode": "generated",
+  "questions": []
+}

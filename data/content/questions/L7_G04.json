@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 7,
+    "ten_tro_choi": "Quy luật kết hợp Chữ cái & Số (A1 - B2 - C3)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát cặp ký tự tăng tiến đồng thời để điền cặp tiếp theo",
+    "vi_du": "A1 - B2 - C3 - [ ? ] (Đáp án: D4)",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L7_G04",
+  "mode": "generated",
+  "questions": []
+}

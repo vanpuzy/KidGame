@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 12,
+    "ten_tro_choi": "Tô màu ẩn hình trên bảng 100 (Pixel Art)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Tìm và tô màu các số được liệt kê trên lưới 1-100 để hiện ra hình bí mật",
+    "vi_du": "Tô các ô 23, 24, 33, 34... để hiện ra hình trái tim",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L12_G03",
+  "mode": "generated",
+  "questions": []
+}

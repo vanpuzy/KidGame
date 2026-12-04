@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 13,
+    "ten_tro_choi": "Cộng trên tia số",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Nhảy tới trên tia số để làm phép cộng",
+    "vi_du": "Ếch đứng ở số 4, nhảy tới 3 bước: 4 + 3 = 7",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L13_G01",
+  "mode": "generated",
+  "questions": []
+}

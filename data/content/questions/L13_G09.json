@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 13,
+    "ten_tro_choi": "Bảng kiểm đếm",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Đếm vạch, bó 5 vạch là 5",
+    "vi_du": "Bó 5 vạch và 2 vạch lẻ là 7 bạn",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L13_G09",
+  "mode": "generated",
+  "questions": []
+}

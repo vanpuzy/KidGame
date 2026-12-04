@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 8,
+    "ten_tro_choi": "Tìm từ không cùng nhóm nghĩa",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Đọc/nghe 4 từ kèm hình nhỏ và chọn 1 từ khác nhóm",
+    "vi_du": "Cái bàn, cái ghế, cái tủ, con mèo -> chọn 'con mèo'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L8_G05",
+  "mode": "generated",
+  "questions": []
+}

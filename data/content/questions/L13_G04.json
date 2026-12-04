@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 13,
+    "ten_tro_choi": "Tính nhẩm đến 100",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Cộng, trừ số có 2 chữ số không nhớ",
+    "vi_du": "40 + 5 = 45; 68 - 3 = 65",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L13_G04",
+  "mode": "generated",
+  "questions": []
+}

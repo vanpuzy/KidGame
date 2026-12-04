@@ -1,4 +1,5 @@
 import '../models/game.dart';
+import 'content_pack.dart';
 
 /// Bilingual names for every emoji used in the games. Used for question
 /// text and for reading a picture aloud when the child taps it.
@@ -114,13 +115,13 @@ final Map<String, (String, String)> emojiNames = {
 };
 
 /// Name of an emoji in the current language ('' if unknown).
-String nameOf(G g, String emoji) {
-  final n = emojiNames[emoji];
-  if (n == null) return '';
-  return g.en ? n.$2 : n.$1;
-}
+String nameOf(G g, String emoji) => nameIn(g.lang, emoji);
 
+/// Names in data/content/media.json win over the built-in ones.
 String nameIn(Lang lang, String emoji) {
+  final m = ContentPack.current?.media[emoji];
+  final custom = lang == Lang.en ? m?.en : m?.vi;
+  if (custom != null) return custom;
   final n = emojiNames[emoji];
   if (n == null) return '';
   return lang == Lang.en ? n.$2 : n.$1;

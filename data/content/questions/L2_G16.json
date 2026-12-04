@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Phân loại theo màu & hình dạng",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Xếp hình vào nhóm cùng màu hoặc cùng hình dạng; tìm hình khác màu",
+    "vi_du": "Giỏ màu vàng: quả trứng vàng, bông hoa vàng",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G16",
+  "mode": "generated",
+  "questions": []
+}

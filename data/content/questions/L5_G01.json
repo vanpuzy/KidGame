@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 5,
+    "ten_tro_choi": "Ghép hình với từ đơn tương ứng",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Nối bức tranh sự vật với thẻ từ tiếng Việt đúng",
+    "vi_du": "Hình 'Con Cá' nối với chữ 'cá', hình 'Cái Bàn' nối với 'bàn'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L5_G01",
+  "mode": "generated",
+  "questions": []
+}

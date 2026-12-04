@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 11,
+    "ten_tro_choi": "Đếm cách 5 trên bàn tay (5 - 10 - 15 ... 50)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Đếm số ngón tay theo từng bàn tay 5 ngón để điền số tiếp theo",
+    "vi_du": "5 - 10 - 15 - [ ? ] - 25",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L11_G03",
+  "mode": "generated",
+  "questions": []
+}

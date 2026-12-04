@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Soi đèn pin đoán hình",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Nhìn phần hình được đèn pin soi sáng rồi chọn hình đúng",
+    "vi_du": "Chỉ thấy một mảng tai và mũi hồng: đó là chú thỏ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G11",
+  "mode": "generated",
+  "questions": []
+}

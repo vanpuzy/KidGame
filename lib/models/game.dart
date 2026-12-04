@@ -2,15 +2,21 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../data/ages.dart';
+import '../data/content_pack.dart';
 import 'question.dart';
 
 enum Lang { vi, en }
 
 /// Generation context: randomness + chosen content language.
 class G {
-  G(this.r, this.lang);
+  G(this.r, this.lang, [this.age]);
   final Random r;
   final Lang lang;
+
+  /// The child's age group, when known: picks book questions of the right
+  /// difficulty.
+  final AgeBand? age;
 
   bool get en => lang == Lang.en;
   String t(String vi, String en) => this.en ? en : vi;
@@ -38,6 +44,7 @@ const chapterNumbers = ChapterDef('🐨', 'Đếm và so sánh');
 const chapterWords = ChapterDef('🐰', 'Bé học từ');
 const chapterSentences = ChapterDef('🐧', 'Từ và câu');
 const chapterLogic = ChapterDef('🐯', 'Tư duy logic');
+const chapterWorld = ChapterDef('🦉', 'Thế giới quanh bé');
 
 const allChapters = [
   chapterObserve,
@@ -46,6 +53,7 @@ const allChapters = [
   chapterWords,
   chapterSentences,
   chapterLogic,
+  chapterWorld,
 ];
 
 /// One game (one node on the path).
@@ -94,15 +102,21 @@ class LevelDef {
 }
 
 List<Question> buildGameLesson(GameDef game, G g) {
+  List<Question> generated(int n) =>
+      game.lesson != null ? game.lesson!(g).take(n).toList() : uniqueQuestions([game.make], g, n);
+  // Hand-written questions from data/content/questions/<code>.json.
+  final custom = customLesson(game, g, generated);
+  if (custom != null) return custom;
   if (game.lesson != null) return game.lesson!(g);
-  return _unique([game.make], g, game.count);
+  return uniqueQuestions([game.make], g, game.count);
 }
 
 /// Mixed lesson from several games (practice).
 List<Question> buildMixedLesson(List<GameDef> games, G g, {int count = 8}) =>
-    _unique([for (final x in games) x.make], g, count);
+    uniqueQuestions([for (final x in games) customMaker(x)], g, count);
 
-List<Question> _unique(List<GameMaker> makers, G g, int count) {
+/// [count] questions from [makers], avoiding repeats when possible.
+List<Question> uniqueQuestions(List<GameMaker> makers, G g, int count) {
   final out = <Question>[];
   final seen = <String>{};
   var cycle = <GameMaker>[];

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Sắp xếp theo mẫu",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Nhìn hàng mẫu rồi xếp các hình theo đúng thứ tự",
+    "vi_du": "Mẫu: bánh mì – dứa – ngôi nhà",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G11",
+  "mode": "generated",
+  "questions": []
+}

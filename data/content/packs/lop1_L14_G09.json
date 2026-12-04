@@ -1,0 +1,458 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L14_G09",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé gieo hạt xuống đất",
+    "Bé tưới nước cho hạt",
+    "Hạt nảy mầm thành cây con"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé gieo hạt xuống đất",
+    "Bé tưới nước cho hạt",
+    "Hạt nảy mầm thành cây con",
+    "Cây lớn lên và ra hoa"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bé gieo hạt xuống đất\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Bé tưới nước cho hạt",
+    "Cây lớn lên và ra hoa",
+    "Hạt nảy mầm thành cây con"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé thức dậy",
+    "Bé đánh răng, rửa mặt",
+    "Bé ăn sáng"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé thức dậy",
+    "Bé đánh răng, rửa mặt",
+    "Bé ăn sáng",
+    "Bé đi học"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bé thức dậy\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Bé đánh răng, rửa mặt",
+    "Bé đi học",
+    "Bé ăn sáng"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Mẹ mua bột và trứng",
+    "Mẹ trộn bột",
+    "Mẹ nướng bánh"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Mẹ mua bột và trứng",
+    "Mẹ trộn bột",
+    "Mẹ nướng bánh",
+    "Cả nhà cùng ăn bánh"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Mẹ mua bột và trứng\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Mẹ trộn bột",
+    "Cả nhà cùng ăn bánh",
+    "Mẹ nướng bánh"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Con gà mái đẻ trứng",
+    "Gà mẹ ấp trứng",
+    "Trứng nở ra gà con"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Con gà mái đẻ trứng",
+    "Gà mẹ ấp trứng",
+    "Trứng nở ra gà con",
+    "Gà con lớn lên"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Con gà mái đẻ trứng\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Gà mẹ ấp trứng",
+    "Gà con lớn lên",
+    "Trứng nở ra gà con"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Con sâu ăn lá",
+    "Sâu làm tổ kén",
+    "Kén nứt ra"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Con sâu ăn lá",
+    "Sâu làm tổ kén",
+    "Kén nứt ra",
+    "Bướm bay ra khỏi kén"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Con sâu ăn lá\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Sâu làm tổ kén",
+    "Bướm bay ra khỏi kén",
+    "Kén nứt ra"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Trời nhiều mây đen",
+    "Mưa rơi xuống",
+    "Mưa tạnh"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Trời nhiều mây đen",
+    "Mưa rơi xuống",
+    "Mưa tạnh",
+    "Cầu vồng hiện ra"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Trời nhiều mây đen\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Mưa rơi xuống",
+    "Cầu vồng hiện ra",
+    "Mưa tạnh"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé cởi quần áo bẩn",
+    "Bé tắm cho sạch",
+    "Bé lau khô người"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé cởi quần áo bẩn",
+    "Bé tắm cho sạch",
+    "Bé lau khô người",
+    "Bé mặc quần áo sạch"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bé cởi quần áo bẩn\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Bé tắm cho sạch",
+    "Bé mặc quần áo sạch",
+    "Bé lau khô người"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Thỏ và Rùa thi chạy",
+    "Thỏ chạy nhanh rồi nằm ngủ",
+    "Rùa cứ chậm rãi bò"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Thỏ và Rùa thi chạy",
+    "Thỏ chạy nhanh rồi nằm ngủ",
+    "Rùa cứ chậm rãi bò",
+    "Rùa về đích trước"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Thỏ và Rùa thi chạy\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Thỏ chạy nhanh rồi nằm ngủ",
+    "Rùa về đích trước",
+    "Rùa cứ chậm rãi bò"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé rửa tay",
+    "Bé ngồi vào bàn ăn",
+    "Bé ăn cơm"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé rửa tay",
+    "Bé ngồi vào bàn ăn",
+    "Bé ăn cơm",
+    "Bé cất bát vào bồn rửa"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bé rửa tay\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Bé ngồi vào bàn ăn",
+    "Bé cất bát vào bồn rửa",
+    "Bé ăn cơm"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé lấy giấy và bút màu",
+    "Bé vẽ một ngôi nhà",
+    "Bé tô màu bức tranh"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé lấy giấy và bút màu",
+    "Bé vẽ một ngôi nhà",
+    "Bé tô màu bức tranh",
+    "Bé tặng tranh cho mẹ"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bé lấy giấy và bút màu\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Bé vẽ một ngôi nhà",
+    "Bé tặng tranh cho mẹ",
+    "Bé tô màu bức tranh"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé đánh răng",
+    "Mẹ đọc truyện cho bé",
+    "Bé tắt đèn"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Bé đánh răng",
+    "Mẹ đọc truyện cho bé",
+    "Bé tắt đèn",
+    "Bé ngủ ngon"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Bé đánh răng\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Mẹ đọc truyện cho bé",
+    "Bé ngủ ngon",
+    "Bé tắt đèn"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Quả bóng bay lên cây",
+    "Bé gọi bố",
+    "Bố bắc thang lấy bóng"
+   ],
+   "separator": " → ",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Sắp xếp các việc theo đúng thứ tự",
+   "answer": [
+    "Quả bóng bay lên cây",
+    "Bé gọi bố",
+    "Bố bắc thang lấy bóng",
+    "Bé cảm ơn bố"
+   ],
+   "separator": " → ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "choice",
+   "prompt": "\"Quả bóng bay lên cây\". Việc gì xảy ra tiếp theo?",
+   "options": [
+    "Bé gọi bố",
+    "Bé cảm ơn bố",
+    "Bố bắc thang lấy bóng"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "cau"
+  }
+ ]
+}

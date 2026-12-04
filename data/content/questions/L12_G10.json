@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 12,
+    "ten_tro_choi": "Thử thách Thám tử Tổng hợp (Escape Room nhí)",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Kết hợp 4 kỹ năng: Tìm hình khác loại -> Giải quy luật chữ/số -> So sánh >/< -> Mở khóa rương",
+    "vi_du": "Giải 3 mật mã nhỏ để tìm ra bộ số 3 chữ số mở kho báu",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L12_G10",
+  "mode": "generated",
+  "questions": []
+}

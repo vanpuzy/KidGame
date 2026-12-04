@@ -1,0 +1,65 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "542 câu tư duy (Cerebral Neurotrainer)",
+  "nguon": [
+   "542 câu tư duy cực hay cho trẻ. học liệu montesosri (nhà Cà Chua).pdf"
+  ],
+  "ghi_chu": "Đáp án do người soạn giải, lưu ở tool/bip/answers_542.json.",
+  "tao_boi": "tool/bip/extract.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L7_G10",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Chọn hình đúng thay cho dấu ?",
+   "image": "images/bip/iq542/097_de.webp",
+   "options": [
+    "img:images/bip/iq542/097_A.webp",
+    "img:images/bip/iq542/097_B.webp",
+    "img:images/bip/iq542/097_C.webp",
+    "img:images/bip/iq542/097_D.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "shuffle": false,
+   "_trang": 97,
+   "explain": "Hình nhỏ đi dần vào trong hình to.",
+   "do_kho": 3
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn hình đúng thay cho dấu ?",
+   "image": "images/bip/iq542/098_de.webp",
+   "options": [
+    "img:images/bip/iq542/098_A.webp",
+    "img:images/bip/iq542/098_B.webp",
+    "img:images/bip/iq542/098_C.webp",
+    "img:images/bip/iq542/098_D.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "shuffle": false,
+   "_trang": 98,
+   "do_kho": 3
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn hình đúng thay cho dấu ?",
+   "image": "images/bip/iq542/100_de.webp",
+   "options": [
+    "img:images/bip/iq542/100_A.webp",
+    "img:images/bip/iq542/100_B.webp",
+    "img:images/bip/iq542/100_C.webp",
+    "img:images/bip/iq542/100_D.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "shuffle": false,
+   "_trang": 100,
+   "explain": "Mỗi hàng có đủ 3 màu mũ và 3 màu chân.",
+   "do_kho": 3
+  }
+ ]
+}

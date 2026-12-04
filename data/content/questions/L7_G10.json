@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 7,
+    "ten_tro_choi": "Hoàn thành ma trận quy luật 2x2",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát sự biến đổi theo hàng ngang và cột dọc để chọn hình thứ 4",
+    "vi_du": "Hàng 1: Mũ đỏ - Áo đỏ; Hàng 2: Mũ xanh - [ ? ]",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L7_G10",
+  "mode": "generated",
+  "questions": []
+}

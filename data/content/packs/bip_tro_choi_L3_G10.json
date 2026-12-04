@@ -1,0 +1,887 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình sách (BIP KIDS)",
+  "nguon": [
+   "tool/bip/library.json"
+  ],
+  "ghi_chu": "Hình cắt từ các sách tìm bóng, gán nhóm/tên bằng tay; câu hỏi dựng lại theo các dạng bài trong thư mục sách.",
+  "tao_boi": "tool/bip/extract.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L3_G10",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/05_6/02_hinh.webp",
+     "img:images/bip/tim_bong2/05_6/02_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/31_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/31_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/02_3/04_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/06_7/22_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/01_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/01_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/do_an/16_hinh.webp",
+     "img:images/bip/tim_bong/do_an/16_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/08_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/08_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/02_3/02_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/02_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/07_8/08_hinh.webp",
+     "img:images/bip/tim_bong2/07_8/08_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/04_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/05_6/00_hinh.webp",
+     "img:images/bip/tim_bong2/05_6/00_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/18_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/18_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/do_an/13_hinh.webp",
+     "img:images/bip/tim_bong/do_an/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/do_an/14_hinh.webp",
+     "img:images/bip/tim_bong/do_an/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/do_an/23_hinh.webp",
+     "img:images/bip/tim_bong/do_an/23_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/noi_bong/08_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/08_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/24_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/24_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/33_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/33_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/07_8/06_hinh.webp",
+     "img:images/bip/tim_bong2/07_8/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_ong/11_hinh.webp",
+     "img:images/bip/tim_bong/con_ong/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/12_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/12_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/do_an/16_hinh.webp",
+     "img:images/bip/tim_bong/do_an/16_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/07_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/08_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/08_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/con_vat/15_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/15_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/05_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/05_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/do_an/22_hinh.webp",
+     "img:images/bip/tim_bong/do_an/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/15_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/15_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/00_1/47_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/47_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/03_4/00_hinh.webp",
+     "img:images/bip/tim_bong2/03_4/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/02_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/02_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/05_6/06_hinh.webp",
+     "img:images/bip/tim_bong2/05_6/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/06_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/02_3/04_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/38_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/38_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/18_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/18_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/07_8/14_hinh.webp",
+     "img:images/bip/tim_bong2/07_8/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/24_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/24_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/07_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/02_3/03_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/03_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/07_8/01_hinh.webp",
+     "img:images/bip/tim_bong2/07_8/01_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/07_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/07_8/08_hinh.webp",
+     "img:images/bip/tim_bong2/07_8/08_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/con_ong/01_hinh.webp",
+     "img:images/bip/tim_bong/con_ong/01_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/02_3/08_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/08_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/01_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/01_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/07_8/05_hinh.webp",
+     "img:images/bip/tim_bong2/07_8/05_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/16_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/16_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/do_an/15_hinh.webp",
+     "img:images/bip/tim_bong/do_an/15_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/06_7/17_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/17_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/11_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/35_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/35_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/do_an/19_hinh.webp",
+     "img:images/bip/tim_bong/do_an/19_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/06_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/do_an/07_hinh.webp",
+     "img:images/bip/tim_bong/do_an/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/07_8/12_hinh.webp",
+     "img:images/bip/tim_bong2/07_8/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/07_8/05_hinh.webp",
+     "img:images/bip/tim_bong2/07_8/05_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/04_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/06_7/18_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/18_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/05_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/05_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/05_6/04_hinh.webp",
+     "img:images/bip/tim_bong2/05_6/04_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/11_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/11_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/05_6/01_hinh.webp",
+     "img:images/bip/tim_bong2/05_6/01_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/09_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/09_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/17_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/00_1/10_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_ong/09_hinh.webp",
+     "img:images/bip/tim_bong/con_ong/09_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/14_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/14_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/20_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/00_1/38_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/38_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/06_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_ong/10_hinh.webp",
+     "img:images/bip/tim_bong/con_ong/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/08_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/08_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/do_an/18_hinh.webp",
+     "img:images/bip/tim_bong/do_an/18_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/03_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/26_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/26_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/04_5/10_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/22_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/00_1/10_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/do_an/12_hinh.webp",
+     "img:images/bip/tim_bong/do_an/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/03_4/01_hinh.webp",
+     "img:images/bip/tim_bong2/03_4/01_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/05_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/05_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/02_3/01_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/01_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/02_3/01_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/01_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/do_an/20_hinh.webp",
+     "img:images/bip/tim_bong/do_an/20_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/06_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/do_an/13_hinh.webp",
+     "img:images/bip/tim_bong/do_an/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/16_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/46_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/46_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/23_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/22_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/22_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong2/04_5/05_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/05_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/15_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/15_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/con_ong/11_hinh.webp",
+     "img:images/bip/tim_bong/con_ong/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/07_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/07_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/05_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/05_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/noi_bong/07_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/18_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/18_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/05_6/04_hinh.webp",
+     "img:images/bip/tim_bong2/05_6/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/con_vat/00_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/21_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/08_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/08_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/15_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/15_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/bip/tim_bong/quan_ao/13_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/19_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/21_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tri_nho"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 13,
+    "ten_tro_choi": "Tìm số còn thiếu",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Điền số vào dấu ? trong phép tính",
+    "vi_du": "? + 3 = 8 → 5",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L13_G03",
+  "mode": "generated",
+  "questions": []
+}

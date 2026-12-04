@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Tìm vật khác loại (Cấp độ màu sắc/hình khối)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Chọn 1 hình khác biệt hoàn toàn trong 4 hình",
+    "vi_du": "3 quả chuối vàng và 1 chiếc xe đạp xanh",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G08",
+  "mode": "generated",
+  "questions": []
+}

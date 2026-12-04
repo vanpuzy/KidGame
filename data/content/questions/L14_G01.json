@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 14,
+    "ten_tro_choi": "Vật sống - vật không sống",
+    "chuong": "🦉 Thế giới quanh bé",
+    "cach_choi": "Phân biệt vật sống và đồ vật",
+    "vi_du": "Con mèo là vật sống, cái ô tô là vật không sống",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L14_G01",
+  "mode": "generated",
+  "questions": []
+}

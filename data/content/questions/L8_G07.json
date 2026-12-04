@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 8,
+    "ten_tro_choi": "Chọn tính từ miêu tả đặc điểm sự vật",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Quan sát hình và chọn từ miêu tả đúng màu sắc/hình dáng/cảm giác",
+    "vi_du": "Quả chanh có vị gì? -> chọn từ 'chua' (loại bỏ 'ngọt', 'cay')",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L8_G07",
+  "mode": "generated",
+  "questions": []
+}

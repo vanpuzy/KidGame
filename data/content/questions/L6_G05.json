@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 6,
+    "ten_tro_choi": "Cá sấu há miệng ăn số lớn (So sánh 2 số 1-10)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Xoay chiều miệng cá sấu (dấu > hoặc <) về phía con số lớn hơn",
+    "vi_du": "Số 9 [ > ] Số 4",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L6_G05",
+  "mode": "generated",
+  "questions": []
+}

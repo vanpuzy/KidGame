@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 13,
+    "ten_tro_choi": "Xem giờ & buổi trong ngày",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Giờ đúng, giờ rưỡi, sáng - trưa - chiều - tối",
+    "vi_du": "Kim ngắn chỉ 3, kim dài chỉ 12: 3 giờ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L13_G11",
+  "mode": "generated",
+  "questions": []
+}

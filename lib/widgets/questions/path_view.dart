@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../../data/content_pack.dart';
 import '../../models/question.dart';
 import '../../services/audio.dart';
 import '../../theme.dart';
+import '../glyph.dart';
 import 'base.dart';
 
 /// Maze on a grid: tap a neighbouring square to step, tap an earlier
@@ -126,13 +128,15 @@ class _PathViewState extends QuestionViewState<PathView> {
           borderRadius: BorderRadius.circular(8),
           border: Border.all(color: onPath ? AppColors.blueBorder : AppColors.grey, width: 2),
         ),
-        child: Text(
-          label,
-          style: TextStyle(
-            fontSize: label.runes.length <= 2 && !RegExp(r'\d').hasMatch(label) ? size * 0.55 : size * 0.38,
-            fontWeight: FontWeight.w800,
-          ),
-        ),
+        child: label.startsWith('img:')
+            ? ContentImage(ContentPack.resolve(label.substring(4)), size: size * 0.8)
+            : Text(
+                label,
+                style: TextStyle(
+                  fontSize: label.runes.length <= 2 && !RegExp(r'\d').hasMatch(label) ? size * 0.55 : size * 0.38,
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
       ),
     );
   }

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 7,
+    "ten_tro_choi": "Quy luật dãy số cách đều (+2)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát bước nhảy trên các lá súng và điền số tiếp theo",
+    "vi_du": "2 - 4 - 6 - [ ? ] - 10",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L7_G09",
+  "mode": "generated",
+  "questions": []
+}

@@ -115,13 +115,16 @@ void _validate(Question q, String where) {
 }
 
 void main() {
-  test('12 levels x 10 games with unique codes', () {
-    expect(allLevels.length, 12);
+  test('14 levels of at least 10 games with unique codes', () {
+    expect(allLevels.length, 14);
     for (final l in allLevels) {
-      expect(l.games.length, 10, reason: l.id);
+      expect(l.games.length, greaterThanOrEqualTo(10), reason: l.id);
+      for (var i = 0; i < l.games.length; i++) {
+        expect(l.games[i].code, '${l.id}_G${(i + 1).toString().padLeft(2, '0')}', reason: 'mã trò theo thứ tự');
+      }
     }
     final codes = allGames.map((g) => g.code).toSet();
-    expect(codes.length, 120);
+    expect(codes.length, allGames.length);
     expect(codes.contains('L1_G01') && codes.contains('L12_G10'), isTrue);
   });
 

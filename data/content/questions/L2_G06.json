@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Tìm hình khác loại (Cùng nhóm nhưng khác đặc điểm)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Loại trừ 1 vật dựa trên chi tiết tinh tế",
+    "vi_du": "4 con chim nhưng 1 con không có mào, hoặc 4 chiếc xe nhưng 1 chiếc thiếu bánh",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G06",
+  "mode": "generated",
+  "questions": []
+}

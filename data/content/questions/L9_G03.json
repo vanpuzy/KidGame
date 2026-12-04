@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Suy luận bắc cầu: Ai cao nhất? Ai thấp nhất?",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Quan sát 2 gợi ý so sánh chiều cao từng cặp để tìm ra người cao nhất",
+    "vi_du": "Hình 1: Lan cao hơn Minh. Hình 2: Hùng cao hơn Lan. Hỏi ai cao nhất?",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G03",
+  "mode": "generated",
+  "questions": []
+}

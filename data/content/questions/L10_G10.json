@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 10,
+    "ten_tro_choi": "Bắn bóng tạo tổng bằng 10",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Nối 2 quả bóng có tổng bằng 10 để làm biến mất chúng",
+    "vi_du": "Nối bóng số 8 với số 2, bóng số 7 với số 3",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L10_G10",
+  "mode": "generated",
+  "questions": []
+}

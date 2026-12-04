@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 10,
+    "ten_tro_choi": "Mật mã hình ảnh đơn giản (Picture Algebra)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Thay thế hình ảnh bằng giá trị số cho trước để tính tổng",
+    "vi_du": "Táo = 2, Cam = 3 -> Hỏi [Táo + Cam] bằng mấy?",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L10_G07",
+  "mode": "generated",
+  "questions": []
+}

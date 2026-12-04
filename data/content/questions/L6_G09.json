@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 6,
+    "ten_tro_choi": "Đếm hình chồng chéo & điền số",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Quan sát cụm hình vẽ đè lên nhau và đếm xem có mấy hình tam giác",
+    "vi_du": "Có 4 hình tam giác kích thước khác nhau đè lên nhau",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L6_G09",
+  "mode": "generated",
+  "questions": []
+}

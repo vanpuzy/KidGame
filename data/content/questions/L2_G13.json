@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Hình quay ngược chiều",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Tìm hình quay khác hướng với các hình còn lại",
+    "vi_du": "Ba con cá bơi sang trái, một con bơi sang phải",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G13",
+  "mode": "generated",
+  "questions": []
+}

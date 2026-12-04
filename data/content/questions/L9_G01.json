@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Quan sát tranh chọn Đúng / Sai",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Nhìn bức tranh và đánh dấu Tích (Đúng) hoặc Chéo (Sai) cho phát biểu",
+    "vi_du": "Tranh vẽ 3 con vịt dưới ao. Câu hỏi: 'Có 4 con vịt đang bơi' -> Chọn Sai",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G01",
+  "mode": "generated",
+  "questions": []
+}

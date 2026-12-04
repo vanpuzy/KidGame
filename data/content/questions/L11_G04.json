@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 11,
+    "ten_tro_choi": "Mảnh ghép bảng số 1-50 (Số liền trước, liền sau)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát ô số ở giữa và điền số trên (-10), dưới (+10), trái (-1), phải (+1)",
+    "vi_du": "Ô giữa là 24 -> trái là 23, phải là 25",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L11_G04",
+  "mode": "generated",
+  "questions": []
+}

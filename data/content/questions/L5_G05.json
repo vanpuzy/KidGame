@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 5,
+    "ten_tro_choi": "Tìm từ viết đúng chính tả (Phân biệt c/k, g/gh)",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Chọn thẻ từ đúng mô tả bức tranh trong 2 lựa chọn",
+    "vi_du": "Hình cái kéo -> chọn 'kéo' (loại bỏ 'céo')",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L5_G05",
+  "mode": "generated",
+  "questions": []
+}

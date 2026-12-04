@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Tìm đúng màu",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Nghe tên màu rồi chạm vào hình có màu đó",
+    "vi_du": "Chạm vào cúc áo màu đỏ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G15",
+  "mode": "generated",
+  "questions": []
+}

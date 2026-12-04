@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 12,
+    "ten_tro_choi": "Mảnh ghép bảng số 100 (Hundred Chart Puzzle)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát quy luật hàng ngang (+1) và cột dọc (+10) để điền ô trống",
+    "vi_du": "Ô giữa là 65 -> ô trên là 55, ô dưới là 75, ô trái 64, ô phải 66",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L12_G02",
+  "mode": "generated",
+  "questions": []
+}

@@ -1,0 +1,1406 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L14_G07",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "fill",
+   "prompt": "🐟 Điền vần còn thiếu",
+   "before": "c",
+   "after": "",
+   "options": [
+    "á",
+    "út",
+    "ong"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + á = cá",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐄 Điền vần còn thiếu",
+   "before": "b",
+   "after": "",
+   "options": [
+    "ò",
+    "ắn",
+    "ịt"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "b + ò = bò",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍎 Điền vần còn thiếu",
+   "before": "t",
+   "after": "",
+   "options": [
+    "áo",
+    "ách",
+    "ính"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "t + áo = táo",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🏠 Điền vần còn thiếu",
+   "before": "nh",
+   "after": "",
+   "options": [
+    "à",
+    "ính",
+    "im"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "nh + à = nhà",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐔 Điền vần còn thiếu",
+   "before": "g",
+   "after": "",
+   "options": [
+    "à",
+    "ùa",
+    "ính"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "g + à = gà",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌙 Điền vần còn thiếu",
+   "before": "tr",
+   "after": "",
+   "options": [
+    "ăng",
+    "ổ",
+    "ao"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "tr + ăng = trăng",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "⭐ Điền vần còn thiếu",
+   "before": "s",
+   "after": "",
+   "options": [
+    "ao",
+    "á",
+    "ách"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "s + ao = sao",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐱 Điền vần còn thiếu",
+   "before": "m",
+   "after": "",
+   "options": [
+    "èo",
+    "ô",
+    "ách"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "m + èo = mèo",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐶 Điền vần còn thiếu",
+   "before": "ch",
+   "after": "",
+   "options": [
+    "ó",
+    "ánh",
+    "ách"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ch + ó = chó",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐷 Điền vần còn thiếu",
+   "before": "l",
+   "after": "",
+   "options": [
+    "ợn",
+    "ó",
+    "uông"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "l + ợn = lợn",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🦆 Điền vần còn thiếu",
+   "before": "v",
+   "after": "",
+   "options": [
+    "ịt",
+    "e",
+    "ua"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "v + ịt = vịt",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍌 Điền vần còn thiếu",
+   "before": "ch",
+   "after": "",
+   "options": [
+    "uối",
+    "ổ",
+    "ịt"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ch + uối = chuối",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌸 Điền vần còn thiếu",
+   "before": "h",
+   "after": "",
+   "options": [
+    "oa",
+    "ơm",
+    "ua"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "h + oa = hoa",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🚗 Điền vần còn thiếu",
+   "before": "x",
+   "after": "",
+   "options": [
+    "e",
+    "ếch",
+    "út"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "x + e = xe",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐝 Điền vần còn thiếu",
+   "before": "",
+   "after": "",
+   "options": [
+    "ong",
+    "am",
+    "ăng"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": " + ong = ong",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐸 Điền vần còn thiếu",
+   "before": "",
+   "after": "",
+   "options": [
+    "ếch",
+    "óng",
+    "e"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": " + ếch = ếch",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🦀 Điền vần còn thiếu",
+   "before": "c",
+   "after": "",
+   "options": [
+    "ua",
+    "oi",
+    "ắng"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + ua = cua",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐍 Điền vần còn thiếu",
+   "before": "r",
+   "after": "",
+   "options": [
+    "ắn",
+    "àu",
+    "ắng"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "r + ắn = rắn",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐘 Điền vần còn thiếu",
+   "before": "v",
+   "after": "",
+   "options": [
+    "oi",
+    "ao",
+    "ua"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "v + oi = voi",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐯 Điền vần còn thiếu",
+   "before": "h",
+   "after": "",
+   "options": [
+    "ổ",
+    "ất",
+    "àu"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "h + ổ = hổ",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍉 Điền vần còn thiếu",
+   "before": "d",
+   "after": "",
+   "options": [
+    "ưa",
+    "ợn",
+    "uông"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "d + ưa = dưa",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌳 Điền vần còn thiếu",
+   "before": "c",
+   "after": "",
+   "options": [
+    "ây",
+    "e",
+    "ăng"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + ây = cây",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "☀️ Điền vần còn thiếu",
+   "before": "n",
+   "after": "",
+   "options": [
+    "ắng",
+    "àu",
+    "ợn"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "n + ắng = nắng",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌧️ Điền vần còn thiếu",
+   "before": "m",
+   "after": "",
+   "options": [
+    "ưa",
+    "o",
+    "ách"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "m + ưa = mưa",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🥚 Điền vần còn thiếu",
+   "before": "tr",
+   "after": "",
+   "options": [
+    "ứng",
+    "o",
+    "ợn"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "tr + ứng = trứng",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍚 Điền vần còn thiếu",
+   "before": "c",
+   "after": "",
+   "options": [
+    "ơm",
+    "à",
+    "ếch"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + ơm = cơm",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐭 Điền vần còn thiếu",
+   "before": "ch",
+   "after": "",
+   "options": [
+    "uột",
+    "uối",
+    "út"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ch + uột = chuột",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🎈 Điền vần còn thiếu",
+   "before": "b",
+   "after": "",
+   "options": [
+    "óng",
+    "àu",
+    "ăng"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "b + óng = bóng",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "📖 Điền vần còn thiếu",
+   "before": "s",
+   "after": "",
+   "options": [
+    "ách",
+    "ây",
+    "ong"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "s + ách = sách",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "✏️ Điền vần còn thiếu",
+   "before": "b",
+   "after": "",
+   "options": [
+    "út",
+    "ô",
+    "ếch"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "b + út = bút",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "👓 Điền vần còn thiếu",
+   "before": "k",
+   "after": "",
+   "options": [
+    "ính",
+    "ăng",
+    "á"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "k + ính = kính",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🦋 Điền vần còn thiếu",
+   "before": "b",
+   "after": "",
+   "options": [
+    "ướm",
+    "uối",
+    "uột"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "b + ướm = bướm",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌽 Điền vần còn thiếu",
+   "before": "ng",
+   "after": "",
+   "options": [
+    "ô",
+    "ướm",
+    "ò"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ng + ô = ngô",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍇 Điền vần còn thiếu",
+   "before": "nh",
+   "after": "",
+   "options": [
+    "o",
+    "ịt",
+    "ợn"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "nh + o = nho",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🧦 Điền vần còn thiếu",
+   "before": "t",
+   "after": "",
+   "options": [
+    "ất",
+    "ánh",
+    "óng"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "t + ất = tất",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "👕 Điền vần còn thiếu",
+   "before": "",
+   "after": "",
+   "options": [
+    "áo",
+    "ướm",
+    "ánh"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": " + áo = áo",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐦 Điền vần còn thiếu",
+   "before": "ch",
+   "after": "",
+   "options": [
+    "im",
+    "èo",
+    "ong"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ch + im = chim",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍵 Điền vần còn thiếu",
+   "before": "tr",
+   "after": "",
+   "options": [
+    "à",
+    "oi",
+    "am"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "tr + à = trà",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🚢 Điền vần còn thiếu",
+   "before": "t",
+   "after": "",
+   "options": [
+    "àu",
+    "oa",
+    "ủ"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "t + àu = tàu",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🎂 Điền vần còn thiếu",
+   "before": "b",
+   "after": "",
+   "options": [
+    "ánh",
+    "ua",
+    "oa"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "b + ánh = bánh",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌊 Điền vần còn thiếu",
+   "before": "s",
+   "after": "",
+   "options": [
+    "óng",
+    "uột",
+    "uối"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "s + óng = sóng",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐢 Điền vần còn thiếu",
+   "before": "r",
+   "after": "",
+   "options": [
+    "ùa",
+    "ơm",
+    "oi"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "r + ùa = rùa",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍊 Điền vần còn thiếu",
+   "before": "c",
+   "after": "",
+   "options": [
+    "am",
+    "ắng",
+    "uột"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + am = cam",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🥕 Điền vần còn thiếu",
+   "before": "c",
+   "after": "",
+   "options": [
+    "ủ",
+    "ướm",
+    "ắng"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + ủ = củ",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🔔 Điền vần còn thiếu",
+   "before": "ch",
+   "after": "",
+   "options": [
+    "uông",
+    "ợn",
+    "ách"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ch + uông = chuông",
+   "do_kho": 2,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐟 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "á",
+   "options": [
+    "c",
+    "ng",
+    "m"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + á = cá",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐄 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ò",
+   "options": [
+    "b",
+    "ng",
+    "ch"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "b + ò = bò",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍎 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "áo",
+   "options": [
+    "t",
+    "x",
+    "m"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "t + áo = táo",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🏠 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "à",
+   "options": [
+    "nh",
+    "t",
+    "c"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "nh + à = nhà",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐔 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "à",
+   "options": [
+    "g",
+    "ng",
+    "l"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "g + à = gà",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌙 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ăng",
+   "options": [
+    "tr",
+    "k",
+    "x"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "tr + ăng = trăng",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "⭐ Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ao",
+   "options": [
+    "s",
+    "l",
+    "h"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "s + ao = sao",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐱 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "èo",
+   "options": [
+    "m",
+    "c",
+    "n"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "m + èo = mèo",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐶 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ó",
+   "options": [
+    "ch",
+    "x",
+    "v"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ch + ó = chó",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐷 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ợn",
+   "options": [
+    "l",
+    "v",
+    "tr"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "l + ợn = lợn",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🦆 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ịt",
+   "options": [
+    "v",
+    "tr",
+    "nh"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "v + ịt = vịt",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍌 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "uối",
+   "options": [
+    "ch",
+    "nh",
+    "m"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ch + uối = chuối",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌸 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "oa",
+   "options": [
+    "h",
+    "k",
+    "g"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "h + oa = hoa",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🚗 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "e",
+   "options": [
+    "x",
+    "nh",
+    "b"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "x + e = xe",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🦀 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ua",
+   "options": [
+    "c",
+    "ng",
+    "nh"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + ua = cua",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐍 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ắn",
+   "options": [
+    "r",
+    "l",
+    "x"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "r + ắn = rắn",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐘 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "oi",
+   "options": [
+    "v",
+    "x",
+    "n"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "v + oi = voi",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐯 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ổ",
+   "options": [
+    "h",
+    "k",
+    "v"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "h + ổ = hổ",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍉 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ưa",
+   "options": [
+    "d",
+    "x",
+    "t"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "d + ưa = dưa",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌳 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ây",
+   "options": [
+    "c",
+    "g",
+    "s"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + ây = cây",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "☀️ Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ắng",
+   "options": [
+    "n",
+    "tr",
+    "h"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "n + ắng = nắng",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌧️ Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ưa",
+   "options": [
+    "m",
+    "l",
+    "x"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "m + ưa = mưa",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🥚 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ứng",
+   "options": [
+    "tr",
+    "nh",
+    "n"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "tr + ứng = trứng",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍚 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ơm",
+   "options": [
+    "c",
+    "ng",
+    "b"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + ơm = cơm",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐭 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "uột",
+   "options": [
+    "ch",
+    "l",
+    "h"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ch + uột = chuột",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🎈 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "óng",
+   "options": [
+    "b",
+    "l",
+    "tr"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "b + óng = bóng",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "📖 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ách",
+   "options": [
+    "s",
+    "g",
+    "ng"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "s + ách = sách",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "✏️ Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "út",
+   "options": [
+    "b",
+    "c",
+    "nh"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "b + út = bút",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "👓 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ính",
+   "options": [
+    "k",
+    "v",
+    "m"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "k + ính = kính",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🦋 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ướm",
+   "options": [
+    "b",
+    "r",
+    "tr"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "b + ướm = bướm",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌽 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ô",
+   "options": [
+    "ng",
+    "d",
+    "g"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ng + ô = ngô",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍇 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "o",
+   "options": [
+    "nh",
+    "t",
+    "h"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "nh + o = nho",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🧦 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ất",
+   "options": [
+    "t",
+    "nh",
+    "m"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "t + ất = tất",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐦 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "im",
+   "options": [
+    "ch",
+    "t",
+    "n"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ch + im = chim",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍵 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "à",
+   "options": [
+    "tr",
+    "ng",
+    "c"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "tr + à = trà",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🚢 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "àu",
+   "options": [
+    "t",
+    "x",
+    "r"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "t + àu = tàu",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🎂 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ánh",
+   "options": [
+    "b",
+    "t",
+    "g"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "b + ánh = bánh",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🌊 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "óng",
+   "options": [
+    "s",
+    "l",
+    "x"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "s + óng = sóng",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🐢 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ùa",
+   "options": [
+    "r",
+    "ch",
+    "ng"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "r + ùa = rùa",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🍊 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "am",
+   "options": [
+    "c",
+    "nh",
+    "s"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + am = cam",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🥕 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "ủ",
+   "options": [
+    "c",
+    "ng",
+    "ch"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "c + ủ = củ",
+   "do_kho": 3,
+   "loai": "danh_van"
+  },
+  {
+   "type": "fill",
+   "prompt": "🔔 Điền âm đầu còn thiếu",
+   "before": "",
+   "after": "uông",
+   "options": [
+    "ch",
+    "s",
+    "x"
+   ],
+   "answer": 0,
+   "inline": true,
+   "explain": "ch + uông = chuông",
+   "do_kho": 3,
+   "loai": "danh_van"
+  }
+ ]
+}

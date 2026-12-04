@@ -1,7 +1,10 @@
+import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:game_kid/data/ages.dart';
+import 'package:game_kid/data/curriculum.dart';
 import 'package:game_kid/data/levels.dart';
 import 'package:game_kid/models/game.dart';
 import 'package:game_kid/screens/home_screen.dart';
@@ -16,7 +19,10 @@ void main() {
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.reset);
       SharedPreferences.setMockInitialValues({});
+      Curriculum.current = Curriculum.parse(File(Curriculum.assetPath).readAsStringSync());
+      addTearDown(() => Curriculum.current = null);
       final state = await AppState.load();
+      state.setAge(AgeBand.all[0]);
       // No audio plugins in widget tests.
       state.setVoice(false);
       state.setSfx(false);
@@ -24,7 +30,7 @@ void main() {
 
       Widget app(Widget home) => AppScope(state: state, child: MaterialApp(home: home));
 
-      for (final tab in [0, 1, 2]) {
+      for (final tab in [0, 1, 2, 3, 4]) {
         await tester.pumpWidget(app(HomeScreen(key: UniqueKey(), initialTab: tab)));
         await tester.pump(const Duration(milliseconds: 300));
         expect(tester.takeException(), isNull, reason: 'tab $tab');

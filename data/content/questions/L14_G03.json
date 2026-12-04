@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 14,
+    "ten_tro_choi": "Vật nuôi, hoang dã, dưới nước",
+    "chuong": "🦉 Thế giới quanh bé",
+    "cach_choi": "Xếp con vật theo nơi sống",
+    "vi_du": "Con bò là vật nuôi, cá heo sống dưới nước",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L14_G03",
+  "mode": "generated",
+  "questions": []
+}

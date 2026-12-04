@@ -1,0 +1,2329 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L14_G01",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/36_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/00_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/19_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/06_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/16_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/13_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/noi_bong/08_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/36_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/47_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+     "img:images/bip/tim_bong/con_ong/00_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/36_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/03_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/02_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/21_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/00_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/21_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/04_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/01_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/47_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_ong/00_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/01_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/02_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/01_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/47_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/02_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/02_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/51_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/36_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+     "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_ong/00_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/14_hinh.webp",
+     "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/51_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/51_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/51_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_ong/00_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/21_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/51_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/01_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/21_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/15_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/37_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/23_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/37_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/51_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/08_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/36_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/02_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/17_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/07_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/06_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/16_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/42_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/03_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/03_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/00_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/50_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/03_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/47_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/01_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/16_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/02_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/03_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/06_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/03_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/37_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/03_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/16_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/03_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/19_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/01_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/37_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/21_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/08_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/21_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/17_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/00_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/13_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/11_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/16_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/06_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/06_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/36_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/02_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/37_hinh.webp",
+     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/21_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/13_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_ong/00_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/00_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/37_hinh.webp",
+     "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Vật sống cần gì để sống?",
+   "options": [
+    "Thức ăn, nước, không khí",
+    "Đồ chơi",
+    "Tivi"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Điều gì chỉ vật sống mới làm được?",
+   "options": [
+    "Lớn lên",
+    "Bị vỡ",
+    "Bị bẩn"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hòn đá có lớn lên được không?",
+   "options": [
+    "Không",
+    "Có"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  }
+ ]
+}

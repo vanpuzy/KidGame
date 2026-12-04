@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 7,
+    "ten_tro_choi": "Điền số còn thiếu theo quy luật đếm lùi (10 về 1)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát tên lửa đếm ngược và điền số bị khuyết",
+    "vi_du": "10 - 9 - [ ? ] - 7 - 6 - [ ? ]",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L7_G08",
+  "mode": "generated",
+  "questions": []
+}

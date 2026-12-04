@@ -1,0 +1,1734 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L14_G02",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Cơ thể tuần lộc được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/dong_vat/00_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có vảy?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con mèo có mấy chân?",
+   "image": "images/bip/tim_bong/con_vat/22_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con cú được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/14_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có vảy?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/16_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Châu chấu có mấy chân?",
+   "image": "images/bip/tim_bong2/04_5/16_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con rắn được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con rắn có mấy chân?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể kỳ nhông được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/05_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con dê có mấy chân?",
+   "image": "images/bip/tim_bong2/06_7/26_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể đại bàng được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/07_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con rắn có mấy chân?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể đại bàng được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/07_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con rắn có mấy chân?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể kỳ nhông được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/05_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con cừu có mấy chân?",
+   "image": "images/bip/tim_bong/con_vat/12_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể kỳ nhông được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/05_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có vảy?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con rắn có mấy chân?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con khỉ được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/16_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có vảy?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con hổ có mấy chân?",
+   "image": "images/bip/tim_bong/con_vat/20_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con vịt được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/04_5/13_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có vảy?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con ong có mấy chân?",
+   "image": "images/bip/tim_bong/con_ong/00_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể kỳ nhông được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/05_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/14_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con voi có mấy chân?",
+   "image": "images/bip/tim_bong/con_vat/08_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con vịt được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/04_5/13_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có vảy?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con gà có mấy chân?",
+   "image": "images/bip/tim_bong/con_vat/04_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể kỳ nhông được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/05_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con cú có mấy chân?",
+   "image": "images/bip/tim_bong/con_vat/14_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con rắn được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con bướm có mấy chân?",
+   "image": "images/bip/tim_bong2/00_1/42_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con khỉ được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/16_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/16_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con mèo có mấy chân?",
+   "image": "images/bip/tim_bong/con_vat/22_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể kỳ nhông được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/05_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/14_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Kền kền có mấy chân?",
+   "image": "images/bip/tim_bong2/02_3/00_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con rắn được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con ong có mấy chân?",
+   "image": "images/bip/tim_bong/con_ong/00_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể gấu trúc được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/03_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cá heo có mấy chân?",
+   "image": "images/bip/tim_bong/con_vat/21_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con rắn được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con lợn có mấy chân?",
+   "image": "images/bip/tim_bong2/06_7/07_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể gấu trúc được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/03_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con rắn có mấy chân?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con rắn được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con dê có mấy chân?",
+   "image": "images/bip/tim_bong2/06_7/26_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con cáo được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/06_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Sư tử có mấy chân?",
+   "image": "images/bip/tim_bong2/04_5/03_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con cú được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/14_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con kiến có mấy chân?",
+   "image": "images/bip/tim_bong2/06_7/11_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con cú được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/14_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/14_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con rắn có mấy chân?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con cú được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/14_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có vảy?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chim công có mấy chân?",
+   "image": "images/bip/tim_bong/con_vat/01_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể kỳ nhông được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/05_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Vẹt có mấy chân?",
+   "image": "images/bip/tim_bong2/02_3/06_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể đại bàng được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/07_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con kiến có mấy chân?",
+   "image": "images/bip/tim_bong2/06_7/11_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể vẹt được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/06_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/16_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chuồn chuồn có mấy chân?",
+   "image": "images/bip/tim_bong2/04_5/15_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể sư tử được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/04_5/03_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có vảy?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con bướm có mấy chân?",
+   "image": "images/bip/tim_bong2/00_1/42_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể kỳ nhông được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/05_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/14_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chuồn chuồn có mấy chân?",
+   "image": "images/bip/tim_bong2/04_5/15_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể kền kền được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/00_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con voi có mấy chân?",
+   "image": "images/bip/tim_bong/con_vat/08_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con vịt được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/04_5/13_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con kiến có mấy chân?",
+   "image": "images/bip/tim_bong2/06_7/11_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể chim công được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/01_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Châu chấu có mấy chân?",
+   "image": "images/bip/tim_bong2/04_5/16_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con gà được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/04_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/14_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chuồn chuồn có mấy chân?",
+   "image": "images/bip/tim_bong2/04_5/15_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con rắn được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/16_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con rắn có mấy chân?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con rắn được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông vũ?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Kền kền có mấy chân?",
+   "image": "images/bip/tim_bong2/02_3/00_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con gà được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/04_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cá heo có mấy chân?",
+   "image": "images/bip/tim_bong/con_vat/21_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con rắn được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có vảy?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con rắn có mấy chân?",
+   "image": "images/bip/tim_bong2/00_1/32_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể kỳ nhông được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong2/02_3/05_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có vảy?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Châu chấu có mấy chân?",
+   "image": "images/bip/tim_bong2/04_5/16_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cơ thể con gà được bao phủ bởi gì?",
+   "image": "images/bip/tim_bong/con_vat/04_hinh.webp",
+   "options": [
+    "lông vũ",
+    "lông mao",
+    "vảy"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào có lông mao?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Châu chấu có mấy chân?",
+   "image": "images/bip/tim_bong2/04_5/16_hinh.webp",
+   "options": [
+    "0",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Chim có 2 chân, côn trùng có 6 chân, cá và rắn không có chân.",
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  }
+ ]
+}

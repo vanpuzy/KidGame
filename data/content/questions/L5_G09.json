@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 5,
+    "ten_tro_choi": "Phân loại từ chỉ Sự vật (Đồ vật / Con vật / Cây cối)",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Kéo thẻ từ có kèm hình nhỏ vào đúng nhóm từ loại",
+    "vi_du": "Từ 'cái ghế', 'con chó', 'bông hoa' vào giỏ Từ chỉ sự vật",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L5_G09",
+  "mode": "generated",
+  "questions": []
+}
