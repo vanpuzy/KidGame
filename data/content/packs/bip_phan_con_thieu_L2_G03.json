@@ -1,0 +1,75 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Tìm phần còn thiếu (BIP KIDS)",
+  "nguon": [
+   "Tư duy cắt dán phần còn thiếu- BIP KIDS- Lã Thu Hà( Mẹ Bíp).pdf"
+  ],
+  "ghi_chu": "Đáp án = mảnh giống nhất với chỗ đó trên một bản khác của cùng bức tranh.",
+  "tao_boi": "tool/bip/extract.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L2_G03",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Mảnh ghép nào lấp vừa chỗ trống?",
+   "image": "images/bip/phan_con_thieu/p2_1/hinh_0.webp",
+   "options": [
+    "img:images/bip/phan_con_thieu/p2_1/manh_0.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_1.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_2.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_3.webp"
+   ],
+   "answer": 1,
+   "grid": true,
+   "explain": "Nhìn kỹ hoa văn quanh chỗ trống nhé!",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Mảnh ghép nào lấp vừa chỗ trống?",
+   "image": "images/bip/phan_con_thieu/p2_1/hinh_1.webp",
+   "options": [
+    "img:images/bip/phan_con_thieu/p2_1/manh_0.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_1.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_2.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_3.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Nhìn kỹ hoa văn quanh chỗ trống nhé!",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Mảnh ghép nào lấp vừa chỗ trống?",
+   "image": "images/bip/phan_con_thieu/p2_1/hinh_2.webp",
+   "options": [
+    "img:images/bip/phan_con_thieu/p2_1/manh_0.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_1.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_2.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_3.webp"
+   ],
+   "answer": 3,
+   "grid": true,
+   "explain": "Nhìn kỹ hoa văn quanh chỗ trống nhé!",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Mảnh ghép nào lấp vừa chỗ trống?",
+   "image": "images/bip/phan_con_thieu/p2_1/hinh_3.webp",
+   "options": [
+    "img:images/bip/phan_con_thieu/p2_1/manh_0.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_1.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_2.webp",
+    "img:images/bip/phan_con_thieu/p2_1/manh_3.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Nhìn kỹ hoa văn quanh chỗ trống nhé!",
+   "do_kho": 2
+  }
+ ]
+}

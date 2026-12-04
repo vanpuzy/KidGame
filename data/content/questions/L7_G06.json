@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 7,
+    "ten_tro_choi": "Tìm lỗi sai trong chuỗi quy luật",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát một dãy dài có quy luật và chỉ ra 1 hình bị đặt sai chỗ",
+    "vi_du": "Tròn - Vuông - Tròn - Vuông - Tam giác - Vuông",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L7_G06",
+  "mode": "generated",
+  "questions": []
+}

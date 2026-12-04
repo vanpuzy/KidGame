@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Tìm điểm khác biệt trong tranh",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "So tranh với tranh mẫu, chạm vào 1–3 chỗ bị đổi màu, đổi hình hoặc bị mất",
+    "vi_du": "Bông hoa đỏ trong tranh mẫu thành bông hoa vàng",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G18",
+  "mode": "generated",
+  "questions": []
+}

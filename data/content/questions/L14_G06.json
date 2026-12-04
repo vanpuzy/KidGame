@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 14,
+    "ten_tro_choi": "Đồ vật trong nhà",
+    "chuong": "🦉 Thế giới quanh bé",
+    "cach_choi": "Đồ vật nào ở phòng nào",
+    "vi_du": "Bàn chải đánh răng ở phòng tắm",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L14_G06",
+  "mode": "generated",
+  "questions": []
+}

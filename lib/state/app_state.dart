@@ -4,11 +4,20 @@ import 'dart:math';
 import 'package:flutter/widgets.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../data/ages.dart';
 import '../models/game.dart';
+import '../models/quests.dart';
 import '../services/audio.dart';
 
 String dayKey(DateTime d) =>
     '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
+
+/// Whole days from day key [a] to day key [b] (UTC, so DST cannot skew it).
+int daysBetween(String a, String b) =>
+    DateTime.parse('${b}T00:00:00Z').difference(DateTime.parse('${a}T00:00:00Z')).inDays;
+
+/// What a child can buy in the shop.
+enum ShopItem { refill, freeze, avatar }
 
 /// Player progress, saved locally (works on Android, iOS and web).
 class AppState extends ChangeNotifier {
@@ -19,6 +28,12 @@ class AppState extends ChangeNotifier {
   static const heartRegen = Duration(minutes: 20);
   static const refillCost = 50;
   static const dailyGoal = 30;
+  static const freezeCost = 30;
+  static const maxFreezes = 2;
+  static const avatarCost = 40;
+
+  /// Avatars for the profile: the first is free, the rest are sold in the shop.
+  static const avatars = ['🧒', '🦊', '🐼', '🐨', '🐰', '🐧', '🐯', '🦄', '🐲', '🤖'];
 
   final SharedPreferences _prefs;
 
@@ -33,6 +48,27 @@ class AppState extends ChangeNotifier {
   String? _todayKey;
   final Map<String, int> _progress = {};
   final Map<String, int> _stars = {};
+  int bestStreak = 0;
+  int perfectLessons = 0;
+  int streakFreezes = 0;
+  String avatar = avatars.first;
+
+  /// The cartoon friend who plays along (BuddyKind name).
+  String buddy = 'owl';
+
+  /// The child's age group (AgeBand.all index); null until chosen.
+  int? ageId;
+  AgeBand? get age => AgeBand.byId(ageId);
+
+  /// Question maker settings for this child.
+  G gen(Random r) => G(r, lang, age);
+  final Set<String> ownedAvatars = {avatars.first};
+  final Set<String> _openedChests = {};
+
+  // Today's counters for daily quests (reset when the day changes).
+  String? _questDay;
+  final Map<QuestKind, int> _questCount = {};
+  final Set<String> _claimedQuests = {};
   Lang lang = Lang.vi;
   bool voiceOn = true;
   bool sfxOn = true;
@@ -95,6 +131,24 @@ class AppState extends ChangeNotifier {
     lang = (j['lang'] as String?) == 'en' ? Lang.en : Lang.vi;
     voiceOn = j['voiceOn'] as bool? ?? true;
     sfxOn = j['sfxOn'] as bool? ?? true;
+    bestStreak = j['bestStreak'] as int? ?? _streak;
+    perfectLessons = j['perfectLessons'] as int? ?? 0;
+    streakFreezes = j['streakFreezes'] as int? ?? 0;
+    for (final a in (j['ownedAvatars'] as List? ?? const [])) {
+      if (avatars.contains(a)) ownedAvatars.add(a as String);
+    }
+    ageId = AgeBand.byId(j['age'] as int?)?.id;
+    final av = j['avatar'] as String?;
+    if (av != null && ownedAvatars.contains(av)) avatar = av;
+    buddy = j['buddy'] as String? ?? 'owl';
+    _openedChests.addAll([for (final c in (j['chests'] as List? ?? const [])) '$c']);
+    _questDay = j['questDay'] as String?;
+    final qc = j['questCount'] as Map<String, dynamic>?;
+    qc?.forEach((k, v) {
+      final kind = QuestKind.values.where((q) => q.name == k).firstOrNull;
+      if (kind != null) _questCount[kind] = v as int;
+    });
+    _claimedQuests.addAll([for (final c in (j['claimedQuests'] as List? ?? const [])) '$c']);
   }
 
   Map<String, dynamic> _toJson() => {
@@ -112,6 +166,17 @@ class AppState extends ChangeNotifier {
         'lang': lang.name,
         'voiceOn': voiceOn,
         'sfxOn': sfxOn,
+        'bestStreak': bestStreak,
+        'perfectLessons': perfectLessons,
+        'streakFreezes': streakFreezes,
+        'avatar': avatar,
+        'buddy': buddy,
+        'age': ageId,
+        'ownedAvatars': ownedAvatars.toList(),
+        'chests': _openedChests.toList(),
+        'questDay': _questDay,
+        'questCount': {for (final e in _questCount.entries) e.key.name: e.value},
+        'claimedQuests': _claimedQuests.toList(),
       };
 
   void _changed() {
@@ -167,12 +232,15 @@ class AppState extends ChangeNotifier {
 
   // ---------------- Streak / XP ----------------
 
-  int get streak {
-    final now = DateTime.now();
-    final t = dayKey(now);
-    final y = dayKey(now.subtract(const Duration(days: 1)));
-    return (_lastActiveDay == t || _lastActiveDay == y) ? _streak : 0;
+  /// Days missed since the last active day (0 if active today or yesterday).
+  int get _missedDays {
+    final last = _lastActiveDay;
+    if (last == null) return 0;
+    return max(0, daysBetween(last, dayKey(DateTime.now())) - 1);
   }
+
+  /// The streak survives missed days while there are enough streak freezes.
+  int get streak => _missedDays <= streakFreezes ? _streak : 0;
 
   bool get practicedToday => _lastActiveDay == dayKey(DateTime.now());
 
@@ -183,8 +251,18 @@ class AppState extends ChangeNotifier {
     final t = dayKey(now);
     final y = dayKey(now.subtract(const Duration(days: 1)));
     if (_lastActiveDay != t) {
-      _streak = _lastActiveDay == y ? _streak + 1 : 1;
+      final missed = _missedDays;
+      if (_lastActiveDay == y) {
+        _streak++;
+      } else if (_lastActiveDay != null && missed <= streakFreezes) {
+        // Streak freezes cover the missed days.
+        streakFreezes -= missed;
+        _streak++;
+      } else {
+        _streak = 1;
+      }
       _lastActiveDay = t;
+      bestStreak = max(bestStreak, _streak);
     }
     if (_todayKey != t) {
       _todayKey = t;
@@ -193,6 +271,107 @@ class AppState extends ChangeNotifier {
     _todayXp += gainedXp;
     xp += gainedXp;
     lessonsDone++;
+    _bump(QuestKind.xp, gainedXp);
+  }
+
+  // ---------------- Daily quests ----------------
+
+  void _rollQuestDay() {
+    final t = dayKey(DateTime.now());
+    if (_questDay == t) return;
+    _questDay = t;
+    _questCount.clear();
+    _claimedQuests.clear();
+  }
+
+  void _bump(QuestKind kind, [int by = 1]) {
+    _rollQuestDay();
+    _questCount[kind] = (_questCount[kind] ?? 0) + by;
+  }
+
+  /// Today's three quests.
+  List<Quest> get quests => questsFor(dayKey(DateTime.now()));
+
+  int questProgress(Quest q) {
+    _rollQuestDay();
+    return min(q.target, _questCount[q.kind] ?? 0);
+  }
+
+  bool questDone(Quest q) => questProgress(q) >= q.target;
+
+  bool questClaimed(Quest q) {
+    _rollQuestDay();
+    return _claimedQuests.contains(q.id);
+  }
+
+  /// Quests finished but not yet claimed (for the tab badge).
+  int get questsToClaim => quests.where((q) => questDone(q) && !questClaimed(q)).length;
+
+  /// Opens the quest chest. Returns the gems won, or 0 if not claimable.
+  int claimQuest(Quest q) {
+    if (!questDone(q) || questClaimed(q)) return 0;
+    _claimedQuests.add(q.id);
+    gems += q.reward;
+    _changed();
+    return q.reward;
+  }
+
+  /// Called for every correct answer in a lesson or practice.
+  void recordCorrect() {
+    _bump(QuestKind.correct);
+    _changed();
+  }
+
+  // ---------------- Shop ----------------
+
+  bool buy(ShopItem item, {String? avatarEmoji}) {
+    switch (item) {
+      case ShopItem.refill:
+        if (hearts >= maxHearts) return false;
+        return refillHearts();
+      case ShopItem.freeze:
+        if (streakFreezes >= maxFreezes || gems < freezeCost) return false;
+        gems -= freezeCost;
+        streakFreezes++;
+      case ShopItem.avatar:
+        final a = avatarEmoji;
+        if (a == null || ownedAvatars.contains(a) || gems < avatarCost) return false;
+        gems -= avatarCost;
+        ownedAvatars.add(a);
+        avatar = a;
+    }
+    _changed();
+    return true;
+  }
+
+  /// Age is a setting: [reset] keeps it.
+  void setAge(AgeBand band) {
+    ageId = band.id;
+    _changed();
+  }
+
+  void chooseBuddy(String b) {
+    buddy = b;
+    _changed();
+  }
+
+  void chooseAvatar(String a) {
+    if (!ownedAvatars.contains(a)) return;
+    avatar = a;
+    _changed();
+  }
+
+  // ---------------- Treasure chests on the path ----------------
+
+  bool chestOpened(String id) => _openedChests.contains(id);
+
+  /// Opens a chest once. Returns the gems inside, or 0 if already opened.
+  int openChest(String id) {
+    if (!_openedChests.add(id)) return 0;
+    final won = 5 + Random().nextInt(11);
+    gems += won;
+    _changed();
+    return won;
   }
 
   // ---------------- Lessons ----------------
@@ -209,6 +388,11 @@ class AppState extends ChangeNotifier {
     _progress[levelId] = max(completed(levelId), gameIndex + 1);
     _stars[gameCode] = max(starsOf(gameCode), stars);
     gems += gainedGems;
+    _bump(QuestKind.lessons);
+    if (stars == 3) {
+      perfectLessons++;
+      _bump(QuestKind.perfect);
+    }
     _recordActivity(gainedXp);
     _changed();
   }
@@ -221,6 +405,7 @@ class AppState extends ChangeNotifier {
       if (_hearts >= maxHearts) _heartsSince = null;
     }
     gems += 2;
+    _bump(QuestKind.practice);
     _recordActivity(gainedXp);
     _changed();
   }
@@ -237,6 +422,17 @@ class AppState extends ChangeNotifier {
     _todayKey = null;
     _progress.clear();
     _stars.clear();
+    bestStreak = 0;
+    perfectLessons = 0;
+    streakFreezes = 0;
+    avatar = avatars.first;
+    ownedAvatars
+      ..clear()
+      ..add(avatars.first);
+    _openedChests.clear();
+    _questDay = null;
+    _questCount.clear();
+    _claimedQuests.clear();
     _changed();
   }
 }

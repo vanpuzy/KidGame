@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 4,
+    "ten_tro_choi": "Điền số còn thiếu trên dãy liên tiếp (1-10)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát toa tàu và kéo số bị thiếu vào chỗ trống",
+    "vi_du": "1 - 2 - [ ? ] - 4 - 5 - [ ? ] - 7",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L4_G06",
+  "mode": "generated",
+  "questions": []
+}

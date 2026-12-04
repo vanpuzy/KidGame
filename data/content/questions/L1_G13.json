@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Lật thẻ hình giống nhau",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Lật 2 thẻ một lần, tìm các cặp hình giống nhau (2–3 cặp)",
+    "vi_du": "Lật được 2 thẻ quả táo là ghép được một cặp",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G13",
+  "mode": "generated",
+  "questions": []
+}

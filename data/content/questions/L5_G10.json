@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 5,
+    "ten_tro_choi": "Phân loại từ chỉ Hoạt động",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Chọn các thẻ từ mô tả hành động đang diễn ra",
+    "vi_du": "Chọn các từ: 'chạy', 'nhảy', 'ăn', 'ngủ' (loại bỏ 'cái bàn')",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L5_G10",
+  "mode": "generated",
+  "questions": []
+}

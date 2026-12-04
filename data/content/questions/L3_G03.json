@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Ghép đôi chữ in hoa và chữ in thường",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Nối chữ cái in hoa với chữ in thường tương ứng",
+    "vi_du": "Nối chữ 'A' với 'a', 'B' với 'b', 'Đ' với 'đ'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G03",
+  "mode": "generated",
+  "questions": []
+}

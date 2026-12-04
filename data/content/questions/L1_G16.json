@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Nhận biết hình dạng",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Chạm vào hình được gọi tên: tròn, vuông, tam giác, chữ nhật, sao, tim...",
+    "vi_du": "Chạm vào hình tam giác màu đỏ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G16",
+  "mode": "generated",
+  "questions": []
+}

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 14,
+    "ten_tro_choi": "Tìm từ ẩn trong bảng chữ",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Tìm từ theo hàng ngang hoặc hàng dọc",
+    "vi_du": "Tìm chữ M-È-O trong bảng",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L14_G10",
+  "mode": "generated",
+  "questions": []
+}

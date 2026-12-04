@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 11,
+    "ten_tro_choi": "Đọc biểu đồ tranh đơn giản (Pictograph)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Quan sát biểu đồ cột bằng hình ảnh để so sánh nhiều nhất/ít nhất",
+    "vi_du": "Biểu đồ số quả các bạn hái được -> Ai hái được nhiều táo nhất?",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L11_G07",
+  "mode": "generated",
+  "questions": []
+}

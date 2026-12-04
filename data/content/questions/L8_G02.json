@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 8,
+    "ten_tro_choi": "Điền từ còn thiếu vào câu mô tả tranh",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Quan sát bức tranh và chọn từ đúng điền vào chỗ trống",
+    "vi_du": "Tranh chú mèo trèo cây: 'Chú mèo đang [ trèo / bơi ] lên cây cau.'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L8_G02",
+  "mode": "generated",
+  "questions": []
+}

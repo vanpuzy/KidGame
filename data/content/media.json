@@ -1,0 +1,1441 @@
+{
+  "_huong_dan": [
+    "Mỗi mục là một hình đang dùng trong game (emoji) hoặc một tên riêng do bạn đặt (vd. \"bo_sua\").",
+    "vi / en: tên đọc to và dùng trong câu hỏi. Để trống = giữ tên có sẵn trong app.",
+    "image: đường dẫn ảnh trong data/content/ (vd. \"images/bo_sua.png\") hoặc link https://...",
+    "Có image thì ảnh này thay cho emoji ở MỌI trò chơi. Để trống = vẫn dùng emoji.",
+    "Thêm ảnh mới vào data/content/images/ rồi khởi động lại app (không cần sửa code)."
+  ],
+  "items": {
+    "🍎": {
+      "vi": "quả táo",
+      "en": "apple",
+      "image": ""
+    },
+    "🍌": {
+      "vi": "quả chuối",
+      "en": "banana",
+      "image": ""
+    },
+    "🍇": {
+      "vi": "chùm nho",
+      "en": "grapes",
+      "image": ""
+    },
+    "🍉": {
+      "vi": "quả dưa hấu",
+      "en": "watermelon",
+      "image": ""
+    },
+    "🍓": {
+      "vi": "quả dâu tây",
+      "en": "strawberry",
+      "image": ""
+    },
+    "🍍": {
+      "vi": "quả dứa",
+      "en": "pineapple",
+      "image": ""
+    },
+    "🍊": {
+      "vi": "quả cam",
+      "en": "orange",
+      "image": ""
+    },
+    "🍒": {
+      "vi": "quả anh đào",
+      "en": "cherries",
+      "image": ""
+    },
+    "🍐": {
+      "vi": "quả lê",
+      "en": "pear",
+      "image": ""
+    },
+    "🥭": {
+      "vi": "quả xoài",
+      "en": "mango",
+      "image": ""
+    },
+    "🍋": {
+      "vi": "quả chanh",
+      "en": "lemon",
+      "image": ""
+    },
+    "🥥": {
+      "vi": "quả dừa",
+      "en": "coconut",
+      "image": ""
+    },
+    "🥕": {
+      "vi": "củ cà rốt",
+      "en": "carrot",
+      "image": ""
+    },
+    "🥦": {
+      "vi": "súp lơ xanh",
+      "en": "broccoli",
+      "image": ""
+    },
+    "🌽": {
+      "vi": "bắp ngô",
+      "en": "corn",
+      "image": ""
+    },
+    "🥔": {
+      "vi": "củ khoai tây",
+      "en": "potato",
+      "image": ""
+    },
+    "🍆": {
+      "vi": "quả cà tím",
+      "en": "eggplant",
+      "image": ""
+    },
+    "🥒": {
+      "vi": "quả dưa chuột",
+      "en": "cucumber",
+      "image": ""
+    },
+    "🧅": {
+      "vi": "củ hành",
+      "en": "onion",
+      "image": ""
+    },
+    "🥬": {
+      "vi": "rau cải",
+      "en": "lettuce",
+      "image": ""
+    },
+    "🍅": {
+      "vi": "quả cà chua",
+      "en": "tomato",
+      "image": ""
+    },
+    "🌶️": {
+      "vi": "quả ớt",
+      "en": "chili",
+      "image": ""
+    },
+    "🍕": {
+      "vi": "bánh pizza",
+      "en": "pizza",
+      "image": ""
+    },
+    "🍔": {
+      "vi": "bánh hamburger",
+      "en": "burger",
+      "image": ""
+    },
+    "🍟": {
+      "vi": "khoai tây chiên",
+      "en": "fries",
+      "image": ""
+    },
+    "🌭": {
+      "vi": "xúc xích",
+      "en": "hot dog",
+      "image": ""
+    },
+    "🍜": {
+      "vi": "bát mì",
+      "en": "noodles",
+      "image": ""
+    },
+    "🍰": {
+      "vi": "bánh ngọt",
+      "en": "cake",
+      "image": ""
+    },
+    "🍩": {
+      "vi": "bánh vòng",
+      "en": "donut",
+      "image": ""
+    },
+    "🍦": {
+      "vi": "cây kem",
+      "en": "ice cream",
+      "image": ""
+    },
+    "🍪": {
+      "vi": "bánh quy",
+      "en": "cookie",
+      "image": ""
+    },
+    "🍬": {
+      "vi": "cái kẹo",
+      "en": "candy",
+      "image": ""
+    },
+    "🍞": {
+      "vi": "bánh mì",
+      "en": "bread",
+      "image": ""
+    },
+    "🥛": {
+      "vi": "cốc sữa",
+      "en": "glass of milk",
+      "image": ""
+    },
+    "🍯": {
+      "vi": "hũ mật ong",
+      "en": "honey",
+      "image": ""
+    },
+    "🦴": {
+      "vi": "khúc xương",
+      "en": "bone",
+      "image": ""
+    },
+    "🌿": {
+      "vi": "bó cỏ",
+      "en": "grass",
+      "image": ""
+    },
+    "🧀": {
+      "vi": "miếng phô mai",
+      "en": "cheese",
+      "image": ""
+    },
+    "🍲": {
+      "vi": "nồi canh nóng",
+      "en": "hot soup",
+      "image": ""
+    },
+    "☕": {
+      "vi": "cốc trà nóng",
+      "en": "hot tea",
+      "image": ""
+    },
+    "🧊": {
+      "vi": "viên đá lạnh",
+      "en": "ice cube",
+      "image": ""
+    },
+    "🧂": {
+      "vi": "lọ muối",
+      "en": "salt",
+      "image": ""
+    },
+    "🐟": {
+      "vi": "con cá",
+      "en": "fish",
+      "image": ""
+    },
+    "🐬": {
+      "vi": "cá heo",
+      "en": "dolphin",
+      "image": ""
+    },
+    "🐙": {
+      "vi": "bạch tuộc",
+      "en": "octopus",
+      "image": ""
+    },
+    "🦀": {
+      "vi": "con cua",
+      "en": "crab",
+      "image": ""
+    },
+    "🐳": {
+      "vi": "cá voi",
+      "en": "whale",
+      "image": ""
+    },
+    "🦈": {
+      "vi": "cá mập",
+      "en": "shark",
+      "image": ""
+    },
+    "🐠": {
+      "vi": "cá cảnh",
+      "en": "tropical fish",
+      "image": ""
+    },
+    "🦑": {
+      "vi": "con mực",
+      "en": "squid",
+      "image": ""
+    },
+    "🐢": {
+      "vi": "con rùa",
+      "en": "turtle",
+      "image": ""
+    },
+    "🐶": {
+      "vi": "con chó",
+      "en": "dog",
+      "image": ""
+    },
+    "🐱": {
+      "vi": "con mèo",
+      "en": "cat",
+      "image": ""
+    },
+    "🐔": {
+      "vi": "con gà",
+      "en": "chicken",
+      "image": ""
+    },
+    "🐷": {
+      "vi": "con lợn",
+      "en": "pig",
+      "image": ""
+    },
+    "🐮": {
+      "vi": "con bò",
+      "en": "cow",
+      "image": ""
+    },
+    "🐰": {
+      "vi": "con thỏ",
+      "en": "rabbit",
+      "image": ""
+    },
+    "🐐": {
+      "vi": "con dê",
+      "en": "goat",
+      "image": ""
+    },
+    "🦆": {
+      "vi": "con vịt",
+      "en": "duck",
+      "image": ""
+    },
+    "🐴": {
+      "vi": "con ngựa",
+      "en": "horse",
+      "image": ""
+    },
+    "🐓": {
+      "vi": "gà trống",
+      "en": "rooster",
+      "image": ""
+    },
+    "🐣": {
+      "vi": "gà con mới nở",
+      "en": "hatching chick",
+      "image": ""
+    },
+    "🐥": {
+      "vi": "gà con",
+      "en": "chick",
+      "image": ""
+    },
+    "🐑": {
+      "vi": "con cừu",
+      "en": "sheep",
+      "image": ""
+    },
+    "🐭": {
+      "vi": "con chuột",
+      "en": "mouse",
+      "image": ""
+    },
+    "🦁": {
+      "vi": "sư tử",
+      "en": "lion",
+      "image": ""
+    },
+    "🐯": {
+      "vi": "con hổ",
+      "en": "tiger",
+      "image": ""
+    },
+    "🐘": {
+      "vi": "con voi",
+      "en": "elephant",
+      "image": ""
+    },
+    "🦒": {
+      "vi": "hươu cao cổ",
+      "en": "giraffe",
+      "image": ""
+    },
+    "🦓": {
+      "vi": "ngựa vằn",
+      "en": "zebra",
+      "image": ""
+    },
+    "🐻": {
+      "vi": "con gấu",
+      "en": "bear",
+      "image": ""
+    },
+    "🐒": {
+      "vi": "con khỉ",
+      "en": "monkey",
+      "image": ""
+    },
+    "🦊": {
+      "vi": "con cáo",
+      "en": "fox",
+      "image": ""
+    },
+    "🐊": {
+      "vi": "cá sấu",
+      "en": "crocodile",
+      "image": ""
+    },
+    "🐍": {
+      "vi": "con rắn",
+      "en": "snake",
+      "image": ""
+    },
+    "🐼": {
+      "vi": "gấu trúc",
+      "en": "panda",
+      "image": ""
+    },
+    "🐨": {
+      "vi": "gấu túi",
+      "en": "koala",
+      "image": ""
+    },
+    "🐝": {
+      "vi": "con ong",
+      "en": "bee",
+      "image": ""
+    },
+    "🦋": {
+      "vi": "con bướm",
+      "en": "butterfly",
+      "image": ""
+    },
+    "🐞": {
+      "vi": "bọ rùa",
+      "en": "ladybug",
+      "image": ""
+    },
+    "🐜": {
+      "vi": "con kiến",
+      "en": "ant",
+      "image": ""
+    },
+    "🦗": {
+      "vi": "con dế",
+      "en": "cricket",
+      "image": ""
+    },
+    "🐛": {
+      "vi": "con sâu",
+      "en": "caterpillar",
+      "image": ""
+    },
+    "🐌": {
+      "vi": "ốc sên",
+      "en": "snail",
+      "image": ""
+    },
+    "🕷️": {
+      "vi": "con nhện",
+      "en": "spider",
+      "image": ""
+    },
+    "🐸": {
+      "vi": "con ếch",
+      "en": "frog",
+      "image": ""
+    },
+    "🐦": {
+      "vi": "con chim",
+      "en": "bird",
+      "image": ""
+    },
+    "🦅": {
+      "vi": "đại bàng",
+      "en": "eagle",
+      "image": ""
+    },
+    "🦜": {
+      "vi": "con vẹt",
+      "en": "parrot",
+      "image": ""
+    },
+    "🐧": {
+      "vi": "chim cánh cụt",
+      "en": "penguin",
+      "image": ""
+    },
+    "🦉": {
+      "vi": "cú mèo",
+      "en": "owl",
+      "image": ""
+    },
+    "🦢": {
+      "vi": "thiên nga",
+      "en": "swan",
+      "image": ""
+    },
+    "🚗": {
+      "vi": "ô tô",
+      "en": "car",
+      "image": ""
+    },
+    "🚌": {
+      "vi": "xe buýt",
+      "en": "bus",
+      "image": ""
+    },
+    "🚲": {
+      "vi": "xe đạp",
+      "en": "bicycle",
+      "image": ""
+    },
+    "✈️": {
+      "vi": "máy bay",
+      "en": "airplane",
+      "image": ""
+    },
+    "🚂": {
+      "vi": "tàu hỏa",
+      "en": "train",
+      "image": ""
+    },
+    "🚢": {
+      "vi": "tàu thủy",
+      "en": "ship",
+      "image": ""
+    },
+    "🛵": {
+      "vi": "xe máy",
+      "en": "scooter",
+      "image": ""
+    },
+    "🚁": {
+      "vi": "trực thăng",
+      "en": "helicopter",
+      "image": ""
+    },
+    "🚒": {
+      "vi": "xe cứu hỏa",
+      "en": "fire truck",
+      "image": ""
+    },
+    "⛵": {
+      "vi": "thuyền buồm",
+      "en": "sailboat",
+      "image": ""
+    },
+    "🚀": {
+      "vi": "tên lửa",
+      "en": "rocket",
+      "image": ""
+    },
+    "👕": {
+      "vi": "áo phông",
+      "en": "T-shirt",
+      "image": ""
+    },
+    "👖": {
+      "vi": "quần dài",
+      "en": "jeans",
+      "image": ""
+    },
+    "👗": {
+      "vi": "cái váy",
+      "en": "dress",
+      "image": ""
+    },
+    "🧥": {
+      "vi": "áo khoác",
+      "en": "coat",
+      "image": ""
+    },
+    "🧦": {
+      "vi": "đôi tất",
+      "en": "socks",
+      "image": ""
+    },
+    "🧢": {
+      "vi": "mũ lưỡi trai",
+      "en": "cap",
+      "image": ""
+    },
+    "👟": {
+      "vi": "đôi giày",
+      "en": "shoes",
+      "image": ""
+    },
+    "🎩": {
+      "vi": "cái mũ",
+      "en": "hat",
+      "image": ""
+    },
+    "🧣": {
+      "vi": "khăn quàng",
+      "en": "scarf",
+      "image": ""
+    },
+    "🧤": {
+      "vi": "găng tay",
+      "en": "gloves",
+      "image": ""
+    },
+    "🩳": {
+      "vi": "quần đùi",
+      "en": "shorts",
+      "image": ""
+    },
+    "🩴": {
+      "vi": "đôi dép",
+      "en": "flip-flops",
+      "image": ""
+    },
+    "👙": {
+      "vi": "đồ bơi",
+      "en": "swimsuit",
+      "image": ""
+    },
+    "✏️": {
+      "vi": "bút chì",
+      "en": "pencil",
+      "image": ""
+    },
+    "📏": {
+      "vi": "thước kẻ",
+      "en": "ruler",
+      "image": ""
+    },
+    "📚": {
+      "vi": "quyển sách",
+      "en": "books",
+      "image": ""
+    },
+    "🖍️": {
+      "vi": "bút sáp màu",
+      "en": "crayon",
+      "image": ""
+    },
+    "🎒": {
+      "vi": "cặp sách",
+      "en": "backpack",
+      "image": ""
+    },
+    "✂️": {
+      "vi": "cái kéo",
+      "en": "scissors",
+      "image": ""
+    },
+    "📐": {
+      "vi": "ê ke",
+      "en": "set square",
+      "image": ""
+    },
+    "📘": {
+      "vi": "quyển vở",
+      "en": "notebook",
+      "image": ""
+    },
+    "🎹": {
+      "vi": "đàn piano",
+      "en": "piano",
+      "image": ""
+    },
+    "🎸": {
+      "vi": "đàn ghi-ta",
+      "en": "guitar",
+      "image": ""
+    },
+    "🥁": {
+      "vi": "cái trống",
+      "en": "drum",
+      "image": ""
+    },
+    "🎺": {
+      "vi": "cái kèn",
+      "en": "trumpet",
+      "image": ""
+    },
+    "🎻": {
+      "vi": "đàn vi-ô-lông",
+      "en": "violin",
+      "image": ""
+    },
+    "🌹": {
+      "vi": "hoa hồng",
+      "en": "rose",
+      "image": ""
+    },
+    "🌻": {
+      "vi": "hoa hướng dương",
+      "en": "sunflower",
+      "image": ""
+    },
+    "🌷": {
+      "vi": "hoa tulip",
+      "en": "tulip",
+      "image": ""
+    },
+    "🌼": {
+      "vi": "hoa cúc",
+      "en": "daisy",
+      "image": ""
+    },
+    "🌸": {
+      "vi": "bông hoa",
+      "en": "flower",
+      "image": ""
+    },
+    "☀️": {
+      "vi": "mặt trời",
+      "en": "sun",
+      "image": ""
+    },
+    "🌙": {
+      "vi": "mặt trăng",
+      "en": "moon",
+      "image": ""
+    },
+    "⭐": {
+      "vi": "ngôi sao",
+      "en": "star",
+      "image": ""
+    },
+    "🌳": {
+      "vi": "cái cây",
+      "en": "tree",
+      "image": ""
+    },
+    "🌈": {
+      "vi": "cầu vồng",
+      "en": "rainbow",
+      "image": ""
+    },
+    "☁️": {
+      "vi": "đám mây",
+      "en": "cloud",
+      "image": ""
+    },
+    "🔥": {
+      "vi": "ngọn lửa",
+      "en": "fire",
+      "image": ""
+    },
+    "💧": {
+      "vi": "giọt nước",
+      "en": "water drop",
+      "image": ""
+    },
+    "❄️": {
+      "vi": "bông tuyết",
+      "en": "snowflake",
+      "image": ""
+    },
+    "⛄": {
+      "vi": "người tuyết",
+      "en": "snowman",
+      "image": ""
+    },
+    "🍃": {
+      "vi": "chiếc lá",
+      "en": "leaf",
+      "image": ""
+    },
+    "🌧️": {
+      "vi": "trời mưa",
+      "en": "rain",
+      "image": ""
+    },
+    "⚡": {
+      "vi": "tia chớp",
+      "en": "lightning",
+      "image": ""
+    },
+    "🌊": {
+      "vi": "sóng biển",
+      "en": "sea wave",
+      "image": ""
+    },
+    "🪨": {
+      "vi": "hòn đá",
+      "en": "rock",
+      "image": ""
+    },
+    "🏠": {
+      "vi": "ngôi nhà",
+      "en": "house",
+      "image": ""
+    },
+    "⚽": {
+      "vi": "quả bóng",
+      "en": "ball",
+      "image": ""
+    },
+    "🔑": {
+      "vi": "chìa khóa",
+      "en": "key",
+      "image": ""
+    },
+    "🔒": {
+      "vi": "ổ khóa",
+      "en": "lock",
+      "image": ""
+    },
+    "☂️": {
+      "vi": "cái ô",
+      "en": "umbrella",
+      "image": ""
+    },
+    "🥄": {
+      "vi": "cái thìa",
+      "en": "spoon",
+      "image": ""
+    },
+    "🪑": {
+      "vi": "cái ghế",
+      "en": "chair",
+      "image": ""
+    },
+    "🧸": {
+      "vi": "gấu bông",
+      "en": "teddy bear",
+      "image": ""
+    },
+    "🎈": {
+      "vi": "bóng bay",
+      "en": "balloon",
+      "image": ""
+    },
+    "🪥": {
+      "vi": "bàn chải đánh răng",
+      "en": "toothbrush",
+      "image": ""
+    },
+    "🧴": {
+      "vi": "tuýp kem đánh răng",
+      "en": "toothpaste",
+      "image": ""
+    },
+    "⏰": {
+      "vi": "đồng hồ",
+      "en": "clock",
+      "image": ""
+    },
+    "📺": {
+      "vi": "ti vi",
+      "en": "TV",
+      "image": ""
+    },
+    "🔨": {
+      "vi": "cái búa",
+      "en": "hammer",
+      "image": ""
+    },
+    "🪙": {
+      "vi": "đồng xu",
+      "en": "coin",
+      "image": ""
+    },
+    "🕯️": {
+      "vi": "cây nến",
+      "en": "candle",
+      "image": ""
+    },
+    "🛏️": {
+      "vi": "cái giường",
+      "en": "bed",
+      "image": ""
+    },
+    "🧱": {
+      "vi": "viên gạch",
+      "en": "brick",
+      "image": ""
+    },
+    "🍳": {
+      "vi": "cái chảo",
+      "en": "frying pan",
+      "image": ""
+    },
+    "🩺": {
+      "vi": "ống nghe",
+      "en": "stethoscope",
+      "image": ""
+    },
+    "🎨": {
+      "vi": "bảng màu",
+      "en": "paint palette",
+      "image": ""
+    },
+    "🌾": {
+      "vi": "bó lúa",
+      "en": "rice plant",
+      "image": ""
+    },
+    "📢": {
+      "vi": "cái loa",
+      "en": "loudspeaker",
+      "image": ""
+    },
+    "🔪": {
+      "vi": "con dao",
+      "en": "knife",
+      "image": ""
+    },
+    "🪁": {
+      "vi": "con diều",
+      "en": "kite",
+      "image": ""
+    },
+    "🕶️": {
+      "vi": "kính râm",
+      "en": "sunglasses",
+      "image": ""
+    },
+    "🏖️": {
+      "vi": "bãi biển",
+      "en": "beach",
+      "image": ""
+    },
+    "💡": {
+      "vi": "bóng đèn",
+      "en": "light bulb",
+      "image": ""
+    },
+    "🚪": {
+      "vi": "cái cửa",
+      "en": "door",
+      "image": ""
+    },
+    "🪺": {
+      "vi": "tổ chim",
+      "en": "nest",
+      "image": ""
+    },
+    "🍽️": {
+      "vi": "cái đĩa",
+      "en": "plate",
+      "image": ""
+    },
+    "🧺": {
+      "vi": "cái giỏ",
+      "en": "basket",
+      "image": ""
+    },
+    "🎁": {
+      "vi": "hộp quà",
+      "en": "gift",
+      "image": ""
+    },
+    "📦": {
+      "vi": "cái hộp",
+      "en": "box",
+      "image": ""
+    },
+    "💍": {
+      "vi": "chiếc nhẫn",
+      "en": "ring",
+      "image": ""
+    },
+    "🤴": {
+      "vi": "hoàng tử",
+      "en": "prince",
+      "image": ""
+    },
+    "🥚": {
+      "vi": "quả trứng",
+      "en": "egg",
+      "image": ""
+    },
+    "🍼": {
+      "vi": "bình sữa",
+      "en": "baby bottle",
+      "image": ""
+    },
+    "🏀": {
+      "vi": "bóng rổ",
+      "en": "basketball",
+      "image": ""
+    },
+    "🎯": {
+      "vi": "bảng phi tiêu",
+      "en": "target",
+      "image": ""
+    },
+    "🌍": {
+      "vi": "trái đất",
+      "en": "earth",
+      "image": ""
+    },
+    "🌕": {
+      "vi": "trăng tròn",
+      "en": "full moon",
+      "image": ""
+    },
+    "🍴": {
+      "vi": "dĩa và dao",
+      "en": "fork and knife",
+      "image": ""
+    },
+    "🤖": {
+      "vi": "rô-bốt",
+      "en": "robot",
+      "image": ""
+    },
+    "🧽": {
+      "vi": "miếng bọt biển",
+      "en": "sponge",
+      "image": ""
+    },
+    "🥤": {
+      "vi": "cái cốc",
+      "en": "cup",
+      "image": ""
+    },
+    "🏫": {
+      "vi": "trường học",
+      "en": "school",
+      "image": ""
+    },
+    "😴": {
+      "vi": "đi ngủ",
+      "en": "sleeping",
+      "image": ""
+    },
+    "👶": {
+      "vi": "em bé",
+      "en": "baby",
+      "image": ""
+    },
+    "🧒": {
+      "vi": "trẻ em",
+      "en": "child",
+      "image": ""
+    },
+    "🧑": {
+      "vi": "người lớn",
+      "en": "adult",
+      "image": ""
+    },
+    "👴": {
+      "vi": "người già",
+      "en": "old man",
+      "image": ""
+    },
+    "🚩": {
+      "vi": "lá cờ",
+      "en": "flag",
+      "image": ""
+    },
+    "👂": {
+      "vi": "cái tai",
+      "en": "ear",
+      "image": ""
+    },
+    "🦶": {
+      "vi": "bàn chân",
+      "en": "foot",
+      "image": ""
+    },
+    "✋": {
+      "vi": "bàn tay",
+      "en": "hand",
+      "image": ""
+    },
+    "🔴": {
+      "vi": "hình tròn đỏ",
+      "en": "red circle",
+      "image": ""
+    },
+    "🔵": {
+      "vi": "hình tròn xanh",
+      "en": "blue circle",
+      "image": ""
+    },
+    "🟡": {
+      "vi": "hình tròn vàng",
+      "en": "yellow circle",
+      "image": ""
+    },
+    "🟢": {
+      "vi": "hình tròn xanh lá",
+      "en": "green circle",
+      "image": ""
+    },
+    "🟣": {
+      "vi": "hình tròn tím",
+      "en": "purple circle",
+      "image": ""
+    },
+    "🟥": {
+      "vi": "hình vuông đỏ",
+      "en": "red square",
+      "image": ""
+    },
+    "🟦": {
+      "vi": "hình vuông xanh",
+      "en": "blue square",
+      "image": ""
+    },
+    "🟩": {
+      "vi": "hình vuông xanh lá",
+      "en": "green square",
+      "image": ""
+    },
+    "🟨": {
+      "vi": "hình vuông vàng",
+      "en": "yellow square",
+      "image": ""
+    },
+    "🔺": {
+      "vi": "hình tam giác",
+      "en": "triangle",
+      "image": ""
+    },
+    "❤️": {
+      "vi": "trái tim",
+      "en": "heart",
+      "image": ""
+    },
+    "💙": {
+      "vi": "trái tim xanh",
+      "en": "blue heart",
+      "image": ""
+    },
+    "💚": {
+      "vi": "trái tim xanh lá",
+      "en": "green heart",
+      "image": ""
+    },
+    "💛": {
+      "vi": "trái tim vàng",
+      "en": "yellow heart",
+      "image": ""
+    },
+    "📕": {
+      "vi": "sách đỏ",
+      "en": "red book",
+      "image": ""
+    },
+    "📗": {
+      "vi": "sách xanh lá",
+      "en": "green book",
+      "image": ""
+    },
+    "📙": {
+      "vi": "sách cam",
+      "en": "orange book",
+      "image": ""
+    },
+    "🌵": {
+      "vi": "cây xương rồng",
+      "en": "cactus",
+      "image": ""
+    },
+    "🍄": {
+      "vi": "cây nấm",
+      "en": "mushroom",
+      "image": ""
+    },
+    "🌲": {
+      "vi": "cây thông",
+      "en": "pine tree",
+      "image": ""
+    },
+    "🎄": {
+      "vi": "cây thông Noel",
+      "en": "Christmas tree",
+      "image": ""
+    },
+    "⛺": {
+      "vi": "cái lều",
+      "en": "tent",
+      "image": ""
+    },
+    "🦩": {
+      "vi": "chim hồng hạc",
+      "en": "flamingo",
+      "image": ""
+    },
+    "🥖": {
+      "vi": "bánh mì dài",
+      "en": "baguette",
+      "image": ""
+    },
+    "🐆": {
+      "vi": "con báo",
+      "en": "leopard",
+      "image": ""
+    },
+    "🐄": {
+      "vi": "bò sữa",
+      "en": "dairy cow",
+      "image": ""
+    },
+    "🖼️": {
+      "vi": "bức tranh",
+      "en": "picture",
+      "image": ""
+    },
+    "🪴": {
+      "vi": "chậu cây",
+      "en": "potted plant",
+      "image": ""
+    },
+    "🌺": {
+      "vi": "hoa dâm bụt",
+      "en": "hibiscus",
+      "image": ""
+    },
+    "🎠": {
+      "vi": "đu quay",
+      "en": "carousel",
+      "image": ""
+    },
+    "🐿️": {
+      "vi": "con sóc",
+      "en": "squirrel",
+      "image": ""
+    },
+    "🚃": {
+      "vi": "toa tàu",
+      "en": "train car",
+      "image": ""
+    },
+    "😀": {
+      "vi": "vui",
+      "en": "happy",
+      "image": ""
+    },
+    "😢": {
+      "vi": "buồn",
+      "en": "sad",
+      "image": ""
+    },
+    "⬆️": {
+      "vi": "mũi tên lên",
+      "en": "up arrow",
+      "image": ""
+    },
+    "➡️": {
+      "vi": "mũi tên sang phải",
+      "en": "right arrow",
+      "image": ""
+    },
+    "⬇️": {
+      "vi": "mũi tên xuống",
+      "en": "down arrow",
+      "image": ""
+    },
+    "⬅️": {
+      "vi": "mũi tên sang trái",
+      "en": "left arrow",
+      "image": ""
+    },
+    "✅": {
+      "vi": "dấu đúng",
+      "en": "check mark",
+      "image": ""
+    },
+    "❌": {
+      "vi": "dấu sai",
+      "en": "cross mark",
+      "image": ""
+    },
+    "⚠️": {
+      "vi": "biển báo",
+      "en": "warning sign",
+      "image": ""
+    },
+    "🪜": {
+      "vi": "cái thang",
+      "en": "ladder",
+      "image": ""
+    },
+    "⚪": {
+      "vi": "hình tròn trắng",
+      "en": "white circle",
+      "image": ""
+    },
+    "🛤️": {
+      "vi": "đường ray",
+      "en": "railway",
+      "image": ""
+    },
+    "❓": {
+      "vi": "dấu hỏi",
+      "en": "question mark",
+      "image": ""
+    },
+    "🔊": {
+      "vi": "cái loa",
+      "en": "speaker",
+      "image": ""
+    },
+    "🔢": {
+      "vi": "các con số",
+      "en": "numbers",
+      "image": ""
+    },
+    "🔤": {
+      "vi": "các chữ cái",
+      "en": "letters",
+      "image": ""
+    },
+    "✨": {
+      "vi": "lấp lánh",
+      "en": "sparkles",
+      "image": ""
+    },
+    "🏃": {
+      "vi": "bạn nhỏ chạy",
+      "en": "runner",
+      "image": ""
+    },
+    "🤸": {
+      "vi": "bạn nhỏ nhào lộn",
+      "en": "cartwheel",
+      "image": ""
+    },
+    "🎤": {
+      "vi": "cái micro",
+      "en": "microphone",
+      "image": ""
+    },
+    "🏊": {
+      "vi": "bạn nhỏ bơi",
+      "en": "swimmer",
+      "image": ""
+    },
+    "📖": {
+      "vi": "quyển sách",
+      "en": "book",
+      "image": ""
+    },
+    "🧁": {
+      "vi": "bánh cupcake",
+      "en": "cupcake",
+      "image": ""
+    },
+    "🐈": {
+      "vi": "con mèo",
+      "en": "cat",
+      "image": ""
+    },
+    "🐕": {
+      "vi": "con chó",
+      "en": "dog",
+      "image": ""
+    },
+    "🐁": {
+      "vi": "con chuột",
+      "en": "mouse",
+      "image": ""
+    },
+    "🐇": {
+      "vi": "con thỏ",
+      "en": "rabbit",
+      "image": ""
+    },
+    "🏜️": {
+      "vi": "sa mạc",
+      "en": "desert",
+      "image": ""
+    },
+    "🍚": {
+      "vi": "bát cơm",
+      "en": "rice",
+      "image": ""
+    },
+    "🦷": {
+      "vi": "cái răng",
+      "en": "tooth",
+      "image": ""
+    },
+    "🌱": {
+      "vi": "cây mầm",
+      "en": "sprout",
+      "image": ""
+    },
+    "🫘": {
+      "vi": "hạt đậu",
+      "en": "beans",
+      "image": ""
+    },
+    "🧼": {
+      "vi": "bánh xà phòng",
+      "en": "soap",
+      "image": ""
+    },
+    "🫧": {
+      "vi": "bong bóng xà phòng",
+      "en": "bubbles",
+      "image": ""
+    },
+    "🚿": {
+      "vi": "vòi hoa sen",
+      "en": "shower",
+      "image": ""
+    },
+    "🧻": {
+      "vi": "cuộn giấy",
+      "en": "paper roll",
+      "image": ""
+    },
+    "🕳️": {
+      "vi": "cái hố",
+      "en": "hole",
+      "image": ""
+    },
+    "🪞": {
+      "vi": "cái gương",
+      "en": "mirror",
+      "image": ""
+    },
+    "🪮": {
+      "vi": "cái lược",
+      "en": "comb",
+      "image": ""
+    },
+    "🛣️": {
+      "vi": "con đường",
+      "en": "road",
+      "image": ""
+    },
+    "➕": {
+      "vi": "dấu cộng",
+      "en": "plus",
+      "image": ""
+    },
+    "💥": {
+      "vi": "tiếng nổ",
+      "en": "boom",
+      "image": ""
+    },
+    "💖": {
+      "vi": "trái tim",
+      "en": "heart",
+      "image": ""
+    },
+    "🙂": {
+      "vi": "mặt cười",
+      "en": "smiling face",
+      "image": ""
+    },
+    "💵": {
+      "vi": "tờ tiền",
+      "en": "banknote",
+      "image": ""
+    },
+    "🔐": {
+      "vi": "ổ khóa",
+      "en": "lock",
+      "image": ""
+    },
+    "🗝️": {
+      "vi": "chìa khóa cổ",
+      "en": "old key",
+      "image": ""
+    },
+    "🧰": {
+      "vi": "hộp đồ nghề",
+      "en": "toolbox",
+      "image": ""
+    },
+    "💎": {
+      "vi": "viên kim cương",
+      "en": "gem",
+      "image": ""
+    }
+  }
+}

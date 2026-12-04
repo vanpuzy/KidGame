@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Mê cung đường thẳng & ít ngã rẽ",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Vẽ đường dẫn nhân vật tới đích không chạm tường",
+    "vi_du": "Giúp chú thỏ đi tới củ cà rốt qua mê cung 2 ngã rẽ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G07",
+  "mode": "generated",
+  "questions": []
+}

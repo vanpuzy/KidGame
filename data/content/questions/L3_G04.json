@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Phân biệt nhóm chữ có mũ/dấu (o - ô - ơ, u - ư)",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Kéo chữ cái vào đúng giỏ theo hình dáng dấu mũ",
+    "vi_du": "Phân loại chữ 'o' trơn, 'ô' đội mũ, 'ơ' có râu",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G04",
+  "mode": "generated",
+  "questions": []
+}

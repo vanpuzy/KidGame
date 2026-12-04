@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 8,
+    "ten_tro_choi": "Giải câu đố dân gian đoán tên sự vật",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Nghe/đọc 2 câu thơ đố ngắn và chọn hình đáp án đúng",
+    "vi_du": "'Con gì kêu meo meo, thích bắt chuột?' -> chọn hình Con Mèo",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L8_G09",
+  "mode": "generated",
+  "questions": []
+}

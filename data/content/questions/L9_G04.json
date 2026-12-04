@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Suy luận bắc cầu qua cán cân (Ai nặng nhất?)",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Quan sát 2 bập bênh/cán cân để suy ra vật nặng nhất hoặc nhẹ nhất",
+    "vi_du": "Gấu > Chó, Chó > Thỏ -> Hỏi con nào nhẹ nhất?",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G04",
+  "mode": "generated",
+  "questions": []
+}

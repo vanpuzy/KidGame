@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Sudoku hình dễ",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Sudoku 3×3 chỉ thiếu 1–3 ô, dùng hình màu, hình khối, con vật",
+    "vi_du": "Hàng đã có táo đỏ, táo xanh: ô trống là táo vàng",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G17",
+  "mode": "generated",
+  "questions": []
+}

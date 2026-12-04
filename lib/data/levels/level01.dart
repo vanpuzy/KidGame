@@ -186,5 +186,12 @@ final level01 = LevelDef(
     GameDef(code: 'L1_G08', title: 'Tìm vật khác loại', chapter: chapterObserve, how: 'Chọn 1 hình khác biệt trong 4 hình', make: oddOneOutEasy),
     GameDef(code: 'L1_G09', title: 'Ghép đôi đồ dùng', chapter: chapterLogic, how: 'Nối 2 vật hay đi cùng nhau', make: _goTogetherMatch),
     GameDef(code: 'L1_G10', title: 'Tìm đồ vật bị giấu', chapter: chapterObserve, how: 'Tìm 3 đồ vật trốn trong phòng', make: _hiddenObjects),
+    GameDef(code: 'L1_G11', title: 'Soi đèn pin đoán hình', chapter: chapterObserve, how: 'Nhìn phần được soi sáng, đoán đó là hình gì', make: _hiddenObjects),
+    GameDef(code: 'L1_G12', title: 'Chạm đúng hình theo tên', chapter: chapterObserve, how: 'Nghe tên rồi chạm vào hình đúng', make: _animalSound),
+    GameDef(code: 'L1_G13', title: 'Lật thẻ hình giống nhau', chapter: chapterObserve, how: 'Lật 2 thẻ có hình giống nhau', make: _goTogetherMatch, count: 3),
+    GameDef(code: 'L1_G14', title: 'Cái bóng này của ai?', chapter: chapterObserve, how: 'Nhìn bóng đen, chọn hình màu đúng', make: _shadows),
+    GameDef(code: 'L1_G15', title: 'Tìm đúng màu', chapter: chapterObserve, how: 'Nghe tên màu rồi chạm vào hình có màu đó', make: _colorBins),
+    GameDef(code: 'L1_G16', title: 'Nhận biết hình dạng', chapter: chapterObserve, how: 'Chạm vào hình tròn, vuông, tam giác... được gọi tên', make: _shapes),
+    GameDef(code: 'L1_G17', title: 'Sắp xếp theo mẫu', chapter: chapterLogic, how: 'Xếp các hình đúng thứ tự như hàng mẫu', make: _colorBins),
   ],
 );

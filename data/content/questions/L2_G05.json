@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Xếp nhóm theo thuộc tính (2 tiêu chí)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Chia nhóm đồ vật theo môi trường sống hoặc công dụng",
+    "vi_du": "Xếp nhóm động vật biết bay và động vật bơi dưới nước",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G05",
+  "mode": "generated",
+  "questions": []
+}

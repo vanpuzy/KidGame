@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 7,
+    "ten_tro_choi": "Hoàn thành chuỗi quy luật kép (AAB / ABB / ABC)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Phân tích cụm lặp 3 phần tử để điền vào chỗ trống",
+    "vi_du": "Đỏ - Đỏ - Xanh - Đỏ - Đỏ - [ ? ]",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L7_G02",
+  "mode": "generated",
+  "questions": []
+}

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 4,
+    "ten_tro_choi": "Truy tìm chữ số ẩn trong tranh (Số 1-10)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Tìm tất cả các số '5' đang trốn trong bức tranh công viên",
+    "vi_du": "Số 5 giấu trên cầu trượt, xích đu và đám mây",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L4_G01",
+  "mode": "generated",
+  "questions": []
+}

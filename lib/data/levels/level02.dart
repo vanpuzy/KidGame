@@ -3,6 +3,7 @@ import '../../models/question.dart';
 import '../../theme.dart';
 import '../content.dart';
 import '../gen.dart';
+import 'level09.dart' show sudoku;
 
 // L2: Quan sát chi tiết & phân loại nhóm
 
@@ -140,7 +141,33 @@ Question maze(G g, {int rows = 5, int cols = 5}) {
   );
 }
 
-Question _position(G g) {
+Question _position(G g) => g.chance(0.4) ? _inOut(g) : _sides(g);
+
+/// TRONG / NGOÀI: which animal is inside (or outside) the pen?
+Question _inOut(G g) {
+  final animals = g.sample(['🐱', '🐶', '🐰', '🐷', '🐔', '🦆', '🐑', '🐮'], 4);
+  final askInside = g.chance(0.5);
+  // The odd one is alone on its side of the fence.
+  final odd = animals.first;
+  final rest = animals.skip(1).toList();
+  final spec = askInside ? 'pen:$odd:${rest.join(',')}' : 'pen:${rest.join(',')}:$odd';
+  return choice(
+    g,
+    prompt: askInside
+        ? g.t('Con vật nào ở TRONG chuồng?', 'Which animal is INSIDE the pen?')
+        : g.t('Con vật nào ở NGOÀI chuồng?', 'Which animal is OUTSIDE the pen?'),
+    stimulus: spec,
+    correct: odd,
+    wrong: rest,
+    grid: true,
+    explain: askInside
+        ? g.t('${capitalize(nameOf(g, odd))} ở trong chuồng.', 'The ${nameOf(g, odd)} is inside the pen.')
+        : g.t('${capitalize(nameOf(g, odd))} ở ngoài chuồng.', 'The ${nameOf(g, odd)} is outside the pen.'),
+  );
+}
+
+/// TRÊN / DƯỚI / TRÁI / PHẢI around a thing in the middle.
+Question _sides(G g) {
   final animals = g.sample(['🐦', '🐱', '🐶', '🐭', '🐰', '🦆', '🐸', '🐞'], 4);
   final center = g.pick(['🏠', '📦', '🌳', '🚗']);
   // above, left, right, below
@@ -188,8 +215,16 @@ final level02 = LevelDef(
     GameDef(code: 'L2_G05', title: 'Xếp nhóm theo thuộc tính', chapter: chapterObserve, how: 'Kéo thẻ vào đúng nhóm', make: _sortAttr),
     GameDef(code: 'L2_G06', title: 'Hình khác loại (khó hơn)', chapter: chapterObserve, how: 'Loại 1 hình khác nhóm dù trông gần giống', make: _oddSubtle),
     GameDef(code: 'L2_G07', title: 'Mê cung', chapter: chapterLogic, how: 'Chạm từng ô để dẫn bạn nhỏ tới đích', make: (g) => maze(g, rows: 4, cols: 4), count: 3),
-    GameDef(code: 'L2_G08', title: 'Trên - dưới - trái - phải', chapter: chapterLogic, how: 'Chọn vật theo vị trí được mô tả', make: _position),
+    GameDef(code: 'L2_G08', title: 'Trên - dưới - trong - ngoài', chapter: chapterLogic, how: 'Chọn vật theo vị trí được mô tả', make: _position),
     GameDef(code: 'L2_G09', title: 'Họa tiết da lông động vật', chapter: chapterObserve, how: 'Nối họa tiết phóng to với con vật', make: _texture),
     GameDef(code: 'L2_G10', title: 'Ghép hình đối xứng', chapter: chapterObserve, how: 'Chọn nửa còn lại của hình', make: _symmetry),
+    GameDef(code: 'L2_G11', title: 'Ghép tranh 2–3 mảnh', chapter: chapterObserve, how: 'Xếp các mảnh theo thứ tự thành bức tranh', make: _puzzlePiece),
+    GameDef(code: 'L2_G12', title: 'Tìm 2 hình giống hệt nhau', chapter: chapterObserve, how: 'Chạm vào 2 hình giống hệt nhau', make: _spotDiff),
+    GameDef(code: 'L2_G13', title: 'Hình quay ngược chiều', chapter: chapterObserve, how: 'Tìm hình quay khác hướng với các hình còn lại', make: _oddSubtle),
+    GameDef(code: 'L2_G14', title: 'Nối hình với bóng', chapter: chapterObserve, how: 'Nối mỗi hình màu với cái bóng của nó', make: _symmetry),
+    GameDef(code: 'L2_G15', title: 'Nối hình cùng màu', chapter: chapterObserve, how: 'Nối 2 hình cùng màu, nối hình khối với bóng', make: _sortAttr),
+    GameDef(code: 'L2_G16', title: 'Phân loại theo màu & hình dạng', chapter: chapterObserve, how: 'Xếp hình vào nhóm cùng màu hoặc cùng hình dạng', make: _sortAttr),
+    GameDef(code: 'L2_G17', title: 'Sudoku hình dễ', chapter: chapterLogic, how: 'Điền 1–3 ô trống để mỗi hàng, mỗi cột không trùng hình', make: sudoku, count: 3),
+    GameDef(code: 'L2_G18', title: 'Tìm điểm khác biệt trong tranh', chapter: chapterObserve, how: 'So với tranh mẫu, chạm vào các chỗ khác nhau', make: _spotDiff),
   ],
 );

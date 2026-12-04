@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Câu đố mẹo tư duy đời sống",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Suy luận logic đơn giản dựa trên hiện tượng tự nhiên",
+    "vi_du": "Cái gì càng lau càng ướt? (Đáp án: Cái khăn lau)",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G06",
+  "mode": "generated",
+  "questions": []
+}

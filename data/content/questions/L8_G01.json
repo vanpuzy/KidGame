@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 8,
+    "ten_tro_choi": "Nối cặp từ trái nghĩa qua hình ảnh",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Quan sát 2 trạng thái đối lập và nối cặp từ tương ứng",
+    "vi_du": "Nối 'Nóng' (cốc nước bốc khói) với 'Lạnh' (viên đá), 'Cao' với 'Thấp'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L8_G01",
+  "mode": "generated",
+  "questions": []
+}

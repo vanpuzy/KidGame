@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Nối điểm theo thứ tự bảng chữ cái (A - B - C - D - Đ - E)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Nối các chấm theo đúng thứ tự bảng chữ cái tiếng Việt để hiện hình",
+    "vi_du": "Nối từ A đến G tạo thành hình ngôi nhà",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G06",
+  "mode": "generated",
+  "questions": []
+}

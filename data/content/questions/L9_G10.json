@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Suy luận loại trừ tìm chủ nhân đồ vật",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Đọc 2 gợi ý đơn giản để nối đúng đồ vật với từng bạn nhỏ",
+    "vi_du": "An không thích màu đỏ. Bình đội mũ xanh. Hỏi ai đội mũ đỏ?",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G10",
+  "mode": "generated",
+  "questions": []
+}

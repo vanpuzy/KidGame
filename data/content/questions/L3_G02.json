@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Truy tìm chữ cái ẩn trong tranh (a, ă, â, o, ô, ơ)",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Tìm các chữ cái tiếng Việt đang trốn trong khu rừng",
+    "vi_du": "Tìm tất cả chữ 'ă' có dấu trăng khuyết trên tán cây",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G02",
+  "mode": "generated",
+  "questions": []
+}

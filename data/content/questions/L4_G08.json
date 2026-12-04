@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 4,
+    "ten_tro_choi": "Ma trận truy tìm số (Number Search 1-10)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Khoanh tròn tất cả số '7' trong bảng 5x5 đầy các số ngẫu nhiên",
+    "vi_du": "Tìm đủ 4 số 7 ẩn trong bảng chữ số",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L4_G08",
+  "mode": "generated",
+  "questions": []
+}

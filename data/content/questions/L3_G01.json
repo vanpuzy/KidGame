@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Nghe gọi tên & chạm đúng sự vật",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Nghe phát âm tên đồ vật/con vật và chạm vào hình tương ứng",
+    "vi_du": "Loa đọc 'Quả dưa hấu' -> bé chạm vào hình quả dưa hấu",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G01",
+  "mode": "generated",
+  "questions": []
+}

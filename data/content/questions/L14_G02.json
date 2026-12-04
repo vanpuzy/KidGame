@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 14,
+    "ten_tro_choi": "Con vật: lông, vảy và chân",
+    "chuong": "🦉 Thế giới quanh bé",
+    "cach_choi": "Lông vũ, lông mao hay vảy? Mấy chân?",
+    "vi_du": "Con gà có lông vũ và 2 chân",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L14_G02",
+  "mode": "generated",
+  "questions": []
+}

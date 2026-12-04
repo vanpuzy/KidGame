@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 4,
+    "ten_tro_choi": "Tô màu theo mã số (Phạm vi 1-10)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát bảng quy ước màu và tô đúng vùng có chữ số tương ứng",
+    "vi_du": "Ô số 1 tô vàng, số 2 tô đỏ để hiện ra chú khủng long",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L4_G04",
+  "mode": "generated",
+  "questions": []
+}

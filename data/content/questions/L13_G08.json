@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 13,
+    "ten_tro_choi": "Lịch & ngày trong tuần",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Đọc tờ lịch, hôm qua - hôm nay - ngày mai",
+    "vi_du": "Hôm nay thứ Hai, ngày mai là thứ Ba",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L13_G08",
+  "mode": "generated",
+  "questions": []
+}

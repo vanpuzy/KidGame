@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 10,
+    "ten_tro_choi": "So sánh kết quả phép tính với số (Điền dấu >, <, =)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Tính nhẩm/đếm hình bên trái rồi so sánh với con số bên phải",
+    "vi_du": "3 + 4 [ > ] 5",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L10_G06",
+  "mode": "generated",
+  "questions": []
+}

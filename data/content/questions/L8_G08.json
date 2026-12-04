@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 8,
+    "ten_tro_choi": "Sửa lỗi từ sai trong câu (Câu ngây ngô)",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Phát hiện từ bị dùng sai vô lý trong câu và thay bằng từ đúng",
+    "vi_du": "'Con cá đang bay trên bầu trời' -> thay 'bay' bằng 'bơi'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L8_G08",
+  "mode": "generated",
+  "questions": []
+}

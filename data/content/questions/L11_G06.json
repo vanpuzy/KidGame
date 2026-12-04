@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 11,
+    "ten_tro_choi": "Tìm số lớn nhất / bé nhất trong đám mây số (Phạm vi 50)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Quan sát 6 con số ngẫu nhiên và khoanh tròn số lớn nhất",
+    "vi_du": "19, 42, 37, 25, 48, 12 -> chọn 48",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L11_G06",
+  "mode": "generated",
+  "questions": []
+}

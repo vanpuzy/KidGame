@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 14,
+    "ten_tro_choi": "Việc gì trước, việc gì sau?",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Sắp xếp các việc, câu chuyện theo thứ tự",
+    "vi_du": "Thức dậy → đánh răng → ăn sáng → đi học",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L14_G09",
+  "mode": "generated",
+  "questions": []
+}

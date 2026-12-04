@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Nối hình cùng màu",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Nối 2 hình cùng màu; nối hình khối với bóng của nó",
+    "vi_du": "Nối cúc áo đỏ với bông hoa đỏ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G15",
+  "mode": "generated",
+  "questions": []
+}

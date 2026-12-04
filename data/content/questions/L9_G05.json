@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Câu đố mẹo quan sát (Visual Brain Teasers)",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Quan sát kỹ chi tiết đánh lừa thị giác để trả lời câu hỏi mẹo",
+    "vi_du": "Hình vẽ 1 cái cốc úp ngược -> Hỏi đổ nước vào cốc có đựng được không?",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G05",
+  "mode": "generated",
+  "questions": []
+}

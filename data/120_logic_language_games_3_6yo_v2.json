@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "title": "Lộ trình 120 Game Quan Sát, Ngôn Ngữ Tiếng Việt & Tư Duy Logic cho trẻ từ 3-6 tuổi (12 cấp độ)",
-    "target_age": "3-6 tuổi (Tiền tiểu học, phạm vi toán học dưới 100 & tiếng Việt cơ bản)",
-    "total_levels": 12,
-    "total_games": 120,
+    "title": "Lộ trình 163 Game Quan Sát, Ngôn Ngữ Tiếng Việt & Tư Duy Logic cho trẻ từ 3-7 tuổi (14 cấp độ)",
+    "target_age": "3-7 tuổi (Mầm non đến lớp 1, phạm vi toán học dưới 100 & tiếng Việt cơ bản)",
+    "total_levels": 14,
+    "total_games": 163,
     "chapters": [
       {
         "icon": "🦊",
@@ -34,6 +34,11 @@
         "icon": "🐯",
         "name": "Tư duy logic",
         "focus": "Đúng/sai, sắp xếp trình tự, câu đố mẹo, suy luận ai cao nhất/nặng nhất"
+      },
+      {
+        "icon": "🦉",
+        "name": "Thế giới quanh bé",
+        "focus": "Tự nhiên - xã hội: vật sống, con vật, cây, thời tiết, đồ dùng trong nhà, cảm xúc"
       }
     ],
     "description": "Bộ dữ liệu mở rộng kết hợp tư duy toán học, quan sát trực quan và ngôn ngữ tiếng Việt theo 6 chương chủ đề động vật."
@@ -160,6 +165,89 @@
           "ui_elements": [
             "Hidden object scene",
             "Target checklist icons"
+          ]
+        },
+        {
+          "id": 121,
+          "code": "L1_G11",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Soi đèn pin đoán hình",
+          "mechanic": "Nhìn phần hình được đèn pin soi sáng rồi chọn hình đúng",
+          "example": "Chỉ thấy một mảng tai và mũi hồng: đó là chú thỏ",
+          "ui_elements": [
+            "Spotlight mask",
+            "Picture options"
+          ]
+        },
+        {
+          "id": 122,
+          "code": "L1_G12",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Chạm đúng hình theo tên",
+          "mechanic": "Nghe gọi tên rồi chạm vào hình đúng trong 3–4 hình",
+          "example": "\"Chạm vào con voi\" – bé chạm hình con voi",
+          "ui_elements": [
+            "Audio prompt",
+            "Picture grid"
+          ]
+        },
+        {
+          "id": 123,
+          "code": "L1_G13",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Lật thẻ hình giống nhau",
+          "mechanic": "Lật 2 thẻ một lần, tìm các cặp hình giống nhau (2–3 cặp)",
+          "example": "Lật được 2 thẻ quả táo là ghép được một cặp",
+          "ui_elements": [
+            "Flip cards"
+          ]
+        },
+        {
+          "id": 124,
+          "code": "L1_G14",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Cái bóng này của ai?",
+          "mechanic": "Nhìn cái bóng đen, chọn hình màu có cùng hình dáng",
+          "example": "Bóng có cái vòi dài: đó là con voi",
+          "ui_elements": [
+            "Silhouette",
+            "Picture options"
+          ]
+        },
+        {
+          "id": 135,
+          "code": "L1_G15",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm đúng màu",
+          "mechanic": "Nghe tên màu rồi chạm vào hình có màu đó",
+          "example": "Chạm vào cúc áo màu đỏ",
+          "ui_elements": [
+            "Picture options",
+            "Voice"
+          ]
+        },
+        {
+          "id": 136,
+          "code": "L1_G16",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Nhận biết hình dạng",
+          "mechanic": "Chạm vào hình được gọi tên: tròn, vuông, tam giác, chữ nhật, sao, tim...",
+          "example": "Chạm vào hình tam giác màu đỏ",
+          "ui_elements": [
+            "Shape options",
+            "Voice"
+          ]
+        },
+        {
+          "id": 137,
+          "code": "L1_G17",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Sắp xếp theo mẫu",
+          "mechanic": "Xếp các hình màu đúng thứ tự như hàng mẫu",
+          "example": "Mẫu: trứng đỏ - vàng - xanh; bé xếp lại y như vậy",
+          "ui_elements": [
+            "Model row",
+            "Drag & drop"
           ]
         }
       ]
@@ -288,6 +376,99 @@
             "Half-butterfly art",
             "Mirrored options"
           ]
+        },
+        {
+          "id": 125,
+          "code": "L2_G11",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Ghép tranh 2–3 mảnh",
+          "mechanic": "Xếp các mảnh tranh theo thứ tự từ trái sang phải",
+          "example": "Ghép 3 mảnh thành hình con gà",
+          "ui_elements": [
+            "Puzzle strips",
+            "Drag to order"
+          ]
+        },
+        {
+          "id": 126,
+          "code": "L2_G12",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm 2 hình giống hệt nhau",
+          "mechanic": "Chạm vào 2 hình giống hệt nhau, có hình bị lật ngược để đánh lừa",
+          "example": "Hai chú chim cùng quay sang phải là giống nhau",
+          "ui_elements": [
+            "Picture grid",
+            "Multi-select"
+          ]
+        },
+        {
+          "id": 127,
+          "code": "L2_G13",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Hình quay ngược chiều",
+          "mechanic": "Tìm hình quay khác hướng với các hình còn lại",
+          "example": "Ba con cá bơi sang trái, một con bơi sang phải",
+          "ui_elements": [
+            "Picture options"
+          ]
+        },
+        {
+          "id": 128,
+          "code": "L2_G14",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Nối hình với bóng",
+          "mechanic": "Nối mỗi hình màu với cái bóng đúng của nó",
+          "example": "Nối con ốc sên với cái bóng có vỏ tròn",
+          "ui_elements": [
+            "Two columns",
+            "Match lines"
+          ]
+        },
+        {
+          "id": 138,
+          "code": "L2_G15",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Nối hình cùng màu",
+          "mechanic": "Nối 2 hình cùng màu; nối hình khối với bóng của nó",
+          "example": "Nối cúc áo đỏ với bông hoa đỏ",
+          "ui_elements": [
+            "Matching lines"
+          ]
+        },
+        {
+          "id": 139,
+          "code": "L2_G16",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Phân loại theo màu & hình dạng",
+          "mechanic": "Xếp hình vào nhóm cùng màu hoặc cùng hình dạng; tìm hình khác màu",
+          "example": "Giỏ màu vàng: quả trứng vàng, bông hoa vàng",
+          "ui_elements": [
+            "Drag to groups"
+          ]
+        },
+        {
+          "id": 140,
+          "code": "L2_G17",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Sudoku hình dễ",
+          "mechanic": "Sudoku 3×3 chỉ thiếu 1–3 ô, dùng hình màu, hình khối, con vật",
+          "example": "Hàng đã có táo đỏ, táo xanh: ô trống là táo vàng",
+          "ui_elements": [
+            "3x3 grid",
+            "Picture tiles"
+          ]
+        },
+        {
+          "id": 141,
+          "code": "L2_G18",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Tìm điểm khác biệt trong tranh",
+          "mechanic": "So tranh với tranh mẫu, chạm vào 1–3 chỗ bị đổi màu, đổi hình hoặc bị mất",
+          "example": "Bông hoa đỏ trong tranh mẫu thành bông hoa vàng",
+          "ui_elements": [
+            "Model picture",
+            "Tap cells"
+          ]
         }
       ]
     },
@@ -412,6 +593,29 @@
           "example": "Thẻ chữ 'M' khớp với thẻ 'Con Mèo'",
           "ui_elements": [
             "Memory flip grid"
+          ]
+        },
+        {
+          "id": 129,
+          "code": "L3_G11",
+          "chapter": "🐰 Bé học từ",
+          "title": "Lật thẻ trí nhớ hình ảnh",
+          "mechanic": "Lật thẻ tìm cặp, nhiều thẻ hơn, phải nhớ vị trí",
+          "example": "Nhớ thẻ con mèo ở góc trái để ghép đôi",
+          "ui_elements": [
+            "Flip cards"
+          ]
+        },
+        {
+          "id": 130,
+          "code": "L3_G12",
+          "chapter": "🐰 Bé học từ",
+          "title": "Nghe tên, chạm hình (khó)",
+          "mechanic": "Nghe tên rồi chọn đúng hình giữa các hình cùng nhóm",
+          "example": "\"Chạm vào quả cà tím\" giữa nhiều loại rau củ",
+          "ui_elements": [
+            "Audio prompt",
+            "Picture grid"
           ]
         }
       ]
@@ -1162,6 +1366,53 @@
             "Character portraits",
             "Clue bubbles"
           ]
+        },
+        {
+          "id": 131,
+          "code": "L9_G11",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Sắp xếp theo mẫu",
+          "mechanic": "Nhìn hàng mẫu rồi xếp các hình theo đúng thứ tự",
+          "example": "Mẫu: bánh mì – dứa – ngôi nhà",
+          "ui_elements": [
+            "Model row",
+            "Drag to order"
+          ]
+        },
+        {
+          "id": 132,
+          "code": "L9_G12",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Sudoku hình 4×4",
+          "mechanic": "Điền hình vào ô trống sao cho mỗi hàng, mỗi cột có đủ 4 hình",
+          "example": "Hàng đã có táo, cam, nho thì ô còn lại là chuối",
+          "ui_elements": [
+            "4x4 grid",
+            "Symbol picker"
+          ]
+        },
+        {
+          "id": 133,
+          "code": "L9_G13",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Ghép tranh 4 mảnh",
+          "mechanic": "Xếp 4 mảnh tranh theo thứ tự thành bức tranh hoàn chỉnh",
+          "example": "Ghép 4 mảnh thành hình con hổ",
+          "ui_elements": [
+            "Puzzle strips",
+            "Drag to order"
+          ]
+        },
+        {
+          "id": 134,
+          "code": "L9_G14",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Mê cung lớn",
+          "mechanic": "Tìm đường đưa con vật tới đồ ăn trong mê cung 6×6",
+          "example": "Đưa chú thỏ vượt qua các hàng cây tới củ cà rốt",
+          "ui_elements": [
+            "6x6 maze"
+          ]
         }
       ]
     },
@@ -1537,6 +1788,286 @@
           "ui_elements": [
             "Multi-step puzzle interface",
             "Combination lock"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 13,
+      "name": "Toán lớp 1 (6-7 tuổi)",
+      "target_skill": "Tia số, tính nhẩm đến 100, đo độ dài, cân, khối 3D, lịch, kiểm đếm, xem giờ",
+      "math_scope": "Cộng trừ trong phạm vi 100, không nhớ",
+      "games": [
+        {
+          "id": 142,
+          "code": "L13_G01",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Cộng trên tia số",
+          "mechanic": "Nhảy tới trên tia số để làm phép cộng",
+          "example": "Ếch đứng ở số 4, nhảy tới 3 bước: 4 + 3 = 7",
+          "ui_elements": [
+            "Picture",
+            "Number options"
+          ]
+        },
+        {
+          "id": 143,
+          "code": "L13_G02",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Trừ trên tia số",
+          "mechanic": "Lùi lại trên tia số để làm phép trừ",
+          "example": "Ếch đứng ở số 9, lùi 4 bước: 9 - 4 = 5",
+          "ui_elements": [
+            "Picture",
+            "Number options"
+          ]
+        },
+        {
+          "id": 144,
+          "code": "L13_G03",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Tìm số còn thiếu",
+          "mechanic": "Điền số vào dấu ? trong phép tính",
+          "example": "? + 3 = 8 → 5",
+          "ui_elements": [
+            "Picture",
+            "Number options"
+          ]
+        },
+        {
+          "id": 145,
+          "code": "L13_G04",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Tính nhẩm đến 100",
+          "mechanic": "Cộng, trừ số có 2 chữ số không nhớ",
+          "example": "40 + 5 = 45; 68 - 3 = 65",
+          "ui_elements": [
+            "Picture",
+            "Number options"
+          ]
+        },
+        {
+          "id": 146,
+          "code": "L13_G05",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Đo độ dài bằng ô vuông",
+          "mechanic": "Đếm số ô để đo, so sánh dài - ngắn",
+          "example": "Bút chì dài 6 ô vuông",
+          "ui_elements": [
+            "Picture",
+            "Number options"
+          ]
+        },
+        {
+          "id": 147,
+          "code": "L13_G06",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Cái cân: nặng hay nhẹ?",
+          "mechanic": "Nhìn đĩa cân để biết vật nặng hơn",
+          "example": "Đĩa cân có quả dưa hấu bị kéo xuống: dưa hấu nặng hơn",
+          "ui_elements": [
+            "Picture",
+            "Number options"
+          ]
+        },
+        {
+          "id": 148,
+          "code": "L13_G07",
+          "chapter": "🦊 Mắt tinh tường",
+          "title": "Khối hình 3D",
+          "mechanic": "Khối cầu, lập phương, hộp, trụ, nón",
+          "example": "Quả bóng có dạng khối cầu",
+          "ui_elements": [
+            "Picture",
+            "Number options"
+          ]
+        },
+        {
+          "id": 149,
+          "code": "L13_G08",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Lịch & ngày trong tuần",
+          "mechanic": "Đọc tờ lịch, hôm qua - hôm nay - ngày mai",
+          "example": "Hôm nay thứ Hai, ngày mai là thứ Ba",
+          "ui_elements": [
+            "Picture",
+            "Number options"
+          ]
+        },
+        {
+          "id": 150,
+          "code": "L13_G09",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Bảng kiểm đếm",
+          "mechanic": "Đếm vạch, bó 5 vạch là 5",
+          "example": "Bó 5 vạch và 2 vạch lẻ là 7 bạn",
+          "ui_elements": [
+            "Picture",
+            "Number options"
+          ]
+        },
+        {
+          "id": 151,
+          "code": "L13_G10",
+          "chapter": "🐨 Đếm và so sánh",
+          "title": "Toán có lời văn",
+          "mechanic": "Đọc đề, tính thêm, bớt, nhiều hơn",
+          "example": "Lan có 5 quả táo, mẹ cho thêm 3 quả. Lan có 8 quả",
+          "ui_elements": [
+            "Picture",
+            "Number options"
+          ]
+        },
+        {
+          "id": 152,
+          "code": "L13_G11",
+          "chapter": "🐯 Tư duy logic",
+          "title": "Xem giờ & buổi trong ngày",
+          "mechanic": "Giờ đúng, giờ rưỡi, sáng - trưa - chiều - tối",
+          "example": "Kim ngắn chỉ 3, kim dài chỉ 12: 3 giờ",
+          "ui_elements": [
+            "Picture",
+            "Number options"
+          ]
+        }
+      ]
+    },
+    {
+      "level": 14,
+      "name": "Tiếng Việt & Tự nhiên - Xã hội lớp 1 (6-7 tuổi)",
+      "target_skill": "Vật sống, con vật, cây, thời tiết, đồ trong nhà, vần, dấu câu, kể chuyện theo thứ tự, cảm xúc",
+      "math_scope": "Không trọng tâm toán",
+      "games": [
+        {
+          "id": 153,
+          "code": "L14_G01",
+          "chapter": "🦉 Thế giới quanh bé",
+          "title": "Vật sống - vật không sống",
+          "mechanic": "Phân biệt vật sống và đồ vật",
+          "example": "Con mèo là vật sống, cái ô tô là vật không sống",
+          "ui_elements": [
+            "Picture options",
+            "Drag & drop"
+          ]
+        },
+        {
+          "id": 154,
+          "code": "L14_G02",
+          "chapter": "🦉 Thế giới quanh bé",
+          "title": "Con vật: lông, vảy và chân",
+          "mechanic": "Lông vũ, lông mao hay vảy? Mấy chân?",
+          "example": "Con gà có lông vũ và 2 chân",
+          "ui_elements": [
+            "Picture options",
+            "Drag & drop"
+          ]
+        },
+        {
+          "id": 155,
+          "code": "L14_G03",
+          "chapter": "🦉 Thế giới quanh bé",
+          "title": "Vật nuôi, hoang dã, dưới nước",
+          "mechanic": "Xếp con vật theo nơi sống",
+          "example": "Con bò là vật nuôi, cá heo sống dưới nước",
+          "ui_elements": [
+            "Picture options",
+            "Drag & drop"
+          ]
+        },
+        {
+          "id": 156,
+          "code": "L14_G04",
+          "chapter": "🦉 Thế giới quanh bé",
+          "title": "Bộ phận của cây",
+          "mechanic": "Rễ, thân, lá, hoa, quả",
+          "example": "Rễ hút nước từ đất",
+          "ui_elements": [
+            "Picture options",
+            "Drag & drop"
+          ]
+        },
+        {
+          "id": 157,
+          "code": "L14_G05",
+          "chapter": "🦉 Thế giới quanh bé",
+          "title": "Thời tiết & bốn mùa",
+          "mechanic": "Mặc gì khi trời nắng, mưa, rét; các mùa trong năm",
+          "example": "Trời mưa mặc áo mưa; mùa hè nóng nực",
+          "ui_elements": [
+            "Picture options",
+            "Drag & drop"
+          ]
+        },
+        {
+          "id": 158,
+          "code": "L14_G06",
+          "chapter": "🦉 Thế giới quanh bé",
+          "title": "Đồ vật trong nhà",
+          "mechanic": "Đồ vật nào ở phòng nào",
+          "example": "Bàn chải đánh răng ở phòng tắm",
+          "ui_elements": [
+            "Picture options",
+            "Drag & drop"
+          ]
+        },
+        {
+          "id": 159,
+          "code": "L14_G07",
+          "chapter": "🐰 Bé học từ",
+          "title": "Điền vần, âm đầu",
+          "mechanic": "Ghép âm đầu với vần thành tiếng",
+          "example": "🐟 c + á = cá",
+          "ui_elements": [
+            "Picture options",
+            "Drag & drop"
+          ]
+        },
+        {
+          "id": 160,
+          "code": "L14_G08",
+          "chapter": "🐧 Từ và câu",
+          "title": "Dấu chấm, chấm hỏi, chấm than",
+          "mechanic": "Chọn dấu câu, xếp từ thành câu",
+          "example": "Bạn tên là gì?",
+          "ui_elements": [
+            "Picture options",
+            "Drag & drop"
+          ]
+        },
+        {
+          "id": 161,
+          "code": "L14_G09",
+          "chapter": "🐧 Từ và câu",
+          "title": "Việc gì trước, việc gì sau?",
+          "mechanic": "Sắp xếp các việc, câu chuyện theo thứ tự",
+          "example": "Thức dậy → đánh răng → ăn sáng → đi học",
+          "ui_elements": [
+            "Picture options",
+            "Drag & drop"
+          ]
+        },
+        {
+          "id": 162,
+          "code": "L14_G10",
+          "chapter": "🐰 Bé học từ",
+          "title": "Tìm từ ẩn trong bảng chữ",
+          "mechanic": "Tìm từ theo hàng ngang hoặc hàng dọc",
+          "example": "Tìm chữ M-È-O trong bảng",
+          "ui_elements": [
+            "Picture options",
+            "Drag & drop"
+          ]
+        },
+        {
+          "id": 163,
+          "code": "L14_G11",
+          "chapter": "🦉 Thế giới quanh bé",
+          "title": "Cảm xúc của bé",
+          "mechanic": "Nhận biết cảm xúc, ứng xử với bạn bè",
+          "example": "Được tặng quà, bé thấy vui 😄",
+          "ui_elements": [
+            "Picture options",
+            "Drag & drop"
           ]
         }
       ]

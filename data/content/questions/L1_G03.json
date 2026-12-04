@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Tìm bóng đơn giản (Hình dáng khác biệt rõ)",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Nối hình màu với bóng đen tương ứng",
+    "vi_du": "Nối bóng con voi, con rắn và quả bóng tròn",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G03",
+  "mode": "generated",
+  "questions": []
+}

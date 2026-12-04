@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 8,
+    "ten_tro_choi": "Chọn từ chỉ hoạt động phù hợp với nhân vật",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Nối nhân vật với hành động đặc trưng trong tranh",
+    "vi_du": "Con cá -> 'bơi lội'; Con chim -> 'bay lượn'; Em bé -> 'tập đi'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L8_G04",
+  "mode": "generated",
+  "questions": []
+}

@@ -1,0 +1,197 @@
+{
+  "_thong_tin": "File mẫu: có đủ các dạng câu hỏi. Tên bắt đầu bằng _ nên app bỏ qua file này.",
+  "code": "L1_G01",
+  "mode": "custom",
+  "count": 5,
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Đâu là quả táo?",
+      "options": [
+        "🍎",
+        "🍌",
+        "🍇"
+      ],
+      "answer": "🍎"
+    },
+    {
+      "type": "choice",
+      "prompt": "Đây là con gì?",
+      "image": "images/_mau.png",
+      "options": [
+        "con mèo",
+        "con chó",
+        "con gà"
+      ],
+      "answer": "con mèo",
+      "grid": false
+    },
+    {
+      "type": "choice",
+      "prompt": "Bạn nhỏ trong video đang làm gì?",
+      "video": "videos/vi_du.mp4",
+      "options": [
+        "đá bóng",
+        "ngủ",
+        "ăn cơm"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "prompt": "Chọn hình giống mẫu",
+      "picture": "img:images/_mau.png",
+      "options": [
+        "img:images/_mau.png",
+        "🍌",
+        "🍇"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "prompt": "Quả chanh có vị ngọt.",
+      "answer": false,
+      "explain": "Quả chanh có vị chua."
+    },
+    {
+      "type": "fill",
+      "prompt": "Điền từ còn thiếu",
+      "picture": "🐟",
+      "before": "Con cá đang",
+      "after": "dưới nước.",
+      "options": [
+        "bơi",
+        "bay",
+        "chạy"
+      ],
+      "answer": "bơi"
+    },
+    {
+      "type": "fill",
+      "prompt": "Điền chữ cái đầu",
+      "picture": "🐔",
+      "inline": true,
+      "before": "",
+      "after": "à",
+      "options": [
+        "g",
+        "c",
+        "b"
+      ],
+      "answer": "g"
+    },
+    {
+      "type": "arrange",
+      "prompt": "Xếp thành câu đúng",
+      "picture": "🌸",
+      "answer": [
+        "Bé",
+        "tưới",
+        "hoa"
+      ],
+      "distractors": [
+        "bơi"
+      ]
+    },
+    {
+      "type": "match",
+      "prompt": "Nối con vật với thức ăn",
+      "pairs": [
+        [
+          "🐰",
+          "🥕"
+        ],
+        [
+          "🐵",
+          "🍌"
+        ],
+        [
+          "🐱",
+          "🐟"
+        ]
+      ]
+    },
+    {
+      "type": "memory",
+      "prompt": "Lật thẻ tìm cặp chữ hoa - chữ thường",
+      "pairs": [
+        [
+          "A",
+          "a"
+        ],
+        [
+          "B",
+          "b"
+        ],
+        [
+          "Đ",
+          "đ"
+        ]
+      ]
+    },
+    {
+      "type": "sort",
+      "prompt": "Kéo vào đúng nhóm",
+      "groups": [
+        "Biết bay",
+        "Bơi dưới nước"
+      ],
+      "items": [
+        [
+          "🐦",
+          "🦋"
+        ],
+        [
+          "🐟",
+          "🐙"
+        ]
+      ]
+    },
+    {
+      "type": "select",
+      "prompt": "Chạm vào tất cả quả táo",
+      "cols": 4,
+      "cells": [
+        "🍎",
+        "🍌",
+        "🍎",
+        "🍇",
+        "🍌",
+        "🍎",
+        "🍇",
+        "🍌"
+      ],
+      "targets": [
+        0,
+        2,
+        5
+      ]
+    },
+    {
+      "type": "select",
+      "prompt": "Chạm vào từ chỉ hoạt động",
+      "chips": true,
+      "one": true,
+      "cells": [
+        "cái bàn",
+        "chạy",
+        "quả bóng"
+      ],
+      "targets": [
+        "chạy"
+      ]
+    },
+    {
+      "type": "choice",
+      "lang": "en",
+      "prompt": "Which one is an apple?",
+      "options": [
+        "🍎",
+        "🍌",
+        "🍇"
+      ],
+      "answer": "🍎"
+    }
+  ]
+}

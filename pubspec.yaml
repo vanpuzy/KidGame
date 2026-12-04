@@ -40,6 +40,7 @@ dependencies:
   audioplayers: ^6.7.1
   sherpa_onnx: 1.12.40
   path_provider: ^2.1.6
+  video_player: ^2.14.1
 
 # sherpa_onnx 1.12.40 loads the iOS framework by its old name; keep every
 # platform package on the same version (1.13+ renamed it, 2.x dropped espeak).
@@ -70,6 +71,149 @@ dev_dependencies:
 # The following section is specific to Flutter packages.
 flutter:
   assets:
+    # Lesson plan: names, descriptions and examples of the 120 games.
+    - data/120_logic_language_games_3_6yo_v2.json
+    # Editable questions, names, pictures and videos (see data/content/README.md).
+    # A new sub-folder must also be listed here.
+    - data/content/
+    - data/content/questions/
+    - data/content/packs/
+    - data/content/images/
+    - data/content/videos/
+    # >>> thư mục ảnh (tool/bip/extract.py tự cập nhật)
+    - data/content/images/bip/iq542/
+    - data/content/images/bip/mau_sac/
+    - data/content/images/bip/mau_sac/hinh/
+    - data/content/images/bip/mau_sac/khac/
+    - data/content/images/bip/mau_sac/mau/
+    - data/content/images/bip/mau_sac/vat/
+    - data/content/images/bip/nua_hinh/0/
+    - data/content/images/bip/nua_hinh/1/
+    - data/content/images/bip/phan_con_thieu/p2_1/
+    - data/content/images/bip/quy_luat/abby/02_0/
+    - data/content/images/bip/quy_luat/abby/02_1/
+    - data/content/images/bip/quy_luat/abby/02_2/
+    - data/content/images/bip/quy_luat/abby/02_3/
+    - data/content/images/bip/quy_luat/abby/02_4/
+    - data/content/images/bip/quy_luat/abby/03_0/
+    - data/content/images/bip/quy_luat/abby/03_1/
+    - data/content/images/bip/quy_luat/abby/03_2/
+    - data/content/images/bip/quy_luat/abby/04_0/
+    - data/content/images/bip/quy_luat/abby/04_1/
+    - data/content/images/bip/quy_luat/abby/04_2/
+    - data/content/images/bip/quy_luat/abby/10_0/
+    - data/content/images/bip/quy_luat/abby/11_0/
+    - data/content/images/bip/quy_luat/abby/11_1/
+    - data/content/images/bip/quy_luat/abby/12_0/
+    - data/content/images/bip/quy_luat/abby/12_1/
+    - data/content/images/bip/quy_luat/abby/13_0/
+    - data/content/images/bip/quy_luat/domino/02_0/
+    - data/content/images/bip/quy_luat/domino/02_1/
+    - data/content/images/bip/quy_luat/domino/02_2/
+    - data/content/images/bip/quy_luat/domino/02_3/
+    - data/content/images/bip/quy_luat/domino/02_4/
+    - data/content/images/bip/quy_luat/domino/03_0/
+    - data/content/images/bip/quy_luat/domino/03_1/
+    - data/content/images/bip/quy_luat/domino/03_2/
+    - data/content/images/bip/quy_luat/domino/03_3/
+    - data/content/images/bip/quy_luat/domino/03_4/
+    - data/content/images/bip/quy_luat/domino/04_0/
+    - data/content/images/bip/quy_luat/domino/04_1/
+    - data/content/images/bip/quy_luat/domino/04_2/
+    - data/content/images/bip/quy_luat/domino/04_3/
+    - data/content/images/bip/quy_luat/domino/04_4/
+    - data/content/images/bip/quy_luat/domino/05_0/
+    - data/content/images/bip/quy_luat/domino/05_1/
+    - data/content/images/bip/quy_luat/domino/05_2/
+    - data/content/images/bip/quy_luat/domino/06_0/
+    - data/content/images/bip/quy_luat/domino/06_1/
+    - data/content/images/bip/quy_luat/domino/06_2/
+    - data/content/images/bip/quy_luat/domino/07_0/
+    - data/content/images/bip/quy_luat/domino/07_1/
+    - data/content/images/bip/quy_luat/domino/07_2/
+    - data/content/images/bip/quy_luat/domino/07_3/
+    - data/content/images/bip/quy_luat/domino/07_4/
+    - data/content/images/bip/quy_luat/domino/08_0/
+    - data/content/images/bip/quy_luat/domino/08_1/
+    - data/content/images/bip/quy_luat/domino/08_2/
+    - data/content/images/bip/quy_luat/domino/08_3/
+    - data/content/images/bip/quy_luat/domino/08_4/
+    - data/content/images/bip/quy_luat/domino/09_0/
+    - data/content/images/bip/quy_luat/domino/09_1/
+    - data/content/images/bip/quy_luat/domino/09_2/
+    - data/content/images/bip/quy_luat/domino/09_3/
+    - data/content/images/bip/quy_luat/domino/09_4/
+    - data/content/images/bip/quy_luat/domino/10_0/
+    - data/content/images/bip/quy_luat/domino/10_1/
+    - data/content/images/bip/quy_luat/domino/10_2/
+    - data/content/images/bip/quy_luat/domino/10_3/
+    - data/content/images/bip/quy_luat/domino/10_4/
+    - data/content/images/bip/quy_luat/domino/11_0/
+    - data/content/images/bip/quy_luat/domino/11_1/
+    - data/content/images/bip/quy_luat/domino/11_2/
+    - data/content/images/bip/quy_luat/domino/11_3/
+    - data/content/images/bip/quy_luat/domino/11_4/
+    - data/content/images/bip/quy_luat/domino/12_0/
+    - data/content/images/bip/quy_luat/domino/12_1/
+    - data/content/images/bip/quy_luat/domino/12_2/
+    - data/content/images/bip/quy_luat/domino/15_0/
+    - data/content/images/bip/quy_luat/domino/15_1/
+    - data/content/images/bip/quy_luat/domino/15_2/
+    - data/content/images/bip/quy_luat/domino/15_3/
+    - data/content/images/bip/quy_luat/domino/15_4/
+    - data/content/images/bip/quy_luat/domino/16_0/
+    - data/content/images/bip/quy_luat/domino/17_0/
+    - data/content/images/bip/quy_luat/domino/17_1/
+    - data/content/images/bip/quy_luat/domino/17_2/
+    - data/content/images/bip/quy_luat/domino/17_3/
+    - data/content/images/bip/quy_luat/domino/19_0/
+    - data/content/images/bip/quy_luat/domino/19_1/
+    - data/content/images/bip/quy_luat/domino/19_2/
+    - data/content/images/bip/quy_luat/domino/19_3/
+    - data/content/images/bip/quy_luat/domino/19_4/
+    - data/content/images/bip/quy_luat/quy_luat/02_0/
+    - data/content/images/bip/quy_luat/quy_luat/02_1/
+    - data/content/images/bip/quy_luat/quy_luat/02_2/
+    - data/content/images/bip/quy_luat/quy_luat/02_3/
+    - data/content/images/bip/quy_luat/quy_luat/02_4/
+    - data/content/images/bip/quy_luat/quy_luat/06_0/
+    - data/content/images/bip/quy_luat/quy_luat/06_1/
+    - data/content/images/bip/quy_luat/quy_luat/06_2/
+    - data/content/images/bip/quy_luat/quy_luat/06_3/
+    - data/content/images/bip/quy_luat/quy_luat/06_4/
+    - data/content/images/bip/tim_bong/con_ong/
+    - data/content/images/bip/tim_bong/con_vat/
+    - data/content/images/bip/tim_bong/do_an/
+    - data/content/images/bip/tim_bong/dong_vat/
+    - data/content/images/bip/tim_bong/noi_bong/
+    - data/content/images/bip/tim_bong/quan_ao/
+    - data/content/images/bip/tim_bong2/00_1/
+    - data/content/images/bip/tim_bong2/01_2/
+    - data/content/images/bip/tim_bong2/02_3/
+    - data/content/images/bip/tim_bong2/03_4/
+    - data/content/images/bip/tim_bong2/04_5/
+    - data/content/images/bip/tim_bong2/05_6/
+    - data/content/images/bip/tim_bong2/06_7/
+    - data/content/images/bip/tim_bong2/07_8/
+    - data/content/images/bip/tim_bong2/08_9/
+    - data/content/images/bip/tim_bong2/10_11/
+    - data/content/images/bip/tro_choi/dem/
+    - data/content/images/bip/tro_choi/den_pin/
+    - data/content/images/bip/tro_choi/manh/
+    - data/content/images/bip/tro_choi/mau/
+    - data/content/images/bip/tro_choi/nguoc/
+    - data/content/images/bip/tro_choi/nhieu/
+    - data/content/images/bip/tro_choi/to_nho/
+    - data/content/images/lop1/can/
+    - data/content/images/lop1/can2/
+    - data/content/images/lop1/cay/
+    - data/content/images/lop1/do/
+    - data/content/images/lop1/dong_ho/
+    - data/content/images/lop1/khoi/
+    - data/content/images/lop1/kiem_dem/
+    - data/content/images/lop1/lich/
+    - data/content/images/lop1/tia_so/
+    # <<< thư mục ảnh
     - assets/sfx/
     # Vietnamese phoneme data for the offline Piper voice (the 63MB voice
     # model itself is downloaded on demand, see lib/services/piper/).

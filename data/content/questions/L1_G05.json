@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Nhận diện hình khối cơ bản",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Tìm đồ vật có hình dạng giống hình mẫu",
+    "vi_du": "Tìm các đồ vật có dạng hình tròn (bánh xe, đồng hồ, quả cam)",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G05",
+  "mode": "generated",
+  "questions": []
+}

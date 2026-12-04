@@ -1,0 +1,2114 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L13_G06",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "image": "images/lop1/can/000.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/001.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/002.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/003.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/004.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/005.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/006.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/007.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/008.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/009.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/010.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/011.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/012.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/013.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/014.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/015.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/016.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/017.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/018.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/019.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/020.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/021.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/022.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/023.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/024.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/025.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/026.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/027.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/028.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/029.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/030.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/031.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/032.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/033.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/034.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/035.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/036.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/037.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/038.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/039.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/040.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/041.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/042.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/043.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/044.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/045.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/046.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/047.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/048.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/049.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/050.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/051.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/052.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/053.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/054.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/055.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/056.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/057.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/058.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/059.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/060.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/061.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/062.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/063.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/064.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/065.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/066.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/067.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/068.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/069.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/070.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/071.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/072.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/073.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/074.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/075.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/076.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/077.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/078.webp",
+   "prompt": "Nhìn cân, vật nào nặng hơn?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can/079.webp",
+   "prompt": "Nhìn cân, vật nào nhẹ hơn?",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "grid": true,
+   "explain": "Bên nặng hơn thì đĩa cân bị kéo xuống thấp.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/000.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn con tàu, con tàu nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/001.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Búp bê nặng hơn con tàu, con tàu nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/002.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con quay nặng hơn búp bê, búp bê nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/003.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con quay nặng hơn búp bê, búp bê nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/004.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con quay nặng hơn chậu cây, chậu cây nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/005.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn búp bê, búp bê nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/006.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con quay nặng hơn búp bê, búp bê nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/007.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn búp bê, búp bê nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/008.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn búp bê, búp bê nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/009.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con tàu nặng hơn chậu cây, chậu cây nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/010.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Búp bê nặng hơn con quay, con quay nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/011.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con quay nặng hơn con tàu, con tàu nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/012.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con tàu nặng hơn búp bê, búp bê nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/013.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con tàu nặng hơn búp bê, búp bê nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/014.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con tàu nặng hơn chậu cây, chậu cây nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/015.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con quay nặng hơn búp bê, búp bê nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/016.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn búp bê, búp bê nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/017.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con tàu nặng hơn con quay, con quay nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/018.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Búp bê nặng hơn con tàu, con tàu nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/019.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con tàu nặng hơn con quay, con quay nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/020.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con quay nặng hơn búp bê, búp bê nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/021.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con tàu nặng hơn con quay, con quay nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/022.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn con tàu, con tàu nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/023.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con tàu nặng hơn con quay, con quay nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/024.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con quay nặng hơn con tàu, con tàu nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/025.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con quay nặng hơn búp bê, búp bê nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/026.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Búp bê nặng hơn con quay, con quay nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/027.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn con tàu, con tàu nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/028.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con quay nặng hơn búp bê, búp bê nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/029.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Búp bê nặng hơn con tàu, con tàu nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/030.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con quay nặng hơn búp bê, búp bê nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/031.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn con quay, con quay nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/032.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Búp bê nặng hơn con quay, con quay nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/033.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con quay nặng hơn chậu cây, chậu cây nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/034.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn con quay, con quay nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/035.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con quay nặng hơn con tàu, con tàu nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/036.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con tàu nặng hơn chậu cây, chậu cây nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/037.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con quay nặng hơn búp bê, búp bê nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/038.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn búp bê, búp bê nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/039.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con quay nặng hơn con tàu, con tàu nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/040.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn búp bê, búp bê nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/041.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn con tàu, con tàu nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/042.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con quay nặng hơn búp bê, búp bê nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/043.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Búp bê nặng hơn con quay, con quay nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/044.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn con tàu, con tàu nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/045.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Búp bê nặng hơn chậu cây, chậu cây nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/046.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con quay nặng hơn chậu cây, chậu cây nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/047.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con tàu nặng hơn chậu cây, chậu cây nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/048.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn con tàu, con tàu nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/049.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con tàu nặng hơn búp bê, búp bê nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/050.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con quay nặng hơn chậu cây, chậu cây nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/051.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con quay nặng hơn con tàu, con tàu nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/052.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con tàu nặng hơn búp bê, búp bê nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/053.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Búp bê nặng hơn con quay, con quay nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/054.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn con tàu, con tàu nặng hơn con quay.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/055.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con tàu nặng hơn con quay, con quay nặng hơn búp bê.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/056.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Búp bê nặng hơn con quay, con quay nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/057.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Chậu cây nặng hơn con quay, con quay nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/058.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nặng nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Con quay nặng hơn con tàu, con tàu nặng hơn chậu cây.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/can2/059.webp",
+   "prompt": "Nhìn 2 cái cân. Vật nào nhẹ nhất?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "explain": "Con quay nặng hơn chậu cây, chậu cây nặng hơn con tàu.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  }
+ ]
+}

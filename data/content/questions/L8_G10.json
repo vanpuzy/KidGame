@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 8,
+    "ten_tro_choi": "Phân biệt Từ chỉ sự vật và Từ chỉ hoạt động (Bảng 2 cột)",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Kéo 6 thẻ từ vào đúng cột Sự vật hoặc Hoạt động",
+    "vi_du": "Cột Sự vật: quyển sách, quả bóng; Cột Hoạt động: đọc sách, đá bóng",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L8_G10",
+  "mode": "generated",
+  "questions": []
+}

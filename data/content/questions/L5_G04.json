@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 5,
+    "ten_tro_choi": "Thêm dấu thanh điệu phù hợp (Sắc, Huyền, Hỏi, Ngã, Nặng)",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Quan sát hình ảnh và đặt đúng dấu thanh lên chữ cái",
+    "vi_du": "Hình con bò -> chọn dấu huyền đặt lên 'bo' thành 'bò'",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L5_G04",
+  "mode": "generated",
+  "questions": []
+}

@@ -1,0 +1,462 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L14_G08",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Hôm nay trời rất đẹp",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 0,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu kể kết thúc bằng dấu chấm.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Bé đi học lúc bảy giờ",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 0,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu kể kết thúc bằng dấu chấm.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Mẹ em là cô giáo",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 0,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu kể kết thúc bằng dấu chấm.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Con mèo nằm ngủ trên ghế",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 0,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu kể kết thúc bằng dấu chấm.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Bố đọc báo trong phòng khách",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 0,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu kể kết thúc bằng dấu chấm.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Em thích ăn táo",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 0,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu kể kết thúc bằng dấu chấm.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Chú chim hót trên cành cây",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 0,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu kể kết thúc bằng dấu chấm.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Bạn tên là gì",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 1,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu hỏi kết thúc bằng dấu chấm hỏi.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Hôm nay là thứ mấy",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 1,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu hỏi kết thúc bằng dấu chấm hỏi.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Cái bút này của ai",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 1,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu hỏi kết thúc bằng dấu chấm hỏi.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Bạn có thích vẽ không",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 1,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu hỏi kết thúc bằng dấu chấm hỏi.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Nhà bạn ở đâu",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 1,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu hỏi kết thúc bằng dấu chấm hỏi.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Vì sao trời mưa",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 1,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu hỏi kết thúc bằng dấu chấm hỏi.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Bạn mấy tuổi rồi",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 1,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu hỏi kết thúc bằng dấu chấm hỏi.",
+   "do_kho": 2,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Ôi, bông hoa đẹp quá",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 2,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu bộc lộ cảm xúc kết thúc bằng dấu chấm than.",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "A, mẹ về rồi",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 2,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu bộc lộ cảm xúc kết thúc bằng dấu chấm than.",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Chúc mừng sinh nhật bạn",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 2,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu bộc lộ cảm xúc kết thúc bằng dấu chấm than.",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Cẩn thận, kẻo ngã",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 2,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu bộc lộ cảm xúc kết thúc bằng dấu chấm than.",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Hoan hô đội bạn",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 2,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu bộc lộ cảm xúc kết thúc bằng dấu chấm than.",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "fill",
+   "prompt": "Chọn dấu câu thích hợp",
+   "before": "Chà, chiếc bánh ngon quá",
+   "after": "",
+   "options": [
+    ".",
+    "?",
+    "!"
+   ],
+   "answer": 2,
+   "inline": true,
+   "shuffle": false,
+   "explain": "Câu bộc lộ cảm xúc kết thúc bằng dấu chấm than.",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các từ thành câu đúng",
+   "answer": [
+    "Hôm",
+    "nay",
+    "trời",
+    "rất",
+    "đẹp",
+    "."
+   ],
+   "separator": " ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các từ thành câu đúng",
+   "answer": [
+    "Bé",
+    "đi",
+    "học",
+    "lúc",
+    "bảy",
+    "giờ",
+    "."
+   ],
+   "separator": " ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các từ thành câu đúng",
+   "answer": [
+    "Mẹ",
+    "em",
+    "là",
+    "cô",
+    "giáo",
+    "."
+   ],
+   "separator": " ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các từ thành câu đúng",
+   "answer": [
+    "Con",
+    "mèo",
+    "nằm",
+    "ngủ",
+    "trên",
+    "ghế",
+    "."
+   ],
+   "separator": " ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các từ thành câu đúng",
+   "answer": [
+    "Bố",
+    "đọc",
+    "báo",
+    "trong",
+    "phòng",
+    "khách",
+    "."
+   ],
+   "separator": " ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các từ thành câu đúng",
+   "answer": [
+    "Em",
+    "thích",
+    "ăn",
+    "táo",
+    "."
+   ],
+   "separator": " ",
+   "do_kho": 3,
+   "loai": "cau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các từ thành câu đúng",
+   "answer": [
+    "Chú",
+    "chim",
+    "hót",
+    "trên",
+    "cành",
+    "cây",
+    "."
+   ],
+   "separator": " ",
+   "do_kho": 3,
+   "loai": "cau"
+  }
+ ]
+}

@@ -1,0 +1,3237 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Màu sắc, hình khối, theo mẫu, sudoku, điểm khác biệt (BIP KIDS)",
+  "nguon": [
+   "2. Màu sắc- Hình khối",
+   "11. Sắp xếp theo mẫu",
+   "12. Sudoku",
+   "13. Tìm điểm, hình khác biệt"
+  ],
+  "ghi_chu": "Hình màu cắt từ trang bóc dán, màu tự nhận (tool/bip/colors.py); hình khối vẽ bằng code.",
+  "tao_boi": "tool/bip/extract.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L1_G15",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu hồng",
+   "speech": "Bé hãy chạm vào tổ chim màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_05.webp",
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu vàng",
+   "speech": "Bé hãy chạm vào quả trứng màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu hồng",
+   "speech": "Bé hãy chạm vào tổ chim màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_05.webp",
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu tím",
+   "speech": "Bé hãy chạm vào chiếc váy màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_00.webp",
+    "img:images/bip/mau_sac/vat/06_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu tím",
+   "speech": "Bé hãy chạm vào tổ chim màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_01.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu đỏ",
+   "speech": "Bé hãy chạm vào bông hoa màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_00.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_01.webp",
+    "img:images/bip/mau_sac/vat/02_11.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu xanh dương",
+   "speech": "Bé hãy chạm vào chiếc váy màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu xanh lá",
+   "speech": "Bé hãy chạm vào cúc áo màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu xanh lá",
+   "speech": "Bé hãy chạm vào bông hoa màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_01.webp",
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu vàng",
+   "speech": "Bé hãy chạm vào cúc áo màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/00_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu cam",
+   "speech": "Bé hãy chạm vào chiếc váy màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu tím",
+   "speech": "Bé hãy chạm vào chiếc váy màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_00.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu vàng",
+   "speech": "Bé hãy chạm vào chiếc váy màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu đen",
+   "speech": "Bé hãy chạm vào tổ chim màu đen",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/05_05.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/05_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu cam",
+   "speech": "Bé hãy chạm vào cúc áo màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh dương",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu xanh dương",
+   "speech": "Bé hãy chạm vào cúc áo màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/00_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh dương",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu vàng",
+   "speech": "Bé hãy chạm vào cúc áo màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu xanh lá",
+   "speech": "Bé hãy chạm vào cúc áo màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/00_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu vàng",
+   "speech": "Bé hãy chạm vào cúc áo màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu hồng",
+   "speech": "Bé hãy chạm vào cúc áo màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_03.webp",
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu vàng",
+   "speech": "Bé hãy chạm vào cúc áo màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/00_02.webp",
+    "img:images/bip/mau_sac/vat/00_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh lá",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu vàng",
+   "speech": "Bé hãy chạm vào quả trứng màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu đen",
+   "speech": "Bé hãy chạm vào tổ chim màu đen",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/05_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu vàng",
+   "speech": "Bé hãy chạm vào bông hoa màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_11.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu cam",
+   "speech": "Bé hãy chạm vào bông hoa màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp",
+    "img:images/bip/mau_sac/vat/02_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu đỏ",
+   "speech": "Bé hãy chạm vào chiếc váy màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_00.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu cam",
+   "speech": "Bé hãy chạm vào bông hoa màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_00.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu hồng",
+   "speech": "Bé hãy chạm vào cúc áo màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_03.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh lá",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu hồng",
+   "speech": "Bé hãy chạm vào quả trứng màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu hồng",
+   "speech": "Bé hãy chạm vào cúc áo màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_03.webp",
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu đen",
+   "speech": "Bé hãy chạm vào tổ chim màu đen",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu cam",
+   "speech": "Bé hãy chạm vào quả trứng màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh lá",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu hồng",
+   "speech": "Bé hãy chạm vào quả trứng màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh lá",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu xanh lá",
+   "speech": "Bé hãy chạm vào cúc áo màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/00_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu đỏ",
+   "speech": "Bé hãy chạm vào tổ chim màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_02.webp",
+    "img:images/bip/mau_sac/vat/05_01.webp",
+    "img:images/bip/mau_sac/vat/05_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu đen",
+   "speech": "Bé hãy chạm vào tổ chim màu đen",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/05_00.webp",
+    "img:images/bip/mau_sac/vat/05_05.webp",
+    "img:images/bip/mau_sac/vat/05_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu xanh dương",
+   "speech": "Bé hãy chạm vào chiếc váy màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/06_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu cam",
+   "speech": "Bé hãy chạm vào tổ chim màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_10.webp",
+    "img:images/bip/mau_sac/vat/05_05.webp",
+    "img:images/bip/mau_sac/vat/05_00.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu xanh dương",
+   "speech": "Bé hãy chạm vào bông hoa màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_08.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_11.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu đỏ",
+   "speech": "Bé hãy chạm vào tổ chim màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_02.webp",
+    "img:images/bip/mau_sac/vat/05_00.webp",
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu xanh lá",
+   "speech": "Bé hãy chạm vào cúc áo màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu tím",
+   "speech": "Bé hãy chạm vào chiếc váy màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/06_00.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu hồng",
+   "speech": "Bé hãy chạm vào bông hoa màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu vàng",
+   "speech": "Bé hãy chạm vào chiếc váy màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu tím",
+   "speech": "Bé hãy chạm vào bông hoa màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu vàng",
+   "speech": "Bé hãy chạm vào cúc áo màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/00_02.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu vàng",
+   "speech": "Bé hãy chạm vào quả trứng màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh dương",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu vàng",
+   "speech": "Bé hãy chạm vào quả trứng màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu đen",
+   "speech": "Bé hãy chạm vào tổ chim màu đen",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/05_01.webp",
+    "img:images/bip/mau_sac/vat/05_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu xanh lá",
+   "speech": "Bé hãy chạm vào chiếc váy màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu đỏ",
+   "speech": "Bé hãy chạm vào quả trứng màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh dương",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu vàng",
+   "speech": "Bé hãy chạm vào quả trứng màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu vàng",
+   "speech": "Bé hãy chạm vào bông hoa màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_11.webp",
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu hồng",
+   "speech": "Bé hãy chạm vào chiếc váy màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_07.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu vàng",
+   "speech": "Bé hãy chạm vào tổ chim màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_00.webp",
+    "img:images/bip/mau_sac/vat/05_10.webp",
+    "img:images/bip/mau_sac/vat/05_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu cam",
+   "speech": "Bé hãy chạm vào tổ chim màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_10.webp",
+    "img:images/bip/mau_sac/vat/05_05.webp",
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu cam",
+   "speech": "Bé hãy chạm vào cúc áo màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/00_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh dương",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu tím",
+   "speech": "Bé hãy chạm vào tổ chim màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu nâu",
+   "speech": "Bé hãy chạm vào bông hoa màu nâu",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_01.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu hồng",
+   "speech": "Bé hãy chạm vào bông hoa màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu tím",
+   "speech": "Bé hãy chạm vào tổ chim màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/05_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu tím",
+   "speech": "Bé hãy chạm vào quả trứng màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu nâu",
+   "speech": "Bé hãy chạm vào bông hoa màu nâu",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_11.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp",
+    "img:images/bip/mau_sac/vat/02_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu hồng",
+   "speech": "Bé hãy chạm vào chiếc váy màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_07.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu hồng",
+   "speech": "Bé hãy chạm vào tổ chim màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_05.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/05_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu cam",
+   "speech": "Bé hãy chạm vào tổ chim màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_10.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/05_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu cam",
+   "speech": "Bé hãy chạm vào bông hoa màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh lá",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu hồng",
+   "speech": "Bé hãy chạm vào quả trứng màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu xanh dương",
+   "speech": "Bé hãy chạm vào cúc áo màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu cam",
+   "speech": "Bé hãy chạm vào bông hoa màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_01.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu nâu",
+   "speech": "Bé hãy chạm vào bông hoa màu nâu",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_11.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu hồng",
+   "speech": "Bé hãy chạm vào chiếc váy màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_07.webp",
+    "img:images/bip/mau_sac/vat/06_00.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu cam",
+   "speech": "Bé hãy chạm vào quả trứng màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu vàng",
+   "speech": "Bé hãy chạm vào bông hoa màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_11.webp",
+    "img:images/bip/mau_sac/vat/02_00.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu tím",
+   "speech": "Bé hãy chạm vào bông hoa màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu tím",
+   "speech": "Bé hãy chạm vào quả trứng màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu đỏ",
+   "speech": "Bé hãy chạm vào chiếc váy màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_00.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu đỏ",
+   "speech": "Bé hãy chạm vào cúc áo màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_02.webp",
+    "img:images/bip/mau_sac/vat/00_03.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu cam",
+   "speech": "Bé hãy chạm vào tổ chim màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_10.webp",
+    "img:images/bip/mau_sac/vat/05_05.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu đỏ",
+   "speech": "Bé hãy chạm vào cúc áo màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_02.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu vàng",
+   "speech": "Bé hãy chạm vào cúc áo màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu hồng",
+   "speech": "Bé hãy chạm vào cúc áo màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_03.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu xanh dương",
+   "speech": "Bé hãy chạm vào chiếc váy màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_07.webp",
+    "img:images/bip/mau_sac/vat/06_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu tím",
+   "speech": "Bé hãy chạm vào chiếc váy màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/06_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu tím",
+   "speech": "Bé hãy chạm vào tổ chim màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu hồng",
+   "speech": "Bé hãy chạm vào chiếc váy màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_07.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu tím",
+   "speech": "Bé hãy chạm vào cúc áo màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu vàng",
+   "speech": "Bé hãy chạm vào quả trứng màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu tím",
+   "speech": "Bé hãy chạm vào chiếc váy màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu hồng",
+   "speech": "Bé hãy chạm vào cúc áo màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_03.webp",
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu tím",
+   "speech": "Bé hãy chạm vào tổ chim màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_10.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh dương",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu vàng",
+   "speech": "Bé hãy chạm vào quả trứng màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu xanh lá",
+   "speech": "Bé hãy chạm vào chiếc váy màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/06_00.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu hồng",
+   "speech": "Bé hãy chạm vào tổ chim màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_05.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/05_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu vàng",
+   "speech": "Bé hãy chạm vào bông hoa màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_11.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu tím",
+   "speech": "Bé hãy chạm vào quả trứng màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu xanh dương",
+   "speech": "Bé hãy chạm vào chiếc váy màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu tím",
+   "speech": "Bé hãy chạm vào chiếc váy màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu xanh lá",
+   "speech": "Bé hãy chạm vào chiếc váy màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/06_07.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh dương",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu vàng",
+   "speech": "Bé hãy chạm vào chiếc váy màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/06_00.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu xanh dương",
+   "speech": "Bé hãy chạm vào bông hoa màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_08.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu xanh lá",
+   "speech": "Bé hãy chạm vào chiếc váy màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/06_07.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu cam",
+   "speech": "Bé hãy chạm vào quả trứng màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu tím",
+   "speech": "Bé hãy chạm vào cúc áo màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu đỏ",
+   "speech": "Bé hãy chạm vào chiếc váy màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_00.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu xanh lá",
+   "speech": "Bé hãy chạm vào tổ chim màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_01.webp",
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu xanh dương",
+   "speech": "Bé hãy chạm vào tổ chim màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp",
+    "img:images/bip/mau_sac/vat/05_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu cam",
+   "speech": "Bé hãy chạm vào bông hoa màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_01.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu nâu",
+   "speech": "Bé hãy chạm vào bông hoa màu nâu",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu tím",
+   "speech": "Bé hãy chạm vào quả trứng màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu đen",
+   "speech": "Bé hãy chạm vào tổ chim màu đen",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu cam",
+   "speech": "Bé hãy chạm vào quả trứng màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu xanh dương",
+   "speech": "Bé hãy chạm vào chiếc váy màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_07.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh dương",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu cam",
+   "speech": "Bé hãy chạm vào cúc áo màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/00_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu hồng",
+   "speech": "Bé hãy chạm vào tổ chim màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_05.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/05_01.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu tím",
+   "speech": "Bé hãy chạm vào tổ chim màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/05_01.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu cam",
+   "speech": "Bé hãy chạm vào tổ chim màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_10.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/05_00.webp",
+    "img:images/bip/mau_sac/vat/05_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu nâu",
+   "speech": "Bé hãy chạm vào cúc áo màu nâu",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu vàng",
+   "speech": "Bé hãy chạm vào quả trứng màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu vàng",
+   "speech": "Bé hãy chạm vào chiếc váy màu vàng",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh lá",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu tím",
+   "speech": "Bé hãy chạm vào bông hoa màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_11.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh lá",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu xanh lá",
+   "speech": "Bé hãy chạm vào bông hoa màu xanh lá",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_01.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_11.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu đỏ",
+   "speech": "Bé hãy chạm vào quả trứng màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu nâu",
+   "speech": "Bé hãy chạm vào cúc áo màu nâu",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/00_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu đỏ",
+   "speech": "Bé hãy chạm vào bông hoa màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_00.webp",
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_11.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tổ chim màu cam",
+   "speech": "Bé hãy chạm vào tổ chim màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_10.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu cam",
+   "speech": "Bé hãy chạm vào cúc áo màu cam",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/00_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu hồng",
+   "speech": "Bé hãy chạm vào chiếc váy màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_07.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu đỏ",
+   "speech": "Bé hãy chạm vào chiếc váy màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_00.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu đỏ",
+   "speech": "Bé hãy chạm vào bông hoa màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_00.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_11.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu xanh dương",
+   "speech": "Bé hãy chạm vào chiếc váy màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/06_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu hồng",
+   "speech": "Bé hãy chạm vào bông hoa màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc váy màu xanh dương",
+   "speech": "Bé hãy chạm vào chiếc váy màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/06_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu xanh dương",
+   "speech": "Bé hãy chạm vào cúc áo màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/00_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu xanh dương",
+   "speech": "Bé hãy chạm vào quả trứng màu xanh dương",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cúc áo màu đỏ",
+   "speech": "Bé hãy chạm vào cúc áo màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_02.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu nâu",
+   "speech": "Bé hãy chạm vào bông hoa màu nâu",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu nâu",
+   "speech": "Bé hãy chạm vào bông hoa màu nâu",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_11.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu tím",
+   "speech": "Bé hãy chạm vào bông hoa màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_00.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp",
+    "img:images/bip/mau_sac/vat/02_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu tím",
+   "speech": "Bé hãy chạm vào quả trứng màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu hồng",
+   "speech": "Bé hãy chạm vào quả trứng màu hồng",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu tím",
+   "speech": "Bé hãy chạm vào quả trứng màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa màu đỏ",
+   "speech": "Bé hãy chạm vào bông hoa màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_00.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu đỏ",
+   "speech": "Bé hãy chạm vào quả trứng màu đỏ",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_07.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả trứng màu tím",
+   "speech": "Bé hãy chạm vào quả trứng màu tím",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh dương?",
+   "speech": "Hình nào có màu xanh dương?",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/08_02.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu đỏ?",
+   "speech": "Hình nào có màu đỏ?",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_00.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/00_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu cam?",
+   "speech": "Hình nào có màu cam?",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_10.webp",
+    "img:images/bip/mau_sac/vat/08_09.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu đỏ?",
+   "speech": "Hình nào có màu đỏ?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_00.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu nâu?",
+   "speech": "Hình nào có màu nâu?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/01_02.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/08_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu vàng?",
+   "speech": "Hình nào có màu vàng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_11.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/07_00.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu tím?",
+   "speech": "Hình nào có màu tím?",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/02_11.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/04_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu nâu?",
+   "speech": "Hình nào có màu nâu?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/04_04.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh dương?",
+   "speech": "Hình nào có màu xanh dương?",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/08_10.webp",
+    "img:images/bip/mau_sac/vat/08_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu cam?",
+   "speech": "Hình nào có màu cam?",
+   "options": [
+    "img:images/bip/mau_sac/vat/04_04.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/08_13.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu cam?",
+   "speech": "Hình nào có màu cam?",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_10.webp",
+    "img:images/bip/mau_sac/vat/08_09.webp",
+    "img:images/bip/mau_sac/vat/05_05.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu đỏ?",
+   "speech": "Hình nào có màu đỏ?",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu nâu?",
+   "speech": "Hình nào có màu nâu?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/05_00.webp",
+    "img:images/bip/mau_sac/vat/08_07.webp",
+    "img:images/bip/mau_sac/vat/05_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh lá?",
+   "speech": "Hình nào có màu xanh lá?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_07.webp",
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/02_11.webp",
+    "img:images/bip/mau_sac/vat/08_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh dương?",
+   "speech": "Hình nào có màu xanh dương?",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/00_02.webp",
+    "img:images/bip/mau_sac/vat/08_05.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu vàng?",
+   "speech": "Hình nào có màu vàng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu đỏ?",
+   "speech": "Hình nào có màu đỏ?",
+   "options": [
+    "img:images/bip/mau_sac/vat/01_00.webp",
+    "img:images/bip/mau_sac/vat/08_07.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu nâu?",
+   "speech": "Hình nào có màu nâu?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/01_05.webp",
+    "img:images/bip/mau_sac/vat/07_00.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu hồng?",
+   "speech": "Hình nào có màu hồng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_03.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/01_00.webp",
+    "img:images/bip/mau_sac/vat/00_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh dương?",
+   "speech": "Hình nào có màu xanh dương?",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/01_05.webp",
+    "img:images/bip/mau_sac/vat/06_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu vàng?",
+   "speech": "Hình nào có màu vàng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_10.webp",
+    "img:images/bip/mau_sac/vat/07_01.webp",
+    "img:images/bip/mau_sac/vat/07_00.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu tím?",
+   "speech": "Hình nào có màu tím?",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu tím?",
+   "speech": "Hình nào có màu tím?",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/01_02.webp",
+    "img:images/bip/mau_sac/vat/01_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu hồng?",
+   "speech": "Hình nào có màu hồng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_03.webp",
+    "img:images/bip/mau_sac/vat/08_10.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/08_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu hồng?",
+   "speech": "Hình nào có màu hồng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_07.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/08_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu nâu?",
+   "speech": "Hình nào có màu nâu?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/08_14.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu đỏ?",
+   "speech": "Hình nào có màu đỏ?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_02.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp",
+    "img:images/bip/mau_sac/vat/08_07.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu vàng?",
+   "speech": "Hình nào có màu vàng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_11.webp",
+    "img:images/bip/mau_sac/vat/00_01.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu hồng?",
+   "speech": "Hình nào có màu hồng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_03.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/01_02.webp",
+    "img:images/bip/mau_sac/vat/05_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu tím?",
+   "speech": "Hình nào có màu tím?",
+   "options": [
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/08_00.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/05_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh lá?",
+   "speech": "Hình nào có màu xanh lá?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_00.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/06_04.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh dương?",
+   "speech": "Hình nào có màu xanh dương?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_04.webp",
+    "img:images/bip/mau_sac/vat/02_00.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/07_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu tím?",
+   "speech": "Hình nào có màu tím?",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/02_04.webp",
+    "img:images/bip/mau_sac/vat/08_06.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu cam?",
+   "speech": "Hình nào có màu cam?",
+   "options": [
+    "img:images/bip/mau_sac/vat/07_01.webp",
+    "img:images/bip/mau_sac/vat/06_03.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu vàng?",
+   "speech": "Hình nào có màu vàng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_13.webp",
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/04_00.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu vàng?",
+   "speech": "Hình nào có màu vàng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_14.webp",
+    "img:images/bip/mau_sac/vat/01_02.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/00_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu nâu?",
+   "speech": "Hình nào có màu nâu?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/03_02.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh dương?",
+   "speech": "Hình nào có màu xanh dương?",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_08.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/01_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu đỏ?",
+   "speech": "Hình nào có màu đỏ?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_01.webp",
+    "img:images/bip/mau_sac/vat/08_13.webp",
+    "img:images/bip/mau_sac/vat/04_04.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh dương?",
+   "speech": "Hình nào có màu xanh dương?",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/08_07.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu hồng?",
+   "speech": "Hình nào có màu hồng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/08_05.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/02_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh lá?",
+   "speech": "Hình nào có màu xanh lá?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_05.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu vàng?",
+   "speech": "Hình nào có màu vàng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_12.webp",
+    "img:images/bip/mau_sac/vat/08_02.webp",
+    "img:images/bip/mau_sac/vat/07_01.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh lá?",
+   "speech": "Hình nào có màu xanh lá?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_08.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/02_06.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu nâu?",
+   "speech": "Hình nào có màu nâu?",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/08_07.webp",
+    "img:images/bip/mau_sac/vat/00_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh lá?",
+   "speech": "Hình nào có màu xanh lá?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_08.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/03_10.webp",
+    "img:images/bip/mau_sac/vat/05_04.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu tím?",
+   "speech": "Hình nào có màu tím?",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_06.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_03.webp",
+    "img:images/bip/mau_sac/vat/08_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu cam?",
+   "speech": "Hình nào có màu cam?",
+   "options": [
+    "img:images/bip/mau_sac/vat/05_10.webp",
+    "img:images/bip/mau_sac/vat/08_02.webp",
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu cam?",
+   "speech": "Hình nào có màu cam?",
+   "options": [
+    "img:images/bip/mau_sac/vat/04_04.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/05_06.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu hồng?",
+   "speech": "Hình nào có màu hồng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_03.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp",
+    "img:images/bip/mau_sac/vat/01_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh dương?",
+   "speech": "Hình nào có màu xanh dương?",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_05.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp",
+    "img:images/bip/mau_sac/vat/08_09.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh lá?",
+   "speech": "Hình nào có màu xanh lá?",
+   "options": [
+    "img:images/bip/mau_sac/vat/06_02.webp",
+    "img:images/bip/mau_sac/vat/02_08.webp",
+    "img:images/bip/mau_sac/vat/08_01.webp",
+    "img:images/bip/mau_sac/vat/05_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu nâu?",
+   "speech": "Hình nào có màu nâu?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/08_11.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/01_00.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu vàng?",
+   "speech": "Hình nào có màu vàng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_06.webp",
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/08_08.webp",
+    "img:images/bip/mau_sac/vat/08_02.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu nâu?",
+   "speech": "Hình nào có màu nâu?",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/02_00.webp",
+    "img:images/bip/mau_sac/vat/03_06.webp",
+    "img:images/bip/mau_sac/vat/07_01.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu nâu?",
+   "speech": "Hình nào có màu nâu?",
+   "options": [
+    "img:images/bip/mau_sac/vat/02_02.webp",
+    "img:images/bip/mau_sac/vat/03_08.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/03_03.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu xanh lá?",
+   "speech": "Hình nào có màu xanh lá?",
+   "options": [
+    "img:images/bip/mau_sac/vat/08_07.webp",
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu hồng?",
+   "speech": "Hình nào có màu hồng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/07_00.webp",
+    "img:images/bip/mau_sac/vat/05_02.webp",
+    "img:images/bip/mau_sac/vat/03_04.webp",
+    "img:images/bip/mau_sac/vat/02_10.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu vàng?",
+   "speech": "Hình nào có màu vàng?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_06.webp",
+    "img:images/bip/mau_sac/vat/08_01.webp",
+    "img:images/bip/mau_sac/vat/06_01.webp",
+    "img:images/bip/mau_sac/vat/05_05.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào có màu nâu?",
+   "speech": "Hình nào có màu nâu?",
+   "options": [
+    "img:images/bip/mau_sac/vat/00_07.webp",
+    "img:images/bip/mau_sac/vat/00_05.webp",
+    "img:images/bip/mau_sac/vat/02_00.webp",
+    "img:images/bip/mau_sac/vat/05_14.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  }
+ ]
+}

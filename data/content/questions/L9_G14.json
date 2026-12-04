@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Mê cung lớn",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Tìm đường đưa con vật tới đồ ăn trong mê cung 6×6",
+    "vi_du": "Đưa chú thỏ vượt qua các hàng cây tới củ cà rốt",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G14",
+  "mode": "generated",
+  "questions": []
+}

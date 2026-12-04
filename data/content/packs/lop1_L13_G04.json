@@ -1,0 +1,2264 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L13_G04",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 80 + 5 = ?",
+   "options": [
+    "82",
+    "83",
+    "85",
+    "87"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "80 + 5 = 85",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 52 + 1 = ?",
+   "options": [
+    "51",
+    "53",
+    "54",
+    "56"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "52 + 1 = 53",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 78 - 8 = ?",
+   "options": [
+    "68",
+    "70",
+    "72",
+    "73"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "78 - 8 = 70",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 90 - 50 = ?",
+   "options": [
+    "38",
+    "39",
+    "40",
+    "42"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "90 - 50 = 40",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 50 + 9 = ?",
+   "options": [
+    "56",
+    "57",
+    "59",
+    "61"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "50 + 9 = 59",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 34 + 5 = ?",
+   "options": [
+    "38",
+    "39",
+    "41",
+    "42"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "34 + 5 = 39",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 99 - 7 = ?",
+   "options": [
+    "89",
+    "90",
+    "92",
+    "94"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "99 - 7 = 92",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 - 10 = ?",
+   "options": [
+    "59",
+    "60",
+    "61",
+    "62"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "70 - 10 = 60",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 + 3 = ?",
+   "options": [
+    "72",
+    "73",
+    "74",
+    "75"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "70 + 3 = 73",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 68 + 1 = ?",
+   "options": [
+    "66",
+    "69",
+    "70",
+    "72"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "68 + 1 = 69",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 68 - 8 = ?",
+   "options": [
+    "57",
+    "58",
+    "60",
+    "62"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "68 - 8 = 60",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 20 - 10 = ?",
+   "options": [
+    "7",
+    "9",
+    "10",
+    "12"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "20 - 10 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 30 + 3 = ?",
+   "options": [
+    "30",
+    "31",
+    "33",
+    "36"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "30 + 3 = 33",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 10 + 7 = ?",
+   "options": [
+    "17",
+    "18",
+    "19",
+    "20"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "10 + 7 = 17",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 76 - 4 = ?",
+   "options": [
+    "69",
+    "70",
+    "72",
+    "73"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "76 - 4 = 72",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 80 - 70 = ?",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "80 - 70 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 + 6 = ?",
+   "options": [
+    "73",
+    "74",
+    "76",
+    "79"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "70 + 6 = 76",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 27 + 2 = ?",
+   "options": [
+    "27",
+    "29",
+    "30",
+    "31"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "27 + 2 = 29",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 54 - 4 = ?",
+   "options": [
+    "47",
+    "49",
+    "50",
+    "53"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "54 - 4 = 50",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 20 - 10 = ?",
+   "options": [
+    "7",
+    "8",
+    "10",
+    "12"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "20 - 10 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 50 + 1 = ?",
+   "options": [
+    "49",
+    "51",
+    "52",
+    "53"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "50 + 1 = 51",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 36 + 2 = ?",
+   "options": [
+    "35",
+    "37",
+    "38",
+    "39"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "36 + 2 = 38",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 92 - 1 = ?",
+   "options": [
+    "88",
+    "90",
+    "91",
+    "94"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "92 - 1 = 91",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 80 - 70 = ?",
+   "options": [
+    "7",
+    "9",
+    "10",
+    "13"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "80 - 70 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 + 7 = ?",
+   "options": [
+    "74",
+    "76",
+    "77",
+    "79"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "70 + 7 = 77",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 88 + 1 = ?",
+   "options": [
+    "88",
+    "89",
+    "90",
+    "91"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "88 + 1 = 89",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 25 - 2 = ?",
+   "options": [
+    "22",
+    "23",
+    "25",
+    "26"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "25 - 2 = 23",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 - 20 = ?",
+   "options": [
+    "17",
+    "20",
+    "21",
+    "22"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "40 - 20 = 20",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 60 + 4 = ?",
+   "options": [
+    "62",
+    "63",
+    "64",
+    "65"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "60 + 4 = 64",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 12 + 3 = ?",
+   "options": [
+    "14",
+    "15",
+    "16",
+    "18"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "12 + 3 = 15",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 49 - 4 = ?",
+   "options": [
+    "42",
+    "44",
+    "45",
+    "48"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "49 - 4 = 45",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 90 - 10 = ?",
+   "options": [
+    "78",
+    "80",
+    "81",
+    "83"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "90 - 10 = 80",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 50 + 8 = ?",
+   "options": [
+    "58",
+    "59",
+    "60",
+    "61"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "50 + 8 = 58",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 81 + 5 = ?",
+   "options": [
+    "83",
+    "86",
+    "87",
+    "88"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "81 + 5 = 86",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 58 - 6 = ?",
+   "options": [
+    "52",
+    "53",
+    "54",
+    "55"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "58 - 6 = 52",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 30 - 10 = ?",
+   "options": [
+    "17",
+    "18",
+    "20",
+    "22"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "30 - 10 = 20",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 80 + 5 = ?",
+   "options": [
+    "83",
+    "84",
+    "85",
+    "88"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "80 + 5 = 85",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 30 + 6 = ?",
+   "options": [
+    "35",
+    "36",
+    "38",
+    "39"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "30 + 6 = 36",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 36 - 4 = ?",
+   "options": [
+    "30",
+    "32",
+    "33",
+    "35"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "36 - 4 = 32",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 50 - 20 = ?",
+   "options": [
+    "27",
+    "28",
+    "30",
+    "32"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "50 - 20 = 30",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 20 + 6 = ?",
+   "options": [
+    "23",
+    "26",
+    "28",
+    "29"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "20 + 6 = 26",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 49 + 0 = ?",
+   "options": [
+    "46",
+    "47",
+    "48",
+    "49"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "49 + 0 = 49",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 99 - 3 = ?",
+   "options": [
+    "94",
+    "95",
+    "96",
+    "97"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "99 - 3 = 96",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 - 10 = ?",
+   "options": [
+    "28",
+    "29",
+    "30",
+    "32"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "40 - 10 = 30",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 + 4 = ?",
+   "options": [
+    "71",
+    "73",
+    "74",
+    "76"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "70 + 4 = 74",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 74 + 1 = ?",
+   "options": [
+    "73",
+    "74",
+    "75",
+    "76"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "74 + 1 = 75",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 33 - 1 = ?",
+   "options": [
+    "31",
+    "32",
+    "33",
+    "35"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "33 - 1 = 32",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 - 20 = ?",
+   "options": [
+    "48",
+    "49",
+    "50",
+    "53"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "70 - 20 = 50",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 60 + 5 = ?",
+   "options": [
+    "63",
+    "64",
+    "65",
+    "68"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "60 + 5 = 65",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 18 + 1 = ?",
+   "options": [
+    "16",
+    "18",
+    "19",
+    "21"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "18 + 1 = 19",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 49 - 3 = ?",
+   "options": [
+    "43",
+    "45",
+    "46",
+    "49"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "49 - 3 = 46",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 30 - 10 = ?",
+   "options": [
+    "17",
+    "18",
+    "20",
+    "23"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "30 - 10 = 20",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 20 + 3 = ?",
+   "options": [
+    "22",
+    "23",
+    "24",
+    "25"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "20 + 3 = 23",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 57 + 2 = ?",
+   "options": [
+    "56",
+    "59",
+    "60",
+    "62"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "57 + 2 = 59",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 96 - 5 = ?",
+   "options": [
+    "90",
+    "91",
+    "92",
+    "94"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "96 - 5 = 91",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 - 10 = ?",
+   "options": [
+    "27",
+    "29",
+    "30",
+    "32"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "40 - 10 = 30",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 + 6 = ?",
+   "options": [
+    "75",
+    "76",
+    "77",
+    "79"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "70 + 6 = 76",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 31 + 1 = ?",
+   "options": [
+    "29",
+    "31",
+    "32",
+    "33"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "31 + 1 = 32",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 42 - 2 = ?",
+   "options": [
+    "37",
+    "39",
+    "40",
+    "41"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "42 - 2 = 40",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 90 - 80 = ?",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "90 - 80 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 + 1 = ?",
+   "options": [
+    "38",
+    "41",
+    "42",
+    "43"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "40 + 1 = 41",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 16 + 2 = ?",
+   "options": [
+    "15",
+    "18",
+    "19",
+    "20"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "16 + 2 = 18",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 53 - 3 = ?",
+   "options": [
+    "47",
+    "48",
+    "49",
+    "50"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "53 - 3 = 50",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 - 30 = ?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "12"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "40 - 30 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 + 7 = ?",
+   "options": [
+    "74",
+    "75",
+    "77",
+    "78"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "70 + 7 = 77",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 52 + 4 = ?",
+   "options": [
+    "54",
+    "56",
+    "58",
+    "59"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "52 + 4 = 56",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 26 - 5 = ?",
+   "options": [
+    "20",
+    "21",
+    "22",
+    "23"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "26 - 5 = 21",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 - 30 = ?",
+   "options": [
+    "7",
+    "10",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "40 - 30 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 60 + 4 = ?",
+   "options": [
+    "61",
+    "63",
+    "64",
+    "66"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "60 + 4 = 64",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 79 + 0 = ?",
+   "options": [
+    "77",
+    "79",
+    "80",
+    "82"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "79 + 0 = 79",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 92 - 2 = ?",
+   "options": [
+    "88",
+    "90",
+    "91",
+    "92"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "92 - 2 = 90",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 - 40 = ?",
+   "options": [
+    "27",
+    "28",
+    "30",
+    "32"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "70 - 40 = 30",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 80 + 3 = ?",
+   "options": [
+    "80",
+    "81",
+    "83",
+    "84"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "80 + 3 = 83",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 39 + 0 = ?",
+   "options": [
+    "37",
+    "38",
+    "39",
+    "40"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "39 + 0 = 39",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 89 - 5 = ?",
+   "options": [
+    "81",
+    "82",
+    "84",
+    "85"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "89 - 5 = 84",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 60 - 10 = ?",
+   "options": [
+    "47",
+    "49",
+    "50",
+    "53"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "60 - 10 = 50",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 + 4 = ?",
+   "options": [
+    "73",
+    "74",
+    "76",
+    "77"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "70 + 4 = 74",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 30 + 7 = ?",
+   "options": [
+    "36",
+    "37",
+    "38",
+    "40"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "30 + 7 = 37",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 27 - 4 = ?",
+   "options": [
+    "20",
+    "22",
+    "23",
+    "25"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "27 - 4 = 23",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 - 10 = ?",
+   "options": [
+    "27",
+    "28",
+    "30",
+    "33"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "40 - 10 = 30",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 + 4 = ?",
+   "options": [
+    "71",
+    "72",
+    "74",
+    "77"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "70 + 4 = 74",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 42 + 7 = ?",
+   "options": [
+    "47",
+    "49",
+    "50",
+    "52"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "42 + 7 = 49",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 69 - 8 = ?",
+   "options": [
+    "60",
+    "61",
+    "63",
+    "64"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "69 - 8 = 61",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 - 10 = ?",
+   "options": [
+    "27",
+    "30",
+    "31",
+    "33"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "40 - 10 = 30",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 + 5 = ?",
+   "options": [
+    "43",
+    "44",
+    "45",
+    "46"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "40 + 5 = 45",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 74 + 1 = ?",
+   "options": [
+    "72",
+    "73",
+    "75",
+    "78"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "74 + 1 = 75",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 48 - 6 = ?",
+   "options": [
+    "39",
+    "42",
+    "44",
+    "45"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "48 - 6 = 42",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 30 - 10 = ?",
+   "options": [
+    "17",
+    "19",
+    "20",
+    "21"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "30 - 10 = 20",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 60 + 2 = ?",
+   "options": [
+    "60",
+    "61",
+    "62",
+    "65"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "60 + 2 = 62",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 25 + 2 = ?",
+   "options": [
+    "24",
+    "25",
+    "27",
+    "28"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "25 + 2 = 27",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 72 - 2 = ?",
+   "options": [
+    "67",
+    "68",
+    "70",
+    "73"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "72 - 2 = 70",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 - 10 = ?",
+   "options": [
+    "57",
+    "58",
+    "60",
+    "61"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "70 - 10 = 60",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 80 + 8 = ?",
+   "options": [
+    "86",
+    "87",
+    "88",
+    "89"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "80 + 8 = 88",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 75 + 3 = ?",
+   "options": [
+    "76",
+    "78",
+    "79",
+    "81"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "75 + 3 = 78",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 39 - 7 = ?",
+   "options": [
+    "29",
+    "31",
+    "32",
+    "35"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "39 - 7 = 32",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 50 - 40 = ?",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "50 - 40 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 80 + 7 = ?",
+   "options": [
+    "84",
+    "86",
+    "87",
+    "88"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "80 + 7 = 87",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 71 + 5 = ?",
+   "options": [
+    "75",
+    "76",
+    "78",
+    "79"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "71 + 5 = 76",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 46 - 6 = ?",
+   "options": [
+    "38",
+    "39",
+    "40",
+    "42"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "46 - 6 = 40",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 20 - 10 = ?",
+   "options": [
+    "8",
+    "10",
+    "11",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "20 - 10 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 20 + 6 = ?",
+   "options": [
+    "24",
+    "26",
+    "27",
+    "29"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "20 + 6 = 26",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 52 + 4 = ?",
+   "options": [
+    "53",
+    "56",
+    "58",
+    "59"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "52 + 4 = 56",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 43 - 3 = ?",
+   "options": [
+    "37",
+    "40",
+    "41",
+    "42"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "43 - 3 = 40",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 80 - 10 = ?",
+   "options": [
+    "68",
+    "69",
+    "70",
+    "73"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "80 - 10 = 70",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 60 + 3 = ?",
+   "options": [
+    "60",
+    "63",
+    "64",
+    "66"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "60 + 3 = 63",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 21 + 6 = ?",
+   "options": [
+    "25",
+    "26",
+    "27",
+    "30"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "21 + 6 = 27",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 86 - 5 = ?",
+   "options": [
+    "78",
+    "79",
+    "81",
+    "82"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "86 - 5 = 81",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 30 - 20 = ?",
+   "options": [
+    "9",
+    "10",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "30 - 20 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 + 5 = ?",
+   "options": [
+    "44",
+    "45",
+    "46",
+    "47"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "40 + 5 = 45",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 58 + 1 = ?",
+   "options": [
+    "58",
+    "59",
+    "61",
+    "62"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "58 + 1 = 59",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 48 - 4 = ?",
+   "options": [
+    "42",
+    "44",
+    "45",
+    "46"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "48 - 4 = 44",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 20 - 10 = ?",
+   "options": [
+    "7",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "20 - 10 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 60 + 7 = ?",
+   "options": [
+    "67",
+    "68",
+    "69",
+    "70"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "60 + 7 = 67",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 39 + 0 = ?",
+   "options": [
+    "39",
+    "40",
+    "41",
+    "42"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "39 + 0 = 39",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 98 - 5 = ?",
+   "options": [
+    "93",
+    "94",
+    "95",
+    "96"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "98 - 5 = 93",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 20 - 10 = ?",
+   "options": [
+    "8",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "20 - 10 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 80 + 3 = ?",
+   "options": [
+    "83",
+    "84",
+    "85",
+    "86"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "80 + 3 = 83",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 34 + 2 = ?",
+   "options": [
+    "33",
+    "34",
+    "36",
+    "38"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "34 + 2 = 36",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 34 - 4 = ?",
+   "options": [
+    "27",
+    "30",
+    "31",
+    "33"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "34 - 4 = 30",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 - 30 = ?",
+   "options": [
+    "8",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "40 - 30 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 60 + 7 = ?",
+   "options": [
+    "66",
+    "67",
+    "68",
+    "69"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "60 + 7 = 67",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 23 + 2 = ?",
+   "options": [
+    "22",
+    "25",
+    "27",
+    "28"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "23 + 2 = 25",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 61 - 1 = ?",
+   "options": [
+    "57",
+    "59",
+    "60",
+    "62"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "61 - 1 = 60",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 20 - 10 = ?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "20 - 10 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 30 + 8 = ?",
+   "options": [
+    "36",
+    "38",
+    "39",
+    "41"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "30 + 8 = 38",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 36 + 3 = ?",
+   "options": [
+    "37",
+    "38",
+    "39",
+    "42"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "36 + 3 = 39",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 49 - 1 = ?",
+   "options": [
+    "47",
+    "48",
+    "49",
+    "50"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "49 - 1 = 48",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 - 30 = ?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "13"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "40 - 30 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 10 + 3 = ?",
+   "options": [
+    "10",
+    "12",
+    "13",
+    "16"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "10 + 3 = 13",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 17 + 1 = ?",
+   "options": [
+    "15",
+    "16",
+    "18",
+    "19"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "17 + 1 = 18",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 74 - 2 = ?",
+   "options": [
+    "69",
+    "72",
+    "73",
+    "74"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "74 - 2 = 72",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 90 - 40 = ?",
+   "options": [
+    "47",
+    "50",
+    "52",
+    "53"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "90 - 40 = 50",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 + 2 = ?",
+   "options": [
+    "69",
+    "70",
+    "72",
+    "74"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "70 + 2 = 72",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 49 + 0 = ?",
+   "options": [
+    "48",
+    "49",
+    "50",
+    "51"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "49 + 0 = 49",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 66 - 5 = ?",
+   "options": [
+    "61",
+    "62",
+    "63",
+    "64"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "66 - 5 = 61",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 30 - 20 = ?",
+   "options": [
+    "9",
+    "10",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "30 - 20 = 10",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 + 2 = ?",
+   "options": [
+    "40",
+    "41",
+    "42",
+    "45"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "40 + 2 = 42",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 68 + 1 = ?",
+   "options": [
+    "67",
+    "69",
+    "70",
+    "71"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "68 + 1 = 69",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 68 - 3 = ?",
+   "options": [
+    "63",
+    "65",
+    "67",
+    "68"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "68 - 3 = 65",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 30 - 10 = ?",
+   "options": [
+    "17",
+    "19",
+    "20",
+    "21"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "30 - 10 = 20",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 40 + 8 = ?",
+   "options": [
+    "45",
+    "46",
+    "48",
+    "49"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "40 + 8 = 48",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 72 + 1 = ?",
+   "options": [
+    "70",
+    "73",
+    "75",
+    "76"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "72 + 1 = 73",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 25 - 4 = ?",
+   "options": [
+    "20",
+    "21",
+    "22",
+    "24"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "25 - 4 = 21",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 50 - 20 = ?",
+   "options": [
+    "27",
+    "29",
+    "30",
+    "31"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "50 - 20 = 30",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 50 + 6 = ?",
+   "options": [
+    "56",
+    "57",
+    "58",
+    "59"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "50 + 6 = 56",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 43 + 4 = ?",
+   "options": [
+    "44",
+    "45",
+    "46",
+    "47"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "43 + 4 = 47",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 21 - 1 = ?",
+   "options": [
+    "18",
+    "20",
+    "21",
+    "22"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "21 - 1 = 20",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 70 - 40 = ?",
+   "options": [
+    "27",
+    "30",
+    "32",
+    "33"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "70 - 40 = 30",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 50 + 9 = ?",
+   "options": [
+    "56",
+    "59",
+    "60",
+    "61"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "50 + 9 = 59",
+   "do_kho": 2,
+   "loai": "tinh_toan"
+  },
+  {
+   "type": "choice",
+   "prompt": "Tính nhẩm: 11 + 8 = ?",
+   "options": [
+    "17",
+    "18",
+    "19",
+    "20"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "11 + 8 = 19",
+   "do_kho": 3,
+   "loai": "tinh_toan"
+  }
+ ]
+}

@@ -1,0 +1,2296 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình sách (BIP KIDS)",
+  "nguon": [
+   "tool/bip/library.json"
+  ],
+  "ghi_chu": "Hình cắt từ các sách tìm bóng, gán nhóm/tên bằng tay; câu hỏi dựng lại theo các dạng bài trong thư mục sách.",
+  "tao_boi": "tool/bip/extract.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L1_G12",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con ong",
+   "speech": "Bé hãy chạm vào con ong",
+   "options": [
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con bọ",
+   "speech": "Bé hãy chạm vào con bọ",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/00_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chim công",
+   "speech": "Bé hãy chạm vào chim công",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/21_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con dơi",
+   "speech": "Bé hãy chạm vào con dơi",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/02_hinh.webp",
+    "img:images/bip/tim_bong/do_an/20_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/47_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào gấu trúc",
+   "speech": "Bé hãy chạm vào gấu trúc",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/02_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/08_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con gà",
+   "speech": "Bé hãy chạm vào con gà",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/13_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào gấu koala",
+   "speech": "Bé hãy chạm vào gấu koala",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/05_hinh.webp",
+    "img:images/bip/tim_bong/do_an/18_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/19_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con cáo",
+   "speech": "Bé hãy chạm vào con cáo",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con ếch",
+   "speech": "Bé hãy chạm vào con ếch",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/07_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con voi",
+   "speech": "Bé hãy chạm vào con voi",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/18_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con hươu",
+   "speech": "Bé hãy chạm vào con hươu",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/09_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con ngựa",
+   "speech": "Bé hãy chạm vào con ngựa",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/18_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con thỏ",
+   "speech": "Bé hãy chạm vào con thỏ",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/do_an/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con cừu",
+   "speech": "Bé hãy chạm vào con cừu",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/00_hinh.webp",
+    "img:images/bip/tim_bong/do_an/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chim cánh cụt",
+   "speech": "Bé hãy chạm vào chim cánh cụt",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/13_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/13_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con cú",
+   "speech": "Bé hãy chạm vào con cú",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/14_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con gấu",
+   "speech": "Bé hãy chạm vào con gấu",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/15_hinh.webp",
+    "img:images/bip/tim_bong/do_an/08_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con khỉ",
+   "speech": "Bé hãy chạm vào con khỉ",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/16_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con chuột",
+   "speech": "Bé hãy chạm vào con chuột",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+    "img:images/bip/tim_bong/do_an/10_hinh.webp",
+    "img:images/bip/tim_bong/do_an/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con hổ",
+   "speech": "Bé hãy chạm vào con hổ",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/41_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cá heo",
+   "speech": "Bé hãy chạm vào cá heo",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/30_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con mèo",
+   "speech": "Bé hãy chạm vào con mèo",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/31_hinh.webp",
+    "img:images/bip/tim_bong/do_an/22_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hà mã",
+   "speech": "Bé hãy chạm vào hà mã",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào dưa hấu",
+   "speech": "Bé hãy chạm vào dưa hấu",
+   "options": [
+    "img:images/bip/tim_bong/do_an/00_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/09_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/19_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bánh mì",
+   "speech": "Bé hãy chạm vào bánh mì",
+   "options": [
+    "img:images/bip/tim_bong/do_an/01_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/22_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào phô mai",
+   "speech": "Bé hãy chạm vào phô mai",
+   "options": [
+    "img:images/bip/tim_bong/do_an/03_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào nước cam",
+   "speech": "Bé hãy chạm vào nước cam",
+   "options": [
+    "img:images/bip/tim_bong/do_an/04_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/16_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/08_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bánh donut",
+   "speech": "Bé hãy chạm vào bánh donut",
+   "options": [
+    "img:images/bip/tim_bong/do_an/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào khoai tây chiên",
+   "speech": "Bé hãy chạm vào khoai tây chiên",
+   "options": [
+    "img:images/bip/tim_bong/do_an/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/04_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bánh hamburger",
+   "speech": "Bé hãy chạm vào bánh hamburger",
+   "options": [
+    "img:images/bip/tim_bong/do_an/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/14_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào kem ốc quế",
+   "speech": "Bé hãy chạm vào kem ốc quế",
+   "options": [
+    "img:images/bip/tim_bong/do_an/08_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/09_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bánh pizza",
+   "speech": "Bé hãy chạm vào bánh pizza",
+   "options": [
+    "img:images/bip/tim_bong/do_an/09_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/04_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cốc cà phê",
+   "speech": "Bé hãy chạm vào cốc cà phê",
+   "options": [
+    "img:images/bip/tim_bong/do_an/10_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bánh quy",
+   "speech": "Bé hãy chạm vào bánh quy",
+   "options": [
+    "img:images/bip/tim_bong/do_an/11_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/04_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tách trà",
+   "speech": "Bé hãy chạm vào tách trà",
+   "options": [
+    "img:images/bip/tim_bong/do_an/12_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả cà chua",
+   "speech": "Bé hãy chạm vào quả cà chua",
+   "options": [
+    "img:images/bip/tim_bong/do_an/13_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/06_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hũ mứt",
+   "speech": "Bé hãy chạm vào hũ mứt",
+   "options": [
+    "img:images/bip/tim_bong/do_an/14_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/21_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào xúc xích",
+   "speech": "Bé hãy chạm vào xúc xích",
+   "options": [
+    "img:images/bip/tim_bong/do_an/15_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/39_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả mâm xôi",
+   "speech": "Bé hãy chạm vào quả mâm xôi",
+   "options": [
+    "img:images/bip/tim_bong/do_an/16_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bỏng ngô",
+   "speech": "Bé hãy chạm vào bỏng ngô",
+   "options": [
+    "img:images/bip/tim_bong/do_an/17_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/21_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bánh cupcake",
+   "speech": "Bé hãy chạm vào bánh cupcake",
+   "options": [
+    "img:images/bip/tim_bong/do_an/18_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/13_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả dưa chuột",
+   "speech": "Bé hãy chạm vào quả dưa chuột",
+   "options": [
+    "img:images/bip/tim_bong/do_an/19_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bánh flan",
+   "speech": "Bé hãy chạm vào bánh flan",
+   "options": [
+    "img:images/bip/tim_bong/do_an/20_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/25_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả dâu tây",
+   "speech": "Bé hãy chạm vào quả dâu tây",
+   "options": [
+    "img:images/bip/tim_bong/do_an/21_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào sữa",
+   "speech": "Bé hãy chạm vào sữa",
+   "options": [
+    "img:images/bip/tim_bong/do_an/22_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/06_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào mật ong",
+   "speech": "Bé hãy chạm vào mật ong",
+   "options": [
+    "img:images/bip/tim_bong/do_an/23_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tuần lộc",
+   "speech": "Bé hãy chạm vào tuần lộc",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/09_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào thỏ trắng",
+   "speech": "Bé hãy chạm vào thỏ trắng",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/01_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/34_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bò xạ hương",
+   "speech": "Bé hãy chạm vào bò xạ hương",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/08_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chim hải âu",
+   "speech": "Bé hãy chạm vào chim hải âu",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/03_hinh.webp",
+    "img:images/bip/tim_bong/do_an/13_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cú tuyết",
+   "speech": "Bé hãy chạm vào cú tuyết",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/04_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cá voi",
+   "speech": "Bé hãy chạm vào cá voi",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/05_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/03_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hải mã",
+   "speech": "Bé hãy chạm vào hải mã",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/27_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cáo tuyết",
+   "speech": "Bé hãy chạm vào cáo tuyết",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/08_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/04_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào gấu bắc cực",
+   "speech": "Bé hãy chạm vào gấu bắc cực",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/09_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hải cẩu",
+   "speech": "Bé hãy chạm vào hải cẩu",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/36_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cây",
+   "speech": "Bé hãy chạm vào cây",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/00_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cái ô",
+   "speech": "Bé hãy chạm vào cái ô",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
+    "img:images/bip/tim_bong/do_an/11_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả lê",
+   "speech": "Bé hãy chạm vào quả lê",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/52_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chùm quả",
+   "speech": "Bé hãy chạm vào chùm quả",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/03_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/12_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào đám mây",
+   "speech": "Bé hãy chạm vào đám mây",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/04_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/11_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả táo",
+   "speech": "Bé hãy chạm vào quả táo",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/07_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả sồi",
+   "speech": "Bé hãy chạm vào quả sồi",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/06_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chiếc lá",
+   "speech": "Bé hãy chạm vào chiếc lá",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/02_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/04_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con nhím",
+   "speech": "Bé hãy chạm vào con nhím",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/08_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả bí ngô",
+   "speech": "Bé hãy chạm vào quả bí ngô",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/09_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/13_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào lá phong",
+   "speech": "Bé hãy chạm vào lá phong",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/11_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/09_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cây nấm",
+   "speech": "Bé hãy chạm vào cây nấm",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/02_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con sóc",
+   "speech": "Bé hãy chạm vào con sóc",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/16_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào đôi ủng",
+   "speech": "Bé hãy chạm vào đôi ủng",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/18_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào áo mưa",
+   "speech": "Bé hãy chạm vào áo mưa",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/17_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hạt dẻ",
+   "speech": "Bé hãy chạm vào hạt dẻ",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/18_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/02_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào ấm trà",
+   "speech": "Bé hãy chạm vào ấm trà",
+   "options": [
+    "img:images/bip/tim_bong/noi_bong/19_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/07_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/27_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào váy",
+   "speech": "Bé hãy chạm vào váy",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/49_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào áo phông",
+   "speech": "Bé hãy chạm vào áo phông",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/35_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quần yếm",
+   "speech": "Bé hãy chạm vào quần yếm",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào áo gile",
+   "speech": "Bé hãy chạm vào áo gile",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/03_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/18_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào mũ",
+   "speech": "Bé hãy chạm vào mũ",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/01_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào găng tay",
+   "speech": "Bé hãy chạm vào găng tay",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/27_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quần",
+   "speech": "Bé hãy chạm vào quần",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/06_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/04_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào mũ lông",
+   "speech": "Bé hãy chạm vào mũ lông",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/07_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/04_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/30_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào mũ len",
+   "speech": "Bé hãy chạm vào mũ len",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/08_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong/do_an/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chụp tai",
+   "speech": "Bé hãy chạm vào chụp tai",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/13_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào áo sơ mi",
+   "speech": "Bé hãy chạm vào áo sơ mi",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/03_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào áo len",
+   "speech": "Bé hãy chạm vào áo len",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/01_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quần đùi",
+   "speech": "Bé hãy chạm vào quần đùi",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/16_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào đôi tất",
+   "speech": "Bé hãy chạm vào đôi tất",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/10_hinh.webp",
+    "img:images/bip/tim_bong/do_an/22_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào áo khoác",
+   "speech": "Bé hãy chạm vào áo khoác",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/09_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/39_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bộ liền thân",
+   "speech": "Bé hãy chạm vào bộ liền thân",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/22_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào khăn quàng",
+   "speech": "Bé hãy chạm vào khăn quàng",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/do_an/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào áo phao",
+   "speech": "Bé hãy chạm vào áo phao",
+   "options": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/00_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/46_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bông hoa",
+   "speech": "Bé hãy chạm vào bông hoa",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/01_hinh.webp",
+    "img:images/bip/tim_bong/do_an/18_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con tàu",
+   "speech": "Bé hãy chạm vào con tàu",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong/do_an/17_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/30_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào nhà kho",
+   "speech": "Bé hãy chạm vào nhà kho",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/02_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chậu cây",
+   "speech": "Bé hãy chạm vào chậu cây",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/22_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chùm nho",
+   "speech": "Bé hãy chạm vào chùm nho",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/07_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/04_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào ngôi sao",
+   "speech": "Bé hãy chạm vào ngôi sao",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/08_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/04_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào kem que",
+   "speech": "Bé hãy chạm vào kem que",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/09_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/08_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào ô tô",
+   "speech": "Bé hãy chạm vào ô tô",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/02_hinh.webp",
+    "img:images/bip/tim_bong/do_an/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào ngôi nhà",
+   "speech": "Bé hãy chạm vào ngôi nhà",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào gấu bông",
+   "speech": "Bé hãy chạm vào gấu bông",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/12_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/27_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào trường học",
+   "speech": "Bé hãy chạm vào trường học",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/13_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/04_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào củ cà rốt",
+   "speech": "Bé hãy chạm vào củ cà rốt",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/14_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào củ khoai tây",
+   "speech": "Bé hãy chạm vào củ khoai tây",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/15_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình tam giác",
+   "speech": "Bé hãy chạm vào hình tam giác",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/18_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/34_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con rùa",
+   "speech": "Bé hãy chạm vào con rùa",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/21_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/33_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào búp bê",
+   "speech": "Bé hãy chạm vào búp bê",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/05_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào kẹo mút",
+   "speech": "Bé hãy chạm vào kẹo mút",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/16_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả chuối",
+   "speech": "Bé hãy chạm vào quả chuối",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/10_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/04_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả cam",
+   "speech": "Bé hãy chạm vào quả cam",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/30_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/04_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con rắn",
+   "speech": "Bé hãy chạm vào con rắn",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/19_hinh.webp",
+    "img:images/bip/tim_bong/do_an/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tàu hỏa",
+   "speech": "Bé hãy chạm vào tàu hỏa",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/33_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/27_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bắp ngô",
+   "speech": "Bé hãy chạm vào bắp ngô",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/34_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/21_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/21_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con bò",
+   "speech": "Bé hãy chạm vào con bò",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/35_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/39_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/27_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào trực thăng",
+   "speech": "Bé hãy chạm vào trực thăng",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/36_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào máy cày",
+   "speech": "Bé hãy chạm vào máy cày",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/37_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/16_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào ốc sên",
+   "speech": "Bé hãy chạm vào ốc sên",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/38_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/41_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con quay",
+   "speech": "Bé hãy chạm vào con quay",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả dứa",
+   "speech": "Bé hãy chạm vào quả dứa",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/08_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/08_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con bướm",
+   "speech": "Bé hãy chạm vào con bướm",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con cá",
+   "speech": "Bé hãy chạm vào con cá",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/43_hinh.webp",
+    "img:images/bip/tim_bong/do_an/18_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con cua",
+   "speech": "Bé hãy chạm vào con cua",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào mầm cây",
+   "speech": "Bé hãy chạm vào mầm cây",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/47_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong/do_an/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào gà trống",
+   "speech": "Bé hãy chạm vào gà trống",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/49_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào gậy bóng chày",
+   "speech": "Bé hãy chạm vào gậy bóng chày",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+    "img:images/bip/tim_bong/do_an/12_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào sâu xanh",
+   "speech": "Bé hãy chạm vào sâu xanh",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/51_hinh.webp",
+    "img:images/bip/tim_bong/do_an/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bọ rùa",
+   "speech": "Bé hãy chạm vào bọ rùa",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/52_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/08_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/22_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào kền kền",
+   "speech": "Bé hãy chạm vào kền kền",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/15_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào gà tây",
+   "speech": "Bé hãy chạm vào gà tây",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/02_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/15_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con cóc",
+   "speech": "Bé hãy chạm vào con cóc",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/03_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào cá sấu",
+   "speech": "Bé hãy chạm vào cá sấu",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/04_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp",
+    "img:images/bip/tim_bong/do_an/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào kỳ nhông",
+   "speech": "Bé hãy chạm vào kỳ nhông",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong/do_an/07_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào vẹt",
+   "speech": "Bé hãy chạm vào vẹt",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
+    "img:images/bip/tim_bong/do_an/21_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào đại bàng",
+   "speech": "Bé hãy chạm vào đại bàng",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/08_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/00_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình lục giác",
+   "speech": "Bé hãy chạm vào hình lục giác",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/00_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào mũi tên",
+   "speech": "Bé hãy chạm vào mũi tên",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/01_hinh.webp",
+    "img:images/bip/tim_bong2/05_6/00_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình tròn",
+   "speech": "Bé hãy chạm vào hình tròn",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/03_hinh.webp",
+    "img:images/bip/tim_bong/do_an/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/29_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào trái tim",
+   "speech": "Bé hãy chạm vào trái tim",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/05_hinh.webp",
+    "img:images/bip/tim_bong/do_an/16_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình bầu dục",
+   "speech": "Bé hãy chạm vào hình bầu dục",
+   "options": [
+    "img:images/bip/tim_bong2/03_4/06_hinh.webp",
+    "img:images/bip/tim_bong/do_an/04_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào khỉ đột",
+   "speech": "Bé hãy chạm vào khỉ đột",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/17_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/01_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào sư tử",
+   "speech": "Bé hãy chạm vào sư tử",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/02_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chuột túi",
+   "speech": "Bé hãy chạm vào chuột túi",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/10_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/15_hinh.webp",
+    "img:images/bip/tim_bong/do_an/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con vịt",
+   "speech": "Bé hãy chạm vào con vịt",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/02_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/04_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con sói",
+   "speech": "Bé hãy chạm vào con sói",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào chuồn chuồn",
+   "speech": "Bé hãy chạm vào chuồn chuồn",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/18_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/06_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào châu chấu",
+   "speech": "Bé hãy chạm vào châu chấu",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/09_hinh.webp",
+    "img:images/bip/tim_bong/do_an/10_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bọ cánh cứng",
+   "speech": "Bé hãy chạm vào bọ cánh cứng",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/03_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/13_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con lợn",
+   "speech": "Bé hãy chạm vào con lợn",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/do_an/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào sóc chuột",
+   "speech": "Bé hãy chạm vào sóc chuột",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/08_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con kiến",
+   "speech": "Bé hãy chạm vào con kiến",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hươu cao cổ",
+   "speech": "Bé hãy chạm vào hươu cao cổ",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tắc kè hoa",
+   "speech": "Bé hãy chạm vào tắc kè hoa",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/13_hinh.webp",
+    "img:images/bip/tim_bong/do_an/15_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con sâu",
+   "speech": "Bé hãy chạm vào con sâu",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/17_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/02_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào bạch tuộc",
+   "speech": "Bé hãy chạm vào bạch tuộc",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+    "img:images/bip/tim_bong/do_an/16_hinh.webp",
+    "img:images/bip/tim_bong/do_an/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con chim",
+   "speech": "Bé hãy chạm vào con chim",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/21_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/07_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào vượn cáo",
+   "speech": "Bé hãy chạm vào vượn cáo",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/22_hinh.webp",
+    "img:images/bip/tim_bong/do_an/19_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/08_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào tê giác",
+   "speech": "Bé hãy chạm vào tê giác",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào con dê",
+   "speech": "Bé hãy chạm vào con dê",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+    "img:images/bip/tim_bong/do_an/01_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/11_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả cà tím",
+   "speech": "Bé hãy chạm vào quả cà tím",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/05_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào ớt chuông",
+   "speech": "Bé hãy chạm vào ớt chuông",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/07_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/09_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào quả anh đào",
+   "speech": "Bé hãy chạm vào quả anh đào",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào đậu Hà Lan",
+   "speech": "Bé hãy chạm vào đậu Hà Lan",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/11_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/03_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào súp lơ xanh",
+   "speech": "Bé hãy chạm vào súp lơ xanh",
+   "options": [
+    "img:images/bip/tim_bong2/07_8/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/13_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "nghe_goi_ten"
+  }
+ ]
+}

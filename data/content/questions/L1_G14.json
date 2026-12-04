@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Cái bóng này của ai?",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Nhìn cái bóng đen, chọn hình màu có cùng hình dáng",
+    "vi_du": "Bóng có cái vòi dài: đó là con voi",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G14",
+  "mode": "generated",
+  "questions": []
+}

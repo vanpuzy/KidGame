@@ -1,0 +1,33 @@
+{
+  "_thong_tin": {
+    "cap_do": 1,
+    "ten_tro_choi": "Tìm con vật theo tiếng kêu hoặc tên gọi",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Chỉ/chạm vào đúng con vật trong tranh nông trại",
+    "vi_du": "Tìm chú bò sữa đang ăn cỏ trong bức tranh",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L1_G01",
+  "mode": "generated",
+  "questions": [
+    {
+      "type": "choice",
+      "prompt": "Con vật nào kêu “ùm bò”?",
+      "options": [
+        "🐄",
+        "🐶",
+        "🐱",
+        "🐷"
+      ],
+      "answer": "🐄",
+      "explain": "Bò sữa kêu “ùm bò”."
+    },
+    {
+      "type": "truefalse",
+      "prompt": "Con vật trong tranh là con mèo. Đúng hay sai?",
+      "picture": "🐶",
+      "answer": false,
+      "explain": "Đây là con chó."
+    }
+  ]
+}

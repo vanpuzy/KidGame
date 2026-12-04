@@ -1,3 +1,6 @@
+import 'dart:async';
+import 'dart:math';
+
 import 'package:audioplayers/audioplayers.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_tts/flutter_tts.dart';
@@ -37,10 +40,52 @@ class Audio {
   /// Bumped by every say/stop so a slow synthesis never plays late.
   int _seq = 0;
 
+  /// True while a voice line is being read: the buddy character moves its
+  /// mouth. When there is no voice it still "talks" for about as long as the
+  /// line would take, so the cartoon keeps working with the sound off.
+  final ValueNotifier<bool> speaking = ValueNotifier(false);
+  Timer? _talkTimer;
+
+  void _talkFor(String text, {bool slow = false}) {
+    _talkTimer?.cancel();
+    speaking.value = true;
+    // ~14 characters a second, a little slower for the turtle button.
+    final ms = (text.length * (slow ? 110 : 72)).clamp(900, 14000);
+    _talkTimer = Timer(Duration(milliseconds: ms), _quiet);
+  }
+
+  void _quiet() {
+    _talkTimer?.cancel();
+    speaking.value = false;
+  }
+
+  bool _hooked = false;
+  void _hook() {
+    if (_hooked) return;
+    _hooked = true;
+    try {
+      _tts.setStartHandler(() => speaking.value = true);
+      _tts.setCompletionHandler(_quiet);
+      _tts.setCancelHandler(_quiet);
+      _tts.setErrorHandler((_) => _quiet());
+    } catch (_) {}
+    _voice.onPlayerStateChanged.listen((st) {
+      // [stop] quiets the buddy itself; a late "stopped" event must not cut
+      // off the next line.
+      if (st == PlayerState.playing) {
+        _talkTimer?.cancel();
+        speaking.value = true;
+      } else if (st == PlayerState.completed) {
+        _quiet();
+      }
+    });
+  }
+
   /// Whether this device has a voice for [l] (best effort).
   bool hasDeviceVoice(Lang l) => !_voicesChecked || _deviceVoices.contains(l);
 
   Future<void> init() async {
+    _hook();
     try {
       await _tts.awaitSpeakCompletion(false);
     } catch (_) {}
@@ -65,11 +110,18 @@ class Audio {
   }
 
   Future<void> say(String text, {bool slow = false}) async {
-    if (!voiceOn) return;
     final t = normalizeSpeech(text, lang);
     if (t.isEmpty) return;
+    if (!voiceOn) {
+      _talkFor(t, slow: slow);
+      return;
+    }
+    _hook();
     await stop();
     final seq = _seq;
+    // The estimate keeps the mouth moving until the real voice reports in
+    // (and is the whole animation when no voice can be played).
+    _talkFor(t, slow: slow);
     if (lang == Lang.vi && piper.ready) {
       final path = await piper.synthesize(t, slow: slow);
       if (seq != _seq) return;
@@ -96,6 +148,9 @@ class Audio {
     }
     // No voice for this language: stay quiet rather than read it wrongly.
     if (!hasDeviceVoice(lang)) return;
+    // The device voice reports its own end; keep a generous safety net.
+    _talkTimer?.cancel();
+    _talkTimer = Timer(Duration(milliseconds: min(20000, 2000 + t.length * 150)), _quiet);
     try {
       await _tts.setLanguage(lang == Lang.en ? 'en-US' : 'vi-VN');
       await _tts.setSpeechRate(kIsWeb ? (slow ? 0.6 : 0.9) : (slow ? 0.3 : 0.45));
@@ -109,6 +164,7 @@ class Audio {
 
   Future<void> stop() async {
     _seq++;
+    _quiet();
     try {
       await _tts.stop();
     } catch (_) {}

@@ -1,0 +1,760 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L14_G04",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/0.webp",
+   "options": [
+    "Rễ",
+    "Hoa",
+    "Thân"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/1.webp",
+   "options": [
+    "Thân",
+    "Rễ",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/2.webp",
+   "options": [
+    "Lá",
+    "Thân",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/3.webp",
+   "options": [
+    "Hoa",
+    "Rễ",
+    "Thân"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/4.webp",
+   "options": [
+    "Quả",
+    "Thân",
+    "Lá"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/0.webp",
+   "options": [
+    "Rễ",
+    "Thân",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/1.webp",
+   "options": [
+    "Thân",
+    "Quả",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/2.webp",
+   "options": [
+    "Lá",
+    "Rễ",
+    "Thân"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/3.webp",
+   "options": [
+    "Hoa",
+    "Rễ",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/4.webp",
+   "options": [
+    "Quả",
+    "Thân",
+    "Lá"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/0.webp",
+   "options": [
+    "Rễ",
+    "Quả",
+    "Lá"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/1.webp",
+   "options": [
+    "Thân",
+    "Hoa",
+    "Rễ"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/2.webp",
+   "options": [
+    "Lá",
+    "Thân",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/3.webp",
+   "options": [
+    "Hoa",
+    "Lá",
+    "Rễ"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/4.webp",
+   "options": [
+    "Quả",
+    "Thân",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/0.webp",
+   "options": [
+    "Rễ",
+    "Quả",
+    "Lá"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/1.webp",
+   "options": [
+    "Thân",
+    "Rễ",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/2.webp",
+   "options": [
+    "Lá",
+    "Thân",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/3.webp",
+   "options": [
+    "Hoa",
+    "Lá",
+    "Thân"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/4.webp",
+   "options": [
+    "Quả",
+    "Hoa",
+    "Rễ"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/0.webp",
+   "options": [
+    "Rễ",
+    "Quả",
+    "Thân"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/1.webp",
+   "options": [
+    "Thân",
+    "Lá",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/2.webp",
+   "options": [
+    "Lá",
+    "Quả",
+    "Rễ"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/3.webp",
+   "options": [
+    "Hoa",
+    "Thân",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/4.webp",
+   "options": [
+    "Quả",
+    "Lá",
+    "Rễ"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/0.webp",
+   "options": [
+    "Rễ",
+    "Hoa",
+    "Lá"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/1.webp",
+   "options": [
+    "Thân",
+    "Hoa",
+    "Rễ"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/2.webp",
+   "options": [
+    "Lá",
+    "Rễ",
+    "Thân"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/3.webp",
+   "options": [
+    "Hoa",
+    "Quả",
+    "Thân"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/4.webp",
+   "options": [
+    "Quả",
+    "Rễ",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/0.webp",
+   "options": [
+    "Rễ",
+    "Lá",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/1.webp",
+   "options": [
+    "Thân",
+    "Lá",
+    "Rễ"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/2.webp",
+   "options": [
+    "Lá",
+    "Thân",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/3.webp",
+   "options": [
+    "Hoa",
+    "Lá",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/4.webp",
+   "options": [
+    "Quả",
+    "Thân",
+    "Rễ"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/0.webp",
+   "options": [
+    "Rễ",
+    "Quả",
+    "Thân"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/1.webp",
+   "options": [
+    "Thân",
+    "Rễ",
+    "Lá"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/2.webp",
+   "options": [
+    "Lá",
+    "Rễ",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/3.webp",
+   "options": [
+    "Hoa",
+    "Rễ",
+    "Lá"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/4.webp",
+   "options": [
+    "Quả",
+    "Lá",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/0.webp",
+   "options": [
+    "Rễ",
+    "Lá",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/1.webp",
+   "options": [
+    "Thân",
+    "Rễ",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/2.webp",
+   "options": [
+    "Lá",
+    "Rễ",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/3.webp",
+   "options": [
+    "Hoa",
+    "Thân",
+    "Lá"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/4.webp",
+   "options": [
+    "Quả",
+    "Lá",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/0.webp",
+   "options": [
+    "Rễ",
+    "Quả",
+    "Lá"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/1.webp",
+   "options": [
+    "Thân",
+    "Hoa",
+    "Rễ"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/2.webp",
+   "options": [
+    "Lá",
+    "Thân",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/3.webp",
+   "options": [
+    "Hoa",
+    "Thân",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận được khoanh tròn là gì?",
+   "image": "images/lop1/cay/4.webp",
+   "options": [
+    "Quả",
+    "Hoa",
+    "Thân"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận nào của cây hút nước và chất dinh dưỡng từ đất?",
+   "options": [
+    "Rễ",
+    "Lá",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận nào giữ cho cây đứng thẳng và đưa nước lên lá?",
+   "options": [
+    "Thân",
+    "Rễ",
+    "Quả"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận nào của cây có hạt ở bên trong?",
+   "options": [
+    "Quả",
+    "Thân",
+    "Rễ"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bộ phận nào của cây thường có màu xanh, giúp cây hít thở và đón ánh nắng?",
+   "options": [
+    "Lá",
+    "Rễ",
+    "Hạt"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Cây cần gì để sống và lớn lên?",
+   "options": [
+    "Nước, ánh sáng, không khí, đất",
+    "Chỉ cần bóng tối",
+    "Kẹo và bánh"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Gieo hạt xuống đất, tưới nước. Hạt sẽ nảy mầm thành gì?",
+   "options": [
+    "Cây con",
+    "Hòn đá",
+    "Con sâu"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Củ cà rốt mà ta ăn là bộ phận nào của cây?",
+   "options": [
+    "Rễ",
+    "Lá",
+    "Hoa"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Rau cải mà ta ăn chủ yếu là bộ phận nào?",
+   "options": [
+    "Lá",
+    "Rễ",
+    "Hạt"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Tìm họa tiết da/lông động vật",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Nối mảng họa tiết phóng to với con vật tương ứng",
+    "vi_du": "Nối họa tiết vằn đen trắng với ngựa vằn, đốm cam với hươu cao cổ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G09",
+  "mode": "generated",
+  "questions": []
+}

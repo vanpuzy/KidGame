@@ -195,6 +195,8 @@ class MaxWidth extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Center(
+        // Only as tall as the child, so it can sit in a bottom bar.
+        heightFactor: 1,
         child: ConstrainedBox(
           constraints: BoxConstraints(maxWidth: width),
           child: child,

@@ -1,0 +1,1844 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L13_G05",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "image": "images/lop1/do/000.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 4 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/001.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu xanh dương",
+    "Màu tím"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 9 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/002.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "4",
+    "7",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 7 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/003.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu đỏ"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 3 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/004.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 8 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/005.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu xanh lá",
+    "Màu xanh dương"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu xanh lá dài 6 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/006.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 10 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/007.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh dương",
+    "Màu vàng"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 11 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/008.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "8",
+    "9",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 9 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/009.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu tím",
+    "Màu đỏ",
+    "Màu vàng"
+   ],
+   "answer": 2,
+   "grid": false,
+   "explain": "Bút màu vàng dài 6 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/010.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Bút chì dài 5 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/011.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu xanh lá"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 6 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/012.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 4 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/013.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu xanh lá",
+    "Màu xanh dương"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu vàng dài 9 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/014.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 3 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/015.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu xanh lá"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 3 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/016.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "8",
+    "9",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 9 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/017.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu tím",
+    "Màu vàng",
+    "Màu xanh dương"
+   ],
+   "answer": 2,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 10 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/018.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "11"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 9 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/019.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu tím"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 9 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/020.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 3 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/021.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu xanh lá",
+    "Màu tím"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 3 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/022.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 2 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/023.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu xanh dương"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 5 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/024.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 11 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/025.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu tím",
+    "Màu xanh lá"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu vàng dài 8 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/026.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 3 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/027.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu xanh dương",
+    "Màu đỏ"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 5 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/028.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 5 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/029.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh dương",
+    "Màu đỏ",
+    "Màu xanh lá"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 6 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/030.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 6 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/031.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh lá",
+    "Màu vàng"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu vàng dài 8 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/032.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "6",
+    "7",
+    "9",
+    "11"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 9 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/033.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu xanh lá",
+    "Màu vàng"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 5 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/034.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "8"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 6 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/035.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh lá",
+    "Màu xanh dương"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 4 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/036.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "7"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 4 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/037.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu tím",
+    "Màu vàng"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 9 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/038.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 3 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/039.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu đỏ"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 9 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/040.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 2 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/041.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh lá",
+    "Màu tím",
+    "Màu đỏ"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu tím dài 10 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/042.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 3 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/043.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh lá",
+    "Màu vàng"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu vàng dài 11 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/044.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 3 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/045.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu xanh dương",
+    "Màu tím"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 3 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/046.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 4 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/047.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu vàng"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 9 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/048.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 5 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/049.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu xanh dương",
+    "Màu đỏ"
+   ],
+   "answer": 2,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 11 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/050.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 5 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/051.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu tím"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 10 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/052.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "10",
+    "11",
+    "13",
+    "14"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 11 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/053.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu đỏ",
+    "Màu xanh lá"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu vàng dài 10 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/054.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "3",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 6 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/055.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh lá",
+    "Màu xanh dương"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh lá dài 9 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/056.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 2 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/057.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu xanh lá",
+    "Màu đỏ",
+    "Màu tím"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh lá dài 7 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/058.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "8",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 11 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/059.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh dương",
+    "Màu xanh lá"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 9 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/060.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "13"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 10 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/061.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh dương",
+    "Màu đỏ",
+    "Màu tím"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 10 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/062.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 10 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/063.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu tím"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu tím dài 4 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/064.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Bút chì dài 9 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/065.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu xanh lá",
+    "Màu xanh dương"
+   ],
+   "answer": 2,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 7 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/066.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 4 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/067.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh dương",
+    "Màu xanh lá"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 10 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/068.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "4",
+    "6",
+    "7",
+    "9"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 6 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/069.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu xanh lá",
+    "Màu vàng",
+    "Màu đỏ"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu vàng dài 5 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/070.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "4",
+    "7",
+    "8",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 7 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/071.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh lá",
+    "Màu xanh dương"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh lá dài 5 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/072.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "8"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 5 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/073.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh dương",
+    "Màu đỏ",
+    "Màu tím"
+   ],
+   "answer": 2,
+   "grid": false,
+   "explain": "Bút màu tím dài 11 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/074.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "7",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 10 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/075.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu tím",
+    "Màu xanh dương"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 4 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/076.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 2 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/077.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh dương",
+    "Màu xanh lá",
+    "Màu vàng"
+   ],
+   "answer": 2,
+   "grid": false,
+   "explain": "Bút màu vàng dài 8 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/078.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 11 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/079.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu tím",
+    "Màu vàng"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu tím dài 9 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/080.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 8 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/081.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu xanh lá",
+    "Màu tím"
+   ],
+   "answer": 2,
+   "grid": false,
+   "explain": "Bút màu tím dài 7 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/082.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 3 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/083.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu vàng"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 8 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/084.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "11"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 8 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/085.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu đỏ",
+    "Màu xanh dương"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu vàng dài 11 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/086.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 2 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/087.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu tím"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 6 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/088.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "5",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 5 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/089.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh lá",
+    "Màu xanh dương",
+    "Màu đỏ"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh lá dài 8 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/090.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 2 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/091.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu xanh dương"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 9 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/092.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Bút chì dài 2 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/093.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu tím",
+    "Màu xanh dương"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu vàng dài 3 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/094.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 8 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/095.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh dương",
+    "Màu đỏ"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 9 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/096.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Bút chì dài 3 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/097.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh dương",
+    "Màu vàng",
+    "Màu tím"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu vàng dài 11 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/098.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "5",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 8 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/099.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu tím",
+    "Màu vàng"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu tím dài 3 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/100.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "12"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 9 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/101.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu tím",
+    "Màu xanh dương",
+    "Màu đỏ"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu tím dài 9 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/102.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 5 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/103.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu tím",
+    "Màu vàng"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu vàng dài 8 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/104.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "6",
+    "7",
+    "9",
+    "11"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Bút chì dài 9 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/105.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu xanh lá",
+    "Màu tím"
+   ],
+   "answer": 2,
+   "grid": false,
+   "explain": "Bút màu tím dài 7 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/106.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 2 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/107.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh lá",
+    "Màu tím"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh lá dài 9 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/108.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "5",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 7 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/109.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu tím",
+    "Màu xanh lá",
+    "Màu vàng"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu tím dài 11 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/110.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Bút chì dài 10 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/111.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu xanh lá",
+    "Màu xanh dương"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu xanh lá dài 5 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/112.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Bút chì dài 9 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/113.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu xanh dương",
+    "Màu vàng"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 11 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/114.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 3,
+   "shuffle": false,
+   "explain": "Bút chì dài 6 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/115.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu đỏ",
+    "Màu tím"
+   ],
+   "answer": 0,
+   "grid": false,
+   "explain": "Bút màu đỏ dài 11 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/116.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 2 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/117.webp",
+   "prompt": "Bút chì màu nào ngắn nhất?",
+   "options": [
+    "Màu vàng",
+    "Màu xanh lá",
+    "Màu xanh dương"
+   ],
+   "answer": 2,
+   "grid": false,
+   "explain": "Bút màu xanh dương dài 7 ô.",
+   "do_kho": 3,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/118.webp",
+   "prompt": "Bút chì dài bằng mấy ô vuông?",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Bút chì dài 4 ô vuông.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/do/119.webp",
+   "prompt": "Bút chì màu nào dài nhất?",
+   "options": [
+    "Màu xanh dương",
+    "Màu vàng"
+   ],
+   "answer": 1,
+   "grid": false,
+   "explain": "Bút màu vàng dài 8 ô.",
+   "do_kho": 2,
+   "loai": "so_sanh"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 6,
+    "ten_tro_choi": "Đếm vật thể trong tranh hỗn hợp (I Spy 1-10)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Quan sát tranh lớn, đếm từng loại con vật và điền số",
+    "vi_du": "Đếm xem có bao nhiêu con bướm, bao nhiêu bông hoa trong vườn",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L6_G02",
+  "mode": "generated",
+  "questions": []
+}

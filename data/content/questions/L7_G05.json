@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 7,
+    "ten_tro_choi": "Quy luật tăng tiến hình học (Growing Pattern)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát số lượng chấm/khối tăng thêm 1 sau mỗi bước",
+    "vi_du": "1 chấm -> 2 chấm -> 3 chấm -> [ ? ] chấm",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L7_G05",
+  "mode": "generated",
+  "questions": []
+}

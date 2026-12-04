@@ -1,0 +1,326 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L14_G11",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Bé được tặng quà sinh nhật. Bé cảm thấy thế nào?",
+   "options": [
+    "😄",
+    "😨",
+    "😲",
+    "😠"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy vui.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bé làm vỡ món đồ chơi yêu thích. Bé cảm thấy thế nào?",
+   "options": [
+    "😢",
+    "😠",
+    "😲",
+    "😄"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy buồn.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn giật đồ chơi của bé. Bé cảm thấy thế nào?",
+   "options": [
+    "😠",
+    "😨",
+    "😲",
+    "😴"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy tức giận.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trời tối, có tiếng sấm to. Bé cảm thấy thế nào?",
+   "options": [
+    "😨",
+    "😄",
+    "😢",
+    "😠"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy sợ hãi.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bé mở hộp và thấy một chú mèo con. Bé cảm thấy thế nào?",
+   "options": [
+    "😲",
+    "😨",
+    "😴",
+    "😠"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy ngạc nhiên.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bé được cô khen trước lớp. Bé cảm thấy thế nào?",
+   "options": [
+    "😄",
+    "😢",
+    "😠",
+    "😨"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy vui.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn thân chuyển trường đi xa. Bé cảm thấy thế nào?",
+   "options": [
+    "😢",
+    "😨",
+    "😴",
+    "😠"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy buồn.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bé chơi cả ngày, đến tối mắt díp lại. Bé cảm thấy thế nào?",
+   "options": [
+    "😴",
+    "😠",
+    "😄",
+    "😲"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy buồn ngủ.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bé lạc mẹ trong siêu thị. Bé cảm thấy thế nào?",
+   "options": [
+    "😨",
+    "😢",
+    "😲",
+    "😄"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy sợ hãi.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Em bé xé vở của bé. Bé cảm thấy thế nào?",
+   "options": [
+    "😠",
+    "😨",
+    "😄",
+    "😲"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy tức giận.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bố về nhà sớm và dẫn cả nhà đi chơi. Bé cảm thấy thế nào?",
+   "options": [
+    "😄",
+    "😠",
+    "😲",
+    "😢"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy vui.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bé thấy cầu vồng rất to trên trời. Bé cảm thấy thế nào?",
+   "options": [
+    "😲",
+    "😴",
+    "😄",
+    "😢"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bé cảm thấy ngạc nhiên.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Khuôn mặt nào đang vui?",
+   "options": [
+    "😄",
+    "😴",
+    "😠",
+    "😢"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Khuôn mặt nào đang buồn?",
+   "options": [
+    "😢",
+    "😨",
+    "😠",
+    "😴"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Khuôn mặt nào đang tức giận?",
+   "options": [
+    "😠",
+    "😨",
+    "😴",
+    "😢"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Khuôn mặt nào đang sợ hãi?",
+   "options": [
+    "😨",
+    "😠",
+    "😄",
+    "😲"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Khuôn mặt nào đang ngạc nhiên?",
+   "options": [
+    "😲",
+    "😴",
+    "😠",
+    "😢"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Khuôn mặt nào đang buồn ngủ?",
+   "options": [
+    "😴",
+    "😠",
+    "😨",
+    "😄"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn bị ngã và khóc. Bé nên làm gì?",
+   "options": [
+    "Đỡ bạn dậy, hỏi han bạn",
+    "Cười bạn",
+    "Bỏ đi chỗ khác"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bé lỡ va vào bạn. Bé nên nói gì?",
+   "options": [
+    "Tớ xin lỗi bạn",
+    "Tại bạn đấy",
+    "Không nói gì"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Bạn cho bé mượn bút. Bé nên nói gì?",
+   "options": [
+    "Tớ cảm ơn bạn",
+    "Đưa đây",
+    "Không nói gì"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Khi tức giận, bé nên làm gì?",
+   "options": [
+    "Hít thở sâu và nói với người lớn",
+    "Ném đồ đạc",
+    "Đánh bạn"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  }
+ ]
+}

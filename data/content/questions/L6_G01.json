@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 6,
+    "ten_tro_choi": "Đếm đồ vật & nối với chữ số (1-10)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Đếm số lượng quả trong giỏ và nối với số tương ứng",
+    "vi_du": "Giỏ có 7 quả táo nối với số 7",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L6_G01",
+  "mode": "generated",
+  "questions": []
+}

@@ -1,0 +1,2634 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học",
+  "nguon": [
+   "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
+  ],
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L14_G03",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Sống dưới nước"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Động vật hoang dã",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Vật nuôi"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Sống dưới nước",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp con vật vào đúng nhóm",
+   "groups": [
+    "Vật nuôi",
+    "Động vật hoang dã"
+   ],
+   "items": [
+    [
+     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+    ],
+    [
+     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+     "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống hoang dã trong rừng?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống hoang dã trong rừng?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống hoang dã trong rừng?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống hoang dã trong rừng?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống hoang dã trong rừng?",
+   "options": [
+    "img:images/bip/tim_bong2/04_5/14_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống hoang dã trong rừng?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống hoang dã trong rừng?",
+   "options": [
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống hoang dã trong rừng?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào là vật nuôi trong nhà?",
+   "options": [
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Con vật nào sống dưới nước?",
+   "options": [
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  }
+ ]
+}

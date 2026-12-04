@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 10,
+    "ten_tro_choi": "Chia đều cho các bạn (Tiền phép chia)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Kéo lần lượt từng chiếc bánh chia đều vào 2 hoặc 3 đĩa",
+    "vi_du": "Chia đều 6 củ cà rốt cho 3 chú thỏ -> mỗi chú được 2 củ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L10_G09",
+  "mode": "generated",
+  "questions": []
+}

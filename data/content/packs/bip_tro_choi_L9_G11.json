@@ -1,0 +1,1053 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình sách (BIP KIDS)",
+  "nguon": [
+   "tool/bip/library.json"
+  ],
+  "ghi_chu": "Hình cắt từ các sách tìm bóng, gán nhóm/tên bằng tay; câu hỏi dựng lại theo các dạng bài trong thư mục sách.",
+  "tao_boi": "tool/bip/extract.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L9_G11",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/000.webp",
+   "answer": [
+    "img:images/bip/tim_bong/do_an/10_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/21_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/001.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/08_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/01_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/002.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/36_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong/do_an/07_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/03_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/003.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/15_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/06_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/004.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/35_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/02_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/13_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/005.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+    "img:images/bip/tim_bong/do_an/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/15_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/006.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/01_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/007.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/008.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/34_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+    "img:images/bip/tim_bong/do_an/14_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/009.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/14_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/12_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/010.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/04_5/03_hinh.webp",
+    "img:images/bip/tim_bong/do_an/03_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/16_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/011.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/09_hinh.webp",
+    "img:images/bip/tim_bong/do_an/10_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/012.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/06_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/013.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+    "img:images/bip/tim_bong/do_an/18_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/19_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/014.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/36_hinh.webp",
+    "img:images/bip/tim_bong/do_an/07_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/00_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/10_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/015.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/00_hinh.webp",
+    "img:images/bip/tim_bong/do_an/08_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/15_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/016.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/017.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/35_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/51_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/018.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/32_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/019.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/09_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/00_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/020.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/03_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/13_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/021.webp",
+   "answer": [
+    "img:images/bip/tim_bong/do_an/10_hinh.webp",
+    "img:images/bip/tim_bong/do_an/01_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/00_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/022.webp",
+   "answer": [
+    "img:images/bip/tim_bong/do_an/15_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/47_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/08_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/023.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/12_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/15_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/024.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/18_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/23_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/025.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/18_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/026.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/09_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/03_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/027.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/09_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/08_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/028.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/30_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/05_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/07_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/029.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/18_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/03_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/03_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/13_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/030.webp",
+   "answer": [
+    "img:images/bip/tim_bong/dong_vat/08_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/09_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/031.webp",
+   "answer": [
+    "img:images/bip/tim_bong/do_an/18_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/032.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/03_4/06_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/033.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/02_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/05_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/034.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/06_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/13_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/035.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
+    "img:images/bip/tim_bong/do_an/12_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/02_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/036.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/14_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/do_an/12_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/037.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
+    "img:images/bip/tim_bong/do_an/17_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/03_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/038.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/06_7/22_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/34_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/26_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/039.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
+    "img:images/bip/tim_bong/do_an/13_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/040.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/06_7/23_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/34_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/041.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/37_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/02_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/19_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/042.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/11_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/10_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/043.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/044.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
+    "img:images/bip/tim_bong/do_an/16_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/045.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/18_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/09_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/06_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/046.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/02_3/02_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/10_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/08_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/047.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong/do_an/16_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/048.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/10_hinh.webp",
+    "img:images/bip/tim_bong2/03_4/00_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/049.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/15_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/do_an/19_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/050.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/11_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/08_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/051.webp",
+   "answer": [
+    "img:images/bip/tim_bong/do_an/06_hinh.webp",
+    "img:images/bip/tim_bong/do_an/08_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/06_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/052.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/03_hinh.webp",
+    "img:images/bip/tim_bong/do_an/04_hinh.webp",
+    "img:images/bip/tim_bong/do_an/07_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/053.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/02_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/08_hinh.webp",
+    "img:images/bip/tim_bong/do_an/06_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/054.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
+    "img:images/bip/tim_bong/do_an/01_hinh.webp",
+    "img:images/bip/tim_bong/do_an/23_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/055.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/04_5/16_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/17_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/056.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/10_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/03_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
+    "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/057.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/21_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/00_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/058.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+    "img:images/bip/tim_bong/do_an/23_hinh.webp",
+    "img:images/bip/tim_bong/do_an/11_hinh.webp",
+    "img:images/bip/tim_bong/do_an/20_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/059.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/37_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/16_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/060.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/10_hinh.webp",
+    "img:images/bip/tim_bong/do_an/22_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/061.webp",
+   "answer": [
+    "img:images/bip/tim_bong/do_an/17_hinh.webp",
+    "img:images/bip/tim_bong2/07_8/12_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/17_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/062.webp",
+   "answer": [
+    "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
+    "img:images/bip/tim_bong/do_an/09_hinh.webp",
+    "img:images/bip/tim_bong/do_an/03_hinh.webp",
+    "img:images/bip/tim_bong/noi_bong/07_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/063.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/03_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/30_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/064.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/06_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/15_hinh.webp",
+    "img:images/bip/tim_bong/do_an/19_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/065.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/06_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/02_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/05_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/13_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/066.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/42_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/067.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/04_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/068.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/03_hinh.webp",
+    "img:images/bip/tim_bong/do_an/07_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/36_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/02_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/069.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/04_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/06_hinh.webp",
+    "img:images/bip/tim_bong/do_an/13_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/070.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/11_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/071.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/05_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/25_hinh.webp",
+    "img:images/bip/tim_bong/do_an/19_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/072.webp",
+   "answer": [
+    "img:images/bip/tim_bong/quan_ao/07_hinh.webp",
+    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/073.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/16_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/04_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/074.webp",
+   "answer": [
+    "img:images/bip/tim_bong/con_vat/19_hinh.webp",
+    "img:images/bip/tim_bong2/04_5/15_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/13_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/12_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/075.webp",
+   "answer": [
+    "img:images/bip/tim_bong/do_an/16_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/05_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/52_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/076.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/00_1/34_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/08_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/13_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/38_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/077.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
+    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/18_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/078.webp",
+   "answer": [
+    "img:images/bip/tim_bong2/04_5/10_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
+    "img:images/bip/tim_bong2/00_1/35_hinh.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/bip/tro_choi/mau/079.webp",
+   "answer": [
+    "img:images/bip/tim_bong/noi_bong/09_hinh.webp",
+    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
+    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
+    "img:images/bip/tim_bong/dong_vat/03_hinh.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  }
+ ]
+}

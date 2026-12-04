@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 2,
+    "ten_tro_choi": "Ghép hình đối xứng qua trục dọc",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Chọn nửa còn lại bị lật ngược của hình",
+    "vi_du": "Hoàn thiện đôi cánh bướm có họa tiết đối xứng",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L2_G10",
+  "mode": "generated",
+  "questions": []
+}

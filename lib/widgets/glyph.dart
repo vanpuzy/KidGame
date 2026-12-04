@@ -1,8 +1,10 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:video_player/video_player.dart';
 
 import '../data/content.dart';
+import '../data/content_pack.dart';
 import '../models/game.dart';
 import '../theme.dart';
 
@@ -15,7 +17,12 @@ import '../theme.dart';
 /// `clock:H:M` · `tf:N` ten-frame · `blocks:T:U` tens & ones · `dice:N` ·
 /// `scale:L:R:TILT` balance · `cubes:2,1;1,3` stacked blocks ·
 /// `map:N:r,c:E@r,c;...` robot grid · `mat:a,b;c,d` table ·
-/// `cross:C:dir` hundred-chart piece · `shapes:kind:N:seed` overlapping shapes.
+/// `cross:C:dir` hundred-chart piece · `shapes:kind:N:seed` overlapping shapes ·
+/// `pen:a,b:c,d` a, b inside a fenced pen and c, d outside · `hands:N` fingers ·
+/// `img:PATH` picture file · `video:PATH` video (PATH under data/content/ or a URL).
+///
+/// A plain string that is a key in data/content/media.json with an image
+/// (e.g. 🐄) is drawn with that image instead.
 class Glyph extends StatelessWidget {
   const Glyph(this.text, {super.key, this.size, this.big = false, this.color});
 
@@ -25,7 +32,7 @@ class Glyph extends StatelessWidget {
   final Color? color;
 
   static final _tokenRe = RegExp(
-      r'^(sil|halfL|halfR|halfT|halfB|flip|zoom|sz|st|rot|ov|clock|tf|blocks|dice|scale|cubes|map|mat|cross|shapes):(.*)$',
+      r'^(sil|halfL|halfR|halfT|halfB|flip|zoom|sz|st|rot|ov|clock|tf|blocks|dice|scale|cubes|map|mat|cross|shapes|pen|hands|img|video):(.*)$',
       dotAll: true);
 
   static bool isToken(String s) => _tokenRe.hasMatch(s);
@@ -60,6 +67,11 @@ class Glyph extends StatelessWidget {
   Widget build(BuildContext context) {
     final m = _tokenRe.firstMatch(text);
     if (m == null) {
+      final image = ContentPack.current?.media[text.trim()]?.image;
+      if (image != null) {
+        final side = _plainSize(text) * (isEmojiText(text) ? 1.25 : 2.5);
+        return ContentImage(ContentPack.resolve(image), size: side);
+      }
       return Text(
         text,
         textAlign: TextAlign.center,
@@ -146,9 +158,133 @@ class Glyph extends StatelessWidget {
           size: Size.square(s * 4.5),
           painter: _ShapesPainter(p[0], int.tryParse(p[1]) ?? 3, int.tryParse(p.length > 2 ? p[2] : '0') ?? 0),
         );
+      case 'pen':
+        final p = rest.split(':');
+        List<String> items(int i) => p.length > i && p[i].isNotEmpty ? p[i].split(',') : const [];
+        return _Pen(inside: items(0), outside: items(1), size: s);
+      case 'hands':
+        return _Hands(n: int.tryParse(rest) ?? 0, size: s);
+      case 'img':
+        return ContentImage(ContentPack.resolve(rest), size: big ? s * 3.4 : s * 1.6);
+      case 'video':
+        return ContentVideo(ContentPack.resolve(rest), width: s * 6.5);
     }
     return Text(text);
   }
+}
+
+/// A fenced pen with some things inside and others around it.
+class _Pen extends StatelessWidget {
+  const _Pen({required this.inside, required this.outside, required this.size});
+  final List<String> inside, outside;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    Widget item(String e) => Padding(padding: const EdgeInsets.all(4), child: Text(e, style: TextStyle(fontSize: size * 0.9)));
+    final left = outside.take((outside.length + 1) ~/ 2).toList();
+    final right = outside.skip(left.length).toList();
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Column(mainAxisSize: MainAxisSize.min, children: [for (final e in left) item(e)]),
+        SizedBox(width: size * 0.3),
+        Container(
+          constraints: BoxConstraints(minWidth: size * 2.6, minHeight: size * 2.4),
+          padding: EdgeInsets.all(size * 0.2),
+          decoration: BoxDecoration(
+            color: const Color(0xFFFFF3D6),
+            borderRadius: BorderRadius.circular(size * 0.25),
+            border: Border.all(color: const Color(0xFFA0642A), width: 5),
+          ),
+          child: Wrap(
+            alignment: WrapAlignment.center,
+            runAlignment: WrapAlignment.center,
+            children: [for (final e in inside) item(e)],
+          ),
+        ),
+        SizedBox(width: size * 0.3),
+        Column(mainAxisSize: MainAxisSize.min, children: [for (final e in right) item(e)]),
+      ],
+    );
+  }
+}
+
+/// Two hands showing [n] (0–10) raised fingers.
+class _Hands extends StatelessWidget {
+  const _Hands({required this.n, required this.size});
+  final int n;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    final k = n.clamp(0, 10);
+    final first = min(k, 5);
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        CustomPaint(size: Size(size * 2.2, size * 2.6), painter: _HandPainter(first, mirror: true)),
+        if (k > 5) ...[
+          SizedBox(width: size * 0.3),
+          CustomPaint(size: Size(size * 2.2, size * 2.6), painter: _HandPainter(k - 5)),
+        ],
+      ],
+    );
+  }
+}
+
+class _HandPainter extends CustomPainter {
+  _HandPainter(this.up, {this.mirror = false});
+  final int up;
+  final bool mirror;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    if (mirror) {
+      canvas.translate(size.width, 0);
+      canvas.scale(-1, 1);
+    }
+    final w = size.width, h = size.height;
+    final skin = Paint()..color = const Color(0xFFFFCC99);
+    final line = Paint()
+      ..color = const Color(0xFFB9783F)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 2.5;
+    final fw = w * 0.15;
+    // Little finger .. index finger, then the thumb; raised in that order
+    // from the index finger, like counting on fingers.
+    const xs = [0.2, 0.37, 0.54, 0.71];
+    const tall = [0.42, 0.55, 0.6, 0.55];
+    final palm = RRect.fromRectAndRadius(Rect.fromLTWH(w * 0.12, h * 0.5, w * 0.68, h * 0.46), Radius.circular(w * 0.16));
+    for (var i = 0; i < 4; i++) {
+      final raised = _raised(i);
+      final len = raised ? h * tall[i] : h * 0.12;
+      final r = RRect.fromRectAndRadius(
+        Rect.fromLTWH(w * xs[i] - fw / 2 + w * 0.06, h * 0.56 - len, fw, len + h * 0.1),
+        Radius.circular(fw / 2),
+      );
+      canvas.drawRRect(r, skin);
+      canvas.drawRRect(r, line);
+    }
+    canvas.drawRRect(palm, skin);
+    canvas.drawRRect(palm, line);
+    // Thumb: sticks out to the right when raised, tucked over the palm otherwise.
+    final thumbUp = up >= 5;
+    canvas.save();
+    final pivot = Offset(w * 0.78, h * 0.78);
+    canvas.translate(pivot.dx, pivot.dy);
+    canvas.rotate(thumbUp ? -0.7 : -1.9);
+    final thumb = RRect.fromRectAndRadius(Rect.fromLTWH(-fw / 2, -h * 0.34, fw * 1.1, h * 0.36), Radius.circular(fw / 2));
+    canvas.drawRRect(thumb, skin);
+    canvas.drawRRect(thumb, line);
+    canvas.restore();
+  }
+
+  /// Index finger (i = 3) goes up first, then middle, ring, little.
+  bool _raised(int i) => up >= 4 - i;
+
+  @override
+  bool shouldRepaint(_HandPainter old) => old.up != up || old.mirror != mirror;
 }
 
 /// Text to read aloud for a tapped content string ('' = say nothing, e.g.
@@ -164,6 +300,7 @@ String speakableToken(String t, Lang lang) {
     return c.isEmpty ? '' : speakableToken(c, lang);
   }
   final trimmed = t.trim();
+  if (ContentPack.current?.media.containsKey(trimmed) ?? false) return nameIn(lang, trimmed);
   if (isEmojiText(trimmed)) {
     final n = nameIn(lang, trimmed);
     return n;
@@ -589,4 +726,110 @@ class _ShapesPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_ShapesPainter old) => old.seed != seed || old.n != n;
+}
+
+/// A picture from data/content/ (or a URL). Shows the path when missing so
+/// a wrong file name is easy to spot.
+class ContentImage extends StatelessWidget {
+  const ContentImage(this.path, {super.key, required this.size});
+  final String path;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    Widget broken(BuildContext context, Object error, StackTrace? st) => Container(
+          width: size,
+          height: size,
+          alignment: Alignment.center,
+          color: AppColors.redLight,
+          child: Text('🖼️❌ ${path.split('/').last}',
+              textAlign: TextAlign.center, style: const TextStyle(fontSize: 10, color: AppColors.redDark)),
+        );
+    return SizedBox(
+      width: size,
+      height: size,
+      child: ContentPack.isUrl(path)
+          ? Image.network(path, fit: BoxFit.contain, errorBuilder: broken)
+          : Image.asset(path, fit: BoxFit.contain, errorBuilder: broken),
+    );
+  }
+}
+
+/// A video from data/content/ (or a URL): tap to play / pause.
+class ContentVideo extends StatefulWidget {
+  const ContentVideo(this.path, {super.key, required this.width});
+  final String path;
+  final double width;
+
+  @override
+  State<ContentVideo> createState() => _ContentVideoState();
+}
+
+class _ContentVideoState extends State<ContentVideo> {
+  late final VideoPlayerController _c = ContentPack.isUrl(widget.path)
+      ? VideoPlayerController.networkUrl(Uri.parse(widget.path))
+      : VideoPlayerController.asset(widget.path);
+  bool _failed = false;
+
+  @override
+  void initState() {
+    super.initState();
+    _c.addListener(_update);
+    _c.initialize().then((_) => _update(), onError: (_) {
+      if (mounted) setState(() => _failed = true);
+    });
+  }
+
+  void _update() {
+    if (mounted) setState(() {});
+  }
+
+  @override
+  void dispose() {
+    _c.removeListener(_update);
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final w = widget.width;
+    final v = _c.value;
+    if (_failed || v.hasError) {
+      return Container(
+        width: w,
+        height: w * 0.56,
+        alignment: Alignment.center,
+        color: AppColors.redLight,
+        child: Text('🎬❌ ${widget.path.split('/').last}', style: const TextStyle(color: AppColors.redDark)),
+      );
+    }
+    if (!v.isInitialized) {
+      return SizedBox(width: w, height: w * 0.56, child: const Center(child: CircularProgressIndicator()));
+    }
+    return GestureDetector(
+      onTap: () => v.isPlaying ? _c.pause() : _c.play(),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(16),
+        child: SizedBox(
+          width: w,
+          child: AspectRatio(
+            aspectRatio: v.aspectRatio,
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                VideoPlayer(_c),
+                if (!v.isPlaying)
+                  Container(
+                    color: Colors.black26,
+                    alignment: Alignment.center,
+                    child: const Icon(Icons.play_circle_fill_rounded, color: Colors.white, size: 64),
+                  ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 }

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Sắp xếp trình tự thời gian (4 bước)",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Đánh số 1-2-3-4 cho các bức tranh diễn tả quá trình phát triển",
+    "vi_du": "Quả trứng -> Trứng nứt vỏ -> Gà con -> Gà trống trưởng thành",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G02",
+  "mode": "generated",
+  "questions": []
+}

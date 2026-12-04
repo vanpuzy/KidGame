@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Điền chữ cái còn thiếu trên đoàn tàu ABC",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát thứ tự bảng chữ cái và kéo chữ bị thiếu vào toa trống",
+    "vi_du": "a - ă - [ ? ] - b - c - [ ? ] - đ",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G07",
+  "mode": "generated",
+  "questions": []
+}

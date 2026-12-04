@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 7,
+    "ten_tro_choi": "Quy luật bảng chữ cái tiếng Việt (Nhảy cóc 1 chữ)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát dãy chữ cái cách đều và chọn chữ tiếp theo",
+    "vi_du": "a - b - c - [ ? ] hoặc a - c - đ - [ ? ]",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L7_G03",
+  "mode": "generated",
+  "questions": []
+}

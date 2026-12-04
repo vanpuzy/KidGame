@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 4,
+    "ten_tro_choi": "Nối điểm hoàn thiện tranh (1 đến 10)",
+    "chuong": "🐼 Tìm quy luật",
+    "cach_choi": "Quan sát tìm vị trí số kế tiếp từ 1 đến 10",
+    "vi_du": "Nối từ 1 đến 10 để vẽ hình chiếc thuyền buồm",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L4_G05",
+  "mode": "generated",
+  "questions": []
+}

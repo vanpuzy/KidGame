@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 14,
+    "ten_tro_choi": "Thời tiết & bốn mùa",
+    "chuong": "🦉 Thế giới quanh bé",
+    "cach_choi": "Mặc gì khi trời nắng, mưa, rét; các mùa trong năm",
+    "vi_du": "Trời mưa mặc áo mưa; mùa hè nóng nực",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L14_G05",
+  "mode": "generated",
+  "questions": []
+}

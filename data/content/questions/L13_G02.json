@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 13,
+    "ten_tro_choi": "Trừ trên tia số",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Lùi lại trên tia số để làm phép trừ",
+    "vi_du": "Ếch đứng ở số 9, lùi 4 bước: 9 - 4 = 5",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L13_G02",
+  "mode": "generated",
+  "questions": []
+}

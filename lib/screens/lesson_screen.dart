@@ -8,6 +8,7 @@ import '../models/question.dart';
 import '../services/audio.dart';
 import '../state/app_state.dart';
 import '../theme.dart';
+import '../widgets/buddy.dart';
 import '../widgets/glyph.dart';
 import '../widgets/pressable.dart';
 import '../widgets/questions/base.dart';
@@ -52,12 +53,19 @@ class _LessonScreenState extends State<LessonScreen> {
 
   int _pos = 0;
   int _correct = 0;
+  int _combo = 0;
+  int _bestCombo = 0;
   bool _ready = false;
   bool _checked = false;
   bool _lastCorrect = false;
   int _lastStars = 0;
   String _praise = '';
   GlobalKey<QuestionViewState> _viewKey = GlobalKey();
+
+  /// The buddy dances in on every new question and reacts to the answer.
+  int _dance = 1;
+  BuddyMood _mood = BuddyMood.idle;
+  late final BuddyKind _buddy = BuddyKind.byName(AppScope.read(context).buddy);
 
   static const _praisesVi = ['Tuyệt vời!', 'Giỏi quá!', 'Chính xác!', 'Xuất sắc!', 'Đúng rồi!', 'Hay lắm!'];
   static const _praisesEn = ['Awesome!', 'Great job!', 'Correct!', 'Excellent!', 'Well done!', 'Super!'];
@@ -69,7 +77,7 @@ class _LessonScreenState extends State<LessonScreen> {
   @override
   void initState() {
     super.initState();
-    _readQuestion();
+    _readQuestion(greet: true);
   }
 
   @override
@@ -78,9 +86,13 @@ class _LessonScreenState extends State<LessonScreen> {
     super.dispose();
   }
 
-  void _readQuestion({bool slow = false}) {
+  void _readQuestion({bool slow = false, bool greet = false}) {
     WidgetsBinding.instance.addPostFrameCallback((_) {
-      if (mounted) Audio.instance.say(questionSpeech(_q), slow: slow);
+      if (!mounted) return;
+      final hi = greet
+          ? _t('Chào bé! Mình là ${_buddy.vi}. Cùng chơi nào! ', 'Hi! I am ${_buddy.en}. Let us play! ')
+          : '';
+      Audio.instance.say('$hi${questionSpeech(_q)}', slow: slow);
     });
   }
 
@@ -92,13 +104,19 @@ class _LessonScreenState extends State<LessonScreen> {
     _firstStars.putIfAbsent(_q, () => stars);
     setState(() {
       _checked = true;
+      _mood = ok ? BuddyMood.happy : BuddyMood.sad;
       _lastCorrect = ok;
       _lastStars = stars;
       if (ok) {
         _correct++;
-        _praise = (_lang == Lang.en ? _praisesEn : _praisesVi)[_rng.nextInt(6)];
+        _combo++;
+        _bestCombo = max(_bestCombo, _combo);
+        _praise = _combo >= 3
+            ? _t('$_combo câu đúng liên tiếp!', '$_combo in a row!')
+            : (_lang == Lang.en ? _praisesEn : _praisesVi)[_rng.nextInt(6)];
         HapticFeedback.lightImpact();
       } else {
+        _combo = 0;
         _failed.add(_q);
         _queue.add(_q);
         HapticFeedback.heavyImpact();
@@ -111,6 +129,7 @@ class _LessonScreenState extends State<LessonScreen> {
         : (ans != null && !Glyph.isToken(ans)
             ? '${_t('Chưa đúng rồi. Đáp án là', 'Not quite. The answer is')} ${speakableToken(ans, _lang)}'
             : _t('Chưa đúng rồi, mình thử lại sau nhé', 'Not quite, we will try again later')));
+    if (ok) s.recordCorrect();
     if (!ok && !widget.isPractice) s.loseHeart();
   }
 
@@ -128,6 +147,8 @@ class _LessonScreenState extends State<LessonScreen> {
       _pos++;
       _ready = false;
       _checked = false;
+      _mood = BuddyMood.idle;
+      _dance++;
       _viewKey = GlobalKey();
     });
     _readQuestion();
@@ -139,17 +160,24 @@ class _LessonScreenState extends State<LessonScreen> {
     final starSum = _firstStars.values.fold<int>(0, (a, b) => a + b);
     final avg = starSum / _total;
     final gameStars = avg >= 2.5 ? 3 : (avg >= 1.5 ? 2 : 1);
+    // Combo bonus: +1 XP for every 5 correct answers in a row (max +3).
+    final comboBonus = min(3, _bestCombo ~/ 5);
     final int xp;
+    final int gems;
     if (widget.isPractice) {
-      xp = 5 + gameStars;
+      xp = 5 + gameStars + comboBonus;
+      gems = 2;
       s.completePractice(xp);
     } else {
-      xp = (widget.replay ? 5 : 10) + gameStars * 2;
-      s.completeLesson(widget.levelId!, widget.gameIndex, widget.gameCode, gameStars, xp, gameStars * 2);
+      xp = (widget.replay ? 5 : 10) + gameStars * 2 + comboBonus;
+      gems = gameStars * 2;
+      s.completeLesson(widget.levelId!, widget.gameIndex, widget.gameCode, gameStars, xp, gems);
     }
     Navigator.of(context).pushReplacement(MaterialPageRoute<void>(
       builder: (_) => LessonCompleteScreen(
         xp: xp,
+        gems: gems,
+        combo: _bestCombo,
         stars: gameStars,
         accuracy: (_total - _failed.length) / _total,
         time: _clock.elapsed,
@@ -272,12 +300,24 @@ class _LessonScreenState extends State<LessonScreen> {
                                 style: const TextStyle(color: AppColors.orange, fontWeight: FontWeight.w800, fontSize: 14)),
                           ),
                         Row(
-                          crossAxisAlignment: CrossAxisAlignment.start,
+                          crossAxisAlignment: CrossAxisAlignment.end,
                           children: [
-                            _SpeakButton(onTap: () => _readQuestion(), onSlow: () => _readQuestion(slow: true)),
-                            const SizedBox(width: 12),
+                            Buddy(
+                              kind: _buddy,
+                              size: 96,
+                              mood: _mood,
+                              dance: _dance,
+                              onTap: () => _readQuestion(),
+                            ),
+                            const SizedBox(width: 4),
                             Expanded(
-                              child: Text(_q.prompt, style: const TextStyle(fontSize: 21, fontWeight: FontWeight.w800, height: 1.35)),
+                              child: Padding(
+                                padding: const EdgeInsets.only(bottom: 18),
+                                child: SpeechBubble(
+                                  text: _q.prompt,
+                                  trailing: _SpeakButton(onTap: () => _readQuestion(), onSlow: () => _readQuestion(slow: true)),
+                                ),
+                              ),
                             ),
                           ],
                         ),
@@ -334,18 +374,18 @@ class _SpeakButton extends StatelessWidget {
   Widget build(BuildContext context) => Column(
         children: [
           SizedBox(
-            width: 56,
+            width: 46,
             child: Pressable3D(
               face: AppColors.blue,
               shadow: AppColors.blueDark,
-              padding: const EdgeInsets.symmetric(vertical: 10),
+              padding: const EdgeInsets.symmetric(vertical: 7),
               onTap: onTap,
-              child: const Center(child: Icon(Icons.volume_up_rounded, color: Colors.white, size: 30)),
+              child: const Center(child: Icon(Icons.volume_up_rounded, color: Colors.white, size: 26)),
             ),
           ),
           const SizedBox(height: 6),
           SizedBox(
-            width: 44,
+            width: 40,
             child: Pressable3D(
               face: Colors.white,
               shadow: AppColors.grey,

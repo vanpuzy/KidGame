@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 12,
+    "ten_tro_choi": "Sudoku số 4x4",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Điền các số 1, 2, 3, 4 vào lưới 4x4 sao cho hàng ngang, cột dọc không trùng",
+    "vi_du": "Bảng 4x4 khuyết 6 ô trống",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L12_G08",
+  "mode": "generated",
+  "questions": []
+}

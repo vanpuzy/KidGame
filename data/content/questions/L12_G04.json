@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 12,
+    "ten_tro_choi": "So sánh số có 2 chữ số (Điền dấu >, <, = phạm vi 100)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Điền dấu >, <, = giữa hai số bất kỳ dưới 100",
+    "vi_du": "67 [ < ] 76 ; 89 [ > ] 85 ; 50 [ = ] 50",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L12_G04",
+  "mode": "generated",
+  "questions": []
+}

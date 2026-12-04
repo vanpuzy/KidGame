@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 4,
+    "ten_tro_choi": "Ghép số với hình dạng liên tưởng",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Quan sát sự liên tưởng hình ảnh của chữ số",
+    "vi_du": "Số 0 giống quả trứng, số 1 giống cây bút, số 2 giống con vịt",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L4_G09",
+  "mode": "generated",
+  "questions": []
+}

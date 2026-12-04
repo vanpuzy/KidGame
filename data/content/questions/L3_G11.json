@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Lật thẻ trí nhớ hình ảnh",
+    "chuong": "🐰 Bé học từ",
+    "cach_choi": "Lật thẻ tìm cặp, nhiều thẻ hơn, phải nhớ vị trí",
+    "vi_du": "Nhớ thẻ con mèo ở góc trái để ghép đôi",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G11",
+  "mode": "generated",
+  "questions": []
+}

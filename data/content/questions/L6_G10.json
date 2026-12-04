@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 6,
+    "ten_tro_choi": "Sắp xếp các số từ bé đến lớn (Phạm vi 10)",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Kéo 4 thẻ số xếp theo chiều tăng dần",
+    "vi_du": "Số 2 -> Số 5 -> Số 7 -> Số 10",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L6_G10",
+  "mode": "generated",
+  "questions": []
+}

@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 12,
+    "ten_tro_choi": "Tìm đường mê cung theo điều kiện số (> 50)",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Chỉ bước qua các ô có số lớn hơn 50 để thoát khỏi mê cung",
+    "vi_du": "Lưới các số ngẫu nhiên từ 10 đến 99, chỉ đi ô > 50",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L12_G06",
+  "mode": "generated",
+  "questions": []
+}

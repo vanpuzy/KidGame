@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 13,
+    "ten_tro_choi": "Toán có lời văn",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Đọc đề, tính thêm, bớt, nhiều hơn",
+    "vi_du": "Lan có 5 quả táo, mẹ cho thêm 3 quả. Lan có 8 quả",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L13_G10",
+  "mode": "generated",
+  "questions": []
+}

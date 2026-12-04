@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 13,
+    "ten_tro_choi": "Đo độ dài bằng ô vuông",
+    "chuong": "🐨 Đếm và so sánh",
+    "cach_choi": "Đếm số ô để đo, so sánh dài - ngắn",
+    "vi_du": "Bút chì dài 6 ô vuông",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L13_G05",
+  "mode": "generated",
+  "questions": []
+}

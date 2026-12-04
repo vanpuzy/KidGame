@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 11,
+    "ten_tro_choi": "Đọc đề toán bằng tranh và câu ngắn (Phạm vi 20)",
+    "chuong": "🐧 Từ và câu",
+    "cach_choi": "Đọc câu ngắn mô tả tình huống và chọn phép tính đúng",
+    "vi_du": "'Lan có 10 cái kẹo, Lan cho Mai 3 cái. Hỏi Lan còn mấy cái?' -> 10 - 3 = 7",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L11_G09",
+  "mode": "generated",
+  "questions": []
+}

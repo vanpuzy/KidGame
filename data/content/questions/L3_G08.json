@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 3,
+    "ten_tro_choi": "Tìm chữ cái khác loại trong dãy",
+    "chuong": "🦊 Mắt tinh tường",
+    "cach_choi": "Khoanh tròn chữ cái bị lẫn vào hàng toàn chữ giống nhau",
+    "vi_du": "Tìm chữ 'd' lẫn trong hàng toàn chữ 'đ' (d - đ - đ - đ - đ)",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L3_G08",
+  "mode": "generated",
+  "questions": []
+}

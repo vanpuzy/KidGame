@@ -1,0 +1,13 @@
+{
+  "_thong_tin": {
+    "cap_do": 9,
+    "ten_tro_choi": "Sudoku hình ảnh 3x3",
+    "chuong": "🐯 Tư duy logic",
+    "cach_choi": "Điền 3 loại quả vào bảng 3x3 sao cho mỗi hàng/cột không trùng nhau",
+    "vi_du": "Mỗi hàng và cột phải có đủ 1 Táo, 1 Cam, 1 Nho",
+    "ghi_chu": "Phần _thong_tin chỉ để tham khảo, app không dùng. Xem data/content/README.md."
+  },
+  "code": "L9_G07",
+  "mode": "generated",
+  "questions": []
+}
