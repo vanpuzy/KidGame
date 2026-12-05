@@ -1,8 +1,10 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:ffi' show DynamicLibrary;
 import 'dart:io';
 import 'dart:isolate';
 
+import 'package:flutter/foundation.dart' show visibleForTesting;
 import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:sherpa_onnx/sherpa_onnx.dart' as so;
@@ -39,19 +41,34 @@ class PiperVoice extends PiperVoiceBase {
 
   File get _model => File('${_dir!.path}/vi_VN-vais1000-medium.onnx');
 
+  /// Folder of the sherpa-onnx native library, for tests on a desktop host
+  /// (apps find it on their own).
+  @visibleForTesting
+  static String? libDir;
+
   @override
   Future<void> init() async {
     try {
-      _dir = Directory('${(await getApplicationSupportDirectory()).path}/piper/vi');
-      _cache = Directory('${(await getTemporaryDirectory()).path}/piper_cache');
-      await _dir!.create(recursive: true);
-      await _cache!.create(recursive: true);
-      await _copyAssets();
-      final ok = await _model.exists() && await _model.length() == piperModelBytes;
-      status.value = PiperStatus(ok ? PiperState.ready : PiperState.notInstalled);
+      await initAt(
+        Directory('${(await getApplicationSupportDirectory()).path}/piper/vi'),
+        Directory('${(await getTemporaryDirectory()).path}/piper_cache'),
+      );
     } catch (e) {
       status.value = const PiperStatus(PiperState.unsupported);
     }
+  }
+
+  @visibleForTesting
+  Future<void> initAt(Directory dir, Directory cache) async {
+    _dir = dir;
+    _cache = cache;
+    await dir.create(recursive: true);
+    await cache.create(recursive: true);
+    await _copyAssets();
+    final ok = await _model.exists() && await _model.length() == piperModelBytes;
+    status.value = PiperStatus(ok ? PiperState.ready : PiperState.notInstalled);
+    // Load the voice now so the first question is read without delay.
+    if (ok) unawaited(_ensureWorker());
   }
 
   Future<void> _copyAssets() async {
@@ -95,6 +112,7 @@ class PiperVoice extends PiperVoiceBase {
       if (await part.length() != piperModelBytes) throw const FormatException('Tệp tải về không đủ dung lượng');
       await part.rename(_model.path);
       status.value = const PiperStatus(PiperState.ready);
+      await _ensureWorker();
     } on _Cancelled {
       status.value = const PiperStatus(PiperState.notInstalled);
     } catch (e) {
@@ -120,15 +138,16 @@ class PiperVoice extends PiperVoiceBase {
   }
 
   @override
-  Future<String?> synthesize(String text, {bool slow = false}) async {
+  Future<String?> synthesize(String text, {bool slow = false, bool cute = false}) async {
     if (!ready || text.trim().isEmpty) return null;
-    final out = File('${_cache!.path}/${_hash('$slow|$text')}.wav');
+    final out = File('${_cache!.path}/${_hash('$slow|${cute ? 'cute|' : ''}$text')}.wav');
     if (await out.exists()) return out.path;
     if (!await _ensureWorker()) return null;
     final id = _nextId++;
     final done = Completer<bool>();
     _pending[id] = done;
-    _send!.send((id, text, slow ? 0.65 : 0.9, out.path));
+    final rate = cute ? cuteFactor : 1.0;
+    _send!.send((id, text, (slow ? 0.65 : 0.9) / rate, rate, out.path));
     final ok = await done.future.timeout(const Duration(seconds: 30), onTimeout: () => false);
     _pending.remove(id);
     return ok ? out.path : null;
@@ -146,7 +165,7 @@ class PiperVoice extends PiperVoiceBase {
           _pending[m.$1]?.complete(m.$2);
         }
       });
-      _iso = await Isolate.spawn(_worker, (rx.sendPort, _model.path, _dir!.path));
+      _iso = await Isolate.spawn(_worker, (rx.sendPort, _model.path, _dir!.path, libDir));
       final m = await first.future;
       _starting = null;
       if (m is SendPort) {
@@ -175,11 +194,13 @@ class _Cancelled implements Exception {
   const _Cancelled();
 }
 
-void _worker((SendPort, String, String) args) {
-  final (reply, model, dir) = args;
+void _worker((SendPort, String, String, String?) args) {
+  final (reply, model, dir, lib) = args;
   final so.OfflineTts tts;
   try {
-    so.initBindings();
+    // Windows may hold an older onnxruntime.dll in System32: load ours first.
+    if (lib != null && Platform.isWindows) DynamicLibrary.open('$lib/onnxruntime.dll');
+    so.initBindings(lib);
     tts = so.OfflineTts(so.OfflineTtsConfig(
       model: so.OfflineTtsModelConfig(
         vits: so.OfflineTtsVitsModelConfig(
@@ -188,6 +209,7 @@ void _worker((SendPort, String, String) args) {
           dataDir: '$dir/espeak-ng-data',
         ),
         numThreads: 2,
+        debug: false,
       ),
     ));
   } catch (e) {
@@ -197,11 +219,11 @@ void _worker((SendPort, String, String) args) {
   final rx = ReceivePort();
   reply.send(rx.sendPort);
   rx.listen((m) {
-    final (id, text, speed, out) = m as (int, String, double, String);
+    final (id, text, speed, rate, out) = m as (int, String, double, double, String);
     try {
       final audio = tts.generate(text: text, speed: speed);
       final ok = audio.samples.isNotEmpty &&
-          so.writeWave(filename: out, samples: audio.samples, sampleRate: audio.sampleRate);
+          so.writeWave(filename: out, samples: audio.samples, sampleRate: (audio.sampleRate * rate).round());
       reply.send((id, ok));
     } catch (_) {
       reply.send((id, false));

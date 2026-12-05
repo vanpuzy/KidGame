@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../data/ages.dart';
 import '../data/curriculum.dart';
+import '../data/kinds.dart' show loadGames;
 import '../data/levels.dart';
 import '../models/game.dart';
 import '../services/audio.dart';
@@ -102,9 +103,10 @@ class _VoiceBanner extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final a = Audio.instance;
-    return ValueListenableBuilder<PiperStatus>(
-      valueListenable: a.piper.status,
-      builder: (context, st, _) {
+    return ListenableBuilder(
+      listenable: Listenable.merge([a.piper.status, a.voicesChanged]),
+      builder: (context, _) {
+        final st = a.piper.status.value;
         if (a.usesServer || st.state == PiperState.ready || a.hasDeviceVoice(Lang.vi)) return const SizedBox.shrink();
         final web = st.state == PiperState.unsupported;
         final downloading = st.state == PiperState.downloading;
@@ -452,6 +454,9 @@ Future<void> startGame(BuildContext context, LevelDef level, int index) async {
   }
   if (!context.mounted) return;
   final game = level.games[index];
+  // This game's book questions are fetched the first time it is played.
+  await loadGames([game]);
+  if (!context.mounted) return;
   final questions = buildGameLesson(game, s.gen(Random()));
   Navigator.of(context).push(MaterialPageRoute<void>(
     builder: (_) => LessonScreen(

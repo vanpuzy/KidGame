@@ -11,7 +11,8 @@ import '../theme.dart';
 import '../widgets/buddy.dart';
 import '../widgets/pressable.dart';
 import '../widgets/stats_bar.dart';
-import 'age_screen.dart';
+import '../data/profile.dart';
+import 'onboarding_screen.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -40,11 +41,14 @@ class ProfileScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 12),
-              const Center(child: Text('Nhà thông thái nhí', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w800))),
+              Center(
+                child: Text(s.childName ?? 'Nhà thông thái nhí',
+                    style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800)),
+              ),
               const SizedBox(height: 16),
               OptionTile(
                 key: const ValueKey('changeAge'),
-                onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const AgeScreen(fromProfile: true))),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const OnboardingScreen(editing: true))),
                 child: Row(
                   children: [
                     Text(s.age?.icon ?? '👶', style: const TextStyle(fontSize: 32)),
@@ -55,7 +59,13 @@ class ProfileScreen extends StatelessWidget {
                         children: [
                           Text(s.age == null ? 'Chọn tuổi của bé' : 'Bé ${s.age!.ages} · ${s.age!.name}',
                               style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),
-                          const Text('Chạm để đổi tuổi', style: TextStyle(fontSize: 13, color: AppColors.textLight)),
+                          if (s.interests.isNotEmpty)
+                            Text('Thích: ${[for (final i in s.interests) Interest.byId(i)?.icon ?? ''].join(' ')}',
+                                style: const TextStyle(fontSize: 13, color: AppColors.textLight, fontWeight: FontWeight.w600)),
+                          if (s.skills.isNotEmpty)
+                            Text('Rèn thêm: ${[for (final i in s.skills) SkillFocus.byId(i)?.vi ?? ''].join(', ')}',
+                                style: const TextStyle(fontSize: 13, color: AppColors.textLight, fontWeight: FontWeight.w600)),
+                          const Text('Chạm để sửa thông tin của bé', style: TextStyle(fontSize: 13, color: AppColors.textLight)),
                         ],
                       ),
                     ),
@@ -182,7 +192,7 @@ class _BuddyPicker extends StatelessWidget {
             key: ValueKey('buddy_${k.name}'),
             onTap: () {
               s.chooseBuddy(k.name);
-              Audio.instance.say(s.lang == Lang.en ? 'Hi! I am ${k.en}!' : 'Chào bé! Mình là ${k.vi}!');
+              Audio.instance.say(s.lang == Lang.en ? 'Hi! I am ${k.en}!' : 'Chào ${s.callName}! Mình là ${k.vi}!');
             },
             child: Container(
               width: 104,
@@ -282,9 +292,9 @@ class _AudioSettings extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final a = Audio.instance;
-    return ValueListenableBuilder<PiperStatus>(
-      valueListenable: a.piper.status,
-      builder: (context, piper, _) => _build(context, a, piper),
+    return ListenableBuilder(
+      listenable: Listenable.merge([a.piper.status, a.voicesChanged]),
+      builder: (context, _) => _build(context, a, a.piper.status.value),
     );
   }
 
@@ -323,6 +333,17 @@ class _AudioSettings extends StatelessWidget {
           subtitle: const Text('Tự đọc mỗi câu hỏi, đọc tên hình khi bé chạm vào'),
         ),
         SwitchListTile(
+          key: const ValueKey('cuteVoice'),
+          contentPadding: EdgeInsets.zero,
+          value: state.cuteVoice,
+          onChanged: (v) {
+            state.setCuteVoice(v);
+            Audio.instance.say(state.lang == Lang.en ? 'Hi ${state.callName}! Let us play!' : 'Chào ${state.callName}! Mình cùng chơi nhé!');
+          },
+          title: const Text('🐣 Giọng bé con', style: TextStyle(fontWeight: FontWeight.w700)),
+          subtitle: const Text('Giọng cao và trong hơn, nghe dễ thương. Tắt để nghe giọng người lớn.'),
+        ),
+        SwitchListTile(
           contentPadding: EdgeInsets.zero,
           value: state.sfxOn,
           onChanged: state.setSfx,
@@ -330,6 +351,7 @@ class _AudioSettings extends StatelessWidget {
           subtitle: const Text('Tiếng “ting” khi đúng, ngôi sao, chúc mừng'),
         ),
         if (piper.state != PiperState.unsupported) _PiperCard(status: piper),
+        _ServerCard(state: state),
         if (missing)
           Container(
             margin: const EdgeInsets.only(bottom: 10),
@@ -339,7 +361,8 @@ class _AudioSettings extends StatelessWidget {
               state.lang == Lang.vi
                   ? (piper.state == PiperState.unsupported
                       ? '⚠️ Trình duyệt này chưa có giọng tiếng Việt nên app sẽ không đọc. Hãy mở app bằng trình duyệt Microsoft Edge (có sẵn giọng Việt miễn phí), hoặc dùng app trên điện thoại.'
-                      : '⚠️ Máy chưa có giọng tiếng Việt. Bấm “Tải giọng” ở trên (miễn phí) để bé nghe được câu hỏi.')
+                          '${Uri.base.host == 'localhost' ? '\n\nĐang chạy thử trên máy tính? Bật máy chủ giọng Piper (miễn phí): mở thư mục server, chạy “dart run bin/server.dart”, rồi tải lại trang.' : ''}'
+                      :'⚠️ Máy chưa có giọng tiếng Việt. Bấm “Tải giọng” ở trên (miễn phí) để bé nghe được câu hỏi.')
                   : '⚠️ This device may not have an English voice installed.',
               style: const TextStyle(fontSize: 13),
             ),
@@ -493,4 +516,80 @@ class _Tile extends StatelessWidget {
           ],
         ),
       );
+}
+
+/// Home voice server (server/README.md): status, and an address box for the
+/// phone app on the home Wi-Fi.
+class _ServerCard extends StatefulWidget {
+  const _ServerCard({required this.state});
+  final AppState state;
+
+  @override
+  State<_ServerCard> createState() => _ServerCardState();
+}
+
+class _ServerCardState extends State<_ServerCard> {
+  late final _ctrl = TextEditingController(text: widget.state.serverAddress);
+  bool _busy = false;
+
+  @override
+  void dispose() {
+    _ctrl.dispose();
+    super.dispose();
+  }
+
+  Future<void> _connect() async {
+    setState(() => _busy = true);
+    await widget.state.setServerAddress(_ctrl.text);
+    if (mounted) setState(() => _busy = false);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final a = Audio.instance;
+    final names = {'vieneu': 'VieNeu (giọng tự nhiên)', 'piper': 'Piper', 'google': 'Google'};
+    final langs = [if (a.serverReads(Lang.vi)) 'tiếng Việt', if (a.serverReads(Lang.en)) 'tiếng Anh'];
+    return Container(
+      margin: const EdgeInsets.only(bottom: 10),
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(color: const Color(0xFFF7F7F7), borderRadius: BorderRadius.circular(12)),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          const Text('🏠 Máy chủ giọng trong nhà', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 15)),
+          const SizedBox(height: 4),
+          Text(
+            a.usesServer
+                ? '✅ Đang dùng ${names[a.serverEngine] ?? a.serverEngine} tại ${a.server} · đọc ${langs.join(', ')}'
+                : 'Chưa kết nối. Bật máy chủ trên máy tính (xem server/README.md), rồi nhập địa chỉ hiện trên màn hình máy chủ.',
+            style: const TextStyle(fontSize: 13, color: AppColors.textLight),
+          ),
+          const SizedBox(height: 8),
+          Row(
+            children: [
+              Expanded(
+                child: TextField(
+                  key: const ValueKey('serverField'),
+                  controller: _ctrl,
+                  keyboardType: TextInputType.url,
+                  decoration: const InputDecoration(
+                    isDense: true,
+                    hintText: 'Ví dụ 192.168.1.10',
+                    border: OutlineInputBorder(),
+                  ),
+                  onSubmitted: (_) => _connect(),
+                ),
+              ),
+              const SizedBox(width: 8),
+              FilledButton(
+                key: const ValueKey('serverConnect'),
+                onPressed: _busy ? null : _connect,
+                child: Text(_busy ? '…' : 'Kết nối'),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
 }

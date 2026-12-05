@@ -1,6 +1,7 @@
 import 'dart:convert';
 import 'dart:math';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import '../models/game.dart';
@@ -15,7 +16,10 @@ import '../models/question.dart';
 /// * `questions/<CODE>.json`: hand-written questions for one game, with
 ///   pictures or videos. `mode` says how they mix with generated ones.
 class ContentPack {
-  ContentPack({required this.media, required this.games});
+  ContentPack({required this.media, required Map<String, GameContent> games, Map<String, GameIndex>? index, AssetBundle? bundle})
+      : games = Map.of(games),
+        index = index ?? const {},
+        _bundle = bundle;
 
   static const root = 'data/content/';
   static const mediaFile = '${root}media.json';
@@ -25,15 +29,29 @@ class ContentPack {
   /// as questions/*.json; several files may target the same game.
   static const packsDir = '${root}packs/';
 
+  /// Which files hold each game's questions, and how many there are: read
+  /// at startup instead of the questions themselves, which are loaded one
+  /// game at a time ([ensure]). On the web this keeps the first load small:
+  /// a level's questions are fetched once, when it is opened.
+  /// Made by test/content_index_test.dart (UPDATE_INDEX=1 flutter test ...).
+  static const indexFile = '${root}index.json';
+
   /// Loaded at startup by main(); null when the folder is missing.
   static ContentPack? current;
 
   final Map<String, MediaItem> media;
+
+  /// Games whose questions are loaded (all of them in tests).
   final Map<String, GameContent> games;
 
-  /// Reads media.json and every questions/*.json (files starting with `_`
-  /// are templates and are skipped). A broken file is reported in [errors]
-  /// and skipped, so one typo cannot stop the app.
+  /// Every game with questions, loaded or not.
+  final Map<String, GameIndex> index;
+
+  final AssetBundle? _bundle;
+  final Map<String, Future<void>> _loading = {};
+
+  /// Reads media.json and the index. Without an index (an old content
+  /// folder), reads every question file now, as before.
   static Future<ContentPack> load({AssetBundle? bundle, List<String>? errors}) async {
     final b = bundle ?? rootBundle;
     var media = <String, MediaItem>{};
@@ -42,16 +60,41 @@ class ContentPack {
     } catch (e) {
       errors?.add('$mediaFile: $e');
     }
-    final games = <String, GameContent>{};
+    try {
+      final index = GameIndex.parseAll(await b.loadString(indexFile, cache: false));
+      return ContentPack(media: media, games: const {}, index: index, bundle: b);
+    } catch (_) {
+      // No index: read everything below.
+    }
     final manifest = await AssetManifest.loadFromAssetBundle(b);
+    final files = [
+      for (final path in manifest.listAssets())
+        if ((path.startsWith(questionsDir) || path.startsWith(packsDir)) &&
+            path.endsWith('.json') &&
+            !path.split('/').last.startsWith('_'))
+          path,
+    ];
+    final games = await loadFiles(files, (path) => b.loadString(path, cache: false), errors: errors);
+    return ContentPack(media: media, games: games);
+  }
+
+  /// Parses question files into games: questions/<CODE>.json first, then
+  /// the packs for the same game are pooled into it. A broken file is
+  /// reported in [errors] and skipped, so one typo cannot stop the app.
+  static Future<Map<String, GameContent>> loadFiles(
+    Iterable<String> paths,
+    Future<String> Function(String path) read, {
+    List<String>? errors,
+  }) async {
+    final games = <String, GameContent>{};
     final packs = <GameContent>[];
-    for (final path in manifest.listAssets()) {
-      final dir = path.startsWith(questionsDir) ? questionsDir : (path.startsWith(packsDir) ? packsDir : null);
-      if (dir == null || !path.endsWith('.json')) continue;
-      if (path.substring(dir.length).startsWith('_')) continue;
+    // questions/ before packs/, each in name order, so merging is stable.
+    int rank(String p) => p.startsWith(questionsDir) ? 0 : 1;
+    final sorted = paths.toList()..sort((a, b) => rank(a) != rank(b) ? rank(a) - rank(b) : a.compareTo(b));
+    for (final path in sorted) {
       try {
-        final g = GameContent.parse(await b.loadString(path));
-        if (dir == packsDir) {
+        final g = GameContent.parse(await read(path));
+        if (path.startsWith(packsDir)) {
           packs.add(g);
         } else {
           games[g.code] = g;
@@ -64,8 +107,34 @@ class ContentPack {
       final own = games[p.code];
       games[p.code] = own == null ? p : own.mergedWith(p);
     }
-    return ContentPack(media: media, games: games);
+    return games;
   }
+
+  /// Loads the questions of these games, once. Safe to call again.
+  Future<void> ensure(Iterable<String> codes) async {
+    final b = _bundle;
+    if (b == null) return;
+    await Future.wait([
+      for (final code in codes.toSet())
+        if (!games.containsKey(code) && index.containsKey(code))
+          _loading[code] ??= () async {
+            final errors = <String>[];
+            final got = await loadFiles(index[code]!.files, (path) => b.loadString(path, cache: false), errors: errors);
+            for (final e in errors) {
+              debugPrint('Lỗi trong data/content: $e');
+            }
+            games[code] = got[code] ?? GameContent(code: code, mode: ContentMode.generated, questions: const []);
+          }(),
+    ]);
+  }
+
+  /// Games whose questions carry "loai": [kind] (loaded or not).
+  Iterable<String> codesTagged(String kind) => [
+        for (final e in index.entries)
+          if (e.value.kinds.contains(kind)) e.key,
+        for (final e in games.entries)
+          if (!index.containsKey(e.key) && e.value.questions.any((q) => q.kind == kind)) e.key,
+      ];
 
   static Map<String, MediaItem> parseMedia(String raw) {
     final j = jsonDecode(raw) as Map<String, dynamic>;
@@ -414,4 +483,68 @@ GameMaker customMaker(GameDef game) {
     if (mine.isEmpty || (c.mode == ContentMode.mix && g.chance(0.5))) return game.make(g);
     return g.pick(mine).build(g.r);
   };
+}
+
+/// What the index says about one game's questions, without loading them.
+class GameIndex {
+  GameIndex({required this.code, required this.files, required this.mode, required this.counts});
+
+  final String code;
+
+  /// Question files (asset paths).
+  final List<String> files;
+
+  /// Mode after merging the files (see [GameContent.mergedWith]).
+  final ContentMode mode;
+
+  /// (lang as written: vi/en/all, loai, do_kho, number of questions).
+  final List<(String, String?, int?, int)> counts;
+
+  /// Questions for [lang] that pass [test], counted from the index.
+  int count(Lang lang, bool Function(String? kind, int? difficulty) test) {
+    var n = 0;
+    for (final (l, kind, diff, c) in counts) {
+      final ok = l == 'all' || (l == 'en' ? lang == Lang.en : lang == Lang.vi);
+      if (ok && test(kind, diff)) n += c;
+    }
+    return n;
+  }
+
+  /// Kinds ("loai") named by its questions.
+  Set<String> get kinds => {for (final (_, k, _, _) in counts) ?k};
+
+  Map<String, dynamic> toJson() => {
+        'files': files,
+        'mode': mode.name,
+        'n': [
+          for (final (l, k, d, c) in counts) [l, k, d, c],
+        ],
+      };
+
+  static GameIndex fromJson(String code, Map<String, dynamic> j) => GameIndex(
+        code: code,
+        files: [for (final f in j['files'] as List) '$f'],
+        mode: ContentMode.values.byName(j['mode'] as String),
+        counts: [
+          for (final e in j['n'] as List) ('${(e as List)[0]}', e[1] as String?, e[2] as int?, e[3] as int),
+        ],
+      );
+
+  static Map<String, GameIndex> parseAll(String raw) {
+    final j = jsonDecode(raw) as Map<String, dynamic>;
+    final games = j['games'] as Map<String, dynamic>;
+    return {for (final e in games.entries) e.key: GameIndex.fromJson(e.key, e.value as Map<String, dynamic>)};
+  }
+
+  /// Index entry for a loaded game and the files it was read from.
+  static GameIndex of(GameContent g, List<String> files) {
+    final n = <(String, String?, int?), int>{};
+    for (final q in g.questions) {
+      final l = q.langs.length > 1 ? 'all' : q.langs.first.name;
+      final key = (l, q.kind, q.difficulty);
+      n[key] = (n[key] ?? 0) + 1;
+    }
+    final keys = n.keys.toList()..sort((a, b) => '$a'.compareTo('$b'));
+    return GameIndex(code: g.code, files: files, mode: g.mode, counts: [for (final k in keys) (k.$1, k.$2, k.$3, n[k]!)]);
+  }
 }

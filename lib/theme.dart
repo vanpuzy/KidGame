@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 
 class AppColors {
   static const green = Color(0xFF58CC02);
@@ -29,15 +28,25 @@ class AppColors {
   static const textLight = Color(0xFF777777);
 }
 
+/// Bundled fonts for emoji and symbols, tried after Nunito. Keeps the web app
+/// from downloading fallback fonts from fonts.gstatic.com.
+const fontFallback = ['NotoColorEmoji', 'NotoSansMath', 'NotoSansSymbols2'];
+
 ThemeData buildTheme() {
   final base = ThemeData(
     useMaterial3: true,
+    fontFamily: 'Nunito',
+    fontFamilyFallback: fontFallback,
     colorSchemeSeed: AppColors.green,
     scaffoldBackgroundColor: Colors.white,
   );
   return base.copyWith(
-    textTheme: GoogleFonts.nunitoTextTheme(base.textTheme)
-        .apply(bodyColor: AppColors.text, displayColor: AppColors.text),
+    textTheme: base.textTheme.apply(
+      fontFamily: 'Nunito',
+      fontFamilyFallback: fontFallback,
+      bodyColor: AppColors.text,
+      displayColor: AppColors.text,
+    ),
   );
 }
 

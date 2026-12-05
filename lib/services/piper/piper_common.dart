@@ -9,6 +9,11 @@ const piperModelUrl = 'https://huggingface.co/csukuangfj/vits-piper-vi_VN-vais10
 const piperModelBytes = 63201425;
 const piperModelMb = 63;
 
+/// How much the "giọng bé con" voice is raised: speech is made this much
+/// slower, then played this much faster (higher sample rate), so it sounds
+/// about 3 semitones higher at the normal speed.
+const cuteFactor = 1.2;
+
 enum PiperState { unsupported, notInstalled, downloading, ready, error }
 
 @immutable
@@ -33,5 +38,6 @@ abstract class PiperVoiceBase {
   Future<void> remove();
 
   /// Synthesizes [text] to a WAV file and returns its path (null on failure).
-  Future<String?> synthesize(String text, {bool slow = false});
+  /// [cute] raises the pitch (a child-like voice) at the same speed.
+  Future<String?> synthesize(String text, {bool slow = false, bool cute = false});
 }

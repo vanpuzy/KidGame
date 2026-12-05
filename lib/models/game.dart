@@ -10,7 +10,7 @@ enum Lang { vi, en }
 
 /// Generation context: randomness + chosen content language.
 class G {
-  G(this.r, this.lang, [this.age]);
+  G(this.r, this.lang, [this.age, this.liked = const {}, this.childName]);
   final Random r;
   final Lang lang;
 
@@ -18,11 +18,53 @@ class G {
   /// difficulty.
   final AgeBand? age;
 
+  /// Pictures (emoji) to show more often, from what the parent said the
+  /// child likes (data/profile.dart).
+  final Set<String> liked;
+
+  /// The child's name, used in story questions; null if not given.
+  final String? childName;
+
   bool get en => lang == Lang.en;
   String t(String vi, String en) => this.en ? en : vi;
 
-  T pick<T>(List<T> l) => l[r.nextInt(l.length)];
-  List<T> sample<T>(Iterable<T> l, int n) => (List<T>.of(l)..shuffle(r)).take(n).toList();
+  bool get _personal => liked.isNotEmpty || (childName?.isNotEmpty ?? false);
+
+  bool _likes(Object? e) {
+    if (e == null || e is num) return false;
+    if (e is String && e == childName) return true;
+    final s = e.toString();
+    for (final l in liked) {
+      if (s.contains(l)) return true;
+    }
+    return false;
+  }
+
+  /// Random element; about half the time one the child likes, if any.
+  T pick<T>(List<T> l) {
+    if (_personal && l.length > 1 && chance(0.5)) {
+      final fav = l.where(_likes).toList();
+      if (fav.isNotEmpty) return fav[r.nextInt(fav.length)];
+    }
+    return l[r.nextInt(l.length)];
+  }
+
+  /// [n] distinct random elements, in random order; about half the time the
+  /// ones the child likes are taken first.
+  List<T> sample<T>(Iterable<T> l, int n) {
+    final all = List<T>.of(l)..shuffle(r);
+    if (_personal && n < all.length && chance(0.5)) {
+      final fav = all.where(_likes).toList();
+      if (fav.isNotEmpty) {
+        all
+          ..removeWhere(_likes)
+          ..insertAll(0, fav);
+        return (all.take(n).toList())..shuffle(r);
+      }
+    }
+    return all.take(n).toList();
+  }
+
   List<T> shuffled<T>(Iterable<T> l) => List<T>.of(l)..shuffle(r);
 
   /// Inclusive range.

@@ -82,17 +82,43 @@ List<CustomQuestion> taggedQuestions(QuestionKind kind, Lang lang, AgeBand? age)
 }
 
 /// How many book questions a kind has for this age (shown on the menu).
+/// Counted from the content index, without loading the questions.
 int bookQuestionCount(QuestionKind kind, Lang lang, AgeBand? age) {
   final pack = ContentPack.current;
   if (pack == null) return 0;
-  var n = taggedQuestions(kind, lang, age).length;
-  for (final g in gamesOfKind(kind, age)) {
-    final c = pack.games[g.code];
-    if (c == null || c.mode == ContentMode.generated) continue;
-    n += c.forLang(lang).where((q) => (q.kind == null || q.kind == kind.id) && (age?.allows(q.difficulty) ?? true)).length;
+  bool fits(int? d) => age?.allows(d) ?? true;
+  final maxLevel = age?.lastLevel ?? 99;
+  final own = {for (final g in gamesOfKind(kind, age)) g.code};
+  var n = 0;
+  for (final code in {...pack.index.keys, ...pack.games.keys}) {
+    final ix = pack.index[code] ?? GameIndex.of(pack.games[code]!, const []);
+    if (own.contains(code)) {
+      if (ix.mode == ContentMode.generated) continue;
+      n += ix.count(lang, (k, d) => (k == null || k == kind.id) && fits(d));
+    } else if (!kind.games.contains(code) && _levelOf(code) <= maxLevel) {
+      n += ix.count(lang, (k, d) => k == kind.id && fits(d));
+    }
   }
   return n;
 }
+
+int _levelOf(String code) => int.tryParse(code.substring(1, code.indexOf('_'))) ?? 99;
+
+/// Loads the book questions a lesson of [kind] may use (once; web fetches
+/// them from the server only now).
+Future<void> loadKind(QuestionKind kind, AgeBand? age) async {
+  final pack = ContentPack.current;
+  if (pack == null) return;
+  final maxLevel = age?.lastLevel ?? 99;
+  await pack.ensure([
+    for (final g in gamesOfKind(kind, age)) g.code,
+    for (final code in pack.codesTagged(kind.id))
+      if (_levelOf(code) <= maxLevel) code,
+  ]);
+}
+
+/// Loads the book questions of these games (once).
+Future<void> loadGames(Iterable<GameDef> games) async => ContentPack.current?.ensure([for (final g in games) g.code]);
 
 /// A lesson of one kind: questions from its games (generated and book ones)
 /// plus book questions tagged with it elsewhere.

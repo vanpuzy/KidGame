@@ -14,5 +14,5 @@ class PiperVoice extends PiperVoiceBase {
   @override
   Future<void> remove() async {}
   @override
-  Future<String?> synthesize(String text, {bool slow = false}) async => null;
+  Future<String?> synthesize(String text, {bool slow = false, bool cute = false}) async => null;
 }

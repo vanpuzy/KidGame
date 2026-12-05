@@ -43,3 +43,14 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# TTS server: downloaded voice model and generated audio
+/server/voices/
+/server/tts_cache/
+/server/.dart_tool/
+
+/server/voice_pack/
+/server/voice_texts.json
+
+# Sách tham khảo (1,6 GB): chỉ giữ trên máy, không đưa lên git
+/data/Tailieu/

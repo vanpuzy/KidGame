@@ -1,0 +1,1990 @@
+{
+ "_ghi_chu": "Tự sinh từ questions/ và packs/: đừng sửa tay. Chạy lại: $env:UPDATE_INDEX='1'; flutter test test/content_index_test.dart",
+ "games": {
+  "L10_G01": {
+   "files": [
+    "data/content/questions/L10_G01.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L10_G02": {
+   "files": [
+    "data/content/questions/L10_G02.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L10_G03": {
+   "files": [
+    "data/content/questions/L10_G03.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L10_G04": {
+   "files": [
+    "data/content/questions/L10_G04.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L10_G05": {
+   "files": [
+    "data/content/questions/L10_G05.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L10_G06": {
+   "files": [
+    "data/content/questions/L10_G06.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L10_G07": {
+   "files": [
+    "data/content/questions/L10_G07.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L10_G08": {
+   "files": [
+    "data/content/questions/L10_G08.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L10_G09": {
+   "files": [
+    "data/content/questions/L10_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L10_G10": {
+   "files": [
+    "data/content/questions/L10_G10.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L11_G01": {
+   "files": [
+    "data/content/questions/L11_G01.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L11_G02": {
+   "files": [
+    "data/content/questions/L11_G02.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L11_G03": {
+   "files": [
+    "data/content/questions/L11_G03.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L11_G04": {
+   "files": [
+    "data/content/questions/L11_G04.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L11_G05": {
+   "files": [
+    "data/content/questions/L11_G05.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L11_G06": {
+   "files": [
+    "data/content/questions/L11_G06.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L11_G07": {
+   "files": [
+    "data/content/questions/L11_G07.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L11_G08": {
+   "files": [
+    "data/content/questions/L11_G08.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L11_G09": {
+   "files": [
+    "data/content/questions/L11_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L11_G10": {
+   "files": [
+    "data/content/questions/L11_G10.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L12_G01": {
+   "files": [
+    "data/content/questions/L12_G01.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L12_G02": {
+   "files": [
+    "data/content/questions/L12_G02.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L12_G03": {
+   "files": [
+    "data/content/questions/L12_G03.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L12_G04": {
+   "files": [
+    "data/content/questions/L12_G04.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L12_G05": {
+   "files": [
+    "data/content/questions/L12_G05.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L12_G06": {
+   "files": [
+    "data/content/questions/L12_G06.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L12_G07": {
+   "files": [
+    "data/content/questions/L12_G07.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L12_G08": {
+   "files": [
+    "data/content/questions/L12_G08.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L12_G09": {
+   "files": [
+    "data/content/questions/L12_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L12_G10": {
+   "files": [
+    "data/content/questions/L12_G10.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L13_G01": {
+   "files": [
+    "data/content/packs/lop1_L13_G01.json",
+    "data/content/questions/L13_G01.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tinh_toan",
+     2,
+     30
+    ],
+    [
+     "vi",
+     "tinh_toan",
+     3,
+     30
+    ]
+   ]
+  },
+  "L13_G02": {
+   "files": [
+    "data/content/packs/lop1_L13_G02.json",
+    "data/content/questions/L13_G02.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tinh_toan",
+     2,
+     30
+    ],
+    [
+     "vi",
+     "tinh_toan",
+     3,
+     30
+    ]
+   ]
+  },
+  "L13_G03": {
+   "files": [
+    "data/content/packs/lop1_L13_G03.json",
+    "data/content/questions/L13_G03.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tinh_toan",
+     2,
+     75
+    ],
+    [
+     "vi",
+     "tinh_toan",
+     3,
+     75
+    ]
+   ]
+  },
+  "L13_G04": {
+   "files": [
+    "data/content/packs/lop1_L13_G04.json",
+    "data/content/questions/L13_G04.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tinh_toan",
+     2,
+     75
+    ],
+    [
+     "vi",
+     "tinh_toan",
+     3,
+     75
+    ]
+   ]
+  },
+  "L13_G05": {
+   "files": [
+    "data/content/packs/lop1_L13_G05.json",
+    "data/content/questions/L13_G05.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "so_sanh",
+     2,
+     90
+    ],
+    [
+     "vi",
+     "so_sanh",
+     3,
+     30
+    ]
+   ]
+  },
+  "L13_G06": {
+   "files": [
+    "data/content/packs/lop1_L13_G06.json",
+    "data/content/questions/L13_G06.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "so_sanh",
+     2,
+     80
+    ],
+    [
+     "vi",
+     "so_sanh",
+     3,
+     60
+    ]
+   ]
+  },
+  "L13_G07": {
+   "files": [
+    "data/content/packs/lop1_L13_G07.json",
+    "data/content/questions/L13_G07.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "mau_hinh",
+     2,
+     120
+    ],
+    [
+     "vi",
+     "mau_hinh",
+     3,
+     75
+    ]
+   ]
+  },
+  "L13_G08": {
+   "files": [
+    "data/content/packs/lop1_L13_G08.json",
+    "data/content/questions/L13_G08.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "thoi_gian",
+     2,
+     37
+    ],
+    [
+     "vi",
+     "thoi_gian",
+     3,
+     100
+    ]
+   ]
+  },
+  "L13_G09": {
+   "files": [
+    "data/content/packs/lop1_L13_G09.json",
+    "data/content/questions/L13_G09.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "dem",
+     2,
+     67
+    ],
+    [
+     "vi",
+     "dem",
+     3,
+     33
+    ]
+   ]
+  },
+  "L13_G10": {
+   "files": [
+    "data/content/packs/lop1_L13_G10.json",
+    "data/content/questions/L13_G10.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tinh_toan",
+     2,
+     40
+    ],
+    [
+     "vi",
+     "tinh_toan",
+     3,
+     120
+    ]
+   ]
+  },
+  "L13_G11": {
+   "files": [
+    "data/content/packs/lop1_L13_G11.json",
+    "data/content/questions/L13_G11.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "thoi_gian",
+     2,
+     49
+    ],
+    [
+     "vi",
+     "thoi_gian",
+     3,
+     79
+    ]
+   ]
+  },
+  "L14_G01": {
+   "files": [
+    "data/content/packs/lop1_L14_G01.json",
+    "data/content/questions/L14_G01.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tu_nhien",
+     2,
+     83
+    ],
+    [
+     "vi",
+     "tu_nhien",
+     3,
+     40
+    ]
+   ]
+  },
+  "L14_G02": {
+   "files": [
+    "data/content/packs/lop1_L14_G02.json",
+    "data/content/questions/L14_G02.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tu_nhien",
+     2,
+     80
+    ],
+    [
+     "vi",
+     "tu_nhien",
+     3,
+     40
+    ]
+   ]
+  },
+  "L14_G03": {
+   "files": [
+    "data/content/packs/lop1_L14_G03.json",
+    "data/content/questions/L14_G03.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tu_nhien",
+     2,
+     90
+    ],
+    [
+     "vi",
+     "tu_nhien",
+     3,
+     50
+    ]
+   ]
+  },
+  "L14_G04": {
+   "files": [
+    "data/content/packs/lop1_L14_G04.json",
+    "data/content/questions/L14_G04.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tu_nhien",
+     2,
+     50
+    ],
+    [
+     "vi",
+     "tu_nhien",
+     3,
+     8
+    ]
+   ]
+  },
+  "L14_G05": {
+   "files": [
+    "data/content/packs/lop1_L14_G05.json",
+    "data/content/questions/L14_G05.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tu_nhien",
+     2,
+     86
+    ],
+    [
+     "vi",
+     "tu_nhien",
+     3,
+     6
+    ]
+   ]
+  },
+  "L14_G06": {
+   "files": [
+    "data/content/packs/lop1_L14_G06.json",
+    "data/content/questions/L14_G06.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tu_nhien",
+     2,
+     80
+    ],
+    [
+     "vi",
+     "tu_nhien",
+     3,
+     40
+    ]
+   ]
+  },
+  "L14_G07": {
+   "files": [
+    "data/content/packs/lop1_L14_G07.json",
+    "data/content/questions/L14_G07.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "danh_van",
+     2,
+     45
+    ],
+    [
+     "vi",
+     "danh_van",
+     3,
+     42
+    ]
+   ]
+  },
+  "L14_G08": {
+   "files": [
+    "data/content/packs/lop1_L14_G08.json",
+    "data/content/questions/L14_G08.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "cau",
+     2,
+     14
+    ],
+    [
+     "vi",
+     "cau",
+     3,
+     13
+    ]
+   ]
+  },
+  "L14_G09": {
+   "files": [
+    "data/content/packs/lop1_L14_G09.json",
+    "data/content/questions/L14_G09.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "cau",
+     2,
+     12
+    ],
+    [
+     "vi",
+     "cau",
+     3,
+     24
+    ]
+   ]
+  },
+  "L14_G10": {
+   "files": [
+    "data/content/packs/lop1_L14_G10.json",
+    "data/content/questions/L14_G10.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "danh_van",
+     2,
+     60
+    ],
+    [
+     "vi",
+     "danh_van",
+     3,
+     60
+    ]
+   ]
+  },
+  "L14_G11": {
+   "files": [
+    "data/content/packs/lop1_L14_G11.json",
+    "data/content/questions/L14_G11.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tu_nhien",
+     2,
+     18
+    ],
+    [
+     "vi",
+     "tu_nhien",
+     3,
+     4
+    ]
+   ]
+  },
+  "L1_G01": {
+   "files": [
+    "data/content/questions/L1_G01.json"
+   ],
+   "mode": "generated",
+   "n": [
+    [
+     "vi",
+     null,
+     null,
+     2
+    ]
+   ]
+  },
+  "L1_G02": {
+   "files": [
+    "data/content/packs/bip_mau_sac_L1_G02.json",
+    "data/content/questions/L1_G02.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "mau_hinh",
+     1,
+     20
+    ],
+    [
+     "vi",
+     "mau_hinh",
+     2,
+     20
+    ]
+   ]
+  },
+  "L1_G03": {
+   "files": [
+    "data/content/packs/bip_tim_bong2_L1_G03.json",
+    "data/content/packs/bip_tim_bong_L1_G03.json",
+    "data/content/questions/L1_G03.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     null,
+     1,
+     263
+    ]
+   ]
+  },
+  "L1_G04": {
+   "files": [
+    "data/content/packs/bip_nua_hinh_L1_G04.json",
+    "data/content/questions/L1_G04.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     null,
+     1,
+     41
+    ],
+    [
+     "vi",
+     null,
+     2,
+     10
+    ]
+   ]
+  },
+  "L1_G05": {
+   "files": [
+    "data/content/packs/bip_mau_sac_L1_G05.json",
+    "data/content/questions/L1_G05.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "mau_hinh",
+     1,
+     14
+    ],
+    [
+     "vi",
+     "mau_hinh",
+     2,
+     13
+    ],
+    [
+     "vi",
+     "mau_hinh",
+     3,
+     13
+    ]
+   ]
+  },
+  "L1_G06": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L1_G06.json",
+    "data/content/questions/L1_G06.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "so_sanh",
+     1,
+     40
+    ],
+    [
+     "vi",
+     "so_sanh",
+     2,
+     40
+    ]
+   ]
+  },
+  "L1_G07": {
+   "files": [
+    "data/content/questions/L1_G07.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L1_G08": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L1_G08.json",
+    "data/content/questions/L1_G08.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "phan_loai",
+     1,
+     50
+    ],
+    [
+     "vi",
+     "phan_loai",
+     2,
+     50
+    ]
+   ]
+  },
+  "L1_G09": {
+   "files": [
+    "data/content/questions/L1_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L1_G10": {
+   "files": [
+    "data/content/questions/L1_G10.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L1_G11": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L1_G11.json",
+    "data/content/questions/L1_G11.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "quan_sat",
+     1,
+     55
+    ],
+    [
+     "vi",
+     "quan_sat",
+     2,
+     55
+    ]
+   ]
+  },
+  "L1_G12": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L1_G12.json",
+    "data/content/questions/L1_G12.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "nghe_goi_ten",
+     1,
+     163
+    ]
+   ]
+  },
+  "L1_G13": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L1_G13.json",
+    "data/content/questions/L1_G13.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tri_nho",
+     1,
+     40
+    ]
+   ]
+  },
+  "L1_G14": {
+   "files": [
+    "data/content/packs/bip_tim_bong2_L1_G14.json",
+    "data/content/questions/L1_G14.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     null,
+     1,
+     142
+    ]
+   ]
+  },
+  "L1_G15": {
+   "files": [
+    "data/content/packs/bip_mau_sac_L1_G15.json",
+    "data/content/questions/L1_G15.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "mau_hinh",
+     1,
+     80
+    ],
+    [
+     "vi",
+     "mau_hinh",
+     2,
+     140
+    ]
+   ]
+  },
+  "L1_G16": {
+   "files": [
+    "data/content/packs/bip_mau_sac_L1_G16.json",
+    "data/content/questions/L1_G16.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "mau_hinh",
+     1,
+     60
+    ],
+    [
+     "vi",
+     "mau_hinh",
+     2,
+     60
+    ],
+    [
+     "vi",
+     "mau_hinh",
+     3,
+     60
+    ]
+   ]
+  },
+  "L1_G17": {
+   "files": [
+    "data/content/packs/bip_mau_sac_L1_G17.json",
+    "data/content/questions/L1_G17.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "theo_mau",
+     1,
+     75
+    ],
+    [
+     "vi",
+     "theo_mau",
+     2,
+     50
+    ]
+   ]
+  },
+  "L2_G01": {
+   "files": [
+    "data/content/packs/bip_mau_sac_L2_G01.json",
+    "data/content/questions/L2_G01.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "khac_biet",
+     1,
+     40
+    ]
+   ]
+  },
+  "L2_G02": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L2_G02.json",
+    "data/content/questions/L2_G02.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "dem",
+     1,
+     30
+    ],
+    [
+     "vi",
+     "dem",
+     2,
+     30
+    ]
+   ]
+  },
+  "L2_G03": {
+   "files": [
+    "data/content/packs/bip_phan_con_thieu_L2_G03.json",
+    "data/content/questions/L2_G03.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     null,
+     2,
+     4
+    ]
+   ]
+  },
+  "L2_G04": {
+   "files": [
+    "data/content/questions/L2_G04.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L2_G05": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L2_G05.json",
+    "data/content/questions/L2_G05.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "phan_loai",
+     1,
+     30
+    ],
+    [
+     "vi",
+     "phan_loai",
+     2,
+     30
+    ]
+   ]
+  },
+  "L2_G06": {
+   "files": [
+    "data/content/questions/L2_G06.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L2_G07": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L2_G07.json",
+    "data/content/questions/L2_G07.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "me_cung",
+     1,
+     20
+    ],
+    [
+     "vi",
+     "me_cung",
+     2,
+     20
+    ]
+   ]
+  },
+  "L2_G08": {
+   "files": [
+    "data/content/questions/L2_G08.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L2_G09": {
+   "files": [
+    "data/content/questions/L2_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L2_G10": {
+   "files": [
+    "data/content/questions/L2_G10.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L2_G11": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L2_G11.json",
+    "data/content/questions/L2_G11.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "ghep_hinh",
+     1,
+     50
+    ],
+    [
+     "vi",
+     "ghep_hinh",
+     2,
+     50
+    ]
+   ]
+  },
+  "L2_G12": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L2_G12.json",
+    "data/content/questions/L2_G12.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "quan_sat",
+     1,
+     87
+    ],
+    [
+     "vi",
+     "quan_sat",
+     2,
+     87
+    ]
+   ]
+  },
+  "L2_G13": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L2_G13.json",
+    "data/content/questions/L2_G13.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "khong_gian",
+     1,
+     44
+    ],
+    [
+     "vi",
+     "khong_gian",
+     2,
+     43
+    ]
+   ]
+  },
+  "L2_G14": {
+   "files": [
+    "data/content/packs/bip_tim_bong2_L2_G14.json",
+    "data/content/packs/bip_tim_bong_L2_G14.json",
+    "data/content/questions/L2_G14.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     null,
+     1,
+     5
+    ],
+    [
+     "vi",
+     null,
+     2,
+     61
+    ]
+   ]
+  },
+  "L2_G15": {
+   "files": [
+    "data/content/packs/bip_mau_sac_L2_G15.json",
+    "data/content/questions/L2_G15.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "mau_hinh",
+     1,
+     100
+    ],
+    [
+     "vi",
+     "mau_hinh",
+     2,
+     100
+    ]
+   ]
+  },
+  "L2_G16": {
+   "files": [
+    "data/content/packs/bip_mau_sac_L2_G16.json",
+    "data/content/questions/L2_G16.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "mau_hinh",
+     1,
+     100
+    ],
+    [
+     "vi",
+     "mau_hinh",
+     2,
+     60
+    ],
+    [
+     "vi",
+     "mau_hinh",
+     3,
+     20
+    ]
+   ]
+  },
+  "L2_G17": {
+   "files": [
+    "data/content/packs/bip_mau_sac_L2_G17.json",
+    "data/content/questions/L2_G17.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "sudoku",
+     1,
+     40
+    ],
+    [
+     "vi",
+     "sudoku",
+     2,
+     80
+    ]
+   ]
+  },
+  "L2_G18": {
+   "files": [
+    "data/content/packs/bip_mau_sac_L2_G18.json",
+    "data/content/questions/L2_G18.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "khac_biet",
+     1,
+     51
+    ],
+    [
+     "vi",
+     "khac_biet",
+     2,
+     45
+    ],
+    [
+     "vi",
+     "khac_biet",
+     3,
+     39
+    ]
+   ]
+  },
+  "L3_G01": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L3_G01.json",
+    "data/content/questions/L3_G01.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "nghe_goi_ten",
+     2,
+     163
+    ]
+   ]
+  },
+  "L3_G02": {
+   "files": [
+    "data/content/questions/L3_G02.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L3_G03": {
+   "files": [
+    "data/content/questions/L3_G03.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L3_G04": {
+   "files": [
+    "data/content/questions/L3_G04.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L3_G05": {
+   "files": [
+    "data/content/questions/L3_G05.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L3_G06": {
+   "files": [
+    "data/content/questions/L3_G06.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L3_G07": {
+   "files": [
+    "data/content/questions/L3_G07.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L3_G08": {
+   "files": [
+    "data/content/questions/L3_G08.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L3_G09": {
+   "files": [
+    "data/content/questions/L3_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L3_G10": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L3_G10.json",
+    "data/content/questions/L3_G10.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "tri_nho",
+     2,
+     40
+    ]
+   ]
+  },
+  "L3_G11": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L3_G11.json",
+    "data/content/questions/L3_G11.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "tri_nho",
+     3,
+     40
+    ]
+   ]
+  },
+  "L3_G12": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L3_G12.json",
+    "data/content/questions/L3_G12.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "nghe_goi_ten",
+     3,
+     163
+    ]
+   ]
+  },
+  "L4_G01": {
+   "files": [
+    "data/content/questions/L4_G01.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L4_G02": {
+   "files": [
+    "data/content/questions/L4_G02.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L4_G03": {
+   "files": [
+    "data/content/questions/L4_G03.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L4_G04": {
+   "files": [
+    "data/content/questions/L4_G04.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L4_G05": {
+   "files": [
+    "data/content/questions/L4_G05.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L4_G06": {
+   "files": [
+    "data/content/questions/L4_G06.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L4_G07": {
+   "files": [
+    "data/content/questions/L4_G07.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L4_G08": {
+   "files": [
+    "data/content/questions/L4_G08.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L4_G09": {
+   "files": [
+    "data/content/questions/L4_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L4_G10": {
+   "files": [
+    "data/content/questions/L4_G10.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L5_G01": {
+   "files": [
+    "data/content/questions/L5_G01.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L5_G02": {
+   "files": [
+    "data/content/questions/L5_G02.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L5_G03": {
+   "files": [
+    "data/content/questions/L5_G03.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L5_G04": {
+   "files": [
+    "data/content/questions/L5_G04.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L5_G05": {
+   "files": [
+    "data/content/questions/L5_G05.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L5_G06": {
+   "files": [
+    "data/content/questions/L5_G06.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L5_G07": {
+   "files": [
+    "data/content/questions/L5_G07.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L5_G08": {
+   "files": [
+    "data/content/questions/L5_G08.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L5_G09": {
+   "files": [
+    "data/content/questions/L5_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L5_G10": {
+   "files": [
+    "data/content/questions/L5_G10.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L6_G01": {
+   "files": [
+    "data/content/questions/L6_G01.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L6_G02": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L6_G02.json",
+    "data/content/questions/L6_G02.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "dem",
+     1,
+     34
+    ],
+    [
+     "vi",
+     "dem",
+     2,
+     33
+    ],
+    [
+     "vi",
+     "dem",
+     3,
+     33
+    ]
+   ]
+  },
+  "L6_G03": {
+   "files": [
+    "data/content/questions/L6_G03.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L6_G04": {
+   "files": [
+    "data/content/questions/L6_G04.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L6_G05": {
+   "files": [
+    "data/content/questions/L6_G05.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L6_G06": {
+   "files": [
+    "data/content/questions/L6_G06.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L6_G07": {
+   "files": [
+    "data/content/questions/L6_G07.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L6_G08": {
+   "files": [
+    "data/content/questions/L6_G08.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L6_G09": {
+   "files": [
+    "data/content/questions/L6_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L6_G10": {
+   "files": [
+    "data/content/questions/L6_G10.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L7_G01": {
+   "files": [
+    "data/content/packs/bip_quy_luat_L7_G01.json",
+    "data/content/questions/L7_G01.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     null,
+     1,
+     43
+    ]
+   ]
+  },
+  "L7_G02": {
+   "files": [
+    "data/content/packs/bip_quy_luat_L7_G02.json",
+    "data/content/questions/L7_G02.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     null,
+     2,
+     89
+    ],
+    [
+     "vi",
+     null,
+     3,
+     28
+    ]
+   ]
+  },
+  "L7_G03": {
+   "files": [
+    "data/content/questions/L7_G03.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L7_G04": {
+   "files": [
+    "data/content/questions/L7_G04.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L7_G05": {
+   "files": [
+    "data/content/questions/L7_G05.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L7_G06": {
+   "files": [
+    "data/content/packs/bip_quy_luat_L7_G06.json",
+    "data/content/questions/L7_G06.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     null,
+     2,
+     22
+    ],
+    [
+     "vi",
+     null,
+     3,
+     50
+    ]
+   ]
+  },
+  "L7_G07": {
+   "files": [
+    "data/content/questions/L7_G07.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L7_G08": {
+   "files": [
+    "data/content/questions/L7_G08.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L7_G09": {
+   "files": [
+    "data/content/questions/L7_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L7_G10": {
+   "files": [
+    "data/content/packs/bip_iq542_L7_G10.json",
+    "data/content/questions/L7_G10.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     null,
+     3,
+     3
+    ]
+   ]
+  },
+  "L8_G01": {
+   "files": [
+    "data/content/questions/L8_G01.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L8_G02": {
+   "files": [
+    "data/content/questions/L8_G02.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L8_G03": {
+   "files": [
+    "data/content/questions/L8_G03.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L8_G04": {
+   "files": [
+    "data/content/questions/L8_G04.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L8_G05": {
+   "files": [
+    "data/content/questions/L8_G05.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L8_G06": {
+   "files": [
+    "data/content/questions/L8_G06.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L8_G07": {
+   "files": [
+    "data/content/questions/L8_G07.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L8_G08": {
+   "files": [
+    "data/content/questions/L8_G08.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L8_G09": {
+   "files": [
+    "data/content/questions/L8_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L8_G10": {
+   "files": [
+    "data/content/questions/L8_G10.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L9_G01": {
+   "files": [
+    "data/content/questions/L9_G01.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L9_G02": {
+   "files": [
+    "data/content/questions/L9_G02.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L9_G03": {
+   "files": [
+    "data/content/questions/L9_G03.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L9_G04": {
+   "files": [
+    "data/content/questions/L9_G04.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L9_G05": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L9_G05.json",
+    "data/content/questions/L9_G05.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "quan_sat",
+     3,
+     87
+    ]
+   ]
+  },
+  "L9_G06": {
+   "files": [
+    "data/content/questions/L9_G06.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L9_G07": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L9_G07.json",
+    "data/content/questions/L9_G07.json"
+   ],
+   "mode": "mix",
+   "n": [
+    [
+     "vi",
+     "sudoku",
+     2,
+     20
+    ],
+    [
+     "vi",
+     "sudoku",
+     3,
+     20
+    ]
+   ]
+  },
+  "L9_G08": {
+   "files": [
+    "data/content/questions/L9_G08.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L9_G09": {
+   "files": [
+    "data/content/questions/L9_G09.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L9_G10": {
+   "files": [
+    "data/content/questions/L9_G10.json"
+   ],
+   "mode": "generated",
+   "n": []
+  },
+  "L9_G11": {
+   "files": [
+    "data/content/packs/bip_mau_sac_L9_G11.json",
+    "data/content/packs/bip_tro_choi_L9_G11.json",
+    "data/content/questions/L9_G11.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "theo_mau",
+     1,
+     27
+    ],
+    [
+     "vi",
+     "theo_mau",
+     2,
+     27
+    ],
+    [
+     "vi",
+     "theo_mau",
+     3,
+     51
+    ]
+   ]
+  },
+  "L9_G12": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L9_G12.json",
+    "data/content/questions/L9_G12.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "sudoku",
+     2,
+     20
+    ],
+    [
+     "vi",
+     "sudoku",
+     3,
+     20
+    ]
+   ]
+  },
+  "L9_G13": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L9_G13.json",
+    "data/content/questions/L9_G13.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "ghep_hinh",
+     3,
+     50
+    ]
+   ]
+  },
+  "L9_G14": {
+   "files": [
+    "data/content/packs/bip_tro_choi_L9_G14.json",
+    "data/content/questions/L9_G14.json"
+   ],
+   "mode": "custom",
+   "n": [
+    [
+     "vi",
+     "me_cung",
+     2,
+     20
+    ],
+    [
+     "vi",
+     "me_cung",
+     3,
+     20
+    ]
+   ]
+  }
+ }
+}

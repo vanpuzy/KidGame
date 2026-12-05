@@ -137,6 +137,10 @@ class Cat {
   final List<String> items;
   String name(G g) => g.en ? en : vi;
   String ask(G g) => g.en ? askEn : askVi;
+
+  /// Its pictures, so G can tell which categories a child likes.
+  @override
+  String toString() => items.join();
 }
 
 const cats = [
@@ -180,6 +184,9 @@ class Word {
   final String? spellEn;
   String name(G g) => g.en ? en : vi;
   String? spell(G g) => g.en ? spellEn : spellVi;
+
+  @override
+  String toString() => emoji;
 }
 
 const words = [
@@ -255,7 +262,14 @@ String onset(G g, String word) {
 
 const people = ['An', 'Bình', 'Cường', 'Lan', 'Mai', 'Hoa', 'Nam', 'Tú', 'Minh', 'Hùng'];
 const peopleEn = ['Anna', 'Ben', 'Cody', 'Lily', 'Mia', 'Noah', 'Sam', 'Tom', 'Emma', 'Leo'];
-List<String> names(G g) => g.en ? peopleEn : people;
+/// Names for story questions ("Lan có 3 quả táo..."), with the child's own
+/// name first when the parent gave it.
+List<String> names(G g) {
+  final base = g.en ? peopleEn : people;
+  final me = g.childName;
+  if (me == null || me.isEmpty || base.contains(me)) return base;
+  return [me, ...base.take(base.length - 1)];
+}
 
 const viDays = ['Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy', 'Chủ nhật'];
 const enDays = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];

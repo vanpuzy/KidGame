@@ -6,9 +6,11 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:game_kid/data/ages.dart';
 import 'package:game_kid/data/curriculum.dart';
 import 'package:game_kid/data/levels.dart';
+import 'package:game_kid/data/profile.dart';
 import 'package:game_kid/models/game.dart';
 import 'package:game_kid/screens/home_screen.dart';
 import 'package:game_kid/screens/lesson_screen.dart';
+import 'package:game_kid/screens/onboarding_screen.dart';
 import 'package:game_kid/state/app_state.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -22,7 +24,13 @@ void main() {
       Curriculum.current = Curriculum.parse(File(Curriculum.assetPath).readAsStringSync());
       addTearDown(() => Curriculum.current = null);
       final state = await AppState.load();
-      state.setAge(AgeBand.all[0]);
+      state.saveProfile(
+        name: 'Minh Khang',
+        gender: Gender.boy,
+        age: AgeBand.all[0],
+        interests: {'animals', 'food'},
+        skills: {'observe', 'math'},
+      );
       // No audio plugins in widget tests.
       state.setVoice(false);
       state.setSfx(false);
@@ -30,10 +38,18 @@ void main() {
 
       Widget app(Widget home) => AppScope(state: state, child: MaterialApp(home: home));
 
-      for (final tab in [0, 1, 2, 3, 4]) {
+      for (final tab in [0, 1, 2, 3, 4, 5]) {
         await tester.pumpWidget(app(HomeScreen(key: UniqueKey(), initialTab: tab)));
         await tester.pump(const Duration(milliseconds: 300));
         expect(tester.takeException(), isNull, reason: 'tab $tab');
+      }
+
+      // Every welcome step (edit mode starts prefilled, so all can be reached).
+      await tester.pumpWidget(app(OnboardingScreen(key: UniqueKey(), editing: true)));
+      for (var step = 0; step < 5; step++) {
+        await tester.pump(const Duration(milliseconds: 400));
+        expect(tester.takeException(), isNull, reason: 'welcome step $step');
+        if (step < 4) await tester.tap(find.byKey(const ValueKey('onbNext')));
       }
 
       for (final level in allLevels) {

@@ -77,6 +77,7 @@ class _LessonScreenState extends State<LessonScreen> {
   @override
   void initState() {
     super.initState();
+    Audio.instance.prefetch(_queue);
     _readQuestion(greet: true);
   }
 
@@ -90,9 +91,10 @@ class _LessonScreenState extends State<LessonScreen> {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       final hi = greet
-          ? _t('Chào bé! Mình là ${_buddy.vi}. Cùng chơi nào! ', 'Hi! I am ${_buddy.en}. Let us play! ')
+          ? _t('Chào ${AppScope.read(context).callName}! Mình là ${_buddy.vi}. Cùng chơi nào!',
+              'Hi ${AppScope.read(context).callName}! I am ${_buddy.en}. Let us play!')
           : '';
-      Audio.instance.say('$hi${questionSpeech(_q)}', slow: slow);
+      Audio.instance.sayParts([hi, questionSpeech(_q)], slow: slow);
     });
   }
 
@@ -114,6 +116,11 @@ class _LessonScreenState extends State<LessonScreen> {
         _praise = _combo >= 3
             ? _t('$_combo câu đúng liên tiếp!', '$_combo in a row!')
             : (_lang == Lang.en ? _praisesEn : _praisesVi)[_rng.nextInt(6)];
+        // Now and then, praise the child by name.
+        final name = AppScope.read(context).childName;
+        if (name != null && _combo < 3 && _rng.nextInt(3) == 0) {
+          _praise = '${_praise.substring(0, _praise.length - 1)}, $name!';
+        }
         HapticFeedback.lightImpact();
       } else {
         _combo = 0;
@@ -126,8 +133,8 @@ class _LessonScreenState extends State<LessonScreen> {
     final ans = _q.answerText;
     Audio.instance.say(ok
         ? _praise
-        : (ans != null && !Glyph.isToken(ans)
-            ? '${_t('Chưa đúng rồi. Đáp án là', 'Not quite. The answer is')} ${speakableToken(ans, _lang)}'
+        : (ans != null && !Glyph.hasToken(ans)
+            ? '${wrongAnswerLead(_lang)} ${speakableToken(ans, _lang)}'
             : _t('Chưa đúng rồi, mình thử lại sau nhé', 'Not quite, we will try again later')));
     if (ok) s.recordCorrect();
     if (!ok && !widget.isPractice) s.loseHeart();

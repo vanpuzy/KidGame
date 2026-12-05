@@ -123,3 +123,12 @@ Chạy `flutter test`: test sẽ báo file nào, câu hỏi số mấy bị sai 
 Nếu thêm folder con mới trong `data/content/`, cần khai báo thêm folder đó ở phần `assets` của `pubspec.yaml`.
 
 Tạo lại file còn thiếu (không ghi đè file đã có): `python tool/gen_content.py`
+
+## Mục lục index.json (bắt buộc cập nhật)
+
+App chỉ đọc `index.json` lúc mở, câu hỏi của mỗi trò được tải khi bé chơi trò đó.
+Sau khi thêm, sửa hoặc xoá file trong `questions/` hay `packs/`, chạy lại (PowerShell):
+
+    $env:UPDATE_INDEX='1'; flutter test test/content_index_test.dart
+
+Nếu quên, `flutter test` sẽ báo mục lục đã cũ.

@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../data/ages.dart';
+import '../data/profile.dart';
 import '../models/game.dart';
 import '../models/quests.dart';
 import '../services/audio.dart';
@@ -32,8 +33,9 @@ class AppState extends ChangeNotifier {
   static const maxFreezes = 2;
   static const avatarCost = 40;
 
-  /// Avatars for the profile: the first is free, the rest are sold in the shop.
-  static const avatars = ['🧒', '🦊', '🐼', '🐨', '🐰', '🐧', '🐯', '🦄', '🐲', '🤖'];
+  /// Avatars for the profile: the first three are free, the rest are sold
+  /// in the shop.
+  static const avatars = ['🧒', '👦', '👧', '🦊', '🐼', '🐨', '🐰', '🐧', '🐯', '🦄', '🐲', '🤖'];
 
   final SharedPreferences _prefs;
 
@@ -61,8 +63,55 @@ class AppState extends ChangeNotifier {
   AgeBand? get age => AgeBand.byId(ageId);
 
   /// Question maker settings for this child.
-  G gen(Random r) => G(r, lang, age);
-  final Set<String> ownedAvatars = {avatars.first};
+  G gen(Random r) => G(r, lang, age, likedFor(interests), childName);
+  static final freeAvatars = {for (final g in Gender.values) g.icon};
+  final Set<String> ownedAvatars = {...freeAvatars};
+
+  // ---------------- About the child (asked on first launch) ----------------
+
+  /// Whether the parent has gone through the welcome steps.
+  bool onboarded = false;
+
+  /// The child's name or nickname; null if not given.
+  String? childName;
+  Gender gender = Gender.unset;
+
+  /// Interest ids (data/profile.dart): their pictures appear more often.
+  final Set<String> interests = {};
+
+  /// SkillFocus ids: suggested first in the Practice tab.
+  final Set<String> skills = {};
+
+  /// How the app calls the child: their name, or "bé".
+  String get callName => (childName?.isNotEmpty ?? false) ? childName! : (lang == Lang.en ? 'buddy' : 'bé');
+
+  /// Question kinds (kinds.dart) the parent wants trained more.
+  Set<String> get focusKinds => {
+        for (final id in skills) ...?SkillFocus.byId(id)?.kinds,
+      };
+
+  void saveProfile({
+    required String? name,
+    required Gender gender,
+    required AgeBand age,
+    required Set<String> interests,
+    required Set<String> skills,
+  }) {
+    final n = name?.trim();
+    childName = n == null || n.isEmpty ? null : n;
+    // The avatar follows the gender until the child picks another one.
+    if (freeAvatars.contains(avatar)) avatar = gender.icon;
+    this.gender = gender;
+    ageId = age.id;
+    this.interests
+      ..clear()
+      ..addAll(interests);
+    this.skills
+      ..clear()
+      ..addAll(skills);
+    onboarded = true;
+    _changed();
+  }
   final Set<String> _openedChests = {};
 
   // Today's counters for daily quests (reset when the day changes).
@@ -72,6 +121,10 @@ class AppState extends ChangeNotifier {
   Lang lang = Lang.vi;
   bool voiceOn = true;
   bool sfxOn = true;
+  bool cuteVoice = true;
+
+  /// Home voice server typed by the parent ("192.168.1.10"), or ''.
+  String serverAddress = '';
 
   static Future<AppState> load() async {
     final prefs = await SharedPreferences.getInstance();
@@ -92,7 +145,9 @@ class AppState extends ChangeNotifier {
     Audio.instance
       ..lang = lang
       ..voiceOn = voiceOn
-      ..sfxOn = sfxOn;
+      ..sfxOn = sfxOn
+      ..cuteVoice = cuteVoice
+      ..customServer = serverAddress;
   }
 
   void setLang(Lang l) {
@@ -103,6 +158,20 @@ class AppState extends ChangeNotifier {
 
   void setVoice(bool v) {
     voiceOn = v;
+    _applyAudio();
+    _changed();
+  }
+
+  /// Saves the server address and looks for the server again.
+  Future<void> setServerAddress(String a) async {
+    serverAddress = Audio.normalizeServer(a);
+    _applyAudio();
+    _changed();
+    await Audio.instance.findServer();
+  }
+
+  void setCuteVoice(bool v) {
+    cuteVoice = v;
     _applyAudio();
     _changed();
   }
@@ -131,6 +200,8 @@ class AppState extends ChangeNotifier {
     lang = (j['lang'] as String?) == 'en' ? Lang.en : Lang.vi;
     voiceOn = j['voiceOn'] as bool? ?? true;
     sfxOn = j['sfxOn'] as bool? ?? true;
+    cuteVoice = j['cuteVoice'] as bool? ?? true;
+    serverAddress = j['serverAddress'] as String? ?? '';
     bestStreak = j['bestStreak'] as int? ?? _streak;
     perfectLessons = j['perfectLessons'] as int? ?? 0;
     streakFreezes = j['streakFreezes'] as int? ?? 0;
@@ -138,6 +209,12 @@ class AppState extends ChangeNotifier {
       if (avatars.contains(a)) ownedAvatars.add(a as String);
     }
     ageId = AgeBand.byId(j['age'] as int?)?.id;
+    // Players from before the welcome steps already chose an age.
+    onboarded = j['onboarded'] as bool? ?? ageId != null;
+    childName = j['childName'] as String?;
+    gender = Gender.byName(j['gender'] as String?);
+    interests.addAll([for (final i in (j['interests'] as List? ?? const [])) if (Interest.byId('$i') != null) '$i']);
+    skills.addAll([for (final i in (j['skills'] as List? ?? const [])) if (SkillFocus.byId('$i') != null) '$i']);
     final av = j['avatar'] as String?;
     if (av != null && ownedAvatars.contains(av)) avatar = av;
     buddy = j['buddy'] as String? ?? 'owl';
@@ -166,12 +243,19 @@ class AppState extends ChangeNotifier {
         'lang': lang.name,
         'voiceOn': voiceOn,
         'sfxOn': sfxOn,
+        'cuteVoice': cuteVoice,
+        'serverAddress': serverAddress,
         'bestStreak': bestStreak,
         'perfectLessons': perfectLessons,
         'streakFreezes': streakFreezes,
         'avatar': avatar,
         'buddy': buddy,
         'age': ageId,
+        'onboarded': onboarded,
+        'childName': childName,
+        'gender': gender.name,
+        'interests': interests.toList(),
+        'skills': skills.toList(),
         'ownedAvatars': ownedAvatars.toList(),
         'chests': _openedChests.toList(),
         'questDay': _questDay,
@@ -344,7 +428,7 @@ class AppState extends ChangeNotifier {
     return true;
   }
 
-  /// Age is a setting: [reset] keeps it.
+  /// Age is a setting: [reset] keeps it (and the rest of the child's profile).
   void setAge(AgeBand band) {
     ageId = band.id;
     _changed();
@@ -397,6 +481,23 @@ class AppState extends ChangeNotifier {
     _changed();
   }
 
+  /// Explore activities (colouring, tracing...): best stars per activity
+  /// id are kept with the games' stars under `act:<id>`.
+  int activityStars(String id) => starsOf('act:$id');
+
+  /// Times an activity was finished, for "Đã chơi" counters.
+  int activityPlays(String id) => _progress['act:$id'] ?? 0;
+
+  /// Finishing an activity: a few gems and XP, counts as practice for quests.
+  void completeActivity(String id, {int stars = 3, int gainedXp = 5}) {
+    _stars['act:$id'] = max(activityStars(id), stars);
+    _progress['act:$id'] = activityPlays(id) + 1;
+    gems += 2;
+    _bump(QuestKind.practice);
+    _recordActivity(gainedXp);
+    _changed();
+  }
+
   /// Practice gives back one heart, like a little reward.
   void completePractice(int gainedXp) {
     _regen();
@@ -425,10 +526,10 @@ class AppState extends ChangeNotifier {
     bestStreak = 0;
     perfectLessons = 0;
     streakFreezes = 0;
-    avatar = avatars.first;
+    avatar = gender.icon;
     ownedAvatars
       ..clear()
-      ..add(avatars.first);
+      ..addAll(freeAvatars);
     _openedChests.clear();
     _questDay = null;
     _questCount.clear();

@@ -37,6 +37,12 @@ class Glyph extends StatelessWidget {
 
   static bool isToken(String s) => _tokenRe.hasMatch(s);
 
+  /// Whether a picture token appears anywhere in [s] (e.g. a sorting
+  /// answer listing pictures): such text cannot be read aloud.
+  static bool hasToken(String s) => _anyTokenRe.hasMatch(s);
+  static final _anyTokenRe = RegExp(
+      r'(^|[\s,:;.(])(sil|halfL|halfR|halfT|halfB|flip|zoom|sz|st|rot|ov|clock|tf|blocks|dice|scale|cubes|map|mat|cross|shapes|pen|hands|img|video):');
+
   /// Innermost emoji/text of a wrapper token (for speech and labels).
   static String core(String s) {
     final m = _tokenRe.firstMatch(s);
@@ -355,7 +361,7 @@ class _ClockPainter extends CustomPainter {
     for (var i = 1; i <= 12; i++) {
       final a = -pi / 2 + i * pi / 6;
       final tp = TextPainter(
-        text: TextSpan(text: '$i', style: TextStyle(color: AppColors.text, fontSize: r * 0.2, fontWeight: FontWeight.w800)),
+        text: TextSpan(text: '$i', style: TextStyle(fontFamily: 'Nunito', color: AppColors.text, fontSize: r * 0.2, fontWeight: FontWeight.w800)),
         textDirection: TextDirection.ltr,
       )..layout();
       tp.paint(canvas, c + Offset(cos(a), sin(a)) * r * 0.78 - Offset(tp.width / 2, tp.height / 2));

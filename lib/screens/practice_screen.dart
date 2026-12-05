@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../data/curriculum.dart';
 import '../data/kinds.dart';
 import '../data/levels.dart';
+import '../data/profile.dart';
 import '../models/game.dart';
 import '../state/app_state.dart';
 import '../theme.dart';
@@ -31,8 +32,10 @@ class PracticeScreen extends StatelessWidget {
     return out;
   }
 
-  void _start(BuildContext context, List<GameDef> games, Color color, String title) {
+  Future<void> _start(BuildContext context, List<GameDef> games, Color color, String title) async {
     final s = AppScope.read(context);
+    await loadGames(games);
+    if (!context.mounted) return;
     Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => LessonScreen(questions: buildMixedLesson(games, s.gen(Random())), color: color, title: title),
@@ -40,8 +43,10 @@ class PracticeScreen extends StatelessWidget {
     );
   }
 
-  void _startKind(BuildContext context, QuestionKind kind) {
+  Future<void> _startKind(BuildContext context, QuestionKind kind) async {
     final s = AppScope.read(context);
+    await loadKind(kind, s.age);
+    if (!context.mounted) return;
     final questions = buildKindLesson(kind, s.gen(Random()));
     if (questions.isEmpty) return;
     Navigator.of(context).push(
@@ -55,9 +60,15 @@ class PracticeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final s = AppScope.of(context);
     final reached = _reached(s);
+    final focus = s.focusKinds;
     final kinds = [
       for (final k in allKinds)
         if (gamesOfKind(k, s.age).isNotEmpty) k,
+    ]..sort((a, b) => (focus.contains(b.id) ? 1 : 0) - (focus.contains(a.id) ? 1 : 0));
+    // Reached games of the skills the parent wants trained.
+    final suggested = [
+      for (final g in reached)
+        if (focus.contains(QuestionKind.ofGame(g.code).id)) g,
     ];
     return ListView(
       padding: const EdgeInsets.all(20),
@@ -73,6 +84,15 @@ class PracticeScreen extends StatelessWidget {
                 style: TextStyle(fontSize: 16, color: AppColors.textLight),
               ),
               const SizedBox(height: 20),
+              if (suggested.isNotEmpty) ...[
+                _SuggestCard(
+                  name: s.callName,
+                  skills: [for (final id in s.skills) ?SkillFocus.byId(id)],
+                  count: suggested.length,
+                  onStart: () => _start(context, suggested, AppColors.teal, 'Gợi ý cho ${s.callName}'),
+                ),
+                const SizedBox(height: 16),
+              ],
               Container(
                 padding: const EdgeInsets.all(20),
                 decoration: BoxDecoration(
@@ -140,7 +160,7 @@ class PracticeScreen extends StatelessWidget {
                           child: Column(
                             mainAxisSize: MainAxisSize.min,
                             children: [
-                              Text(k.icon, style: const TextStyle(fontSize: 34)),
+                              Text('${focus.contains(k.id) ? '⭐ ' : ''}${k.icon}', style: const TextStyle(fontSize: 34)),
                               const SizedBox(height: 4),
                               Text(
                                 k.name,
@@ -208,4 +228,50 @@ class PracticeScreen extends StatelessWidget {
       ],
     );
   }
+}
+
+/// "Gợi ý cho bé": mixed practice of the skills chosen by the parent.
+class _SuggestCard extends StatelessWidget {
+  const _SuggestCard({required this.name, required this.skills, required this.count, required this.onStart});
+  final String name;
+  final List<SkillFocus> skills;
+  final int count;
+  final VoidCallback onStart;
+
+  @override
+  Widget build(BuildContext context) => Container(
+        key: const ValueKey('suggestCard'),
+        padding: const EdgeInsets.all(20),
+        decoration: BoxDecoration(
+          color: AppColors.teal,
+          borderRadius: BorderRadius.circular(20),
+          border: const Border(bottom: BorderSide(color: AppColors.tealDark, width: 5)),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Expanded(
+                  child: Text('Gợi ý cho $name',
+                      style: const TextStyle(color: Colors.white, fontSize: 22, fontWeight: FontWeight.w800)),
+                ),
+                Text(skills.map((k) => k.icon).take(3).join(), style: const TextStyle(fontSize: 30)),
+              ],
+            ),
+            Text(
+              '${skills.map((k) => k.vi).join(', ')} · $count trò đã mở',
+              style: const TextStyle(color: Colors.white, fontSize: 15, fontWeight: FontWeight.w600),
+            ),
+            const SizedBox(height: 16),
+            ChunkyButton(
+              label: 'Luyện ngay',
+              color: Colors.white,
+              shadow: const Color(0xFFE0E0E0),
+              textColor: AppColors.tealDark,
+              onPressed: onStart,
+            ),
+          ],
+        ),
+      );
 }

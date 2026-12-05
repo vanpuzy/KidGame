@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:game_kid/data/ages.dart';
+import 'package:game_kid/data/profile.dart';
 import 'package:game_kid/screens/home_screen.dart';
 import 'package:game_kid/screens/lesson_screen.dart';
 import 'package:game_kid/screens/path_screen.dart';
@@ -25,11 +26,40 @@ void main() {
     await tester.pumpWidget(AppScope(state: state, child: const MaterialApp(home: HomeScreen())));
     await tester.pump(const Duration(milliseconds: 300));
 
-    // First launch asks the child's age.
-    expect(find.text('Bé mấy tuổi?'), findsOneWidget);
-    await tester.tap(find.byKey(const ValueKey('age0')));
-    await tester.pump(const Duration(milliseconds: 300));
+    // First launch: the welcome steps for the parent.
+    Future<void> tap(String key) async {
+      await tester.ensureVisible(find.byKey(ValueKey(key)));
+      await tester.pump();
+      await tester.tap(find.byKey(ValueKey(key)));
+      await tester.pump(const Duration(milliseconds: 400));
+    }
+
+    expect(find.text('Chào bố mẹ!'), findsOneWidget);
+    await tap('onbNext');
+    await tester.enterText(find.byKey(const ValueKey('onbName')), 'Su');
+    await tap('gender_girl');
+    await tap('onbNext');
+    expect(find.text('Su mấy tuổi?'), findsOneWidget);
+    // An age must be chosen before going on.
+    await tap('onbNext');
+    expect(find.text('Su mấy tuổi?'), findsOneWidget);
+    await tap('age0');
+    await tap('onbNext');
+    await tap('interest_vehicles');
+    await tap('interest_animals');
+    await tap('onbNext');
+    await tap('skill_observe');
+    await tap('onbNext');
+    await tap('onbNext'); // language & voice
+    expect(find.text('Sẵn sàng rồi, Su!'), findsOneWidget);
+    expect(state.onboarded, isFalse);
+    await tap('onbNext');
+    expect(state.onboarded, isTrue);
     expect(state.age?.ages, '3–4 tuổi');
+    expect(state.childName, 'Su');
+    expect(state.avatar, '👧');
+    expect(state.interests, {'vehicles', 'animals'});
+    expect(state.skills, {'observe'});
 
     // The bottom bar stays a bar: it must not cover the page.
     expect(tester.getSize(find.byType(PathScreen)).height, greaterThan(500));
@@ -79,7 +109,7 @@ void main() {
     final state = await AppState.load();
     state.setVoice(false);
     state.setSfx(false);
-    state.setAge(AgeBand.all[2]); // 5–6 tuổi: levels 7–9
+    state.saveProfile(name: null, gender: Gender.unset, age: AgeBand.all[2], interests: {}, skills: {}); // 5–6 tuổi: levels 7–9
     await tester.pumpWidget(AppScope(state: state, child: const MaterialApp(home: HomeScreen())));
     await tester.pump(const Duration(milliseconds: 600));
     // "CHƠI TIẾP" sits on level 7, the first level of this age.

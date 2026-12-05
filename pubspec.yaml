@@ -35,12 +35,12 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
   shared_preferences: ^2.5.6
-  google_fonts: ^8.2.1
   flutter_tts: ^4.2.5
   audioplayers: ^6.7.1
   sherpa_onnx: 1.12.40
   path_provider: ^2.1.6
-  video_player: ^2.14.1
+  video_player: ^2.11.1
+  http: ^1.6.0
 
 # sherpa_onnx 1.12.40 loads the iOS framework by its old name; keep every
 # platform package on the same version (1.13+ renamed it, 2.x dropped espeak).
@@ -242,6 +242,34 @@ flutter:
   # "family" key with the font family name, and a "fonts" key with a
   # list giving the asset and other descriptors for the font. For
   # example:
+  # Nunito (SIL Open Font License, assets/fonts/OFL.txt), bundled so the
+  # app needs no font download — it works offline and behind firewalls.
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito-Regular.ttf
+        - asset: assets/fonts/Nunito-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Nunito-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Nunito-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Nunito-ExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/Nunito-ExtraBold.ttf
+          weight: 900
+    # Emoji and symbols, cut down to what the app uses (tool/subset_emoji.py),
+    # so the web app never fetches fallback fonts from fonts.gstatic.com.
+    - family: NotoColorEmoji
+      fonts:
+        - asset: assets/fonts/NotoColorEmoji-subset.ttf
+    - family: NotoSansMath
+      fonts:
+        - asset: assets/fonts/NotoSansMath-subset.ttf
+    - family: NotoSansSymbols2
+      fonts:
+        - asset: assets/fonts/NotoSansSymbols2-subset.ttf
+
   # fonts:
   #   - family: Schyler
   #     fonts:
