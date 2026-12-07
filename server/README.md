@@ -43,6 +43,9 @@ Nếu gặp lỗi:
 
 ## Bước 2: mỗi lần cho bé chơi
 
+**Cách nhanh (Windows):** bấm đúp `chay_giong_doc.bat` ở thư mục gốc của app. File này mở hai cửa sổ
+bên dưới giúp bạn.
+
 Mở **hai** cửa sổ PowerShell:
 
 ```powershell
