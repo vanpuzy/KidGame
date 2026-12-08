@@ -44,7 +44,8 @@ void main() {
       out.writeAsStringSync('$json\n');
     }
     expect(out.existsSync(), isTrue, reason: 'Missing ${ContentPack.indexFile}: run with UPDATE_INDEX=1');
-    expect(out.readAsStringSync().trim(), json.trim(),
+    // Git on Windows may check the file out with CRLF line ends.
+    expect(out.readAsStringSync().replaceAll('\r\n', '\n').trim(), json.trim(),
         reason: '${ContentPack.indexFile} is stale: run with UPDATE_INDEX=1');
 
     // Loading through the index gives the same questions as reading everything.

@@ -9,6 +9,7 @@ import '../data/profile.dart';
 import '../models/game.dart';
 import '../models/quests.dart';
 import '../services/audio.dart';
+import '../widgets/buddy.dart';
 
 String dayKey(DateTime d) =>
     '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}';
@@ -16,6 +17,44 @@ String dayKey(DateTime d) =>
 /// Whole days from day key [a] to day key [b] (UTC, so DST cannot skew it).
 int daysBetween(String a, String b) =>
     DateTime.parse('${b}T00:00:00Z').difference(DateTime.parse('${a}T00:00:00Z')).inDays;
+
+/// One day of play, for the parents' report.
+class DayLog {
+  DayLog({this.seconds = 0, this.lessons = 0, Map<String, (int, int)>? skills}) : skills = skills ?? {};
+
+  /// Time with the app open and in front (counted by PlayTimer).
+  int seconds;
+
+  /// Games, practice rounds and activities finished.
+  int lessons;
+
+  /// Per skill (QuestionKind id or extra ids such as van_hoa): (right on the
+  /// first try, questions asked).
+  final Map<String, (int, int)> skills;
+
+  int get minutes => (seconds / 60).round();
+
+  void add(String skill, int right, int total) {
+    final (r, t) = skills[skill] ?? (0, 0);
+    skills[skill] = (r + right, t + total);
+  }
+
+  Map<String, dynamic> toJson() => {
+        's': seconds,
+        'l': lessons,
+        'k': {for (final e in skills.entries) e.key: [e.value.$1, e.value.$2]},
+      };
+
+  factory DayLog.fromJson(Map<String, dynamic> j) => DayLog(
+        seconds: j['s'] as int? ?? 0,
+        lessons: j['l'] as int? ?? 0,
+        skills: {
+          for (final e in (j['k'] as Map<String, dynamic>? ?? const {}).entries)
+            if (e.value is List && (e.value as List).length == 2)
+              e.key: ((e.value as List)[0] as int, (e.value as List)[1] as int),
+        },
+      );
+}
 
 /// What a child can buy in the shop.
 enum ShopItem { refill, freeze, avatar }
@@ -57,6 +96,9 @@ class AppState extends ChangeNotifier {
 
   /// The cartoon friend who plays along (BuddyKind name).
   String buddy = 'owl';
+
+  /// Hidden friends already introduced (the "new friend!" moment shown).
+  final Set<String> _metBuddies = {};
 
   /// The child's age group (AgeBand.all index); null until chosen.
   int? ageId;
@@ -121,10 +163,100 @@ class AppState extends ChangeNotifier {
   Lang lang = Lang.vi;
   bool voiceOn = true;
   bool sfxOn = true;
+  bool musicOn = true;
   bool cuteVoice = true;
 
   /// Home voice server typed by the parent ("192.168.1.10"), or ''.
   String serverAddress = '';
+
+  // ---------------- Parents: play log and time limit ----------------
+
+  /// Days kept in the play log.
+  static const logDays = 60;
+
+  /// Choices for the daily limit, in minutes (0 = no limit).
+  static const limitChoices = [0, 10, 15, 20, 30, 45, 60];
+
+  /// Play log by day key (yyyy-mm-dd).
+  final Map<String, DayLog> _log = {};
+
+  /// Daily play limit in minutes; 0 = no limit.
+  int dailyLimit = 0;
+
+  /// Set by a parent: every game on the map can be played, in any order.
+  bool openAll = false;
+
+  /// Extra minutes a parent gave today (after the gate), and the day.
+  int _bonusMinutes = 0;
+  String? _bonusDay;
+
+  DayLog logOf(String day) => _log[day] ?? DayLog();
+
+  /// The last [n] days, oldest first (today last).
+  List<(String, DayLog)> lastDays(int n, [DateTime? now]) {
+    final t = now ?? DateTime.now();
+    return [
+      for (var i = n - 1; i >= 0; i--)
+        () {
+          final d = dayKey(DateTime(t.year, t.month, t.day - i));
+          return (d, logOf(d));
+        }(),
+    ];
+  }
+
+  DayLog _today() => _log.putIfAbsent(dayKey(DateTime.now()), DayLog.new);
+
+  int get todaySeconds => logOf(dayKey(DateTime.now())).seconds;
+
+  int get bonusMinutes => _bonusDay == dayKey(DateTime.now()) ? _bonusMinutes : 0;
+
+  /// Seconds left today, or null without a limit.
+  int? get secondsLeft => dailyLimit == 0 ? null : max(0, (dailyLimit + bonusMinutes) * 60 - todaySeconds);
+
+  bool get timeUp => secondsLeft == 0;
+
+  /// Called by PlayTimer while the app is in front. Saved once a minute.
+  void addPlayTime(int seconds) {
+    final d = _today();
+    final before = d.seconds ~/ 60;
+    d.seconds += seconds;
+    if (d.seconds ~/ 60 != before || timeUp) {
+      _changed();
+    } else {
+      notifyListeners();
+    }
+  }
+
+  void setOpenAll(bool v) {
+    openAll = v;
+    _changed();
+  }
+
+  void setDailyLimit(int minutes) {
+    dailyLimit = minutes;
+    _changed();
+  }
+
+  /// A parent lets the child play [minutes] more today.
+  void addBonusMinutes(int minutes) {
+    final t = dayKey(DateTime.now());
+    if (_bonusDay != t) _bonusMinutes = 0;
+    _bonusDay = t;
+    _bonusMinutes += minutes;
+    _changed();
+  }
+
+  /// Answers of one finished lesson, for the report.
+  void recordSkill(String? skill, int right, int total) {
+    if (skill == null || total <= 0) return;
+    _today().add(skill, right, total);
+    _changed();
+  }
+
+  void _trimLog() {
+    final keep = {for (final (d, _) in lastDays(logDays)) d};
+    _log.removeWhere((k, _) => !keep.contains(k));
+  }
 
   static Future<AppState> load() async {
     final prefs = await SharedPreferences.getInstance();
@@ -146,6 +278,7 @@ class AppState extends ChangeNotifier {
       ..lang = lang
       ..voiceOn = voiceOn
       ..sfxOn = sfxOn
+      ..musicOn = musicOn
       ..cuteVoice = cuteVoice
       ..customServer = serverAddress;
   }
@@ -179,6 +312,14 @@ class AppState extends ChangeNotifier {
   void setSfx(bool v) {
     sfxOn = v;
     _applyAudio();
+    Audio.instance.refreshMusic();
+    _changed();
+  }
+
+  void setMusic(bool v) {
+    musicOn = v;
+    _applyAudio();
+    Audio.instance.refreshMusic();
     _changed();
   }
 
@@ -200,6 +341,7 @@ class AppState extends ChangeNotifier {
     lang = (j['lang'] as String?) == 'en' ? Lang.en : Lang.vi;
     voiceOn = j['voiceOn'] as bool? ?? true;
     sfxOn = j['sfxOn'] as bool? ?? true;
+    musicOn = j['musicOn'] as bool? ?? true;
     cuteVoice = j['cuteVoice'] as bool? ?? true;
     serverAddress = j['serverAddress'] as String? ?? '';
     bestStreak = j['bestStreak'] as int? ?? _streak;
@@ -218,6 +360,7 @@ class AppState extends ChangeNotifier {
     final av = j['avatar'] as String?;
     if (av != null && ownedAvatars.contains(av)) avatar = av;
     buddy = j['buddy'] as String? ?? 'owl';
+    _metBuddies.addAll([for (final b in (j['metBuddies'] as List? ?? const [])) '$b']);
     _openedChests.addAll([for (final c in (j['chests'] as List? ?? const [])) '$c']);
     _questDay = j['questDay'] as String?;
     final qc = j['questCount'] as Map<String, dynamic>?;
@@ -226,6 +369,15 @@ class AppState extends ChangeNotifier {
       if (kind != null) _questCount[kind] = v as int;
     });
     _claimedQuests.addAll([for (final c in (j['claimedQuests'] as List? ?? const [])) '$c']);
+    final log = j['log'] as Map<String, dynamic>?;
+    log?.forEach((k, v) {
+      if (v is Map<String, dynamic>) _log[k] = DayLog.fromJson(v);
+    });
+    _trimLog();
+    dailyLimit = limitChoices.contains(j['dailyLimit']) ? j['dailyLimit'] as int : 0;
+    openAll = j['openAll'] as bool? ?? false;
+    _bonusMinutes = j['bonusMinutes'] as int? ?? 0;
+    _bonusDay = j['bonusDay'] as String?;
   }
 
   Map<String, dynamic> _toJson() => {
@@ -242,6 +394,7 @@ class AppState extends ChangeNotifier {
         'stars': _stars,
         'lang': lang.name,
         'voiceOn': voiceOn,
+        'musicOn': musicOn,
         'sfxOn': sfxOn,
         'cuteVoice': cuteVoice,
         'serverAddress': serverAddress,
@@ -250,6 +403,7 @@ class AppState extends ChangeNotifier {
         'streakFreezes': streakFreezes,
         'avatar': avatar,
         'buddy': buddy,
+        'metBuddies': _metBuddies.toList(),
         'age': ageId,
         'onboarded': onboarded,
         'childName': childName,
@@ -261,6 +415,11 @@ class AppState extends ChangeNotifier {
         'questDay': _questDay,
         'questCount': {for (final e in _questCount.entries) e.key.name: e.value},
         'claimedQuests': _claimedQuests.toList(),
+        'log': {for (final e in _log.entries) e.key: e.value.toJson()},
+        'dailyLimit': dailyLimit,
+        'openAll': openAll,
+        'bonusMinutes': _bonusMinutes,
+        'bonusDay': _bonusDay,
       };
 
   void _changed() {
@@ -355,6 +514,7 @@ class AppState extends ChangeNotifier {
     _todayXp += gainedXp;
     xp += gainedXp;
     lessonsDone++;
+    _today().lessons++;
     _bump(QuestKind.xp, gainedXp);
   }
 
@@ -435,7 +595,22 @@ class AppState extends ChangeNotifier {
   }
 
   void chooseBuddy(String b) {
+    if (!buddyUnlocked(BuddyKind.byName(b))) return;
     buddy = b;
+    _changed();
+  }
+
+  /// A friend can play along once the child has its stars.
+  bool buddyUnlocked(BuddyKind k) => totalStars >= k.unlock;
+
+  /// Hidden friends unlocked but not introduced yet.
+  List<BuddyKind> get newBuddies => [for (final k in BuddyKind.secret) if (buddyUnlocked(k) && !_metBuddies.contains(k.name)) k];
+
+  /// The next hidden friend to win, or null when all are met.
+  BuddyKind? get nextBuddy => BuddyKind.secret.where((k) => !buddyUnlocked(k)).firstOrNull;
+
+  void meetBuddies(Iterable<BuddyKind> ks) {
+    _metBuddies.addAll(ks.map((k) => k.name));
     _changed();
   }
 
@@ -498,6 +673,35 @@ class AppState extends ChangeNotifier {
     _changed();
   }
 
+  /// An activity played in the lesson screen (quizzes): counted with the
+  /// other activities; saved by the practice that follows.
+  void countActivityPlay(String id, int stars) {
+    _stars['act:$id'] = max(activityStars(id), stars);
+    _progress['act:$id'] = activityPlays(id) + 1;
+  }
+
+  // ---------------- Ôn thi vào lớp 1 ----------------
+
+  /// Best score (out of 10) of a review test, or null if never done.
+  int? examBest(String id) => _progress['exam:$id'];
+
+  /// Times a review test was done.
+  int examTries(String id) => _progress['examN:$id'] ?? 0;
+
+  /// A finished review test: best score, answers per skill for the report,
+  /// a little XP and gems; counts as practice for quests.
+  void finishExam(String id, int score, Map<String, (int, int)> skills) {
+    _progress['exam:$id'] = max(examBest(id) ?? 0, score);
+    _progress['examN:$id'] = examTries(id) + 1;
+    for (final e in skills.entries) {
+      _today().add(e.key, e.value.$1, e.value.$2);
+    }
+    gems += score >= 9 ? 5 : 2;
+    _bump(QuestKind.practice);
+    _recordActivity(10 + score);
+    _changed();
+  }
+
   /// Practice gives back one heart, like a little reward.
   void completePractice(int gainedXp) {
     _regen();
@@ -531,6 +735,7 @@ class AppState extends ChangeNotifier {
       ..clear()
       ..addAll(freeAvatars);
     _openedChests.clear();
+    _log.clear();
     _questDay = null;
     _questCount.clear();
     _claimedQuests.clear();

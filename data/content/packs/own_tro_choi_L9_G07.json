@@ -1,0 +1,496 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Câu hỏi sinh tự động từ kho hình emoji (lật thẻ, đèn pin, đếm, phân loại, sudoku, mê cung, ghép hình...).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L9_G07",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/2601.webp",
+    "img:images/own/hinh/1f438.webp",
+    "img:images/own/hinh/1f457.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f989.webp",
+    "img:images/own/hinh/1f343.webp",
+    "img:images/own/hinh/1f439.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f330.webp",
+    "img:images/own/hinh/1f341.webp",
+    "img:images/own/hinh/1f388.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/1f420.webp",
+    "img:images/own/hinh/1f456.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f9c0.webp",
+    "img:images/own/hinh/1f35e.webp",
+    "img:images/own/hinh/1f3e0.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1fab4.webp",
+    "img:images/own/hinh/1f6b2.webp",
+    "img:images/own/hinh/1f682.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f383.webp",
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/hinh/1f9a2.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f9c0.webp",
+    "img:images/own/hinh/1f96d.webp",
+    "img:images/own/hinh/1f408.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f952.webp",
+    "img:images/own/hinh/1f3e0.webp",
+    "img:images/own/hinh/1f9e3.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f988.webp",
+    "img:images/own/hinh/1f96d.webp",
+    "img:images/own/hinh/1f43f.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f68c.webp",
+    "img:images/own/hinh/1f36e.webp",
+    "img:images/own/hinh/1f680.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f416.webp",
+    "img:images/own/hinh/1f319.webp",
+    "img:images/own/hinh/2601.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f353.webp",
+    "img:images/own/hinh/1f351.webp",
+    "img:images/own/hinh/1f941.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f452.webp",
+    "img:images/own/hinh/1f511.webp",
+    "img:images/own/hinh/1f412.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f99b.webp",
+    "img:images/own/hinh/1f345.webp",
+    "img:images/own/hinh/1f33d.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/hinh/1f682.webp",
+    "img:images/own/hinh/2601.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/270f.webp",
+    "img:images/own/hinh/1f353.webp",
+    "img:images/own/hinh/1faa3.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f9c0.webp",
+    "img:images/own/hinh/1f369.webp",
+    "img:images/own/hinh/1f341.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f6b2.webp",
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/1f381.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f392.webp",
+    "img:images/own/hinh/1f98d.webp",
+    "img:images/own/hinh/1f33b.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f40a.webp",
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/hinh/1f344.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f401.webp",
+    "img:images/own/hinh/1f41d.webp",
+    "img:images/own/hinh/1f349.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/1f351.webp",
+    "img:images/own/hinh/1f344.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f452.webp",
+    "img:images/own/hinh/2708.webp",
+    "img:images/own/hinh/1f954.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f354.webp",
+    "img:images/own/hinh/1f454.webp",
+    "img:images/own/hinh/1f43f.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f954.webp",
+    "img:images/own/hinh/1f36e.webp",
+    "img:images/own/hinh/1f697.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/hinh/1f457.webp",
+    "img:images/own/hinh/1f439.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/1f346.webp",
+    "img:images/own/hinh/1f682.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f456.webp",
+    "img:images/own/hinh/1f36d.webp",
+    "img:images/own/hinh/1f353.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f359.webp",
+    "img:images/own/hinh/1f98c.webp",
+    "img:images/own/hinh/1f454.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f452.webp",
+    "img:images/own/hinh/1f9c0.webp",
+    "img:images/own/hinh/1f966.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/1f697.webp",
+    "img:images/own/hinh/1f990.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f983.webp",
+    "img:images/own/hinh/1f981.webp",
+    "img:images/own/hinh/1f433.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f370.webp",
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/hinh/1fa86.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1faa3.webp",
+    "img:images/own/hinh/1f9a5.webp",
+    "img:images/own/hinh/1f392.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f462.webp",
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/hinh/1f439.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f9f8.webp",
+    "img:images/own/hinh/1f53a.webp",
+    "img:images/own/hinh/1f988.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f439.webp",
+    "img:images/own/hinh/1f36a.webp",
+    "img:images/own/hinh/1f9a2.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/1f36e.webp",
+    "img:images/own/hinh/1f337.webp",
+    "img:images/own/hinh/1f987.webp"
+   ],
+   "blanks": 3,
+   "do_kho": 2,
+   "loai": "sudoku"
+  },
+  {
+   "type": "sudoku",
+   "prompt": "Điền hình vào ô trống: mỗi hàng, mỗi cột không có hình trùng nhau",
+   "symbols": [
+    "img:images/own/hinh/2602.webp",
+    "img:images/own/hinh/1f9ad.webp",
+    "img:images/own/hinh/1f4da.webp"
+   ],
+   "blanks": 5,
+   "do_kho": 3,
+   "loai": "sudoku"
+  }
+ ]
+}

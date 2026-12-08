@@ -25,7 +25,7 @@ class ContentPack {
   static const mediaFile = '${root}media.json';
   static const questionsDir = '${root}questions/';
 
-  /// Question sets made from worksheets (tool/bip/extract.py). Same format
+  /// Generated question sets (tool/own/build.py, tool/lop1.py). Same format
   /// as questions/*.json; several files may target the same game.
   static const packsDir = '${root}packs/';
 

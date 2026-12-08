@@ -4,7 +4,7 @@
   "nguon": [
    "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
   ],
-  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ kho emoji tool/own/library.py.",
   "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
  },
  "code": "L14_G06",
@@ -12,113 +12,11 @@
  "questions": [
   {
    "type": "choice",
-   "prompt": "⏰ thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng ngủ",
-    "Phòng khách",
-    "Nhà bếp"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng tắm",
-    "Phòng ngủ"
-   ],
-   "items": [
-    [
-     "🛁",
-     "🚿",
-     "🪥"
-    ],
-    [
-     "⏰",
-     "🛌",
-     "🛏️"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "⏰ thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng ngủ",
-    "Phòng khách",
-    "Nhà bếp"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng ngủ",
-    "Nhà bếp"
-   ],
-   "items": [
-    [
-     "🛏️",
-     "🛌",
-     "🧸"
-    ],
-    [
-     "🍳",
-     "🍽️",
-     "🫖"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "🧸 thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng ngủ",
-    "Phòng khách",
-    "Nhà bếp"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng ngủ",
-    "Phòng khách"
-   ],
-   "items": [
-    [
-     "⏰",
-     "🛏️",
-     "🛌"
-    ],
-    [
-     "🖼️",
-     "🪴",
-     "🛋️"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
    "prompt": "🔪 thường ở phòng nào trong nhà?",
    "options": [
     "Nhà bếp",
-    "Phòng ngủ",
-    "Phòng khách"
+    "Phòng khách",
+    "Phòng tắm"
    ],
    "answer": 0,
    "do_kho": 2,
@@ -133,147 +31,11 @@
    ],
    "items": [
     [
+     "🥣",
      "🍽️",
-     "🍳",
      "🥄"
     ],
     [
-     "🛁",
-     "🚿",
-     "🧴"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "⏰ thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng ngủ",
-    "Phòng tắm",
-    "Phòng khách"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Nhà bếp",
-    "Phòng tắm"
-   ],
-   "items": [
-    [
-     "🥄",
-     "🔪",
-     "🍳"
-    ],
-    [
-     "🛁",
-     "🚿",
-     "🧴"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "🪴 thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng khách",
-    "Nhà bếp",
-    "Phòng ngủ"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng ngủ",
-    "Nhà bếp"
-   ],
-   "items": [
-    [
-     "🧸",
-     "⏰",
-     "🛏️"
-    ],
-    [
-     "🔪",
-     "🍳",
-     "🥣"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "🛁 thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng tắm",
-    "Phòng khách",
-    "Phòng ngủ"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng tắm",
-    "Phòng ngủ"
-   ],
-   "items": [
-    [
-     "🚽",
-     "🛁",
-     "🧴"
-    ],
-    [
-     "🛌",
-     "🛏️",
-     "🧸"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "🪥 thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng tắm",
-    "Phòng ngủ",
-    "Phòng khách"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng khách",
-    "Phòng tắm"
-   ],
-   "items": [
-    [
-     "🛋️",
-     "🖼️",
-     "📺"
-    ],
-    [
      "🧴",
      "🧼",
      "🪥"
@@ -284,9 +46,9 @@
   },
   {
    "type": "choice",
-   "prompt": "🧴 thường ở phòng nào trong nhà?",
+   "prompt": "📺 thường ở phòng nào trong nhà?",
    "options": [
-    "Phòng tắm",
+    "Phòng khách",
     "Nhà bếp",
     "Phòng ngủ"
    ],
@@ -298,121 +60,19 @@
    "type": "sort",
    "prompt": "Xếp đồ vật vào đúng phòng",
    "groups": [
-    "Phòng ngủ",
-    "Phòng khách"
-   ],
-   "items": [
-    [
-     "🛏️",
-     "🧸",
-     "🛌"
-    ],
-    [
-     "📺",
-     "🛋️",
-     "🪴"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "🧸 thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng ngủ",
     "Phòng tắm",
     "Phòng khách"
    ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng ngủ",
-    "Nhà bếp"
-   ],
    "items": [
     [
-     "⏰",
-     "🧸",
-     "🛌"
-    ],
-    [
-     "🫖",
-     "🥣",
-     "🔪"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "🔪 thường ở phòng nào trong nhà?",
-   "options": [
-    "Nhà bếp",
-    "Phòng khách",
-    "Phòng tắm"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng tắm",
-    "Nhà bếp"
-   ],
-   "items": [
-    [
-     "🧴",
      "🧼",
-     "🪥"
+     "🚿",
+     "🧴"
     ],
-    [
-     "🍽️",
-     "🥄",
-     "🥣"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "🧼 thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng tắm",
-    "Nhà bếp",
-    "Phòng ngủ"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng khách",
-    "Nhà bếp"
-   ],
-   "items": [
     [
      "📺",
      "🛋️",
      "🖼️"
-    ],
-    [
-     "🥣",
-     "🫖",
-     "🍳"
     ]
    ],
    "do_kho": 2,
@@ -423,111 +83,9 @@
    "prompt": "🛏️ thường ở phòng nào trong nhà?",
    "options": [
     "Phòng ngủ",
-    "Nhà bếp",
-    "Phòng khách"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng ngủ",
-    "Phòng khách"
-   ],
-   "items": [
-    [
-     "🛌",
-     "⏰",
-     "🧸"
-    ],
-    [
-     "🛋️",
-     "📺",
-     "🖼️"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "🛌 thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng ngủ",
-    "Phòng tắm",
-    "Phòng khách"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng ngủ",
+    "Phòng khách",
     "Phòng tắm"
    ],
-   "items": [
-    [
-     "🧸",
-     "🛌",
-     "🛏️"
-    ],
-    [
-     "🚽",
-     "🧼",
-     "🚿"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "🛌 thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng ngủ",
-    "Phòng tắm",
-    "Phòng khách"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Phòng tắm",
-    "Phòng khách"
-   ],
-   "items": [
-    [
-     "🧼",
-     "🪥",
-     "🛁"
-    ],
-    [
-     "🛋️",
-     "🪴",
-     "📺"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "🚽 thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng tắm",
-    "Phòng ngủ",
-    "Phòng khách"
-   ],
    "answer": 0,
    "do_kho": 2,
    "loai": "tu_nhien"
@@ -538,40 +96,6 @@
    "groups": [
     "Nhà bếp",
     "Phòng khách"
-   ],
-   "items": [
-    [
-     "🍽️",
-     "🔪",
-     "🍳"
-    ],
-    [
-     "🖼️",
-     "📺",
-     "🛋️"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "🛁 thường ở phòng nào trong nhà?",
-   "options": [
-    "Phòng tắm",
-    "Nhà bếp",
-    "Phòng khách"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp đồ vật vào đúng phòng",
-   "groups": [
-    "Nhà bếp",
-    "Phòng tắm"
    ],
    "items": [
     [
@@ -580,9 +104,9 @@
      "🥣"
     ],
     [
-     "🪥",
-     "🧴",
-     "🚽"
+     "🪴",
+     "🖼️",
+     "📺"
     ]
    ],
    "do_kho": 2,
@@ -590,11 +114,11 @@
   },
   {
    "type": "choice",
-   "prompt": "🪴 thường ở phòng nào trong nhà?",
+   "prompt": "🛌 thường ở phòng nào trong nhà?",
    "options": [
-    "Phòng khách",
+    "Phòng ngủ",
     "Phòng tắm",
-    "Phòng ngủ"
+    "Phòng khách"
    ],
    "answer": 0,
    "do_kho": 2,
@@ -604,19 +128,155 @@
    "type": "sort",
    "prompt": "Xếp đồ vật vào đúng phòng",
    "groups": [
+    "Nhà bếp",
+    "Phòng ngủ"
+   ],
+   "items": [
+    [
+     "🍳",
+     "🫖",
+     "🔪"
+    ],
+    [
+     "🧸",
+     "🛌",
+     "🛏️"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "📺 thường ở phòng nào trong nhà?",
+   "options": [
+    "Phòng khách",
     "Phòng ngủ",
+    "Phòng tắm"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Phòng tắm",
+    "Phòng ngủ"
+   ],
+   "items": [
+    [
+     "🚽",
+     "🚿",
+     "🪥"
+    ],
+    [
+     "⏰",
+     "🧸",
+     "🛏️"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🛌 thường ở phòng nào trong nhà?",
+   "options": [
+    "Phòng ngủ",
+    "Phòng tắm",
+    "Phòng khách"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Phòng tắm",
+    "Phòng khách"
+   ],
+   "items": [
+    [
+     "🧴",
+     "🧼",
+     "🪥"
+    ],
+    [
+     "🛋️",
+     "📺",
+     "🪴"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🚿 thường ở phòng nào trong nhà?",
+   "options": [
+    "Phòng tắm",
+    "Phòng ngủ",
+    "Nhà bếp"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Phòng khách",
     "Phòng tắm"
    ],
    "items": [
     [
-     "🛌",
-     "🛏️",
-     "⏰"
+     "🖼️",
+     "📺",
+     "🛋️"
     ],
     [
-     "🧴",
-     "🚽",
-     "🚿"
+     "🛁",
+     "🪥",
+     "🚽"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "🫖 thường ở phòng nào trong nhà?",
+   "options": [
+    "Nhà bếp",
+    "Phòng tắm",
+    "Phòng khách"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Nhà bếp",
+    "Phòng ngủ"
+   ],
+   "items": [
+    [
+     "🍳",
+     "🔪",
+     "🥣"
+    ],
+    [
+     "🛏️",
+     "⏰",
+     "🛌"
     ]
    ],
    "do_kho": 2,
@@ -1372,268 +1032,342 @@
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng ngủ?",
+   "prompt": "⏰ thường ở phòng nào trong nhà?",
    "options": [
-    "🍽️",
-    "⏰",
-    "🧸",
-    "🛏️"
+    "Phòng ngủ",
+    "Nhà bếp",
+    "Phòng tắm"
    ],
    "answer": 0,
-   "grid": true,
-   "do_kho": 3,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Nhà bếp",
+    "Phòng tắm"
+   ],
+   "items": [
+    [
+     "🍽️",
+     "🥣",
+     "🫖"
+    ],
+    [
+     "🛁",
+     "🧴",
+     "🪥"
+    ]
+   ],
+   "do_kho": 2,
    "loai": "tu_nhien"
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng khách?",
+   "prompt": "🍽️ thường ở phòng nào trong nhà?",
    "options": [
-    "🪥",
-    "🖼️",
-    "🛋️",
-    "🪴"
+    "Nhà bếp",
+    "Phòng khách",
+    "Phòng ngủ"
    ],
    "answer": 0,
-   "grid": true,
-   "do_kho": 3,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Phòng ngủ",
+    "Nhà bếp"
+   ],
+   "items": [
+    [
+     "⏰",
+     "🧸",
+     "🛏️"
+    ],
+    [
+     "🫖",
+     "🥣",
+     "🍳"
+    ]
+   ],
+   "do_kho": 2,
    "loai": "tu_nhien"
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng khách?",
+   "prompt": "🔪 thường ở phòng nào trong nhà?",
    "options": [
-    "🛁",
-    "📺",
-    "🛋️",
-    "🖼️"
+    "Nhà bếp",
+    "Phòng ngủ",
+    "Phòng khách"
    ],
    "answer": 0,
-   "grid": true,
-   "do_kho": 3,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Nhà bếp",
+    "Phòng tắm"
+   ],
+   "items": [
+    [
+     "🫖",
+     "🥄",
+     "🍳"
+    ],
+    [
+     "🧴",
+     "🚽",
+     "🛁"
+    ]
+   ],
+   "do_kho": 2,
    "loai": "tu_nhien"
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng ngủ?",
+   "prompt": "🛏️ thường ở phòng nào trong nhà?",
    "options": [
-    "🪥",
-    "🛌",
-    "🧸",
-    "🛏️"
+    "Phòng ngủ",
+    "Phòng tắm",
+    "Phòng khách"
    ],
    "answer": 0,
-   "grid": true,
-   "do_kho": 3,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Phòng tắm",
+    "Nhà bếp"
+   ],
+   "items": [
+    [
+     "🚿",
+     "🪥",
+     "🧼"
+    ],
+    [
+     "🔪",
+     "🫖",
+     "🍽️"
+    ]
+   ],
+   "do_kho": 2,
    "loai": "tu_nhien"
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào không ở nhà bếp?",
+   "prompt": "🪥 thường ở phòng nào trong nhà?",
    "options": [
-    "🛋️",
-    "🫖",
-    "🥄",
-    "🍳"
+    "Phòng tắm",
+    "Nhà bếp",
+    "Phòng khách"
    ],
    "answer": 0,
-   "grid": true,
-   "do_kho": 3,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Phòng khách",
+    "Nhà bếp"
+   ],
+   "items": [
+    [
+     "🖼️",
+     "🪴",
+     "🛋️"
+    ],
+    [
+     "🔪",
+     "🍽️",
+     "🫖"
+    ]
+   ],
+   "do_kho": 2,
    "loai": "tu_nhien"
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng ngủ?",
+   "prompt": "🛌 thường ở phòng nào trong nhà?",
    "options": [
-    "📺",
-    "🛏️",
-    "⏰",
-    "🛌"
+    "Phòng ngủ",
+    "Phòng tắm",
+    "Phòng khách"
    ],
    "answer": 0,
-   "grid": true,
-   "do_kho": 3,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Nhà bếp",
+    "Phòng ngủ"
+   ],
+   "items": [
+    [
+     "🫖",
+     "🔪",
+     "🍽️"
+    ],
+    [
+     "🧸",
+     "🛏️",
+     "⏰"
+    ]
+   ],
+   "do_kho": 2,
    "loai": "tu_nhien"
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng tắm?",
+   "prompt": "🥣 thường ở phòng nào trong nhà?",
    "options": [
-    "🔪",
-    "🪥",
-    "🚽",
-    "🧼"
+    "Nhà bếp",
+    "Phòng tắm",
+    "Phòng khách"
    ],
    "answer": 0,
-   "grid": true,
-   "do_kho": 3,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Phòng ngủ",
+    "Nhà bếp"
+   ],
+   "items": [
+    [
+     "🛏️",
+     "⏰",
+     "🧸"
+    ],
+    [
+     "🥄",
+     "🔪",
+     "🍽️"
+    ]
+   ],
+   "do_kho": 2,
    "loai": "tu_nhien"
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng khách?",
+   "prompt": "🫖 thường ở phòng nào trong nhà?",
    "options": [
-    "🍽️",
-    "📺",
-    "🖼️",
-    "🪴"
+    "Nhà bếp",
+    "Phòng ngủ",
+    "Phòng tắm"
    ],
    "answer": 0,
-   "grid": true,
-   "do_kho": 3,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Phòng ngủ",
+    "Phòng tắm"
+   ],
+   "items": [
+    [
+     "🧸",
+     "🛏️",
+     "⏰"
+    ],
+    [
+     "🧼",
+     "🧴",
+     "🚿"
+    ]
+   ],
+   "do_kho": 2,
    "loai": "tu_nhien"
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng khách?",
+   "prompt": "🖼️ thường ở phòng nào trong nhà?",
    "options": [
-    "🧼",
-    "🖼️",
-    "🪴",
-    "🛋️"
+    "Phòng khách",
+    "Phòng ngủ",
+    "Phòng tắm"
    ],
    "answer": 0,
-   "grid": true,
-   "do_kho": 3,
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Phòng tắm",
+    "Phòng ngủ"
+   ],
+   "items": [
+    [
+     "🚽",
+     "🪥",
+     "🧼"
+    ],
+    [
+     "🧸",
+     "🛏️",
+     "🛌"
+    ]
+   ],
+   "do_kho": 2,
    "loai": "tu_nhien"
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào không ở nhà bếp?",
+   "prompt": "🥄 thường ở phòng nào trong nhà?",
    "options": [
-    "🛌",
-    "🍳",
-    "🔪",
-    "🥄"
+    "Nhà bếp",
+    "Phòng khách",
+    "Phòng ngủ"
    ],
    "answer": 0,
-   "grid": true,
-   "do_kho": 3,
+   "do_kho": 2,
    "loai": "tu_nhien"
   },
   {
-   "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng tắm?",
-   "options": [
-    "🧸",
-    "🧴",
-    "🪥",
-    "🧼"
+   "type": "sort",
+   "prompt": "Xếp đồ vật vào đúng phòng",
+   "groups": [
+    "Phòng ngủ",
+    "Phòng khách"
    ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 3,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng khách?",
-   "options": [
-    "🚽",
-    "🪴",
-    "🖼️",
-    "📺"
+   "items": [
+    [
+     "🛌",
+     "🧸",
+     "🛏️"
+    ],
+    [
+     "🪴",
+     "📺",
+     "🖼️"
+    ]
    ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 3,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng ngủ?",
-   "options": [
-    "🪥",
-    "🛏️",
-    "⏰",
-    "🧸"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 3,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng khách?",
-   "options": [
-    "🛁",
-    "🪴",
-    "🖼️",
-    "🛋️"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 3,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng khách?",
-   "options": [
-    "🧼",
-    "📺",
-    "🛋️",
-    "🖼️"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 3,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng tắm?",
-   "options": [
-    "🥄",
-    "🧼",
-    "🧴",
-    "🚿"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 3,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng ngủ?",
-   "options": [
-    "🛁",
-    "🛌",
-    "⏰",
-    "🧸"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 3,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào không ở phòng tắm?",
-   "options": [
-    "🛏️",
-    "🪥",
-    "🚿",
-    "🛁"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 3,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào không ở nhà bếp?",
-   "options": [
-    "🧼",
-    "🔪",
-    "🍳",
-    "🫖"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 3,
+   "do_kho": 2,
    "loai": "tu_nhien"
   },
   {
@@ -1924,6 +1658,272 @@
     "🧴",
     "🧼",
     "🪥"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng khách?",
+   "options": [
+    "🥄",
+    "🛋️",
+    "🪴",
+    "📺"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở nhà bếp?",
+   "options": [
+    "🚽",
+    "🔪",
+    "🍳",
+    "🍽️"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng ngủ?",
+   "options": [
+    "🪥",
+    "🧸",
+    "🛏️",
+    "⏰"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng tắm?",
+   "options": [
+    "⏰",
+    "🪥",
+    "🚿",
+    "🛁"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng ngủ?",
+   "options": [
+    "🍳",
+    "⏰",
+    "🛏️",
+    "🧸"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng ngủ?",
+   "options": [
+    "🛋️",
+    "🧸",
+    "🛌",
+    "🛏️"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng ngủ?",
+   "options": [
+    "🛋️",
+    "⏰",
+    "🛏️",
+    "🛌"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng khách?",
+   "options": [
+    "🥄",
+    "📺",
+    "🪴",
+    "🛋️"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng ngủ?",
+   "options": [
+    "🫖",
+    "🧸",
+    "🛌",
+    "🛏️"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng tắm?",
+   "options": [
+    "🖼️",
+    "🧼",
+    "🪥",
+    "🛁"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng khách?",
+   "options": [
+    "⏰",
+    "📺",
+    "🪴",
+    "🛋️"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở nhà bếp?",
+   "options": [
+    "🧼",
+    "🥣",
+    "🫖",
+    "🔪"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở nhà bếp?",
+   "options": [
+    "🛏️",
+    "🔪",
+    "🍳",
+    "🥣"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng tắm?",
+   "options": [
+    "🖼️",
+    "🛁",
+    "🚿",
+    "🚽"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng ngủ?",
+   "options": [
+    "🥣",
+    "🧸",
+    "⏰",
+    "🛏️"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng tắm?",
+   "options": [
+    "🪴",
+    "🪥",
+    "🚽",
+    "🛁"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng khách?",
+   "options": [
+    "🫖",
+    "🛋️",
+    "📺",
+    "🖼️"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng tắm?",
+   "options": [
+    "🛌",
+    "🚿",
+    "🧴",
+    "🚽"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào không ở phòng khách?",
+   "options": [
+    "🪥",
+    "🖼️",
+    "📺",
+    "🪴"
    ],
    "answer": 0,
    "grid": true,

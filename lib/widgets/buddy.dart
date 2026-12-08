@@ -14,15 +14,31 @@ enum BuddyKind {
   cat('Mèo Mướp', 'Kitty', Color(0xFFFFA94D), Color(0xFFFFF1DE)),
   bunny('Thỏ Hồng', 'Bunny', Color(0xFFFFB3D4), Color(0xFFFFF0F6)),
   bear('Gấu Mật', 'Teddy', Color(0xFFC08552), Color(0xFFF6E0C4)),
-  dino('Khủng long Bin', 'Dino', Color(0xFF5BCB6B), Color(0xFFE5F9C8));
+  dino('Khủng long Bin', 'Dino', Color(0xFF5BCB6B), Color(0xFFE5F9C8)),
+  // Hidden friends: shown as dark shapes until the child has the stars.
+  pig('Heo Ủn Ỉn', 'Piggy', Color(0xFFFFA8C0), Color(0xFFFFDCE6), unlock: 15),
+  frog('Ếch Cốm', 'Froggy', Color(0xFF7ED957), Color(0xFFEFFFD6), unlock: 40),
+  panda('Gấu Trúc Tròn', 'Panda', Color(0xFFF7F7F7), Color(0xFFFFFFFF), unlock: 80),
+  penguin('Cánh Cụt', 'Penguin', Color(0xFF3D5A80), Color(0xFFFFFFFF), unlock: 130),
+  unicorn('Kỳ Lân', 'Unicorn', Color(0xFFEBDDFF), Color(0xFFFFFFFF), unlock: 200),
+  dragon('Rồng Nhí', 'Little Dragon', Color(0xFFFF7A59), Color(0xFFFFE08A), unlock: 300);
 
-  const BuddyKind(this.vi, this.en, this.color, this.belly);
+  const BuddyKind(this.vi, this.en, this.color, this.belly, {this.unlock = 0});
   final String vi;
   final String en;
   final Color color;
   final Color belly;
 
+  /// Stars (all games and activities) needed to meet this friend; 0 for
+  /// the friends there from the start.
+  final int unlock;
+
+  bool get hidden => unlock > 0;
+
   static BuddyKind byName(String? n) => values.where((k) => k.name == n).firstOrNull ?? owl;
+
+  /// Hidden friends from the fewest stars to the most.
+  static List<BuddyKind> get secret => values.where((k) => k.hidden).toList()..sort((a, b) => a.unlock.compareTo(b.unlock));
 }
 
 enum BuddyMood { idle, happy, sad }
@@ -42,6 +58,7 @@ class Buddy extends StatefulWidget {
     this.listenToVoice = true,
     this.wave = false,
     this.party = false,
+    this.silhouette = false,
     this.onTap,
   });
 
@@ -61,6 +78,9 @@ class Buddy extends StatefulWidget {
 
   /// Keeps cheering and dancing (the end-of-lesson party).
   final bool party;
+
+  /// A dark shape only: a hidden friend not met yet.
+  final bool silhouette;
   final VoidCallback? onTap;
 
   @override
@@ -134,6 +154,7 @@ class _BuddyState extends State<Buddy> with SingleTickerProviderStateMixin {
             ? null
             : () {
                 _play(_Act.poke);
+                Audio.instance.sfx('boing');
                 widget.onTap!();
               },
         child: SizedBox(
@@ -142,12 +163,16 @@ class _BuddyState extends State<Buddy> with SingleTickerProviderStateMixin {
           child: RepaintBoundary(
             child: AnimatedBuilder(
               animation: _time,
-              builder: (context, _) => CustomPaint(
-                painter: _BuddyPainter(
-                  kind: widget.kind,
-                  pose: _Pose.at(_time.value, _act, _time.value - _actStart, widget.mood, _talk),
-                ),
-              ),
+              builder: (context, _) {
+                final paint = CustomPaint(
+                  painter: _BuddyPainter(
+                    kind: widget.kind,
+                    pose: _Pose.at(_time.value, _act, _time.value - _actStart, widget.mood, _talk),
+                  ),
+                );
+                if (!widget.silhouette) return paint;
+                return ColorFiltered(colorFilter: const ColorFilter.mode(Color(0xFF453E5C), BlendMode.srcIn), child: paint);
+              },
             ),
           ),
         ),
@@ -277,6 +302,10 @@ class _BuddyPainter extends CustomPainter {
     ..strokeJoin = StrokeJoin.round
     ..strokeCap = StrokeCap.round;
 
+  /// Black patches (panda), orange feet (penguin).
+  static final Paint _dark = Paint()..color = const Color(0xFF2E2E36);
+  bool get _bird => kind == BuddyKind.owl || kind == BuddyKind.penguin;
+
   late final Paint _thin = Paint()
     ..color = _line
     ..style = PaintingStyle.stroke
@@ -316,7 +345,11 @@ class _BuddyPainter extends CustomPainter {
     _tailBehind(canvas);
 
     // Feet.
-    final foot = Paint()..color = Color.lerp(kind.color, Colors.black, 0.12)!;
+    final foot = switch (kind) {
+      BuddyKind.panda => _dark,
+      BuddyKind.penguin => Paint()..color = const Color(0xFFFFA62B),
+      _ => Paint()..color = Color.lerp(kind.color, Colors.black, 0.12)!,
+    };
     _oval(canvas, Offset(39, 110 - p.footL), 17, 9, foot);
     _oval(canvas, Offset(61, 110 - p.footR), 17, 9, foot);
 
@@ -346,6 +379,7 @@ class _BuddyPainter extends CustomPainter {
       _oval(canvas, const Offset(50, 54), 54, 42, _bellyP, line: false);
     }
     if (kind == BuddyKind.bear) _oval(canvas, const Offset(50, 64), 24, 17, _bellyP);
+    _headExtras(canvas);
     if (kind == BuddyKind.dino) {
       final dot = Paint()..color = _line;
       canvas.drawCircle(const Offset(46, 59), 1.2, dot);
@@ -362,15 +396,15 @@ class _BuddyPainter extends CustomPainter {
   }
 
   void _arm(Canvas c, Offset shoulder, double angle, double side) {
-    final owl = kind == BuddyKind.owl;
+    final owl = _bird;
     c.save();
     c.translate(shoulder.dx, shoulder.dy);
     c.rotate(side * angle);
     final len = owl ? 21.0 : 18.0, wid = owl ? 13.0 : 11.0;
     final r = RRect.fromRectAndRadius(Rect.fromLTWH(-wid / 2, -3, wid, len), Radius.circular(wid / 2));
-    c.drawRRect(r, _fill);
+    c.drawRRect(r, kind == BuddyKind.panda ? _dark : _fill);
     c.drawRRect(r, _stroke);
-    if (!owl) c.drawCircle(Offset(0, len - 7), 3.4, _bellyP);
+    if (!owl && kind != BuddyKind.panda) c.drawCircle(Offset(0, len - 7), 3.4, _bellyP);
     c.restore();
   }
 
@@ -393,7 +427,31 @@ class _BuddyPainter extends CustomPainter {
           ..strokeWidth = 12.5
           ..strokeCap = StrokeCap.round);
         c.drawPath(path, tail);
-      case BuddyKind.dino:
+      case BuddyKind.pig:
+        c.drawPath(
+            Path()
+              ..moveTo(72, 100)
+              ..cubicTo(84, 92 + p.tail * 4, 88, 104, 80, 104)
+              ..cubicTo(74, 104, 78, 96, 84, 97),
+            Paint()
+              ..color = _line
+              ..style = PaintingStyle.stroke
+              ..strokeWidth = 3
+              ..strokeCap = StrokeCap.round);
+      case BuddyKind.unicorn:
+        const mane = [Color(0xFFFF8FB1), Color(0xFFFFD36E), Color(0xFF8FD3FF), Color(0xFFB69CFF)];
+        for (var i = 0; i < 4; i++) {
+          c.drawPath(
+              Path()
+                ..moveTo(70, 100)
+                ..quadraticBezierTo(88 + p.tail * 5, 96 + i * 3.0, 86 + p.tail * 8, 108 + i * 2.0),
+              Paint()
+                ..color = mane[i]
+                ..style = PaintingStyle.stroke
+                ..strokeWidth = 4
+                ..strokeCap = StrokeCap.round);
+        }
+      case BuddyKind.dino || BuddyKind.dragon:
         c.save();
         c.translate(70, 104);
         c.rotate(p.tail * 0.3);
@@ -468,6 +526,79 @@ class _BuddyPainter extends CustomPainter {
               _fill);
           c.restore();
         }
+      case BuddyKind.pig:
+        for (final s in [-1.0, 1.0]) {
+          c.save();
+          c.translate(50 + s * 23, 26);
+          c.rotate(s * (0.55 + p.ear));
+          _path(
+              c,
+              Path()
+                ..moveTo(-9, 8)
+                ..lineTo(s * 1, -12)
+                ..lineTo(9, 8)
+                ..close(),
+              _fill);
+          c.drawPath(
+              Path()
+                ..moveTo(-5, 5)
+                ..lineTo(s * 0.5, -6)
+                ..lineTo(5, 5)
+                ..close(),
+              inner);
+          c.restore();
+        }
+      case BuddyKind.frog:
+        // The eyes sit on two bumps on top of the head.
+        for (final s in [-1.0, 1.0]) {
+          _oval(c, Offset(50 + s * 15, 31), 28, 26, _fill);
+        }
+      case BuddyKind.panda:
+        for (final s in [-1.0, 1.0]) {
+          _oval(c, Offset(50 + s * 26, 26), 22, 22, _dark);
+        }
+      case BuddyKind.penguin:
+        break;
+      case BuddyKind.unicorn:
+        // Little ears, a golden horn and a rainbow fringe.
+        for (final s in [-1.0, 1.0]) {
+          c.save();
+          c.translate(50 + s * 22, 24);
+          c.rotate(s * (0.3 + p.ear));
+          _path(
+              c,
+              Path()
+                ..moveTo(-6, 6)
+                ..lineTo(s * 2, -12)
+                ..lineTo(6, 6)
+                ..close(),
+              _fill);
+          c.restore();
+        }
+        _path(
+            c,
+            Path()
+              ..moveTo(44, 22)
+              ..lineTo(50, -2)
+              ..lineTo(56, 22)
+              ..close(),
+            Paint()..color = const Color(0xFFFFD36E));
+      case BuddyKind.dragon:
+        final horn = Paint()..color = const Color(0xFFFFC83D);
+        for (final s in [-1.0, 1.0]) {
+          c.save();
+          c.translate(50 + s * 18, 22);
+          c.rotate(s * (0.35 + p.ear * 0.5));
+          _path(
+              c,
+              Path()
+                ..moveTo(-4, 6)
+                ..quadraticBezierTo(s * 2, -6, s * 6, -14)
+                ..quadraticBezierTo(s * 4, -2, 4, 6)
+                ..close(),
+              horn);
+          c.restore();
+        }
       case BuddyKind.dino:
         final spike = Paint()..color = const Color(0xFFFFC83D);
         for (final (x, y, r) in [(36.0, 24.0, -0.5), (50.0, 18.0, 0.0), (64.0, 24.0, 0.5)]) {
@@ -487,6 +618,64 @@ class _BuddyPainter extends CustomPainter {
     }
   }
 
+  /// Snouts, patches and face discs of the hidden friends, under the eyes.
+  void _headExtras(Canvas c) {
+    final nostril = Paint()..color = _line;
+    switch (kind) {
+      case BuddyKind.pig:
+        _oval(c, const Offset(50, 61), 24, 15, Paint()..color = const Color(0xFFFF8AAA));
+        c.drawOval(Rect.fromCenter(center: const Offset(45.5, 61), width: 4, height: 6), nostril);
+        c.drawOval(Rect.fromCenter(center: const Offset(54.5, 61), width: 4, height: 6), nostril);
+      case BuddyKind.panda:
+        for (final s in [-1.0, 1.0]) {
+          c.save();
+          c.translate(50 + s * 13, 50);
+          c.rotate(s * -0.5);
+          c.drawOval(Rect.fromCenter(center: Offset.zero, width: 22, height: 27), _dark);
+          c.restore();
+        }
+        _oval(c, const Offset(50, 60), 9, 6, _dark, line: false);
+      case BuddyKind.penguin:
+        _path(
+            c,
+            Path()
+              ..moveTo(50, 36)
+              ..cubicTo(30, 22, 16, 50, 26, 66)
+              ..quadraticBezierTo(50, 84, 74, 66)
+              ..cubicTo(84, 50, 70, 22, 50, 36)
+              ..close(),
+            _bellyP,
+            line: false);
+      case BuddyKind.unicorn:
+        // A rainbow fringe over the forehead.
+        const mane = [Color(0xFFB69CFF), Color(0xFF8FD3FF), Color(0xFFFFD36E), Color(0xFFFF8FB1)];
+        for (var i = 0; i < 4; i++) {
+          c.drawCircle(Offset(28 + i * 5.5, 32 - i * 3.2), 6.5, Paint()..color = mane[i]);
+        }
+        _oval(c, const Offset(50, 66), 30, 18, Paint()..color = const Color(0xFFFFD9E8));
+        c.drawCircle(const Offset(45, 64), 1.6, nostril);
+        c.drawCircle(const Offset(55, 64), 1.6, nostril);
+      case BuddyKind.dragon:
+        _oval(c, const Offset(50, 65), 32, 18, _bellyP);
+        c.drawCircle(const Offset(45, 62), 1.6, nostril);
+        c.drawCircle(const Offset(55, 62), 1.6, nostril);
+        final whisker = Paint()
+          ..color = const Color(0xFFFFC83D)
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 2
+          ..strokeCap = StrokeCap.round;
+        for (final s in [-1.0, 1.0]) {
+          c.drawPath(
+              Path()
+                ..moveTo(50 + s * 14, 64)
+                ..quadraticBezierTo(50 + s * 30, 62 + pose.ear * 20, 50 + s * 36, 72),
+              whisker);
+        }
+      default:
+        break;
+    }
+  }
+
   void _face(Canvas c) {
     final p = pose;
     final ink = Paint()..color = _ink;
@@ -497,9 +686,10 @@ class _BuddyPainter extends CustomPainter {
       ..strokeCap = StrokeCap.round;
     final owl = kind == BuddyKind.owl;
     final eyeW = owl ? 20.0 : 17.0, eyeH = owl ? 21.0 : 19.0;
+    final eyeY = kind == BuddyKind.frog ? 33.0 : 48.0;
 
     for (final s in [-1.0, 1.0]) {
-      final e = Offset(50 + s * 13, 48);
+      final e = Offset(50 + s * (kind == BuddyKind.frog ? 15 : 13), eyeY);
       if (p.happyEyes) {
         c.drawArc(Rect.fromCenter(center: e.translate(0, 3), width: 13, height: 11), pi + 0.25, pi - 0.5, false, inkLine);
       } else {
@@ -522,7 +712,7 @@ class _BuddyPainter extends CustomPainter {
     }
 
     // Rosy cheeks.
-    if (!owl) {
+    if (!_bird) {
       _oval(c, const Offset(28, 62), 11, 7, Paint()..color = _cheek, line: false);
       _oval(c, const Offset(72, 62), 11, 7, Paint()..color = _cheek, line: false);
     }
@@ -548,10 +738,15 @@ class _BuddyPainter extends CustomPainter {
       }
     }
 
-    if (owl) {
+    if (_bird) {
       _beak(c);
     } else {
-      _mouth(c, const Offset(50, 66));
+      _mouth(c, switch (kind) {
+        BuddyKind.pig => const Offset(50, 71),
+        BuddyKind.unicorn || BuddyKind.dragon => const Offset(50, 70),
+        BuddyKind.frog => const Offset(50, 60),
+        _ => const Offset(50, 66),
+      });
     }
 
     if (p.tear >= 0 && p.tear < 1) {
@@ -587,8 +782,8 @@ class _BuddyPainter extends CustomPainter {
         ..strokeCap = StrokeCap.round;
       c.drawPath(
           Path()
-            ..moveTo(m.dx - 6, m.dy)
-            ..quadraticBezierTo(m.dx, m.dy + p.smile * 6, m.dx + 6, m.dy),
+            ..moveTo(m.dx - (kind == BuddyKind.frog ? 16 : 6), m.dy)
+            ..quadraticBezierTo(m.dx, m.dy + p.smile * (kind == BuddyKind.frog ? 9 : 6), m.dx + (kind == BuddyKind.frog ? 16 : 6), m.dy),
           line);
     }
   }

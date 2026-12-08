@@ -17,6 +17,8 @@ import '../theme.dart';
 /// `clock:H:M` · `tf:N` ten-frame · `blocks:T:U` tens & ones · `dice:N` ·
 /// `scale:L:R:TILT` balance · `cubes:2,1;1,3` stacked blocks ·
 /// `map:N:r,c:E@r,c;...` robot grid · `mat:a,b;c,d` table ·
+/// `dots:N:a-b,c-d` lines between dots of an N×N grid (dots numbered
+/// row by row from 0) · `quad:rgby` a square of 2×2 coloured cells ·
 /// `cross:C:dir` hundred-chart piece · `shapes:kind:N:seed` overlapping shapes ·
 /// `pen:a,b:c,d` a, b inside a fenced pen and c, d outside · `hands:N` fingers ·
 /// `img:PATH` picture file · `video:PATH` video (PATH under data/content/ or a URL).
@@ -32,7 +34,7 @@ class Glyph extends StatelessWidget {
   final Color? color;
 
   static final _tokenRe = RegExp(
-      r'^(sil|halfL|halfR|halfT|halfB|flip|zoom|sz|st|rot|ov|clock|tf|blocks|dice|scale|cubes|map|mat|cross|shapes|pen|hands|img|video):(.*)$',
+      r'^(sil|halfL|halfR|halfT|halfB|flip|zoom|sz|st|rot|ov|clock|tf|blocks|dice|scale|cubes|dots|quad|map|mat|cross|shapes|pen|hands|img|video):(.*)$',
       dotAll: true);
 
   static bool isToken(String s) => _tokenRe.hasMatch(s);
@@ -41,7 +43,7 @@ class Glyph extends StatelessWidget {
   /// answer listing pictures): such text cannot be read aloud.
   static bool hasToken(String s) => _anyTokenRe.hasMatch(s);
   static final _anyTokenRe = RegExp(
-      r'(^|[\s,:;.(])(sil|halfL|halfR|halfT|halfB|flip|zoom|sz|st|rot|ov|clock|tf|blocks|dice|scale|cubes|map|mat|cross|shapes|pen|hands|img|video):');
+      r'(^|[\s,:;.(])(sil|halfL|halfR|halfT|halfB|flip|zoom|sz|st|rot|ov|clock|tf|blocks|dice|scale|cubes|dots|quad|map|mat|cross|shapes|pen|hands|img|video):');
 
   /// Innermost emoji/text of a wrapper token (for speech and labels).
   static String core(String s) {
@@ -150,6 +152,16 @@ class Glyph extends StatelessWidget {
       case 'cubes':
         final rows = rest.split(';').map((r) => r.split(',').map((x) => int.tryParse(x) ?? 0).toList()).toList();
         return CustomPaint(size: Size(s * 5.5, s * 4.2), painter: _CubesPainter(rows));
+      case 'dots':
+        final p = rest.split(':');
+        final n = int.tryParse(p[0]) ?? 3;
+        final segs = [
+          for (final e in (p.length > 1 ? p[1] : '').split(','))
+            if (e.contains('-')) (int.tryParse(e.split('-')[0]) ?? 0, int.tryParse(e.split('-')[1]) ?? 0),
+        ];
+        return CustomPaint(size: Size.square(s * 2.2), painter: _DotsPainter(n, segs, color ?? const Color(0xFF3B6FD8)));
+      case 'quad':
+        return CustomPaint(size: Size.square(s * 1.6), painter: _QuadPainter(rest));
       case 'map':
         return _RobotMap(spec: rest, cell: s * 1.4);
       case 'mat':
@@ -549,6 +561,79 @@ class _TrianglePainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+}
+
+/// Dots on an N×N grid with lines between some of them.
+class _DotsPainter extends CustomPainter {
+  _DotsPainter(this.n, this.segs, this.color);
+  final int n;
+  final List<(int, int)> segs;
+  final Color color;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final gap = size.width / n;
+    Offset at(int i) => Offset(gap * (i % n + 0.5), gap * (i ~/ n + 0.5));
+    final frame = RRect.fromRectAndRadius(Offset.zero & size, Radius.circular(gap * 0.25));
+    canvas.drawRRect(frame, Paint()..color = Colors.white);
+    canvas.drawRRect(frame, Paint()
+      ..color = const Color(0xFFD9D9E3)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 1.5);
+    final line = Paint()
+      ..color = color
+      ..strokeWidth = gap * 0.16
+      ..strokeCap = StrokeCap.round;
+    for (final (a, b) in segs) {
+      canvas.drawLine(at(a), at(b), line);
+    }
+    final dot = Paint()..color = const Color(0xFF333344);
+    for (var i = 0; i < n * n; i++) {
+      canvas.drawCircle(at(i), gap * 0.09, dot);
+    }
+  }
+
+  @override
+  bool shouldRepaint(_DotsPainter old) => old.n != n || old.segs != segs;
+}
+
+/// A square cut into 2×2 cells, one colour letter each (top-left,
+/// top-right, bottom-left, bottom-right): r g b y o p k w.
+class _QuadPainter extends CustomPainter {
+  _QuadPainter(this.spec);
+  final String spec;
+
+  static const _colours = {
+    'r': Color(0xFFE53935),
+    'g': Color(0xFF43A047),
+    'b': Color(0xFF1E88E5),
+    'y': Color(0xFFFDD835),
+    'o': Color(0xFFFB8C00),
+    'p': Color(0xFF8E24AA),
+    'k': Color(0xFF333333),
+    'w': Color(0xFFFFFFFF),
+  };
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final h = size.width / 2;
+    for (var i = 0; i < 4 && i < spec.length; i++) {
+      final r = Rect.fromLTWH(h * (i % 2), h * (i ~/ 2), h, h);
+      canvas.drawRect(r, Paint()..color = _colours[spec[i]] ?? Colors.grey);
+    }
+    canvas.drawRect(Offset.zero & size, Paint()
+      ..color = const Color(0xFF333333)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = 2);
+    final mid = Paint()
+      ..color = const Color(0xFF333333)
+      ..strokeWidth = 1.5;
+    canvas.drawLine(Offset(h, 0), Offset(h, size.height), mid);
+    canvas.drawLine(Offset(0, h), Offset(size.width, h), mid);
+  }
+
+  @override
+  bool shouldRepaint(_QuadPainter old) => old.spec != spec;
 }
 
 class _CubesPainter extends CustomPainter {

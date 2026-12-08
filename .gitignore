@@ -54,3 +54,6 @@ app.*.map.json
 
 # Sách tham khảo (1,6 GB): chỉ giữ trên máy, không đưa lên git
 /data/Tailieu/
+
+# Noto emoji PNG cache (tool/own/library.py)
+tool/own/.cache/

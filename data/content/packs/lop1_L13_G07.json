@@ -4,7 +4,7 @@
   "nguon": [
    "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
   ],
-  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ kho emoji tool/own/library.py.",
   "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
  },
  "code": "L13_G07",
@@ -12,12 +12,68 @@
  "questions": [
   {
    "type": "choice",
-   "prompt": "Chạm vào khối lập phương",
-   "speech": "Bé hãy chạm vào khối lập phương",
+   "prompt": "Chạm vào khối cầu",
+   "speech": "Bé hãy chạm vào khối cầu",
    "options": [
-    "img:images/lop1/khoi/0_2.webp",
+    "img:images/lop1/khoi/2_3.webp",
+    "img:images/lop1/khoi/0_1.webp",
     "img:images/lop1/khoi/4_4.webp",
-    "img:images/lop1/khoi/3_1.webp",
+    "img:images/lop1/khoi/3_3.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đây là khối gì?",
+   "image": "images/lop1/khoi/2_4.webp",
+   "options": [
+    "khối cầu",
+    "khối lập phương",
+    "khối nón"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào khối nón",
+   "speech": "Bé hãy chạm vào khối nón",
+   "options": [
+    "img:images/lop1/khoi/4_0.webp",
+    "img:images/lop1/khoi/3_4.webp",
+    "img:images/lop1/khoi/1_0.webp",
+    "img:images/lop1/khoi/2_2.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đây là khối gì?",
+   "image": "images/lop1/khoi/4_1.webp",
+   "options": [
+    "khối nón",
+    "khối trụ",
+    "khối hộp chữ nhật"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào khối trụ",
+   "speech": "Bé hãy chạm vào khối trụ",
+   "options": [
+    "img:images/lop1/khoi/3_4.webp",
+    "img:images/lop1/khoi/4_4.webp",
+    "img:images/lop1/khoi/2_4.webp",
     "img:images/lop1/khoi/1_1.webp"
    ],
    "answer": 0,
@@ -28,11 +84,11 @@
   {
    "type": "choice",
    "prompt": "Đây là khối gì?",
-   "image": "images/lop1/khoi/0_4.webp",
+   "image": "images/lop1/khoi/3_2.webp",
    "options": [
-    "khối lập phương",
+    "khối trụ",
     "khối nón",
-    "khối trụ"
+    "khối cầu"
    ],
    "answer": 0,
    "do_kho": 2,
@@ -45,8 +101,8 @@
    "options": [
     "img:images/lop1/khoi/1_3.webp",
     "img:images/lop1/khoi/3_4.webp",
-    "img:images/lop1/khoi/4_4.webp",
-    "img:images/lop1/khoi/0_1.webp"
+    "img:images/lop1/khoi/2_1.webp",
+    "img:images/lop1/khoi/0_2.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -56,11 +112,11 @@
   {
    "type": "choice",
    "prompt": "Đây là khối gì?",
-   "image": "images/lop1/khoi/1_1.webp",
+   "image": "images/lop1/khoi/1_4.webp",
    "options": [
     "khối hộp chữ nhật",
     "khối trụ",
-    "khối nón"
+    "khối cầu"
    ],
    "answer": 0,
    "do_kho": 2,
@@ -68,13 +124,13 @@
   },
   {
    "type": "choice",
-   "prompt": "Chạm vào khối cầu",
-   "speech": "Bé hãy chạm vào khối cầu",
+   "prompt": "Chạm vào khối hộp chữ nhật",
+   "speech": "Bé hãy chạm vào khối hộp chữ nhật",
    "options": [
+    "img:images/lop1/khoi/1_2.webp",
     "img:images/lop1/khoi/2_4.webp",
-    "img:images/lop1/khoi/0_3.webp",
-    "img:images/lop1/khoi/3_1.webp",
-    "img:images/lop1/khoi/1_3.webp"
+    "img:images/lop1/khoi/3_4.webp",
+    "img:images/lop1/khoi/0_0.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -84,10 +140,10 @@
   {
    "type": "choice",
    "prompt": "Đây là khối gì?",
-   "image": "images/lop1/khoi/2_1.webp",
+   "image": "images/lop1/khoi/1_3.webp",
    "options": [
+    "khối hộp chữ nhật",
     "khối cầu",
-    "khối lập phương",
     "khối trụ"
    ],
    "answer": 0,
@@ -99,94 +155,10 @@
    "prompt": "Chạm vào khối nón",
    "speech": "Bé hãy chạm vào khối nón",
    "options": [
-    "img:images/lop1/khoi/4_4.webp",
-    "img:images/lop1/khoi/2_4.webp",
-    "img:images/lop1/khoi/3_3.webp",
-    "img:images/lop1/khoi/1_2.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đây là khối gì?",
-   "image": "images/lop1/khoi/4_2.webp",
-   "options": [
-    "khối nón",
-    "khối cầu",
-    "khối trụ"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Chạm vào khối lập phương",
-   "speech": "Bé hãy chạm vào khối lập phương",
-   "options": [
-    "img:images/lop1/khoi/0_4.webp",
-    "img:images/lop1/khoi/4_3.webp",
+    "img:images/lop1/khoi/4_2.webp",
     "img:images/lop1/khoi/1_0.webp",
-    "img:images/lop1/khoi/2_4.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đây là khối gì?",
-   "image": "images/lop1/khoi/0_4.webp",
-   "options": [
-    "khối lập phương",
-    "khối nón",
-    "khối hộp chữ nhật"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Chạm vào khối cầu",
-   "speech": "Bé hãy chạm vào khối cầu",
-   "options": [
-    "img:images/lop1/khoi/2_1.webp",
-    "img:images/lop1/khoi/3_4.webp",
-    "img:images/lop1/khoi/0_4.webp",
-    "img:images/lop1/khoi/4_3.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đây là khối gì?",
-   "image": "images/lop1/khoi/2_3.webp",
-   "options": [
-    "khối cầu",
-    "khối trụ",
-    "khối lập phương"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Chạm vào khối nón",
-   "speech": "Bé hãy chạm vào khối nón",
-   "options": [
-    "img:images/lop1/khoi/4_4.webp",
-    "img:images/lop1/khoi/2_3.webp",
-    "img:images/lop1/khoi/3_4.webp",
-    "img:images/lop1/khoi/1_1.webp"
+    "img:images/lop1/khoi/2_4.webp",
+    "img:images/lop1/khoi/0_2.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -199,8 +171,120 @@
    "image": "images/lop1/khoi/4_4.webp",
    "options": [
     "khối nón",
+    "khối hộp chữ nhật",
+    "khối cầu"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào khối trụ",
+   "speech": "Bé hãy chạm vào khối trụ",
+   "options": [
+    "img:images/lop1/khoi/3_4.webp",
+    "img:images/lop1/khoi/1_2.webp",
+    "img:images/lop1/khoi/4_2.webp",
+    "img:images/lop1/khoi/0_4.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đây là khối gì?",
+   "image": "images/lop1/khoi/3_4.webp",
+   "options": [
+    "khối trụ",
+    "khối hộp chữ nhật",
+    "khối nón"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào khối trụ",
+   "speech": "Bé hãy chạm vào khối trụ",
+   "options": [
+    "img:images/lop1/khoi/3_3.webp",
+    "img:images/lop1/khoi/2_0.webp",
+    "img:images/lop1/khoi/1_2.webp",
+    "img:images/lop1/khoi/0_4.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đây là khối gì?",
+   "image": "images/lop1/khoi/3_3.webp",
+   "options": [
+    "khối trụ",
     "khối cầu",
-    "khối trụ"
+    "khối hộp chữ nhật"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào khối lập phương",
+   "speech": "Bé hãy chạm vào khối lập phương",
+   "options": [
+    "img:images/lop1/khoi/0_1.webp",
+    "img:images/lop1/khoi/3_1.webp",
+    "img:images/lop1/khoi/2_4.webp",
+    "img:images/lop1/khoi/1_4.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đây là khối gì?",
+   "image": "images/lop1/khoi/0_3.webp",
+   "options": [
+    "khối lập phương",
+    "khối trụ",
+    "khối cầu"
+   ],
+   "answer": 0,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào khối trụ",
+   "speech": "Bé hãy chạm vào khối trụ",
+   "options": [
+    "img:images/lop1/khoi/3_4.webp",
+    "img:images/lop1/khoi/2_3.webp",
+    "img:images/lop1/khoi/4_4.webp",
+    "img:images/lop1/khoi/1_1.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đây là khối gì?",
+   "image": "images/lop1/khoi/3_4.webp",
+   "options": [
+    "khối trụ",
+    "khối cầu",
+    "khối nón"
    ],
    "answer": 0,
    "do_kho": 2,
@@ -1608,98 +1692,40 @@
   },
   {
    "type": "choice",
-   "prompt": "Chạm vào khối lập phương",
-   "speech": "Bé hãy chạm vào khối lập phương",
+   "prompt": "Đồ vật nào có dạng khối cầu?",
    "options": [
-    "img:images/lop1/khoi/0_4.webp",
-    "img:images/lop1/khoi/1_4.webp",
-    "img:images/lop1/khoi/4_2.webp",
-    "img:images/lop1/khoi/3_3.webp"
+    "🎱",
+    "🎲",
+    "🎉"
    ],
    "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đây là khối gì?",
-   "image": "images/lop1/khoi/0_1.webp",
-   "options": [
-    "khối lập phương",
-    "khối hộp chữ nhật",
-    "khối nón"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Chạm vào khối lập phương",
-   "speech": "Bé hãy chạm vào khối lập phương",
-   "options": [
-    "img:images/lop1/khoi/0_2.webp",
-    "img:images/lop1/khoi/3_1.webp",
-    "img:images/lop1/khoi/1_3.webp",
-    "img:images/lop1/khoi/4_4.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đây là khối gì?",
-   "image": "images/lop1/khoi/0_0.webp",
-   "options": [
-    "khối lập phương",
-    "khối trụ",
-    "khối hộp chữ nhật"
-   ],
-   "answer": 0,
-   "do_kho": 2,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Chạm vào khối trụ",
-   "speech": "Bé hãy chạm vào khối trụ",
-   "options": [
-    "img:images/lop1/khoi/3_3.webp",
-    "img:images/lop1/khoi/4_1.webp",
-    "img:images/lop1/khoi/2_4.webp",
-    "img:images/lop1/khoi/1_2.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đây là khối gì?",
-   "image": "images/lop1/khoi/3_0.webp",
-   "options": [
-    "khối trụ",
-    "khối nón",
-    "khối cầu"
-   ],
-   "answer": 0,
-   "do_kho": 2,
+   "image": "images/lop1/khoi/2_3.webp",
+   "do_kho": 3,
    "loai": "mau_hinh"
   },
   {
    "type": "choice",
    "prompt": "Đồ vật nào có dạng khối lập phương?",
    "options": [
-    "🧊",
-    "🍦",
-    "🔮"
+    "🎲",
+    "📦",
+    "🌍"
    ],
    "answer": 0,
-   "image": "images/lop1/khoi/0_4.webp",
+   "image": "images/lop1/khoi/0_1.webp",
+   "do_kho": 3,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào có dạng khối hộp chữ nhật?",
+   "options": [
+    "📚",
+    "🔮",
+    "🧊"
+   ],
+   "answer": 0,
+   "image": "images/lop1/khoi/1_4.webp",
    "do_kho": 3,
    "loai": "mau_hinh"
   },
@@ -1707,9 +1733,9 @@
    "type": "choice",
    "prompt": "Đồ vật nào có dạng khối trụ?",
    "options": [
-    "🥁",
-    "🎉",
-    "🧊"
+    "🕯️",
+    "🧊",
+    "📦"
    ],
    "answer": 0,
    "image": "images/lop1/khoi/3_1.webp",
@@ -1718,14 +1744,53 @@
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào có dạng khối lập phương?",
+   "prompt": "Đồ vật nào có dạng khối hộp chữ nhật?",
    "options": [
-    "🧊",
-    "🍦",
-    "🔋"
+    "🧱",
+    "🎲",
+    "🥁"
    ],
    "answer": 0,
-   "image": "images/lop1/khoi/0_4.webp",
+   "image": "images/lop1/khoi/1_2.webp",
+   "do_kho": 3,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào có dạng khối hộp chữ nhật?",
+   "options": [
+    "🧱",
+    "🍦",
+    "🎲"
+   ],
+   "answer": 0,
+   "image": "images/lop1/khoi/1_2.webp",
+   "do_kho": 3,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào có dạng khối nón?",
+   "options": [
+    "🎉",
+    "🔋",
+    "🎱"
+   ],
+   "answer": 0,
+   "image": "images/lop1/khoi/4_0.webp",
+   "do_kho": 3,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào có dạng khối trụ?",
+   "options": [
+    "🕯️",
+    "📦",
+    "🍦"
+   ],
+   "answer": 0,
+   "image": "images/lop1/khoi/3_0.webp",
    "do_kho": 3,
    "loai": "mau_hinh"
   },
@@ -1733,9 +1798,9 @@
    "type": "choice",
    "prompt": "Đồ vật nào có dạng khối cầu?",
    "options": [
-    "🔮",
-    "📚",
-    "🥁"
+    "🌍",
+    "🥁",
+    "🎲"
    ],
    "answer": 0,
    "image": "images/lop1/khoi/2_0.webp",
@@ -1746,9 +1811,22 @@
    "type": "choice",
    "prompt": "Đồ vật nào có dạng khối cầu?",
    "options": [
-    "⚽",
-    "🎲",
-    "🔋"
+    "🔮",
+    "🎉",
+    "🧊"
+   ],
+   "answer": 0,
+   "image": "images/lop1/khoi/2_4.webp",
+   "do_kho": 3,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đồ vật nào có dạng khối cầu?",
+   "options": [
+    "🏀",
+    "📚",
+    "🍦"
    ],
    "answer": 0,
    "image": "images/lop1/khoi/2_2.webp",
@@ -1757,53 +1835,27 @@
   },
   {
    "type": "choice",
+   "prompt": "Đồ vật nào có dạng khối nón?",
+   "options": [
+    "🎉",
+    "🎲",
+    "🏀"
+   ],
+   "answer": 0,
+   "image": "images/lop1/khoi/4_1.webp",
+   "do_kho": 3,
+   "loai": "mau_hinh"
+  },
+  {
+   "type": "choice",
    "prompt": "Đồ vật nào có dạng khối cầu?",
    "options": [
-    "⚽",
-    "🧊",
-    "📦"
-   ],
-   "answer": 0,
-   "image": "images/lop1/khoi/2_3.webp",
-   "do_kho": 3,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào có dạng khối trụ?",
-   "options": [
+    "🔮",
     "🥫",
-    "🧊",
-    "📚"
+    "🧊"
    ],
    "answer": 0,
-   "image": "images/lop1/khoi/3_4.webp",
-   "do_kho": 3,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào có dạng khối lập phương?",
-   "options": [
-    "🧊",
-    "📦",
-    "🎱"
-   ],
-   "answer": 0,
-   "image": "images/lop1/khoi/0_0.webp",
-   "do_kho": 3,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào có dạng khối lập phương?",
-   "options": [
-    "🎲",
-    "🏀",
-    "📦"
-   ],
-   "answer": 0,
-   "image": "images/lop1/khoi/0_0.webp",
+   "image": "images/lop1/khoi/2_2.webp",
    "do_kho": 3,
    "loai": "mau_hinh"
   },
@@ -1811,12 +1863,12 @@
    "type": "choice",
    "prompt": "Đồ vật nào có dạng khối trụ?",
    "options": [
-    "🥁",
-    "📦",
-    "🎲"
+    "🕯️",
+    "🎲",
+    "🍊"
    ],
    "answer": 0,
-   "image": "images/lop1/khoi/3_4.webp",
+   "image": "images/lop1/khoi/3_0.webp",
    "do_kho": 3,
    "loai": "mau_hinh"
   },
@@ -1825,8 +1877,8 @@
    "prompt": "Đồ vật nào có dạng khối lập phương?",
    "options": [
     "🧊",
-    "🍊",
-    "🎉"
+    "📚",
+    "🎱"
    ],
    "answer": 0,
    "image": "images/lop1/khoi/0_1.webp",
@@ -1835,14 +1887,14 @@
   },
   {
    "type": "choice",
-   "prompt": "Đồ vật nào có dạng khối nón?",
+   "prompt": "Đồ vật nào có dạng khối cầu?",
    "options": [
-    "🍦",
-    "🍊",
+    "⚽",
+    "🎉",
     "📚"
    ],
    "answer": 0,
-   "image": "images/lop1/khoi/4_3.webp",
+   "image": "images/lop1/khoi/2_4.webp",
    "do_kho": 3,
    "loai": "mau_hinh"
   },
@@ -2415,58 +2467,6 @@
    ],
    "answer": 0,
    "image": "images/lop1/khoi/3_0.webp",
-   "do_kho": 3,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào có dạng khối cầu?",
-   "options": [
-    "🔮",
-    "🎉",
-    "🥁"
-   ],
-   "answer": 0,
-   "image": "images/lop1/khoi/2_3.webp",
-   "do_kho": 3,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào có dạng khối hộp chữ nhật?",
-   "options": [
-    "🧱",
-    "🍦",
-    "🧊"
-   ],
-   "answer": 0,
-   "image": "images/lop1/khoi/1_0.webp",
-   "do_kho": 3,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào có dạng khối cầu?",
-   "options": [
-    "🌍",
-    "🧱",
-    "🧊"
-   ],
-   "answer": 0,
-   "image": "images/lop1/khoi/2_0.webp",
-   "do_kho": 3,
-   "loai": "mau_hinh"
-  },
-  {
-   "type": "choice",
-   "prompt": "Đồ vật nào có dạng khối hộp chữ nhật?",
-   "options": [
-    "📦",
-    "🍦",
-    "🌍"
-   ],
-   "answer": 0,
-   "image": "images/lop1/khoi/1_0.webp",
    "do_kho": 3,
    "loai": "mau_hinh"
   },

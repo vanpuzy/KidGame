@@ -4,7 +4,7 @@
   "nguon": [
    "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
   ],
-  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ kho emoji tool/own/library.py.",
   "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
  },
  "code": "L14_G11",
@@ -15,9 +15,9 @@
    "prompt": "Bé được tặng quà sinh nhật. Bé cảm thấy thế nào?",
    "options": [
     "😄",
-    "😨",
-    "😲",
-    "😠"
+    "😢",
+    "😴",
+    "😨"
    ],
    "answer": 0,
    "grid": true,
@@ -30,9 +30,9 @@
    "prompt": "Bé làm vỡ món đồ chơi yêu thích. Bé cảm thấy thế nào?",
    "options": [
     "😢",
-    "😠",
-    "😲",
-    "😄"
+    "😴",
+    "😄",
+    "😲"
    ],
    "answer": 0,
    "grid": true,
@@ -45,8 +45,8 @@
    "prompt": "Bạn giật đồ chơi của bé. Bé cảm thấy thế nào?",
    "options": [
     "😠",
+    "😄",
     "😨",
-    "😲",
     "😴"
    ],
    "answer": 0,
@@ -60,9 +60,9 @@
    "prompt": "Trời tối, có tiếng sấm to. Bé cảm thấy thế nào?",
    "options": [
     "😨",
+    "😠",
     "😄",
-    "😢",
-    "😠"
+    "😲"
    ],
    "answer": 0,
    "grid": true,
@@ -75,9 +75,9 @@
    "prompt": "Bé mở hộp và thấy một chú mèo con. Bé cảm thấy thế nào?",
    "options": [
     "😲",
-    "😨",
     "😴",
-    "😠"
+    "😢",
+    "😨"
    ],
    "answer": 0,
    "grid": true,
@@ -90,9 +90,9 @@
    "prompt": "Bé được cô khen trước lớp. Bé cảm thấy thế nào?",
    "options": [
     "😄",
-    "😢",
-    "😠",
-    "😨"
+    "😨",
+    "😴",
+    "😲"
    ],
    "answer": 0,
    "grid": true,
@@ -105,9 +105,9 @@
    "prompt": "Bạn thân chuyển trường đi xa. Bé cảm thấy thế nào?",
    "options": [
     "😢",
-    "😨",
     "😴",
-    "😠"
+    "😨",
+    "😄"
    ],
    "answer": 0,
    "grid": true,
@@ -120,8 +120,8 @@
    "prompt": "Bé chơi cả ngày, đến tối mắt díp lại. Bé cảm thấy thế nào?",
    "options": [
     "😴",
-    "😠",
     "😄",
+    "😨",
     "😲"
    ],
    "answer": 0,
@@ -135,9 +135,9 @@
    "prompt": "Bé lạc mẹ trong siêu thị. Bé cảm thấy thế nào?",
    "options": [
     "😨",
-    "😢",
-    "😲",
-    "😄"
+    "😠",
+    "😄",
+    "😴"
    ],
    "answer": 0,
    "grid": true,
@@ -151,8 +151,8 @@
    "options": [
     "😠",
     "😨",
-    "😄",
-    "😲"
+    "😢",
+    "😴"
    ],
    "answer": 0,
    "grid": true,
@@ -166,8 +166,8 @@
    "options": [
     "😄",
     "😠",
-    "😲",
-    "😢"
+    "😴",
+    "😲"
    ],
    "answer": 0,
    "grid": true,
@@ -180,9 +180,9 @@
    "prompt": "Bé thấy cầu vồng rất to trên trời. Bé cảm thấy thế nào?",
    "options": [
     "😲",
+    "😢",
     "😴",
-    "😄",
-    "😢"
+    "😠"
    ],
    "answer": 0,
    "grid": true,
@@ -195,8 +195,8 @@
    "prompt": "Khuôn mặt nào đang vui?",
    "options": [
     "😄",
-    "😴",
     "😠",
+    "😲",
     "😢"
    ],
    "answer": 0,
@@ -209,9 +209,9 @@
    "prompt": "Khuôn mặt nào đang buồn?",
    "options": [
     "😢",
-    "😨",
+    "😴",
     "😠",
-    "😴"
+    "😄"
    ],
    "answer": 0,
    "grid": true,
@@ -223,9 +223,9 @@
    "prompt": "Khuôn mặt nào đang tức giận?",
    "options": [
     "😠",
-    "😨",
     "😴",
-    "😢"
+    "😨",
+    "😄"
    ],
    "answer": 0,
    "grid": true,
@@ -237,9 +237,9 @@
    "prompt": "Khuôn mặt nào đang sợ hãi?",
    "options": [
     "😨",
-    "😠",
     "😄",
-    "😲"
+    "😲",
+    "😠"
    ],
    "answer": 0,
    "grid": true,
@@ -251,8 +251,8 @@
    "prompt": "Khuôn mặt nào đang ngạc nhiên?",
    "options": [
     "😲",
-    "😴",
     "😠",
+    "😴",
     "😢"
    ],
    "answer": 0,
@@ -265,9 +265,9 @@
    "prompt": "Khuôn mặt nào đang buồn ngủ?",
    "options": [
     "😴",
-    "😠",
-    "😨",
-    "😄"
+    "😲",
+    "😄",
+    "😢"
    ],
    "answer": 0,
    "grid": true,

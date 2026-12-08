@@ -4,7 +4,7 @@
   "nguon": [
    "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
   ],
-  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ kho emoji tool/own/library.py.",
   "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
  },
  "code": "L14_G01",
@@ -19,12 +19,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
-     "img:images/bip/tim_bong2/04_5/14_hinh.webp"
+     "img:images/own/hinh/1f99c.webp",
+     "img:images/own/hinh/1f981.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+     "img:images/own/hinh/1f3e0.webp",
+     "img:images/own/hinh/1f511.webp"
     ]
    ],
    "do_kho": 2,
@@ -39,128 +39,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/23_hinh.webp",
-     "img:images/bip/tim_bong2/02_3/05_hinh.webp",
-     "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+     "img:images/own/hinh/1f980.webp",
+     "img:images/own/hinh/1f411.webp",
+     "img:images/own/hinh/1f412.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/36_hinh.webp"
-    ]
-   ],
-   "do_kho": 3,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "Hình nào là vật không sống?",
-   "options": [
-    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/00_hinh.webp",
-    "img:images/bip/tim_bong/con_ong/00_hinh.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
-   "groups": [
-    "Vật sống",
-    "Vật không sống"
-   ],
-   "items": [
-    [
-     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
-     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/19_hinh.webp"
-    ],
-    [
-     "img:images/bip/tim_bong2/00_1/23_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/06_hinh.webp"
-    ]
-   ],
-   "do_kho": 3,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
-   "groups": [
-    "Vật sống",
-    "Vật không sống"
-   ],
-   "items": [
-    [
-     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/16_hinh.webp"
-    ],
-    [
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "choice",
-   "prompt": "Hình nào là vật sống?",
-   "options": [
-    "img:images/bip/tim_bong2/04_5/16_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/13_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
-   "groups": [
-    "Vật sống",
-    "Vật không sống"
-   ],
-   "items": [
-    [
-     "img:images/bip/tim_bong/noi_bong/08_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/11_hinh.webp"
-    ],
-    [
-     "img:images/bip/tim_bong2/00_1/36_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
-    ]
-   ],
-   "do_kho": 2,
-   "loai": "tu_nhien"
-  },
-  {
-   "type": "sort",
-   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
-   "groups": [
-    "Vật sống",
-    "Vật không sống"
-   ],
-   "items": [
-    [
-     "img:images/bip/tim_bong2/00_1/47_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
-    ],
-    [
-     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+     "img:images/own/hinh/1f455.webp",
+     "img:images/own/hinh/1f526.webp",
+     "img:images/own/hinh/1f9e6.webp"
     ]
    ],
    "do_kho": 3,
@@ -170,10 +56,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
-    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/32_hinh.webp",
-    "img:images/bip/tim_bong2/02_3/00_hinh.webp"
+    "img:images/own/hinh/1fa81.webp",
+    "img:images/own/hinh/1f98e.webp",
+    "img:images/own/hinh/1f98c.webp",
+    "img:images/own/hinh/1f42a.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -190,14 +76,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/16_hinh.webp",
-     "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+     "img:images/own/hinh/1f418.webp",
+     "img:images/own/hinh/1f331.webp",
+     "img:images/own/hinh/1f344.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/23_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+     "img:images/own/hinh/1f9e3.webp",
+     "img:images/own/hinh/1f526.webp",
+     "img:images/own/hinh/1f576.webp"
     ]
    ],
    "do_kho": 3,
@@ -212,12 +98,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
-     "img:images/bip/tim_bong2/02_3/03_hinh.webp"
+     "img:images/own/hinh/1f41d.webp",
+     "img:images/own/hinh/1f9ad.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+     "img:images/own/hinh/23f0.webp",
+     "img:images/own/hinh/1fa71.webp"
     ]
    ],
    "do_kho": 2,
@@ -227,10 +113,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong2/04_5/03_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/04_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+    "img:images/own/hinh/1f9a9.webp",
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f457.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -247,12 +133,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/06_7/07_hinh.webp",
-     "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+     "img:images/own/hinh/1f410.webp",
+     "img:images/own/hinh/1f981.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/10_hinh.webp"
+     "img:images/own/hinh/1f681.webp",
+     "img:images/own/hinh/26f5.webp"
     ]
    ],
    "do_kho": 2,
@@ -267,14 +153,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/07_hinh.webp"
+     "img:images/own/hinh/1f404.webp",
+     "img:images/own/hinh/1f98a.webp",
+     "img:images/own/hinh/1f995.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/04_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+     "img:images/own/hinh/1fa71.webp",
+     "img:images/own/hinh/2602.webp",
+     "img:images/own/hinh/1f6b2.webp"
     ]
    ],
    "do_kho": 3,
@@ -284,10 +170,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/42_hinh.webp",
-    "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f411.webp",
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/hinh/1f41b.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -304,14 +190,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/02_3/06_hinh.webp",
-     "img:images/bip/tim_bong/con_ong/00_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+     "img:images/own/hinh/1f427.webp",
+     "img:images/own/hinh/1f408.webp",
+     "img:images/own/hinh/1f990.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/50_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/13_hinh.webp"
+     "img:images/own/hinh/1f45f.webp",
+     "img:images/own/hinh/1f462.webp",
+     "img:images/own/hinh/1f392.webp"
     ]
    ],
    "do_kho": 3,
@@ -326,12 +212,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/01_hinh.webp",
-     "img:images/bip/tim_bong2/02_3/06_hinh.webp"
+     "img:images/own/hinh/1f40c.webp",
+     "img:images/own/hinh/1f41d.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/50_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/10_hinh.webp"
+     "img:images/own/hinh/1f576.webp",
+     "img:images/own/hinh/1f3eb.webp"
     ]
    ],
    "do_kho": 2,
@@ -341,10 +227,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/36_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+    "img:images/own/hinh/1f98f.webp",
+    "img:images/own/hinh/1f9e3.webp",
+    "img:images/own/hinh/1f69c.webp",
+    "img:images/own/hinh/1f45f.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -361,12 +247,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/02_3/03_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+     "img:images/own/hinh/1f422.webp",
+     "img:images/own/hinh/1f40c.webp"
     ],
     [
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+     "img:images/own/hinh/270f.webp",
+     "img:images/own/hinh/1f455.webp"
     ]
    ],
    "do_kho": 2,
@@ -381,14 +267,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/02_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/21_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+     "img:images/own/hinh/1f344.webp",
+     "img:images/own/hinh/1f994.webp",
+     "img:images/own/hinh/1f985.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+     "img:images/own/hinh/1f455.webp",
+     "img:images/own/hinh/1fa80.webp",
+     "img:images/own/hinh/1fa73.webp"
     ]
    ],
    "do_kho": 3,
@@ -398,10 +284,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
-    "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
-    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
-    "img:images/bip/tim_bong2/04_5/13_hinh.webp"
+    "img:images/own/hinh/1f9e4.webp",
+    "img:images/own/hinh/1f408.webp",
+    "img:images/own/hinh/1f404.webp",
+    "img:images/own/hinh/1f99c.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -418,14 +304,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/02_3/00_hinh.webp",
-     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
-     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+     "img:images/own/hinh/1f994.webp",
+     "img:images/own/hinh/1f40c.webp",
+     "img:images/own/hinh/1f42c.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/04_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp"
+     "img:images/own/hinh/26f5.webp",
+     "img:images/own/hinh/2702.webp",
+     "img:images/own/hinh/1f9e4.webp"
     ]
    ],
    "do_kho": 3,
@@ -440,12 +326,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/42_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/21_hinh.webp"
+     "img:images/own/hinh/1f987.webp",
+     "img:images/own/hinh/1f98c.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+     "img:images/own/hinh/1faa3.webp",
+     "img:images/own/hinh/1fad6.webp"
     ]
    ],
    "do_kho": 2,
@@ -455,10 +341,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/04_hinh.webp"
+    "img:images/own/hinh/1f99b.webp",
+    "img:images/own/hinh/1f9e6.webp",
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/2602.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -475,12 +361,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/00_hinh.webp"
+     "img:images/own/hinh/1f43a.webp",
+     "img:images/own/hinh/1f989.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+     "img:images/own/hinh/1faa3.webp",
+     "img:images/own/hinh/1f392.webp"
     ]
    ],
    "do_kho": 2,
@@ -495,14 +381,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/01_hinh.webp"
+     "img:images/own/hinh/1f995.webp",
+     "img:images/own/hinh/1f989.webp",
+     "img:images/own/hinh/1f980.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+     "img:images/own/hinh/1fa71.webp",
+     "img:images/own/hinh/1f3b8.webp",
+     "img:images/own/hinh/2602.webp"
     ]
    ],
    "do_kho": 3,
@@ -512,10 +398,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
-    "img:images/bip/tim_bong2/04_5/03_hinh.webp"
+    "img:images/own/hinh/1f457.webp",
+    "img:images/own/hinh/1f338.webp",
+    "img:images/own/hinh/1f404.webp",
+    "img:images/own/hinh/1f98c.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -532,14 +418,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/47_hinh.webp"
+     "img:images/own/hinh/1f981.webp",
+     "img:images/own/hinh/1f98f.webp",
+     "img:images/own/hinh/1f98e.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+     "img:images/own/hinh/1fa81.webp",
+     "img:images/own/hinh/1fa80.webp",
+     "img:images/own/hinh/1f45f.webp"
     ]
    ],
    "do_kho": 3,
@@ -554,12 +440,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/21_hinh.webp"
+     "img:images/own/hinh/1f9a2.webp",
+     "img:images/own/hinh/1f422.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/13_hinh.webp"
+     "img:images/own/hinh/1f576.webp",
+     "img:images/own/hinh/1f9e2.webp"
     ]
    ],
    "do_kho": 2,
@@ -569,10 +455,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/23_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/hinh/1f9e2.webp",
+    "img:images/own/hinh/1fa86.webp",
+    "img:images/own/hinh/1f455.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -589,12 +475,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
-     "img:images/bip/tim_bong2/02_3/00_hinh.webp"
+     "img:images/own/hinh/1f9a9.webp",
+     "img:images/own/hinh/1f98c.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+     "img:images/own/hinh/1f4da.webp",
+     "img:images/own/hinh/1f511.webp"
     ]
    ],
    "do_kho": 2,
@@ -609,14 +495,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
-     "img:images/bip/tim_bong/con_ong/00_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/12_hinh.webp"
+     "img:images/own/hinh/1f98c.webp",
+     "img:images/own/hinh/1f333.webp",
+     "img:images/own/hinh/1f9a5.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/04_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+     "img:images/own/hinh/1f681.webp",
+     "img:images/own/hinh/26f5.webp",
+     "img:images/own/hinh/1fa86.webp"
     ]
    ],
    "do_kho": 3,
@@ -626,10 +512,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
-    "img:images/bip/tim_bong/con_ong/00_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/02_hinh.webp"
+    "img:images/own/hinh/1fa86.webp",
+    "img:images/own/hinh/1f997.webp",
+    "img:images/own/hinh/1f98a.webp",
+    "img:images/own/hinh/1f415.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -646,14 +532,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/02_3/06_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+     "img:images/own/hinh/1f410.webp",
+     "img:images/own/hinh/1f344.webp",
+     "img:images/own/hinh/1f997.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/40_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+     "img:images/own/hinh/1f941.webp",
+     "img:images/own/hinh/1fa80.webp",
+     "img:images/own/hinh/1fa81.webp"
     ]
    ],
    "do_kho": 3,
@@ -668,12 +554,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/02_3/06_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+     "img:images/own/hinh/1f407.webp",
+     "img:images/own/hinh/1f415.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+     "img:images/own/hinh/26bd.webp",
+     "img:images/own/hinh/1f3eb.webp"
     ]
    ],
    "do_kho": 2,
@@ -683,10 +569,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong/con_vat/04_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+    "img:images/own/hinh/1f41d.webp",
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/hinh/1f941.webp",
+    "img:images/own/hinh/1f9e2.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -703,12 +589,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/01_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/02_hinh.webp"
+     "img:images/own/hinh/1f986.webp",
+     "img:images/own/hinh/1f98a.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+     "img:images/own/hinh/1f9ba.webp",
+     "img:images/own/hinh/1f941.webp"
     ]
    ],
    "do_kho": 2,
@@ -723,14 +609,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/01_hinh.webp"
+     "img:images/own/hinh/1f980.webp",
+     "img:images/own/hinh/1f99c.webp",
+     "img:images/own/hinh/1f987.webp"
     ],
     [
-     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/02_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+     "img:images/own/hinh/2702.webp",
+     "img:images/own/hinh/1f9e5.webp",
+     "img:images/own/hinh/1f511.webp"
     ]
    ],
    "do_kho": 3,
@@ -740,10 +626,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
-    "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/47_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/23_hinh.webp"
+    "img:images/own/hinh/1f456.webp",
+    "img:images/own/hinh/1f43f.webp",
+    "img:images/own/hinh/1f41d.webp",
+    "img:images/own/hinh/1f408.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -760,14 +646,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/02_hinh.webp",
-     "img:images/bip/tim_bong/dong_vat/13_hinh.webp",
-     "img:images/bip/tim_bong2/02_3/07_hinh.webp"
+     "img:images/own/hinh/1f99b.webp",
+     "img:images/own/hinh/1f410.webp",
+     "img:images/own/hinh/1f40d.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/02_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+     "img:images/own/hinh/1fad6.webp",
+     "img:images/own/hinh/1f462.webp",
+     "img:images/own/hinh/1fa86.webp"
     ]
    ],
    "do_kho": 3,
@@ -782,12 +668,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/02_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/12_hinh.webp"
+     "img:images/own/hinh/1f98e.webp",
+     "img:images/own/hinh/1f986.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+     "img:images/own/hinh/1f526.webp",
+     "img:images/own/hinh/1f69c.webp"
     ]
    ],
    "do_kho": 2,
@@ -797,10 +683,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/51_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/36_hinh.webp"
+    "img:images/own/hinh/1f401.webp",
+    "img:images/own/hinh/26bd.webp",
+    "img:images/own/hinh/1f6b2.webp",
+    "img:images/own/hinh/1fa86.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -817,12 +703,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/02_3/05_hinh.webp",
-     "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+     "img:images/own/hinh/1f407.webp",
+     "img:images/own/hinh/1f985.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/17_hinh.webp"
+     "img:images/own/hinh/1fad6.webp",
+     "img:images/own/hinh/1f9ba.webp"
     ]
    ],
    "do_kho": 2,
@@ -837,14 +723,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+     "img:images/own/hinh/1f408.webp",
+     "img:images/own/hinh/1f980.webp",
+     "img:images/own/hinh/1f997.webp"
     ],
     [
-     "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+     "img:images/own/hinh/1fa71.webp",
+     "img:images/own/hinh/1fa86.webp",
+     "img:images/own/hinh/1fa73.webp"
     ]
    ],
    "do_kho": 3,
@@ -854,10 +740,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
-    "img:images/bip/tim_bong2/06_7/26_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/01_hinh.webp"
+    "img:images/own/hinh/1f3e0.webp",
+    "img:images/own/hinh/1f41d.webp",
+    "img:images/own/hinh/1f41c.webp",
+    "img:images/own/hinh/1f990.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -874,14 +760,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_ong/00_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/12_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+     "img:images/own/hinh/1f9ad.webp",
+     "img:images/own/hinh/1f981.webp",
+     "img:images/own/hinh/1f98c.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+     "img:images/own/hinh/1f9e5.webp",
+     "img:images/own/hinh/1f680.webp",
+     "img:images/own/hinh/2702.webp"
     ]
    ],
    "do_kho": 3,
@@ -896,12 +782,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/14_hinh.webp",
-     "img:images/bip/tim_bong/con_ong/00_hinh.webp"
+     "img:images/own/hinh/1f9ad.webp",
+     "img:images/own/hinh/1f42c.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/23_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
+     "img:images/own/hinh/1f526.webp",
+     "img:images/own/hinh/1f456.webp"
     ]
    ],
    "do_kho": 2,
@@ -911,10 +797,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/51_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+    "img:images/own/hinh/1f990.webp",
+    "img:images/own/hinh/1f454.webp",
+    "img:images/own/hinh/1f3eb.webp",
+    "img:images/own/hinh/1f9ba.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -931,12 +817,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/21_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/09_hinh.webp"
+     "img:images/own/hinh/1f9a9.webp",
+     "img:images/own/hinh/1f43f.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+     "img:images/own/hinh/1f9e4.webp",
+     "img:images/own/hinh/1f9e5.webp"
     ]
    ],
    "do_kho": 2,
@@ -951,14 +837,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/51_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
-     "img:images/bip/tim_bong2/02_3/06_hinh.webp"
+     "img:images/own/hinh/1f997.webp",
+     "img:images/own/hinh/1f41b.webp",
+     "img:images/own/hinh/1f985.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+     "img:images/own/hinh/1f576.webp",
+     "img:images/own/hinh/1f9e3.webp",
+     "img:images/own/hinh/2602.webp"
     ]
    ],
    "do_kho": 3,
@@ -968,10 +854,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
-    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
-    "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+    "img:images/own/hinh/2602.webp",
+    "img:images/own/hinh/1f9a5.webp",
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/1f986.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -988,14 +874,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/01_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/19_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/51_hinh.webp"
+     "img:images/own/hinh/1f338.webp",
+     "img:images/own/hinh/1f43f.webp",
+     "img:images/own/hinh/1f427.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/04_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
+     "img:images/own/hinh/2602.webp",
+     "img:images/own/hinh/1f941.webp",
+     "img:images/own/hinh/1f462.webp"
     ]
    ],
    "do_kho": 3,
@@ -1010,12 +896,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_ong/00_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/14_hinh.webp"
+     "img:images/own/hinh/1f98b.webp",
+     "img:images/own/hinh/1f331.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/23_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+     "img:images/own/hinh/1f941.webp",
+     "img:images/own/hinh/1fa73.webp"
     ]
    ],
    "do_kho": 2,
@@ -1025,10 +911,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong2/02_3/05_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/06_hinh.webp"
+    "img:images/own/hinh/1f990.webp",
+    "img:images/own/hinh/1f3eb.webp",
+    "img:images/own/hinh/1f9e5.webp",
+    "img:images/own/hinh/1faa3.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1045,12 +931,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/21_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/09_hinh.webp"
+     "img:images/own/hinh/1f986.webp",
+     "img:images/own/hinh/1f9a9.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+     "img:images/own/hinh/1f456.webp",
+     "img:images/own/hinh/1f680.webp"
     ]
    ],
    "do_kho": 2,
@@ -1065,14 +951,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
-     "img:images/bip/tim_bong/dong_vat/00_hinh.webp"
+     "img:images/own/hinh/1f333.webp",
+     "img:images/own/hinh/1f9ad.webp",
+     "img:images/own/hinh/1f415.webp"
     ],
     [
-     "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/04_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+     "img:images/own/hinh/1f456.webp",
+     "img:images/own/hinh/1f69c.webp",
+     "img:images/own/hinh/1f3eb.webp"
     ]
    ],
    "do_kho": 3,
@@ -1082,10 +968,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/51_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/01_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/21_hinh.webp"
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/1f414.webp",
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/hinh/1f987.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1102,14 +988,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/02_3/06_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/23_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/09_hinh.webp"
+     "img:images/own/hinh/1f98f.webp",
+     "img:images/own/hinh/1f405.webp",
+     "img:images/own/hinh/1f981.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/04_hinh.webp"
+     "img:images/own/hinh/1f456.webp",
+     "img:images/own/hinh/1f392.webp",
+     "img:images/own/hinh/1f457.webp"
     ]
    ],
    "do_kho": 3,
@@ -1124,12 +1010,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/15_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+     "img:images/own/hinh/1f416.webp",
+     "img:images/own/hinh/1f438.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/37_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+     "img:images/own/hinh/2602.webp",
+     "img:images/own/hinh/1fa80.webp"
     ]
    ],
    "do_kho": 2,
@@ -1139,10 +1025,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/13_hinh.webp"
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/hinh/2702.webp",
+    "img:images/own/hinh/2602.webp",
+    "img:images/own/hinh/1f680.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1159,12 +1045,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/19_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+     "img:images/own/hinh/1f405.webp",
+     "img:images/own/hinh/1f43c.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/23_hinh.webp"
+     "img:images/own/hinh/1f9e6.webp",
+     "img:images/own/hinh/1f462.webp"
     ]
    ],
    "do_kho": 2,
@@ -1179,14 +1065,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/16_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
-     "img:images/bip/tim_bong/dong_vat/13_hinh.webp"
+     "img:images/own/hinh/1f43a.webp",
+     "img:images/own/hinh/1f344.webp",
+     "img:images/own/hinh/1f986.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/13_hinh.webp"
+     "img:images/own/hinh/1f9e2.webp",
+     "img:images/own/hinh/1f3b8.webp",
+     "img:images/own/hinh/2602.webp"
     ]
    ],
    "do_kho": 3,
@@ -1196,10 +1082,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/37_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/51_hinh.webp"
+    "img:images/own/hinh/1f392.webp",
+    "img:images/own/hinh/1f333.webp",
+    "img:images/own/hinh/1f43c.webp",
+    "img:images/own/hinh/1f414.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1216,14 +1102,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/02_3/03_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/20_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+     "img:images/own/hinh/1f416.webp",
+     "img:images/own/hinh/1f338.webp",
+     "img:images/own/hinh/1f40e.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+     "img:images/own/hinh/1f45f.webp",
+     "img:images/own/hinh/2602.webp",
+     "img:images/own/hinh/1f9e4.webp"
     ]
    ],
    "do_kho": 3,
@@ -1238,12 +1124,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+     "img:images/own/hinh/1f411.webp",
+     "img:images/own/hinh/1f41d.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+     "img:images/own/hinh/1f4da.webp",
+     "img:images/own/hinh/1f455.webp"
     ]
    ],
    "do_kho": 2,
@@ -1253,10 +1139,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/08_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+    "img:images/own/hinh/1f43a.webp",
+    "img:images/own/hinh/1f457.webp",
+    "img:images/own/hinh/1f4da.webp",
+    "img:images/own/hinh/1fad6.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1273,12 +1159,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
-     "img:images/bip/tim_bong2/02_3/06_hinh.webp"
+     "img:images/own/hinh/1f344.webp",
+     "img:images/own/hinh/1f986.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/36_hinh.webp"
+     "img:images/own/hinh/1f454.webp",
+     "img:images/own/hinh/26bd.webp"
     ]
    ],
    "do_kho": 2,
@@ -1293,14 +1179,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/02_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+     "img:images/own/hinh/1f43a.webp",
+     "img:images/own/hinh/1f42a.webp",
+     "img:images/own/hinh/1f404.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/17_hinh.webp"
+     "img:images/own/hinh/1faa3.webp",
+     "img:images/own/hinh/1f9e2.webp",
+     "img:images/own/hinh/1f392.webp"
     ]
    ],
    "do_kho": 3,
@@ -1310,10 +1196,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/06_hinh.webp"
+    "img:images/own/hinh/1f45f.webp",
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/hinh/1f986.webp",
+    "img:images/own/hinh/1f415.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1330,14 +1216,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/07_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/19_hinh.webp"
+     "img:images/own/hinh/1f41d.webp",
+     "img:images/own/hinh/1f40e.webp",
+     "img:images/own/hinh/1f9a9.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/06_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/23_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+     "img:images/own/hinh/1f9ba.webp",
+     "img:images/own/hinh/1f6b2.webp",
+     "img:images/own/hinh/1f45f.webp"
     ]
    ],
    "do_kho": 3,
@@ -1352,12 +1238,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/32_hinh.webp"
+     "img:images/own/hinh/1f40c.webp",
+     "img:images/own/hinh/1f43f.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+     "img:images/own/hinh/2702.webp",
+     "img:images/own/hinh/1f511.webp"
     ]
    ],
    "do_kho": 2,
@@ -1367,10 +1253,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong/con_vat/01_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/50_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+    "img:images/own/hinh/1f42c.webp",
+    "img:images/own/hinh/1f680.webp",
+    "img:images/own/hinh/1f462.webp",
+    "img:images/own/hinh/1fa86.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1387,12 +1273,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/dong_vat/02_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+     "img:images/own/hinh/1f405.webp",
+     "img:images/own/hinh/1f415.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/10_hinh.webp"
+     "img:images/own/hinh/2702.webp",
+     "img:images/own/hinh/1f4da.webp"
     ]
    ],
    "do_kho": 2,
@@ -1407,14 +1293,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/16_hinh.webp",
-     "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/42_hinh.webp"
+     "img:images/own/hinh/1f9a9.webp",
+     "img:images/own/hinh/1f99b.webp",
+     "img:images/own/hinh/1f98b.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/40_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+     "img:images/own/hinh/1f941.webp",
+     "img:images/own/hinh/1f3eb.webp",
+     "img:images/own/hinh/1f454.webp"
     ]
    ],
    "do_kho": 3,
@@ -1424,10 +1310,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/12_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/10_hinh.webp"
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/hinh/1f418.webp",
+    "img:images/own/hinh/1f412.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1444,14 +1330,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+     "img:images/own/hinh/1f333.webp",
+     "img:images/own/hinh/1f98e.webp",
+     "img:images/own/hinh/1f980.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+     "img:images/own/hinh/1fad6.webp",
+     "img:images/own/hinh/1f455.webp",
+     "img:images/own/hinh/1fa73.webp"
     ]
    ],
    "do_kho": 3,
@@ -1466,12 +1352,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/07_hinh.webp"
+     "img:images/own/hinh/1f40d.webp",
+     "img:images/own/hinh/1f9ad.webp"
     ],
     [
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
+     "img:images/own/hinh/1f392.webp",
+     "img:images/own/hinh/1f9e6.webp"
     ]
    ],
    "do_kho": 2,
@@ -1481,10 +1367,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong/con_vat/08_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/03_hinh.webp"
+    "img:images/own/hinh/1f987.webp",
+    "img:images/own/hinh/1f454.webp",
+    "img:images/own/hinh/1f9e6.webp",
+    "img:images/own/hinh/1f9e4.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1501,12 +1387,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
-     "img:images/bip/tim_bong2/02_3/00_hinh.webp"
+     "img:images/own/hinh/1f418.webp",
+     "img:images/own/hinh/1f98b.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+     "img:images/own/hinh/1f511.webp",
+     "img:images/own/hinh/1f576.webp"
     ]
    ],
    "do_kho": 2,
@@ -1521,14 +1407,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/02_3/03_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/26_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+     "img:images/own/hinh/1f99c.webp",
+     "img:images/own/hinh/1f990.webp",
+     "img:images/own/hinh/1f997.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/03_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+     "img:images/own/hinh/1f9e2.webp",
+     "img:images/own/hinh/1fa73.webp",
+     "img:images/own/hinh/1f392.webp"
     ]
    ],
    "do_kho": 3,
@@ -1538,10 +1424,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
-    "img:images/bip/tim_bong2/06_7/19_hinh.webp",
-    "img:images/bip/tim_bong2/02_3/05_hinh.webp"
+    "img:images/own/hinh/26bd.webp",
+    "img:images/own/hinh/1f333.webp",
+    "img:images/own/hinh/1f411.webp",
+    "img:images/own/hinh/1f401.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1558,14 +1444,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/00_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/09_hinh.webp"
+     "img:images/own/hinh/1f411.webp",
+     "img:images/own/hinh/1f98a.webp",
+     "img:images/own/hinh/1f40c.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/02_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/50_hinh.webp"
+     "img:images/own/hinh/1f4da.webp",
+     "img:images/own/hinh/1f455.webp",
+     "img:images/own/hinh/1f454.webp"
     ]
    ],
    "do_kho": 3,
@@ -1580,12 +1466,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+     "img:images/own/hinh/1f986.webp",
+     "img:images/own/hinh/1f98c.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/03_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+     "img:images/own/hinh/26bd.webp",
+     "img:images/own/hinh/1f456.webp"
     ]
    ],
    "do_kho": 2,
@@ -1595,10 +1481,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong/con_vat/06_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/04_hinh.webp"
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/hinh/1f9e2.webp",
+    "img:images/own/hinh/1f455.webp",
+    "img:images/own/hinh/1f6b2.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1615,12 +1501,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/47_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/00_hinh.webp"
+     "img:images/own/hinh/1f98c.webp",
+     "img:images/own/hinh/1f407.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+     "img:images/own/hinh/26f5.webp",
+     "img:images/own/hinh/1f457.webp"
     ]
    ],
    "do_kho": 2,
@@ -1635,14 +1521,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
-     "img:images/bip/tim_bong2/04_5/03_hinh.webp",
-     "img:images/bip/tim_bong2/02_3/00_hinh.webp"
+     "img:images/own/hinh/1f981.webp",
+     "img:images/own/hinh/1f9ad.webp",
+     "img:images/own/hinh/1f43f.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/04_hinh.webp"
+     "img:images/own/hinh/1f456.webp",
+     "img:images/own/hinh/1f9e5.webp",
+     "img:images/own/hinh/23f0.webp"
     ]
    ],
    "do_kho": 3,
@@ -1652,10 +1538,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/01_hinh.webp",
-    "img:images/bip/tim_bong/con_ong/00_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/04_hinh.webp"
+    "img:images/own/hinh/1f3e0.webp",
+    "img:images/own/hinh/1f43a.webp",
+    "img:images/own/hinh/1f418.webp",
+    "img:images/own/hinh/1f41d.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1672,14 +1558,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/16_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+     "img:images/own/hinh/1f981.webp",
+     "img:images/own/hinh/1f43f.webp",
+     "img:images/own/hinh/1f407.webp"
     ],
     [
-     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/17_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+     "img:images/own/hinh/1f69c.webp",
+     "img:images/own/hinh/1fa71.webp",
+     "img:images/own/hinh/1fa86.webp"
     ]
    ],
    "do_kho": 3,
@@ -1694,12 +1580,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+     "img:images/own/hinh/1f994.webp",
+     "img:images/own/hinh/1f989.webp"
     ],
     [
-     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+     "img:images/own/hinh/1f9e2.webp",
+     "img:images/own/hinh/1f9e3.webp"
     ]
    ],
    "do_kho": 2,
@@ -1709,10 +1595,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong2/02_3/07_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/20_hinh.webp"
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/hinh/1f9e6.webp",
+    "img:images/own/hinh/1f526.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1729,12 +1615,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/22_hinh.webp"
+     "img:images/own/hinh/1f407.webp",
+     "img:images/own/hinh/1f41d.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+     "img:images/own/hinh/1f45f.webp",
+     "img:images/own/hinh/1f941.webp"
     ]
    ],
    "do_kho": 2,
@@ -1749,14 +1635,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/14_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/02_hinh.webp"
+     "img:images/own/hinh/1f994.webp",
+     "img:images/own/hinh/1f989.webp",
+     "img:images/own/hinh/1f405.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/03_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+     "img:images/own/hinh/1f3e0.webp",
+     "img:images/own/hinh/1f45f.webp",
+     "img:images/own/hinh/1fa73.webp"
     ]
    ],
    "do_kho": 3,
@@ -1766,10 +1652,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/06_hinh.webp",
-    "img:images/bip/tim_bong2/06_7/07_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    "img:images/own/hinh/1f511.webp",
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/hinh/1f438.webp",
+    "img:images/own/hinh/1f994.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1786,14 +1672,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/dong_vat/00_hinh.webp",
-     "img:images/bip/tim_bong2/02_3/03_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+     "img:images/own/hinh/1f990.webp",
+     "img:images/own/hinh/1f401.webp",
+     "img:images/own/hinh/1f43c.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/23_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/37_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/04_hinh.webp"
+     "img:images/own/hinh/1f6b2.webp",
+     "img:images/own/hinh/1f680.webp",
+     "img:images/own/hinh/1f455.webp"
     ]
    ],
    "do_kho": 3,
@@ -1808,12 +1694,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/12_hinh.webp"
+     "img:images/own/hinh/1f42a.webp",
+     "img:images/own/hinh/1f985.webp"
     ],
     [
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp"
+     "img:images/own/hinh/26bd.webp",
+     "img:images/own/hinh/270f.webp"
     ]
    ],
    "do_kho": 2,
@@ -1823,10 +1709,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/45_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/03_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+    "img:images/own/hinh/1f415.webp",
+    "img:images/own/hinh/1f9e3.webp",
+    "img:images/own/hinh/1f4da.webp",
+    "img:images/own/hinh/1f9e6.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1843,12 +1729,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/01_hinh.webp",
-     "img:images/bip/tim_bong2/04_5/16_hinh.webp"
+     "img:images/own/hinh/1f331.webp",
+     "img:images/own/hinh/1f987.webp"
     ],
     [
-     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/09_hinh.webp"
+     "img:images/own/hinh/1f3e0.webp",
+     "img:images/own/hinh/1f455.webp"
     ]
    ],
    "do_kho": 2,
@@ -1863,14 +1749,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/19_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/08_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/11_hinh.webp"
+     "img:images/own/hinh/1f994.webp",
+     "img:images/own/hinh/1f405.webp",
+     "img:images/own/hinh/1f410.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/10_hinh.webp"
+     "img:images/own/hinh/1f9e4.webp",
+     "img:images/own/hinh/1f680.webp",
+     "img:images/own/hinh/23f0.webp"
     ]
    ],
    "do_kho": 3,
@@ -1880,10 +1766,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/11_hinh.webp",
-    "img:images/bip/tim_bong2/02_3/03_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/20_hinh.webp"
+    "img:images/own/hinh/2602.webp",
+    "img:images/own/hinh/1f987.webp",
+    "img:images/own/hinh/1f981.webp",
+    "img:images/own/hinh/1f411.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1900,14 +1786,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/13_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/07_hinh.webp"
+     "img:images/own/hinh/1f414.webp",
+     "img:images/own/hinh/1f41c.webp",
+     "img:images/own/hinh/1f416.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+     "img:images/own/hinh/1fa71.webp",
+     "img:images/own/hinh/1f576.webp",
+     "img:images/own/hinh/1f9e2.webp"
     ]
    ],
    "do_kho": 3,
@@ -1922,12 +1808,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/06_7/11_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/19_hinh.webp"
+     "img:images/own/hinh/1f41b.webp",
+     "img:images/own/hinh/1f43a.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/18_hinh.webp"
+     "img:images/own/hinh/1f9e4.webp",
+     "img:images/own/hinh/1f456.webp"
     ]
    ],
    "do_kho": 2,
@@ -1937,10 +1823,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong/con_vat/20_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/02_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/12_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+    "img:images/own/hinh/1f41d.webp",
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/2702.webp",
+    "img:images/own/hinh/1f681.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1957,12 +1843,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/16_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/03_hinh.webp"
+     "img:images/own/hinh/1f43a.webp",
+     "img:images/own/hinh/1f415.webp"
     ],
     [
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+     "img:images/own/hinh/26f5.webp",
+     "img:images/own/hinh/1f9e6.webp"
     ]
    ],
    "do_kho": 2,
@@ -1977,14 +1863,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/01_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/10_hinh.webp",
-     "img:images/bip/tim_bong2/06_7/26_hinh.webp"
+     "img:images/own/hinh/1f331.webp",
+     "img:images/own/hinh/1f41c.webp",
+     "img:images/own/hinh/1f422.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/37_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/15_hinh.webp"
+     "img:images/own/hinh/1f456.webp",
+     "img:images/own/hinh/1fa73.webp",
+     "img:images/own/hinh/1f9e3.webp"
     ]
    ],
    "do_kho": 3,
@@ -1994,10 +1880,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/40_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/21_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/14_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/08_hinh.webp"
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/1f40c.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -2014,14 +1900,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/21_hinh.webp",
-     "img:images/bip/tim_bong2/04_5/16_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/08_hinh.webp"
+     "img:images/own/hinh/1f980.webp",
+     "img:images/own/hinh/1f98e.webp",
+     "img:images/own/hinh/1f99c.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/01_hinh.webp"
+     "img:images/own/hinh/1faa3.webp",
+     "img:images/own/hinh/1f392.webp",
+     "img:images/own/hinh/1f462.webp"
     ]
    ],
    "do_kho": 3,
@@ -2036,12 +1922,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/04_5/16_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/07_hinh.webp"
+     "img:images/own/hinh/1f9a5.webp",
+     "img:images/own/hinh/1f408.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/01_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/16_hinh.webp"
+     "img:images/own/hinh/26bd.webp",
+     "img:images/own/hinh/1f457.webp"
     ]
    ],
    "do_kho": 2,
@@ -2051,10 +1937,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong2/04_5/15_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/04_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/00_hinh.webp"
+    "img:images/own/hinh/1f43c.webp",
+    "img:images/own/hinh/1f9e5.webp",
+    "img:images/own/hinh/1f3e0.webp",
+    "img:images/own/hinh/1f9e2.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -2071,12 +1957,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/42_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/07_hinh.webp"
+     "img:images/own/hinh/1f344.webp",
+     "img:images/own/hinh/1f98f.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/00_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/17_hinh.webp"
+     "img:images/own/hinh/1f456.webp",
+     "img:images/own/hinh/1fa86.webp"
     ]
    ],
    "do_kho": 2,
@@ -2091,14 +1977,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/02_3/00_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/22_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+     "img:images/own/hinh/1f412.webp",
+     "img:images/own/hinh/1f989.webp",
+     "img:images/own/hinh/1f338.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/13_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/15_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/11_hinh.webp"
+     "img:images/own/hinh/1f3e0.webp",
+     "img:images/own/hinh/1f4da.webp",
+     "img:images/own/hinh/1f69c.webp"
     ]
    ],
    "do_kho": 3,
@@ -2108,10 +1994,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/quan_ao/09_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/22_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/03_hinh.webp",
-    "img:images/bip/tim_bong2/02_3/00_hinh.webp"
+    "img:images/own/hinh/1f3e0.webp",
+    "img:images/own/hinh/1f40c.webp",
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/hinh/1f401.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -2128,14 +2014,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/00_1/45_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/32_hinh.webp",
-     "img:images/bip/tim_bong2/04_5/16_hinh.webp"
+     "img:images/own/hinh/1f416.webp",
+     "img:images/own/hinh/1f40d.webp",
+     "img:images/own/hinh/1f410.webp"
     ],
     [
-     "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/06_hinh.webp"
+     "img:images/own/hinh/1f69c.webp",
+     "img:images/own/hinh/1f457.webp",
+     "img:images/own/hinh/2702.webp"
     ]
    ],
    "do_kho": 3,
@@ -2150,12 +2036,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong2/02_3/03_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/11_hinh.webp"
+     "img:images/own/hinh/1f415.webp",
+     "img:images/own/hinh/1f412.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/06_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/02_hinh.webp"
+     "img:images/own/hinh/1f680.webp",
+     "img:images/own/hinh/1f941.webp"
     ]
    ],
    "do_kho": 2,
@@ -2165,10 +2051,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong2/02_3/06_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/16_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/18_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/40_hinh.webp"
+    "img:images/own/hinh/1f401.webp",
+    "img:images/own/hinh/1f6b2.webp",
+    "img:images/own/hinh/1f456.webp",
+    "img:images/own/hinh/1f462.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -2185,12 +2071,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/11_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/45_hinh.webp"
+     "img:images/own/hinh/1f408.webp",
+     "img:images/own/hinh/1f98f.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/36_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+     "img:images/own/hinh/1fa73.webp",
+     "img:images/own/hinh/26bd.webp"
     ]
    ],
    "do_kho": 2,
@@ -2205,14 +2091,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/23_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/03_hinh.webp",
-     "img:images/bip/tim_bong/dong_vat/02_hinh.webp"
+     "img:images/own/hinh/1f427.webp",
+     "img:images/own/hinh/1f99b.webp",
+     "img:images/own/hinh/1f98c.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/20_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/37_hinh.webp",
-     "img:images/bip/tim_bong/noi_bong/01_hinh.webp"
+     "img:images/own/hinh/1fa80.webp",
+     "img:images/own/hinh/26bd.webp",
+     "img:images/own/hinh/1f9e4.webp"
     ]
    ],
    "do_kho": 3,
@@ -2222,10 +2108,10 @@
    "type": "choice",
    "prompt": "Hình nào là vật không sống?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/17_hinh.webp",
-    "img:images/bip/tim_bong/con_vat/23_hinh.webp",
-    "img:images/bip/tim_bong2/06_7/11_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/00_hinh.webp"
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/hinh/1f99b.webp",
+    "img:images/own/hinh/1f42c.webp",
+    "img:images/own/hinh/1f422.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -2242,14 +2128,14 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_vat/06_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/09_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/21_hinh.webp"
+     "img:images/own/hinh/1f422.webp",
+     "img:images/own/hinh/1f43f.webp",
+     "img:images/own/hinh/1f995.webp"
     ],
     [
-     "img:images/bip/tim_bong/quan_ao/10_hinh.webp",
-     "img:images/bip/tim_bong2/00_1/13_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/12_hinh.webp"
+     "img:images/own/hinh/1f457.webp",
+     "img:images/own/hinh/2702.webp",
+     "img:images/own/hinh/1fa71.webp"
     ]
    ],
    "do_kho": 3,
@@ -2264,12 +2150,12 @@
    ],
    "items": [
     [
-     "img:images/bip/tim_bong/con_ong/00_hinh.webp",
-     "img:images/bip/tim_bong/con_vat/00_hinh.webp"
+     "img:images/own/hinh/1f986.webp",
+     "img:images/own/hinh/1f407.webp"
     ],
     [
-     "img:images/bip/tim_bong2/00_1/37_hinh.webp",
-     "img:images/bip/tim_bong/quan_ao/05_hinh.webp"
+     "img:images/own/hinh/1f6b2.webp",
+     "img:images/own/hinh/1f9ba.webp"
     ]
    ],
    "do_kho": 2,
@@ -2279,10 +2165,124 @@
    "type": "choice",
    "prompt": "Hình nào là vật sống?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/12_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/05_hinh.webp",
-    "img:images/bip/tim_bong/quan_ao/02_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/37_hinh.webp"
+    "img:images/own/hinh/1f42a.webp",
+    "img:images/own/hinh/1f9e2.webp",
+    "img:images/own/hinh/1fad6.webp",
+    "img:images/own/hinh/26f5.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/own/hinh/1f338.webp",
+     "img:images/own/hinh/1f405.webp"
+    ],
+    [
+     "img:images/own/hinh/23f0.webp",
+     "img:images/own/hinh/1fa86.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/own/hinh/1f43f.webp",
+     "img:images/own/hinh/1f331.webp",
+     "img:images/own/hinh/1f9ad.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e5.webp",
+     "img:images/own/hinh/1fa80.webp",
+     "img:images/own/hinh/26f5.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật không sống?",
+   "options": [
+    "img:images/own/hinh/1f3eb.webp",
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/hinh/1f344.webp",
+    "img:images/own/hinh/1f40c.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Vật sống thì ăn, uống, lớn lên và sinh sản. Đồ vật thì không.",
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/own/hinh/1f98f.webp",
+     "img:images/own/hinh/1f980.webp",
+     "img:images/own/hinh/1f40d.webp"
+    ],
+    [
+     "img:images/own/hinh/1f511.webp",
+     "img:images/own/hinh/1f462.webp",
+     "img:images/own/hinh/1f941.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "sort",
+   "prompt": "Xếp hình vào nhóm vật sống hoặc vật không sống",
+   "groups": [
+    "Vật sống",
+    "Vật không sống"
+   ],
+   "items": [
+    [
+     "img:images/own/hinh/1f43f.webp",
+     "img:images/own/hinh/1f985.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e6.webp",
+     "img:images/own/hinh/270f.webp"
+    ]
+   ],
+   "do_kho": 2,
+   "loai": "tu_nhien"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào là vật sống?",
+   "options": [
+    "img:images/own/hinh/1f405.webp",
+    "img:images/own/hinh/1f681.webp",
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/2602.webp"
    ],
    "answer": 0,
    "grid": true,

@@ -4,7 +4,7 @@
   "nguon": [
    "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
   ],
-  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ kho emoji tool/own/library.py.",
   "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
  },
  "code": "L13_G11",
@@ -15,10 +15,10 @@
    "image": "images/lop1/dong_ho/000.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
+    "8 giờ",
     "11 giờ",
-    "12 giờ rưỡi",
-    "2 giờ",
-    "12 giờ"
+    "9 giờ",
+    "9 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -30,25 +30,25 @@
    "image": "images/lop1/dong_ho/001.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "1 giờ rưỡi",
-    "1 giờ",
+    "11 giờ",
+    "12 giờ rưỡi",
     "2 giờ",
-    "2 giờ rưỡi"
+    "11 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
+   "do_kho": 2,
    "loai": "thoi_gian"
   },
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/002.webp",
-   "prompt": "Bây giờ là 3 giờ rưỡi. 2 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 7 giờ rưỡi. 2 giờ nữa là mấy giờ?",
    "options": [
-    "5 giờ rưỡi",
-    "4 giờ rưỡi",
-    "6 giờ rưỡi",
-    "7 giờ rưỡi"
+    "9 giờ rưỡi",
+    "10 giờ rưỡi",
+    "11 giờ rưỡi",
+    "8 giờ rưỡi"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -59,14 +59,14 @@
    "image": "images/lop1/dong_ho/003.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
+    "12 giờ rưỡi",
+    "3 giờ rưỡi",
     "1 giờ",
-    "2 giờ",
-    "4 giờ",
-    "2 giờ rưỡi"
+    "12 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
+   "do_kho": 3,
    "loai": "thoi_gian"
   },
   {
@@ -74,10 +74,10 @@
    "image": "images/lop1/dong_ho/004.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "10 giờ",
-    "10 giờ rưỡi",
-    "1 giờ",
-    "11 giờ rưỡi"
+    "7 giờ",
+    "7 giờ rưỡi",
+    "8 giờ rưỡi",
+    "10 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -87,12 +87,12 @@
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/005.webp",
-   "prompt": "Bây giờ là 11 giờ. 1 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 7 giờ rưỡi. 2 giờ nữa là mấy giờ?",
    "options": [
-    "12 giờ",
-    "1 giờ",
-    "11 giờ",
-    "2 giờ"
+    "9 giờ rưỡi",
+    "10 giờ rưỡi",
+    "11 giờ rưỡi",
+    "8 giờ rưỡi"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -103,10 +103,10 @@
    "image": "images/lop1/dong_ho/006.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "5 giờ",
-    "6 giờ",
-    "8 giờ",
-    "5 giờ rưỡi"
+    "10 giờ",
+    "1 giờ",
+    "11 giờ",
+    "11 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -118,25 +118,25 @@
    "image": "images/lop1/dong_ho/007.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "7 giờ rưỡi",
+    "7 giờ",
     "8 giờ rưỡi",
-    "10 giờ rưỡi",
-    "7 giờ"
+    "8 giờ",
+    "10 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
+   "do_kho": 2,
    "loai": "thoi_gian"
   },
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/008.webp",
-   "prompt": "Bây giờ là 11 giờ rưỡi. 1 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 5 giờ. 3 giờ nữa là mấy giờ?",
    "options": [
-    "12 giờ rưỡi",
-    "1 giờ rưỡi",
-    "11 giờ rưỡi",
-    "2 giờ rưỡi"
+    "8 giờ",
+    "10 giờ",
+    "7 giờ",
+    "9 giờ"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -147,25 +147,10 @@
    "image": "images/lop1/dong_ho/009.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "12 giờ rưỡi",
-    "1 giờ",
-    "1 giờ rưỡi",
-    "12 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/010.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "3 giờ",
-    "4 giờ rưỡi",
-    "4 giờ",
-    "6 giờ"
+    "7 giờ",
+    "8 giờ rưỡi",
+    "8 giờ",
+    "7 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -174,13 +159,28 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/011.webp",
-   "prompt": "Bây giờ là 3 giờ rưỡi. 1 giờ nữa là mấy giờ?",
+   "image": "images/lop1/dong_ho/010.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "4 giờ rưỡi",
-    "3 giờ rưỡi",
-    "5 giờ rưỡi",
-    "6 giờ rưỡi"
+    "9 giờ rưỡi",
+    "10 giờ",
+    "10 giờ rưỡi",
+    "9 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/011.webp",
+   "prompt": "Bây giờ là 6 giờ. 2 giờ nữa là mấy giờ?",
+   "options": [
+    "8 giờ",
+    "10 giờ",
+    "7 giờ",
+    "9 giờ"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -191,10 +191,10 @@
    "image": "images/lop1/dong_ho/012.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "10 giờ rưỡi",
+    "11 giờ rưỡi",
     "11 giờ",
-    "10 giờ",
-    "1 giờ rưỡi"
+    "2 giờ rưỡi",
+    "12 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -206,25 +206,25 @@
    "image": "images/lop1/dong_ho/013.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "10 giờ",
-    "10 giờ rưỡi",
-    "11 giờ",
-    "1 giờ"
+    "2 giờ rưỡi",
+    "3 giờ",
+    "5 giờ rưỡi",
+    "3 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
+   "do_kho": 3,
    "loai": "thoi_gian"
   },
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/014.webp",
-   "prompt": "Bây giờ là 11 giờ rưỡi. 1 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 7 giờ. 1 giờ nữa là mấy giờ?",
    "options": [
-    "12 giờ rưỡi",
-    "1 giờ rưỡi",
-    "11 giờ rưỡi",
-    "2 giờ rưỡi"
+    "8 giờ",
+    "10 giờ",
+    "7 giờ",
+    "9 giờ"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -233,182 +233,6 @@
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/015.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "11 giờ rưỡi",
-    "12 giờ rưỡi",
-    "2 giờ rưỡi",
-    "11 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/016.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "9 giờ rưỡi",
-    "10 giờ",
-    "12 giờ rưỡi",
-    "9 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/017.webp",
-   "prompt": "Bây giờ là 5 giờ rưỡi. 1 giờ nữa là mấy giờ?",
-   "options": [
-    "6 giờ rưỡi",
-    "5 giờ rưỡi",
-    "7 giờ rưỡi",
-    "8 giờ rưỡi"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/018.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "10 giờ",
-    "11 giờ",
-    "10 giờ rưỡi",
-    "1 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/019.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "10 giờ",
-    "11 giờ",
-    "1 giờ",
-    "10 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/020.webp",
-   "prompt": "Bây giờ là 1 giờ. 2 giờ nữa là mấy giờ?",
-   "options": [
-    "3 giờ",
-    "2 giờ",
-    "4 giờ",
-    "5 giờ"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/021.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "8 giờ rưỡi",
-    "9 giờ rưỡi",
-    "11 giờ rưỡi",
-    "8 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/022.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "4 giờ",
-    "5 giờ rưỡi",
-    "7 giờ",
-    "5 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/023.webp",
-   "prompt": "Bây giờ là 8 giờ. 2 giờ nữa là mấy giờ?",
-   "options": [
-    "10 giờ",
-    "11 giờ",
-    "12 giờ",
-    "9 giờ"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/024.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "9 giờ",
-    "10 giờ",
-    "9 giờ rưỡi",
-    "10 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/025.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "12 giờ",
-    "12 giờ rưỡi",
-    "3 giờ",
-    "1 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/026.webp",
-   "prompt": "Bây giờ là 1 giờ rưỡi. 2 giờ nữa là mấy giờ?",
-   "options": [
-    "3 giờ rưỡi",
-    "2 giờ rưỡi",
-    "4 giờ rưỡi",
-    "5 giờ rưỡi"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/027.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "2 giờ rưỡi",
@@ -423,7 +247,447 @@
   },
   {
    "type": "choice",
+   "image": "images/lop1/dong_ho/016.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "9 giờ",
+    "10 giờ",
+    "12 giờ",
+    "10 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/017.webp",
+   "prompt": "Bây giờ là 2 giờ rưỡi. 3 giờ nữa là mấy giờ?",
+   "options": [
+    "5 giờ rưỡi",
+    "4 giờ rưỡi",
+    "6 giờ rưỡi",
+    "7 giờ rưỡi"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/018.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "1 giờ rưỡi",
+    "2 giờ rưỡi",
+    "1 giờ",
+    "2 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/019.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "2 giờ rưỡi",
+    "3 giờ rưỡi",
+    "2 giờ",
+    "3 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/020.webp",
+   "prompt": "Bây giờ là 6 giờ. 1 giờ nữa là mấy giờ?",
+   "options": [
+    "7 giờ",
+    "6 giờ",
+    "8 giờ",
+    "9 giờ"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/021.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "4 giờ rưỡi",
+    "5 giờ rưỡi",
+    "7 giờ rưỡi",
+    "4 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/022.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "11 giờ",
+    "12 giờ",
+    "2 giờ",
+    "11 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/023.webp",
+   "prompt": "Bây giờ là 2 giờ rưỡi. 3 giờ nữa là mấy giờ?",
+   "options": [
+    "5 giờ rưỡi",
+    "4 giờ rưỡi",
+    "6 giờ rưỡi",
+    "7 giờ rưỡi"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/024.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "3 giờ",
+    "6 giờ",
+    "4 giờ rưỡi",
+    "3 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/025.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "7 giờ rưỡi",
+    "8 giờ rưỡi",
+    "10 giờ rưỡi",
+    "7 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/026.webp",
+   "prompt": "Bây giờ là 11 giờ rưỡi. 1 giờ nữa là mấy giờ?",
+   "options": [
+    "12 giờ rưỡi",
+    "1 giờ rưỡi",
+    "11 giờ rưỡi",
+    "2 giờ rưỡi"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/027.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "12 giờ rưỡi",
+    "1 giờ",
+    "1 giờ rưỡi",
+    "12 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
    "image": "images/lop1/dong_ho/028.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "3 giờ",
+    "4 giờ rưỡi",
+    "4 giờ",
+    "6 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/029.webp",
+   "prompt": "Bây giờ là 3 giờ rưỡi. 1 giờ nữa là mấy giờ?",
+   "options": [
+    "4 giờ rưỡi",
+    "3 giờ rưỡi",
+    "5 giờ rưỡi",
+    "6 giờ rưỡi"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/030.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "10 giờ rưỡi",
+    "11 giờ",
+    "10 giờ",
+    "1 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/031.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "10 giờ",
+    "10 giờ rưỡi",
+    "11 giờ",
+    "1 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/032.webp",
+   "prompt": "Bây giờ là 11 giờ rưỡi. 1 giờ nữa là mấy giờ?",
+   "options": [
+    "12 giờ rưỡi",
+    "1 giờ rưỡi",
+    "11 giờ rưỡi",
+    "2 giờ rưỡi"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/033.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "11 giờ rưỡi",
+    "12 giờ rưỡi",
+    "2 giờ rưỡi",
+    "11 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/034.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "9 giờ rưỡi",
+    "10 giờ",
+    "12 giờ rưỡi",
+    "9 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/035.webp",
+   "prompt": "Bây giờ là 5 giờ rưỡi. 1 giờ nữa là mấy giờ?",
+   "options": [
+    "6 giờ rưỡi",
+    "5 giờ rưỡi",
+    "7 giờ rưỡi",
+    "8 giờ rưỡi"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/036.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "10 giờ",
+    "11 giờ",
+    "10 giờ rưỡi",
+    "1 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/037.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "10 giờ",
+    "11 giờ",
+    "1 giờ",
+    "10 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/038.webp",
+   "prompt": "Bây giờ là 1 giờ. 2 giờ nữa là mấy giờ?",
+   "options": [
+    "3 giờ",
+    "2 giờ",
+    "4 giờ",
+    "5 giờ"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/039.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "8 giờ rưỡi",
+    "9 giờ rưỡi",
+    "11 giờ rưỡi",
+    "8 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/040.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "4 giờ",
+    "5 giờ rưỡi",
+    "7 giờ",
+    "5 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/041.webp",
+   "prompt": "Bây giờ là 8 giờ. 2 giờ nữa là mấy giờ?",
+   "options": [
+    "10 giờ",
+    "11 giờ",
+    "12 giờ",
+    "9 giờ"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/042.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "9 giờ",
+    "10 giờ",
+    "9 giờ rưỡi",
+    "10 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/043.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "12 giờ",
+    "12 giờ rưỡi",
+    "3 giờ",
+    "1 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/044.webp",
+   "prompt": "Bây giờ là 1 giờ rưỡi. 2 giờ nữa là mấy giờ?",
+   "options": [
+    "3 giờ rưỡi",
+    "2 giờ rưỡi",
+    "4 giờ rưỡi",
+    "5 giờ rưỡi"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/045.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "2 giờ rưỡi",
+    "2 giờ",
+    "3 giờ rưỡi",
+    "3 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/046.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "5 giờ rưỡi",
@@ -438,7 +702,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/029.webp",
+   "image": "images/lop1/dong_ho/047.webp",
    "prompt": "Bây giờ là 9 giờ. 1 giờ nữa là mấy giờ?",
    "options": [
     "10 giờ",
@@ -452,7 +716,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/030.webp",
+   "image": "images/lop1/dong_ho/048.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "7 giờ",
@@ -467,7 +731,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/031.webp",
+   "image": "images/lop1/dong_ho/049.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "9 giờ",
@@ -482,7 +746,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/032.webp",
+   "image": "images/lop1/dong_ho/050.webp",
    "prompt": "Bây giờ là 12 giờ. 3 giờ nữa là mấy giờ?",
    "options": [
     "3 giờ",
@@ -496,7 +760,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/033.webp",
+   "image": "images/lop1/dong_ho/051.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "9 giờ",
@@ -511,277 +775,13 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/034.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "5 giờ",
-    "6 giờ",
-    "6 giờ rưỡi",
-    "8 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/035.webp",
-   "prompt": "Bây giờ là 6 giờ. 1 giờ nữa là mấy giờ?",
-   "options": [
-    "7 giờ",
-    "6 giờ",
-    "8 giờ",
-    "9 giờ"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/036.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "3 giờ",
-    "4 giờ",
-    "6 giờ",
-    "3 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/037.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "12 giờ",
-    "1 giờ rưỡi",
-    "3 giờ",
-    "12 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/038.webp",
-   "prompt": "Bây giờ là 6 giờ. 3 giờ nữa là mấy giờ?",
-   "options": [
-    "9 giờ",
-    "10 giờ",
-    "11 giờ",
-    "8 giờ"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/039.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "4 giờ",
-    "5 giờ",
-    "4 giờ rưỡi",
-    "5 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/040.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "3 giờ rưỡi",
-    "6 giờ rưỡi",
-    "3 giờ",
-    "4 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/041.webp",
-   "prompt": "Bây giờ là 2 giờ. 3 giờ nữa là mấy giờ?",
-   "options": [
-    "5 giờ",
-    "4 giờ",
-    "6 giờ",
-    "7 giờ"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/042.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "6 giờ rưỡi",
-    "7 giờ",
-    "7 giờ rưỡi",
-    "6 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/043.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "8 giờ",
-    "11 giờ",
-    "8 giờ rưỡi",
-    "9 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/044.webp",
-   "prompt": "Bây giờ là 1 giờ. 2 giờ nữa là mấy giờ?",
-   "options": [
-    "3 giờ",
-    "2 giờ",
-    "4 giờ",
-    "5 giờ"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/045.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "4 giờ",
-    "5 giờ rưỡi",
-    "5 giờ",
-    "4 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/046.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "12 giờ rưỡi",
-    "12 giờ",
-    "3 giờ rưỡi",
-    "1 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/047.webp",
-   "prompt": "Bây giờ là 9 giờ rưỡi. 3 giờ nữa là mấy giờ?",
-   "options": [
-    "12 giờ rưỡi",
-    "1 giờ rưỡi",
-    "11 giờ rưỡi",
-    "2 giờ rưỡi"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/048.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "4 giờ rưỡi",
-    "5 giờ",
-    "4 giờ",
-    "7 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/049.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "9 giờ",
-    "9 giờ rưỡi",
-    "12 giờ",
-    "10 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/050.webp",
-   "prompt": "Bây giờ là 7 giờ. 2 giờ nữa là mấy giờ?",
-   "options": [
-    "9 giờ",
-    "10 giờ",
-    "11 giờ",
-    "8 giờ"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/051.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "1 giờ",
-    "2 giờ rưỡi",
-    "1 giờ rưỡi",
-    "2 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
    "image": "images/lop1/dong_ho/052.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
+    "5 giờ",
     "6 giờ",
-    "7 giờ",
-    "7 giờ rưỡi",
-    "6 giờ rưỡi"
+    "6 giờ rưỡi",
+    "8 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -807,10 +807,10 @@
    "image": "images/lop1/dong_ho/054.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "11 giờ",
-    "12 giờ",
-    "2 giờ",
-    "12 giờ rưỡi"
+    "3 giờ",
+    "4 giờ",
+    "6 giờ",
+    "3 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -822,25 +822,25 @@
    "image": "images/lop1/dong_ho/055.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "8 giờ rưỡi",
-    "9 giờ rưỡi",
-    "8 giờ",
-    "11 giờ rưỡi"
+    "12 giờ",
+    "1 giờ rưỡi",
+    "3 giờ",
+    "12 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
+   "do_kho": 2,
    "loai": "thoi_gian"
   },
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/056.webp",
-   "prompt": "Bây giờ là 10 giờ rưỡi. 2 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 6 giờ. 3 giờ nữa là mấy giờ?",
    "options": [
-    "12 giờ rưỡi",
-    "1 giờ rưỡi",
-    "11 giờ rưỡi",
-    "2 giờ rưỡi"
+    "9 giờ",
+    "10 giờ",
+    "11 giờ",
+    "8 giờ"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -851,14 +851,14 @@
    "image": "images/lop1/dong_ho/057.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "8 giờ rưỡi",
-    "11 giờ rưỡi",
-    "9 giờ rưỡi",
-    "8 giờ"
+    "4 giờ",
+    "5 giờ",
+    "4 giờ rưỡi",
+    "5 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
+   "do_kho": 2,
    "loai": "thoi_gian"
   },
   {
@@ -866,10 +866,10 @@
    "image": "images/lop1/dong_ho/058.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "5 giờ rưỡi",
+    "3 giờ rưỡi",
     "6 giờ rưỡi",
-    "8 giờ rưỡi",
-    "6 giờ"
+    "3 giờ",
+    "4 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -879,12 +879,12 @@
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/059.webp",
-   "prompt": "Bây giờ là 11 giờ rưỡi. 2 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 2 giờ. 3 giờ nữa là mấy giờ?",
    "options": [
-    "1 giờ rưỡi",
-    "12 giờ rưỡi",
-    "2 giờ rưỡi",
-    "3 giờ rưỡi"
+    "5 giờ",
+    "4 giờ",
+    "6 giờ",
+    "7 giờ"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -895,10 +895,10 @@
    "image": "images/lop1/dong_ho/060.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "1 giờ rưỡi",
-    "1 giờ",
-    "2 giờ rưỡi",
-    "4 giờ rưỡi"
+    "6 giờ rưỡi",
+    "7 giờ",
+    "7 giờ rưỡi",
+    "6 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -910,20 +910,20 @@
    "image": "images/lop1/dong_ho/061.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
+    "8 giờ",
+    "11 giờ",
     "8 giờ rưỡi",
-    "9 giờ rưỡi",
-    "9 giờ",
-    "8 giờ"
+    "9 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
+   "do_kho": 2,
    "loai": "thoi_gian"
   },
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/062.webp",
-   "prompt": "Bây giờ là 2 giờ. 1 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 1 giờ. 2 giờ nữa là mấy giờ?",
    "options": [
     "3 giờ",
     "2 giờ",
@@ -939,10 +939,10 @@
    "image": "images/lop1/dong_ho/063.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "12 giờ",
-    "1 giờ rưỡi",
-    "12 giờ rưỡi",
-    "1 giờ"
+    "4 giờ",
+    "5 giờ rưỡi",
+    "5 giờ",
+    "4 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -954,25 +954,25 @@
    "image": "images/lop1/dong_ho/064.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "2 giờ",
-    "2 giờ rưỡi",
-    "5 giờ",
-    "3 giờ rưỡi"
+    "12 giờ rưỡi",
+    "12 giờ",
+    "3 giờ rưỡi",
+    "1 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
+   "do_kho": 3,
    "loai": "thoi_gian"
   },
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/065.webp",
-   "prompt": "Bây giờ là 11 giờ. 2 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 9 giờ rưỡi. 3 giờ nữa là mấy giờ?",
    "options": [
-    "1 giờ",
-    "12 giờ",
-    "2 giờ",
-    "3 giờ"
+    "12 giờ rưỡi",
+    "1 giờ rưỡi",
+    "11 giờ rưỡi",
+    "2 giờ rưỡi"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -983,14 +983,14 @@
    "image": "images/lop1/dong_ho/066.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "3 giờ",
-    "4 giờ",
     "4 giờ rưỡi",
-    "3 giờ rưỡi"
+    "5 giờ",
+    "4 giờ",
+    "7 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
+   "do_kho": 3,
    "loai": "thoi_gian"
   },
   {
@@ -998,10 +998,10 @@
    "image": "images/lop1/dong_ho/067.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "4 giờ",
-    "5 giờ",
-    "4 giờ rưỡi",
-    "7 giờ"
+    "9 giờ",
+    "9 giờ rưỡi",
+    "12 giờ",
+    "10 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -1011,12 +1011,12 @@
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/068.webp",
-   "prompt": "Bây giờ là 5 giờ. 2 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 7 giờ. 2 giờ nữa là mấy giờ?",
    "options": [
-    "7 giờ",
-    "6 giờ",
-    "8 giờ",
-    "9 giờ"
+    "9 giờ",
+    "10 giờ",
+    "11 giờ",
+    "8 giờ"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -1027,14 +1027,14 @@
    "image": "images/lop1/dong_ho/069.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "5 giờ rưỡi",
-    "6 giờ",
-    "8 giờ rưỡi",
-    "6 giờ rưỡi"
+    "1 giờ",
+    "2 giờ rưỡi",
+    "1 giờ rưỡi",
+    "2 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
+   "do_kho": 2,
    "loai": "thoi_gian"
   },
   {
@@ -1042,10 +1042,10 @@
    "image": "images/lop1/dong_ho/070.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "4 giờ",
+    "6 giờ",
     "7 giờ",
-    "5 giờ",
-    "4 giờ rưỡi"
+    "7 giờ rưỡi",
+    "6 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -1055,7 +1055,7 @@
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/071.webp",
-   "prompt": "Bây giờ là 4 giờ. 3 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 6 giờ. 1 giờ nữa là mấy giờ?",
    "options": [
     "7 giờ",
     "6 giờ",
@@ -1071,14 +1071,14 @@
    "image": "images/lop1/dong_ho/072.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "3 giờ rưỡi",
-    "3 giờ",
-    "4 giờ",
-    "6 giờ rưỡi"
+    "11 giờ",
+    "12 giờ",
+    "2 giờ",
+    "12 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
+   "do_kho": 2,
    "loai": "thoi_gian"
   },
   {
@@ -1086,10 +1086,10 @@
    "image": "images/lop1/dong_ho/073.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "3 giờ rưỡi",
-    "4 giờ rưỡi",
-    "6 giờ rưỡi",
-    "3 giờ"
+    "8 giờ rưỡi",
+    "9 giờ rưỡi",
+    "8 giờ",
+    "11 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -1099,12 +1099,12 @@
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/074.webp",
-   "prompt": "Bây giờ là 3 giờ. 2 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 10 giờ rưỡi. 2 giờ nữa là mấy giờ?",
    "options": [
-    "5 giờ",
-    "4 giờ",
-    "6 giờ",
-    "7 giờ"
+    "12 giờ rưỡi",
+    "1 giờ rưỡi",
+    "11 giờ rưỡi",
+    "2 giờ rưỡi"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -1115,14 +1115,14 @@
    "image": "images/lop1/dong_ho/075.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "9 giờ",
-    "10 giờ rưỡi",
+    "8 giờ rưỡi",
+    "11 giờ rưỡi",
     "9 giờ rưỡi",
-    "10 giờ"
+    "8 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
+   "do_kho": 3,
    "loai": "thoi_gian"
   },
   {
@@ -1130,10 +1130,10 @@
    "image": "images/lop1/dong_ho/076.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "12 giờ rưỡi",
-    "1 giờ",
-    "1 giờ rưỡi",
-    "12 giờ"
+    "5 giờ rưỡi",
+    "6 giờ rưỡi",
+    "8 giờ rưỡi",
+    "6 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -1143,12 +1143,12 @@
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/077.webp",
-   "prompt": "Bây giờ là 6 giờ rưỡi. 1 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 11 giờ rưỡi. 2 giờ nữa là mấy giờ?",
    "options": [
-    "7 giờ rưỡi",
-    "6 giờ rưỡi",
-    "8 giờ rưỡi",
-    "9 giờ rưỡi"
+    "1 giờ rưỡi",
+    "12 giờ rưỡi",
+    "2 giờ rưỡi",
+    "3 giờ rưỡi"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -1160,9 +1160,9 @@
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "1 giờ rưỡi",
-    "2 giờ",
-    "4 giờ rưỡi",
-    "2 giờ rưỡi"
+    "1 giờ",
+    "2 giờ rưỡi",
+    "4 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -1174,10 +1174,10 @@
    "image": "images/lop1/dong_ho/079.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "6 giờ rưỡi",
-    "7 giờ",
+    "8 giờ rưỡi",
     "9 giờ rưỡi",
-    "7 giờ rưỡi"
+    "9 giờ",
+    "8 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -1187,12 +1187,12 @@
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/080.webp",
-   "prompt": "Bây giờ là 6 giờ rưỡi. 3 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 2 giờ. 1 giờ nữa là mấy giờ?",
    "options": [
-    "9 giờ rưỡi",
-    "10 giờ rưỡi",
-    "11 giờ rưỡi",
-    "8 giờ rưỡi"
+    "3 giờ",
+    "2 giờ",
+    "4 giờ",
+    "5 giờ"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -1204,9 +1204,9 @@
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "12 giờ",
-    "12 giờ rưỡi",
     "1 giờ rưỡi",
-    "3 giờ"
+    "12 giờ rưỡi",
+    "1 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -1218,10 +1218,10 @@
    "image": "images/lop1/dong_ho/082.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "11 giờ",
     "2 giờ",
-    "11 giờ rưỡi",
-    "12 giờ"
+    "2 giờ rưỡi",
+    "5 giờ",
+    "3 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
@@ -1231,7 +1231,7 @@
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/083.webp",
-   "prompt": "Bây giờ là 12 giờ. 1 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 11 giờ. 2 giờ nữa là mấy giờ?",
    "options": [
     "1 giờ",
     "12 giờ",
@@ -1247,6 +1247,270 @@
    "image": "images/lop1/dong_ho/084.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
+    "3 giờ",
+    "4 giờ",
+    "4 giờ rưỡi",
+    "3 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/085.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "4 giờ",
+    "5 giờ",
+    "4 giờ rưỡi",
+    "7 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/086.webp",
+   "prompt": "Bây giờ là 5 giờ. 2 giờ nữa là mấy giờ?",
+   "options": [
+    "7 giờ",
+    "6 giờ",
+    "8 giờ",
+    "9 giờ"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/087.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "5 giờ rưỡi",
+    "6 giờ",
+    "8 giờ rưỡi",
+    "6 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/088.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "4 giờ",
+    "7 giờ",
+    "5 giờ",
+    "4 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/089.webp",
+   "prompt": "Bây giờ là 4 giờ. 3 giờ nữa là mấy giờ?",
+   "options": [
+    "7 giờ",
+    "6 giờ",
+    "8 giờ",
+    "9 giờ"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/090.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "3 giờ rưỡi",
+    "3 giờ",
+    "4 giờ",
+    "6 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/091.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "3 giờ rưỡi",
+    "4 giờ rưỡi",
+    "6 giờ rưỡi",
+    "3 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/092.webp",
+   "prompt": "Bây giờ là 3 giờ. 2 giờ nữa là mấy giờ?",
+   "options": [
+    "5 giờ",
+    "4 giờ",
+    "6 giờ",
+    "7 giờ"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/093.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "9 giờ",
+    "10 giờ rưỡi",
+    "9 giờ rưỡi",
+    "10 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/094.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "12 giờ rưỡi",
+    "1 giờ",
+    "1 giờ rưỡi",
+    "12 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/095.webp",
+   "prompt": "Bây giờ là 6 giờ rưỡi. 1 giờ nữa là mấy giờ?",
+   "options": [
+    "7 giờ rưỡi",
+    "6 giờ rưỡi",
+    "8 giờ rưỡi",
+    "9 giờ rưỡi"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/096.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "1 giờ rưỡi",
+    "2 giờ",
+    "4 giờ rưỡi",
+    "2 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/097.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "6 giờ rưỡi",
+    "7 giờ",
+    "9 giờ rưỡi",
+    "7 giờ rưỡi"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/098.webp",
+   "prompt": "Bây giờ là 6 giờ rưỡi. 3 giờ nữa là mấy giờ?",
+   "options": [
+    "9 giờ rưỡi",
+    "10 giờ rưỡi",
+    "11 giờ rưỡi",
+    "8 giờ rưỡi"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/099.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "12 giờ",
+    "12 giờ rưỡi",
+    "1 giờ rưỡi",
+    "3 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/100.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
+    "11 giờ",
+    "2 giờ",
+    "11 giờ rưỡi",
+    "12 giờ"
+   ],
+   "answer": 0,
+   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
+   "do_kho": 2,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/101.webp",
+   "prompt": "Bây giờ là 12 giờ. 1 giờ nữa là mấy giờ?",
+   "options": [
+    "1 giờ",
+    "12 giờ",
+    "2 giờ",
+    "3 giờ"
+   ],
+   "answer": 0,
+   "do_kho": 3,
+   "loai": "thoi_gian"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/dong_ho/102.webp",
+   "prompt": "Đồng hồ chỉ mấy giờ?",
+   "options": [
     "11 giờ",
     "12 giờ",
     "11 giờ rưỡi",
@@ -1259,7 +1523,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/085.webp",
+   "image": "images/lop1/dong_ho/103.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "6 giờ",
@@ -1274,7 +1538,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/086.webp",
+   "image": "images/lop1/dong_ho/104.webp",
    "prompt": "Bây giờ là 12 giờ. 3 giờ nữa là mấy giờ?",
    "options": [
     "3 giờ",
@@ -1288,7 +1552,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/087.webp",
+   "image": "images/lop1/dong_ho/105.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "3 giờ rưỡi",
@@ -1303,7 +1567,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/088.webp",
+   "image": "images/lop1/dong_ho/106.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "11 giờ rưỡi",
@@ -1318,7 +1582,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/089.webp",
+   "image": "images/lop1/dong_ho/107.webp",
    "prompt": "Bây giờ là 7 giờ. 3 giờ nữa là mấy giờ?",
    "options": [
     "10 giờ",
@@ -1332,7 +1596,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/090.webp",
+   "image": "images/lop1/dong_ho/108.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "9 giờ rưỡi",
@@ -1347,7 +1611,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/091.webp",
+   "image": "images/lop1/dong_ho/109.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "9 giờ",
@@ -1362,7 +1626,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/092.webp",
+   "image": "images/lop1/dong_ho/110.webp",
    "prompt": "Bây giờ là 11 giờ. 2 giờ nữa là mấy giờ?",
    "options": [
     "1 giờ",
@@ -1376,7 +1640,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/093.webp",
+   "image": "images/lop1/dong_ho/111.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "6 giờ rưỡi",
@@ -1391,7 +1655,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/094.webp",
+   "image": "images/lop1/dong_ho/112.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "10 giờ",
@@ -1406,7 +1670,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/095.webp",
+   "image": "images/lop1/dong_ho/113.webp",
    "prompt": "Bây giờ là 6 giờ. 2 giờ nữa là mấy giờ?",
    "options": [
     "8 giờ",
@@ -1420,7 +1684,7 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/096.webp",
+   "image": "images/lop1/dong_ho/114.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
     "8 giờ rưỡi",
@@ -1435,292 +1699,28 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/dong_ho/097.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "2 giờ rưỡi",
-    "3 giờ rưỡi",
-    "2 giờ",
-    "3 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/098.webp",
-   "prompt": "Bây giờ là 10 giờ rưỡi. 3 giờ nữa là mấy giờ?",
-   "options": [
-    "1 giờ rưỡi",
-    "12 giờ rưỡi",
-    "2 giờ rưỡi",
-    "3 giờ rưỡi"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/099.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "12 giờ rưỡi",
-    "12 giờ",
-    "1 giờ rưỡi",
-    "3 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/100.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "2 giờ rưỡi",
-    "3 giờ rưỡi",
-    "5 giờ rưỡi",
-    "2 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/101.webp",
-   "prompt": "Bây giờ là 10 giờ rưỡi. 3 giờ nữa là mấy giờ?",
-   "options": [
-    "1 giờ rưỡi",
-    "12 giờ rưỡi",
-    "2 giờ rưỡi",
-    "3 giờ rưỡi"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/102.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "10 giờ rưỡi",
-    "11 giờ rưỡi",
-    "1 giờ rưỡi",
-    "11 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/103.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "4 giờ",
-    "7 giờ",
-    "5 giờ",
-    "5 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/104.webp",
-   "prompt": "Bây giờ là 9 giờ. 3 giờ nữa là mấy giờ?",
-   "options": [
-    "12 giờ",
-    "1 giờ",
-    "11 giờ",
-    "2 giờ"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/105.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "7 giờ rưỡi",
-    "8 giờ",
-    "7 giờ",
-    "8 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/106.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "5 giờ",
-    "6 giờ",
-    "5 giờ rưỡi",
-    "6 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/107.webp",
-   "prompt": "Bây giờ là 6 giờ rưỡi. 3 giờ nữa là mấy giờ?",
-   "options": [
-    "9 giờ rưỡi",
-    "10 giờ rưỡi",
-    "11 giờ rưỡi",
-    "8 giờ rưỡi"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/108.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "12 giờ rưỡi",
-    "1 giờ",
-    "3 giờ rưỡi",
-    "1 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/109.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "1 giờ rưỡi",
-    "4 giờ rưỡi",
-    "1 giờ",
-    "2 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/110.webp",
-   "prompt": "Bây giờ là 3 giờ rưỡi. 3 giờ nữa là mấy giờ?",
-   "options": [
-    "6 giờ rưỡi",
-    "5 giờ rưỡi",
-    "7 giờ rưỡi",
-    "8 giờ rưỡi"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/111.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "2 giờ rưỡi",
-    "2 giờ",
-    "3 giờ rưỡi",
-    "3 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/112.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "6 giờ rưỡi",
-    "7 giờ rưỡi",
-    "7 giờ",
-    "6 giờ"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/113.webp",
-   "prompt": "Bây giờ là 1 giờ rưỡi. 1 giờ nữa là mấy giờ?",
-   "options": [
-    "2 giờ rưỡi",
-    "1 giờ rưỡi",
-    "3 giờ rưỡi",
-    "4 giờ rưỡi"
-   ],
-   "answer": 0,
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/dong_ho/114.webp",
-   "prompt": "Đồng hồ chỉ mấy giờ?",
-   "options": [
-    "1 giờ rưỡi",
-    "2 giờ rưỡi",
-    "1 giờ",
-    "4 giờ rưỡi"
-   ],
-   "answer": 0,
-   "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 3,
-   "loai": "thoi_gian"
-  },
-  {
-   "type": "choice",
    "image": "images/lop1/dong_ho/115.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "11 giờ",
-    "11 giờ rưỡi",
+    "2 giờ rưỡi",
+    "3 giờ rưỡi",
     "2 giờ",
-    "12 giờ rưỡi"
+    "3 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
+   "do_kho": 3,
    "loai": "thoi_gian"
   },
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/116.webp",
-   "prompt": "Bây giờ là 1 giờ rưỡi. 2 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 10 giờ rưỡi. 3 giờ nữa là mấy giờ?",
    "options": [
-    "3 giờ rưỡi",
+    "1 giờ rưỡi",
+    "12 giờ rưỡi",
     "2 giờ rưỡi",
-    "4 giờ rưỡi",
-    "5 giờ rưỡi"
+    "3 giờ rưỡi"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -1731,14 +1731,14 @@
    "image": "images/lop1/dong_ho/117.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "6 giờ",
-    "7 giờ",
-    "6 giờ rưỡi",
-    "7 giờ rưỡi"
+    "12 giờ rưỡi",
+    "12 giờ",
+    "1 giờ rưỡi",
+    "3 giờ rưỡi"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
+   "do_kho": 3,
    "loai": "thoi_gian"
   },
   {
@@ -1746,25 +1746,25 @@
    "image": "images/lop1/dong_ho/118.webp",
    "prompt": "Đồng hồ chỉ mấy giờ?",
    "options": [
-    "6 giờ",
-    "7 giờ",
-    "6 giờ rưỡi",
-    "9 giờ"
+    "2 giờ rưỡi",
+    "3 giờ rưỡi",
+    "5 giờ rưỡi",
+    "2 giờ"
    ],
    "answer": 0,
    "explain": "Kim ngắn (đỏ) chỉ giờ, kim dài chỉ phút. Kim dài chỉ số 6 là rưỡi.",
-   "do_kho": 2,
+   "do_kho": 3,
    "loai": "thoi_gian"
   },
   {
    "type": "choice",
    "image": "images/lop1/dong_ho/119.webp",
-   "prompt": "Bây giờ là 12 giờ. 2 giờ nữa là mấy giờ?",
+   "prompt": "Bây giờ là 10 giờ rưỡi. 3 giờ nữa là mấy giờ?",
    "options": [
-    "2 giờ",
-    "1 giờ",
-    "3 giờ",
-    "4 giờ"
+    "1 giờ rưỡi",
+    "12 giờ rưỡi",
+    "2 giờ rưỡi",
+    "3 giờ rưỡi"
    ],
    "answer": 0,
    "do_kho": 3,
@@ -1776,7 +1776,7 @@
    "options": [
     "buổi sáng",
     "buổi tối",
-    "buổi trưa"
+    "buổi chiều"
    ],
    "answer": 0,
    "do_kho": 2,
@@ -1800,7 +1800,7 @@
    "options": [
     "buổi tối",
     "buổi sáng",
-    "buổi trưa"
+    "buổi chiều"
    ],
    "answer": 0,
    "do_kho": 2,
@@ -1811,7 +1811,7 @@
    "prompt": "Mặt trời mọc vào buổi nào?",
    "options": [
     "buổi sáng",
-    "buổi chiều",
+    "buổi tối",
     "buổi trưa"
    ],
    "answer": 0,
@@ -1824,7 +1824,7 @@
    "options": [
     "buổi chiều",
     "buổi trưa",
-    "buổi sáng"
+    "buổi tối"
    ],
    "answer": 0,
    "do_kho": 2,
@@ -1835,8 +1835,8 @@
    "prompt": "Bé ngắm trăng sao vào buổi nào?",
    "options": [
     "buổi tối",
-    "buổi trưa",
-    "buổi chiều"
+    "buổi chiều",
+    "buổi trưa"
    ],
    "answer": 0,
    "do_kho": 2,
@@ -1859,8 +1859,8 @@
    "prompt": "Bé ăn sáng rồi đi học vào buổi nào?",
    "options": [
     "buổi sáng",
-    "buổi chiều",
-    "buổi tối"
+    "buổi tối",
+    "buổi chiều"
    ],
    "answer": 0,
    "do_kho": 2,

@@ -3,6 +3,7 @@ import '../../models/question.dart';
 import '../../theme.dart';
 import '../content.dart';
 import '../gen.dart';
+import '../maze.dart';
 import 'level09.dart' show sudoku;
 
 // L2: Quan sát chi tiết & phân loại nhóm
@@ -214,7 +215,16 @@ final level02 = LevelDef(
     GameDef(code: 'L2_G04', title: 'Tìm hình chồng chéo', chapter: chapterObserve, how: 'Chọn các vật có trong đám hình vẽ đè nhau', make: _overlap),
     GameDef(code: 'L2_G05', title: 'Xếp nhóm theo thuộc tính', chapter: chapterObserve, how: 'Kéo thẻ vào đúng nhóm', make: _sortAttr),
     GameDef(code: 'L2_G06', title: 'Hình khác loại (khó hơn)', chapter: chapterObserve, how: 'Loại 1 hình khác nhóm dù trông gần giống', make: _oddSubtle),
-    GameDef(code: 'L2_G07', title: 'Mê cung', chapter: chapterLogic, how: 'Chạm từng ô để dẫn bạn nhỏ tới đích', make: (g) => maze(g, rows: 4, cols: 4), count: 3),
+    GameDef(
+      code: 'L2_G07',
+      title: 'Mê cung',
+      chapter: chapterLogic,
+      how: 'Kéo hoặc chạm từng ô để dẫn bạn nhỏ tới đích, từ 3×3 tới 4×4',
+      make: (g) => mazeFor(g, minSize: 3, maxSize: 4, multi: 0.25, maxFriends: 2),
+      // Bigger step by step, then two friends at once.
+      lesson: (g) => [corridorMaze(g, 3, 3), corridorMaze(g, 4, 4), corridorMaze(g, 4, 4), multiMaze(g, 4, 2)],
+      count: 4,
+    ),
     GameDef(code: 'L2_G08', title: 'Trên - dưới - trong - ngoài', chapter: chapterLogic, how: 'Chọn vật theo vị trí được mô tả', make: _position),
     GameDef(code: 'L2_G09', title: 'Họa tiết da lông động vật', chapter: chapterObserve, how: 'Nối họa tiết phóng to với con vật', make: _texture),
     GameDef(code: 'L2_G10', title: 'Ghép hình đối xứng', chapter: chapterObserve, how: 'Chọn nửa còn lại của hình', make: _symmetry),

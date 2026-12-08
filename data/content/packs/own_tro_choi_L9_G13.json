@@ -1,0 +1,665 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Câu hỏi sinh tự động từ kho hình emoji (lật thẻ, đèn pin, đếm, phân loại, sudoku, mê cung, ghép hình...).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L9_G13",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành mật ong",
+   "answer": [
+    "img:images/own/tro_choi/manh/002_0.webp",
+    "img:images/own/tro_choi/manh/002_1.webp",
+    "img:images/own/tro_choi/manh/002_2.webp",
+    "img:images/own/tro_choi/manh/002_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành trái tim",
+   "answer": [
+    "img:images/own/tro_choi/manh/005_0.webp",
+    "img:images/own/tro_choi/manh/005_1.webp",
+    "img:images/own/tro_choi/manh/005_2.webp",
+    "img:images/own/tro_choi/manh/005_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành sư tử",
+   "answer": [
+    "img:images/own/tro_choi/manh/008_0.webp",
+    "img:images/own/tro_choi/manh/008_1.webp",
+    "img:images/own/tro_choi/manh/008_2.webp",
+    "img:images/own/tro_choi/manh/008_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành chậu cây",
+   "answer": [
+    "img:images/own/tro_choi/manh/011_0.webp",
+    "img:images/own/tro_choi/manh/011_1.webp",
+    "img:images/own/tro_choi/manh/011_2.webp",
+    "img:images/own/tro_choi/manh/011_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành quả chuối",
+   "answer": [
+    "img:images/own/tro_choi/manh/014_0.webp",
+    "img:images/own/tro_choi/manh/014_1.webp",
+    "img:images/own/tro_choi/manh/014_2.webp",
+    "img:images/own/tro_choi/manh/014_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành hồng hạc",
+   "answer": [
+    "img:images/own/tro_choi/manh/017_0.webp",
+    "img:images/own/tro_choi/manh/017_1.webp",
+    "img:images/own/tro_choi/manh/017_2.webp",
+    "img:images/own/tro_choi/manh/017_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành gà trống",
+   "answer": [
+    "img:images/own/tro_choi/manh/020_0.webp",
+    "img:images/own/tro_choi/manh/020_1.webp",
+    "img:images/own/tro_choi/manh/020_2.webp",
+    "img:images/own/tro_choi/manh/020_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành quần",
+   "answer": [
+    "img:images/own/tro_choi/manh/023_0.webp",
+    "img:images/own/tro_choi/manh/023_1.webp",
+    "img:images/own/tro_choi/manh/023_2.webp",
+    "img:images/own/tro_choi/manh/023_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành gấu bông",
+   "answer": [
+    "img:images/own/tro_choi/manh/026_0.webp",
+    "img:images/own/tro_choi/manh/026_1.webp",
+    "img:images/own/tro_choi/manh/026_2.webp",
+    "img:images/own/tro_choi/manh/026_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành con chó",
+   "answer": [
+    "img:images/own/tro_choi/manh/029_0.webp",
+    "img:images/own/tro_choi/manh/029_1.webp",
+    "img:images/own/tro_choi/manh/029_2.webp",
+    "img:images/own/tro_choi/manh/029_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành bánh cupcake",
+   "answer": [
+    "img:images/own/tro_choi/manh/032_0.webp",
+    "img:images/own/tro_choi/manh/032_1.webp",
+    "img:images/own/tro_choi/manh/032_2.webp",
+    "img:images/own/tro_choi/manh/032_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành quả bóng",
+   "answer": [
+    "img:images/own/tro_choi/manh/035_0.webp",
+    "img:images/own/tro_choi/manh/035_1.webp",
+    "img:images/own/tro_choi/manh/035_2.webp",
+    "img:images/own/tro_choi/manh/035_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành con tàu",
+   "answer": [
+    "img:images/own/tro_choi/manh/038_0.webp",
+    "img:images/own/tro_choi/manh/038_1.webp",
+    "img:images/own/tro_choi/manh/038_2.webp",
+    "img:images/own/tro_choi/manh/038_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành con vịt",
+   "answer": [
+    "img:images/own/tro_choi/manh/041_0.webp",
+    "img:images/own/tro_choi/manh/041_1.webp",
+    "img:images/own/tro_choi/manh/041_2.webp",
+    "img:images/own/tro_choi/manh/041_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành cái diều",
+   "answer": [
+    "img:images/own/tro_choi/manh/044_0.webp",
+    "img:images/own/tro_choi/manh/044_1.webp",
+    "img:images/own/tro_choi/manh/044_2.webp",
+    "img:images/own/tro_choi/manh/044_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành ớt chuông",
+   "answer": [
+    "img:images/own/tro_choi/manh/047_0.webp",
+    "img:images/own/tro_choi/manh/047_1.webp",
+    "img:images/own/tro_choi/manh/047_2.webp",
+    "img:images/own/tro_choi/manh/047_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành kỳ nhông",
+   "answer": [
+    "img:images/own/tro_choi/manh/050_0.webp",
+    "img:images/own/tro_choi/manh/050_1.webp",
+    "img:images/own/tro_choi/manh/050_2.webp",
+    "img:images/own/tro_choi/manh/050_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành xe buýt",
+   "answer": [
+    "img:images/own/tro_choi/manh/053_0.webp",
+    "img:images/own/tro_choi/manh/053_1.webp",
+    "img:images/own/tro_choi/manh/053_2.webp",
+    "img:images/own/tro_choi/manh/053_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành bút chì",
+   "answer": [
+    "img:images/own/tro_choi/manh/056_0.webp",
+    "img:images/own/tro_choi/manh/056_1.webp",
+    "img:images/own/tro_choi/manh/056_2.webp",
+    "img:images/own/tro_choi/manh/056_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành hình tam giác",
+   "answer": [
+    "img:images/own/tro_choi/manh/059_0.webp",
+    "img:images/own/tro_choi/manh/059_1.webp",
+    "img:images/own/tro_choi/manh/059_2.webp",
+    "img:images/own/tro_choi/manh/059_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành lạc đà",
+   "answer": [
+    "img:images/own/tro_choi/manh/062_0.webp",
+    "img:images/own/tro_choi/manh/062_1.webp",
+    "img:images/own/tro_choi/manh/062_2.webp",
+    "img:images/own/tro_choi/manh/062_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành cái xô",
+   "answer": [
+    "img:images/own/tro_choi/manh/065_0.webp",
+    "img:images/own/tro_choi/manh/065_1.webp",
+    "img:images/own/tro_choi/manh/065_2.webp",
+    "img:images/own/tro_choi/manh/065_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành chùm nho",
+   "answer": [
+    "img:images/own/tro_choi/manh/068_0.webp",
+    "img:images/own/tro_choi/manh/068_1.webp",
+    "img:images/own/tro_choi/manh/068_2.webp",
+    "img:images/own/tro_choi/manh/068_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành trường học",
+   "answer": [
+    "img:images/own/tro_choi/manh/071_0.webp",
+    "img:images/own/tro_choi/manh/071_1.webp",
+    "img:images/own/tro_choi/manh/071_2.webp",
+    "img:images/own/tro_choi/manh/071_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành hộp quà",
+   "answer": [
+    "img:images/own/tro_choi/manh/074_0.webp",
+    "img:images/own/tro_choi/manh/074_1.webp",
+    "img:images/own/tro_choi/manh/074_2.webp",
+    "img:images/own/tro_choi/manh/074_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành con chim",
+   "answer": [
+    "img:images/own/tro_choi/manh/077_0.webp",
+    "img:images/own/tro_choi/manh/077_1.webp",
+    "img:images/own/tro_choi/manh/077_2.webp",
+    "img:images/own/tro_choi/manh/077_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành xe đạp",
+   "answer": [
+    "img:images/own/tro_choi/manh/080_0.webp",
+    "img:images/own/tro_choi/manh/080_1.webp",
+    "img:images/own/tro_choi/manh/080_2.webp",
+    "img:images/own/tro_choi/manh/080_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành phô mai",
+   "answer": [
+    "img:images/own/tro_choi/manh/083_0.webp",
+    "img:images/own/tro_choi/manh/083_1.webp",
+    "img:images/own/tro_choi/manh/083_2.webp",
+    "img:images/own/tro_choi/manh/083_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành chìa khóa",
+   "answer": [
+    "img:images/own/tro_choi/manh/086_0.webp",
+    "img:images/own/tro_choi/manh/086_1.webp",
+    "img:images/own/tro_choi/manh/086_2.webp",
+    "img:images/own/tro_choi/manh/086_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành con sói",
+   "answer": [
+    "img:images/own/tro_choi/manh/089_0.webp",
+    "img:images/own/tro_choi/manh/089_1.webp",
+    "img:images/own/tro_choi/manh/089_2.webp",
+    "img:images/own/tro_choi/manh/089_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành tên lửa",
+   "answer": [
+    "img:images/own/tro_choi/manh/092_0.webp",
+    "img:images/own/tro_choi/manh/092_1.webp",
+    "img:images/own/tro_choi/manh/092_2.webp",
+    "img:images/own/tro_choi/manh/092_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành xúc xích",
+   "answer": [
+    "img:images/own/tro_choi/manh/095_0.webp",
+    "img:images/own/tro_choi/manh/095_1.webp",
+    "img:images/own/tro_choi/manh/095_2.webp",
+    "img:images/own/tro_choi/manh/095_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành bánh hamburger",
+   "answer": [
+    "img:images/own/tro_choi/manh/098_0.webp",
+    "img:images/own/tro_choi/manh/098_1.webp",
+    "img:images/own/tro_choi/manh/098_2.webp",
+    "img:images/own/tro_choi/manh/098_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành gấu trúc",
+   "answer": [
+    "img:images/own/tro_choi/manh/101_0.webp",
+    "img:images/own/tro_choi/manh/101_1.webp",
+    "img:images/own/tro_choi/manh/101_2.webp",
+    "img:images/own/tro_choi/manh/101_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành cái ô",
+   "answer": [
+    "img:images/own/tro_choi/manh/104_0.webp",
+    "img:images/own/tro_choi/manh/104_1.webp",
+    "img:images/own/tro_choi/manh/104_2.webp",
+    "img:images/own/tro_choi/manh/104_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành quả cà tím",
+   "answer": [
+    "img:images/own/tro_choi/manh/107_0.webp",
+    "img:images/own/tro_choi/manh/107_1.webp",
+    "img:images/own/tro_choi/manh/107_2.webp",
+    "img:images/own/tro_choi/manh/107_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành con khỉ",
+   "answer": [
+    "img:images/own/tro_choi/manh/110_0.webp",
+    "img:images/own/tro_choi/manh/110_1.webp",
+    "img:images/own/tro_choi/manh/110_2.webp",
+    "img:images/own/tro_choi/manh/110_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành ốc sên",
+   "answer": [
+    "img:images/own/tro_choi/manh/113_0.webp",
+    "img:images/own/tro_choi/manh/113_1.webp",
+    "img:images/own/tro_choi/manh/113_2.webp",
+    "img:images/own/tro_choi/manh/113_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành chuột hamster",
+   "answer": [
+    "img:images/own/tro_choi/manh/116_0.webp",
+    "img:images/own/tro_choi/manh/116_1.webp",
+    "img:images/own/tro_choi/manh/116_2.webp",
+    "img:images/own/tro_choi/manh/116_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành quả anh đào",
+   "answer": [
+    "img:images/own/tro_choi/manh/119_0.webp",
+    "img:images/own/tro_choi/manh/119_1.webp",
+    "img:images/own/tro_choi/manh/119_2.webp",
+    "img:images/own/tro_choi/manh/119_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành cầu vồng",
+   "answer": [
+    "img:images/own/tro_choi/manh/122_0.webp",
+    "img:images/own/tro_choi/manh/122_1.webp",
+    "img:images/own/tro_choi/manh/122_2.webp",
+    "img:images/own/tro_choi/manh/122_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành con hươu",
+   "answer": [
+    "img:images/own/tro_choi/manh/125_0.webp",
+    "img:images/own/tro_choi/manh/125_1.webp",
+    "img:images/own/tro_choi/manh/125_2.webp",
+    "img:images/own/tro_choi/manh/125_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành rái cá",
+   "answer": [
+    "img:images/own/tro_choi/manh/128_0.webp",
+    "img:images/own/tro_choi/manh/128_1.webp",
+    "img:images/own/tro_choi/manh/128_2.webp",
+    "img:images/own/tro_choi/manh/128_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành khoai tây chiên",
+   "answer": [
+    "img:images/own/tro_choi/manh/131_0.webp",
+    "img:images/own/tro_choi/manh/131_1.webp",
+    "img:images/own/tro_choi/manh/131_2.webp",
+    "img:images/own/tro_choi/manh/131_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành tàu hỏa",
+   "answer": [
+    "img:images/own/tro_choi/manh/134_0.webp",
+    "img:images/own/tro_choi/manh/134_1.webp",
+    "img:images/own/tro_choi/manh/134_2.webp",
+    "img:images/own/tro_choi/manh/134_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành ấm trà",
+   "answer": [
+    "img:images/own/tro_choi/manh/137_0.webp",
+    "img:images/own/tro_choi/manh/137_1.webp",
+    "img:images/own/tro_choi/manh/137_2.webp",
+    "img:images/own/tro_choi/manh/137_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành búp bê",
+   "answer": [
+    "img:images/own/tro_choi/manh/140_0.webp",
+    "img:images/own/tro_choi/manh/140_1.webp",
+    "img:images/own/tro_choi/manh/140_2.webp",
+    "img:images/own/tro_choi/manh/140_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành bánh quy",
+   "answer": [
+    "img:images/own/tro_choi/manh/143_0.webp",
+    "img:images/own/tro_choi/manh/143_1.webp",
+    "img:images/own/tro_choi/manh/143_2.webp",
+    "img:images/own/tro_choi/manh/143_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành đám mây",
+   "answer": [
+    "img:images/own/tro_choi/manh/146_0.webp",
+    "img:images/own/tro_choi/manh/146_1.webp",
+    "img:images/own/tro_choi/manh/146_2.webp",
+    "img:images/own/tro_choi/manh/146_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp 4 mảnh theo thứ tự để ghép thành con rắn",
+   "answer": [
+    "img:images/own/tro_choi/manh/149_0.webp",
+    "img:images/own/tro_choi/manh/149_1.webp",
+    "img:images/own/tro_choi/manh/149_2.webp",
+    "img:images/own/tro_choi/manh/149_3.webp"
+   ],
+   "separator": "",
+   "do_kho": 3,
+   "loai": "ghep_hinh"
+  }
+ ]
+}

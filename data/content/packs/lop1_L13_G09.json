@@ -4,7 +4,7 @@
   "nguon": [
    "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
   ],
-  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ kho emoji tool/own/library.py.",
   "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
  },
  "code": "L13_G09",
@@ -13,12 +13,12 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/000.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích dưa hấu?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
    "options": [
-    "9",
-    "10",
-    "11",
-    "14"
+    "1",
+    "2",
+    "3",
+    "6"
    ],
    "answer": 2,
    "shuffle": false,
@@ -31,11 +31,11 @@
    "image": "images/lop1/kiem_dem/001.webp",
    "prompt": "Quả nào được ít bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f349.webp"
    ],
-   "answer": 1,
+   "answer": 0,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -43,28 +43,28 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/002.webp",
-   "prompt": "Số bạn thích quả táo nhiều hơn số bạn thích quả chuối là mấy bạn?",
+   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích quả dứa là mấy bạn?",
    "options": [
-    "5",
+    "4",
     "6",
     "8",
     "9"
    ],
    "answer": 1,
    "shuffle": false,
-   "explain": "12 - 6 = 6",
+   "explain": "11 - 5 = 6",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/003.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả lê?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
    "options": [
-    "1",
-    "2",
-    "3",
-    "5"
+    "8",
+    "11",
+    "13",
+    "14"
    ],
    "answer": 1,
    "shuffle": false,
@@ -77,11 +77,11 @@
    "image": "images/lop1/kiem_dem/004.webp",
    "prompt": "Quả nào được nhiều bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f34c.webp"
    ],
-   "answer": 2,
+   "answer": 0,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -89,30 +89,30 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/005.webp",
-   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích dưa hấu là mấy bạn?",
+   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích quả lê là mấy bạn?",
    "options": [
+    "1",
+    "3",
     "4",
-    "6",
-    "8",
-    "9"
+    "7"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
-   "explain": "12 - 6 = 6",
+   "explain": "11 - 7 = 4",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/006.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích dưa hấu?",
    "options": [
-    "3",
-    "4",
-    "6",
-    "7"
+    "10",
+    "11",
+    "12",
+    "14"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -123,11 +123,11 @@
    "image": "images/lop1/kiem_dem/007.webp",
    "prompt": "Quả nào được ít bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f34d.webp"
    ],
-   "answer": 0,
+   "answer": 1,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -135,30 +135,30 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/008.webp",
-   "prompt": "Số bạn thích quả táo nhiều hơn số bạn thích quả lê là mấy bạn?",
+   "prompt": "Số bạn thích quả dứa nhiều hơn số bạn thích quả cam là mấy bạn?",
    "options": [
     "1",
     "2",
     "3",
-    "6"
+    "4"
    ],
-   "answer": 2,
+   "answer": 0,
    "shuffle": false,
-   "explain": "9 - 6 = 3",
+   "explain": "7 - 6 = 1",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/009.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả lê?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích chùm nho?",
    "options": [
+    "3",
     "4",
-    "7",
-    "8",
-    "9"
+    "5",
+    "8"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -169,11 +169,11 @@
    "image": "images/lop1/kiem_dem/010.webp",
    "prompt": "Quả nào được nhiều bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f349.webp"
    ],
-   "answer": 2,
+   "answer": 1,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -181,30 +181,30 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/011.webp",
-   "prompt": "Số bạn thích quả dứa nhiều hơn số bạn thích quả táo là mấy bạn?",
+   "prompt": "Số bạn thích dưa hấu nhiều hơn số bạn thích chùm nho là mấy bạn?",
    "options": [
     "1",
-    "2",
+    "3",
     "4",
-    "7"
+    "5"
    ],
-   "answer": 2,
+   "answer": 1,
    "shuffle": false,
-   "explain": "12 - 8 = 4",
+   "explain": "10 - 7 = 3",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/012.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả dứa?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả lê?",
    "options": [
+    "1",
     "2",
     "3",
-    "4",
     "5"
    ],
-   "answer": 3,
+   "answer": 1,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -215,9 +215,9 @@
    "image": "images/lop1/kiem_dem/013.webp",
    "prompt": "Quả nào được ít bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp"
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1f34a.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -227,30 +227,30 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/014.webp",
-   "prompt": "Số bạn thích dưa hấu nhiều hơn số bạn thích quả lê là mấy bạn?",
+   "prompt": "Số bạn thích quả lê nhiều hơn số bạn thích quả dứa là mấy bạn?",
    "options": [
-    "1",
-    "3",
     "4",
-    "6"
+    "7",
+    "8",
+    "9"
    ],
    "answer": 1,
    "shuffle": false,
-   "explain": "8 - 5 = 3",
+   "explain": "12 - 5 = 7",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/015.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả lê?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích dưa hấu?",
    "options": [
+    "5",
+    "7",
     "8",
-    "11",
-    "12",
-    "13"
+    "9"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -261,9 +261,9 @@
    "image": "images/lop1/kiem_dem/016.webp",
    "prompt": "Quả nào được nhiều bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f349.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -273,30 +273,30 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/017.webp",
-   "prompt": "Số bạn thích quả dứa nhiều hơn số bạn thích dưa hấu là mấy bạn?",
+   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích dưa hấu là mấy bạn?",
    "options": [
-    "5",
-    "6",
-    "7",
-    "9"
+    "1",
+    "2",
+    "3",
+    "4"
    ],
-   "answer": 2,
+   "answer": 0,
    "shuffle": false,
-   "explain": "12 - 5 = 7",
+   "explain": "6 - 5 = 1",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/018.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả dứa?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả cam?",
    "options": [
+    "1",
+    "2",
     "4",
-    "5",
-    "7",
-    "10"
+    "5"
    ],
-   "answer": 2,
+   "answer": 1,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -307,11 +307,11 @@
    "image": "images/lop1/kiem_dem/019.webp",
    "prompt": "Quả nào được ít bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp"
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f34e.webp"
    ],
-   "answer": 0,
+   "answer": 2,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -319,16 +319,16 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/020.webp",
-   "prompt": "Số bạn thích quả dứa nhiều hơn số bạn thích quả táo là mấy bạn?",
+   "prompt": "Số bạn thích quả dứa nhiều hơn số bạn thích quả cam là mấy bạn?",
    "options": [
+    "1",
+    "2",
     "3",
-    "5",
-    "6",
-    "7"
+    "5"
    ],
-   "answer": 2,
+   "answer": 1,
    "shuffle": false,
-   "explain": "9 - 3 = 6",
+   "explain": "12 - 10 = 2",
    "do_kho": 3,
    "loai": "dem"
   },
@@ -337,12 +337,12 @@
    "image": "images/lop1/kiem_dem/021.webp",
    "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả táo?",
    "options": [
-    "10",
-    "12",
-    "13",
-    "14"
+    "3",
+    "5",
+    "6",
+    "8"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -353,11 +353,11 @@
    "image": "images/lop1/kiem_dem/022.webp",
    "prompt": "Quả nào được nhiều bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f34d.webp"
    ],
-   "answer": 1,
+   "answer": 0,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -365,7 +365,7 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/023.webp",
-   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích quả dứa là mấy bạn?",
+   "prompt": "Số bạn thích quả táo nhiều hơn số bạn thích quả dứa là mấy bạn?",
    "options": [
     "1",
     "2",
@@ -381,14 +381,14 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/024.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả táo?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
    "options": [
-    "1",
-    "3",
-    "4",
-    "6"
+    "5",
+    "6",
+    "7",
+    "9"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -399,11 +399,11 @@
    "image": "images/lop1/kiem_dem/025.webp",
    "prompt": "Quả nào được ít bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp"
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f34c.webp"
    ],
-   "answer": 0,
+   "answer": 1,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -411,30 +411,30 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/026.webp",
-   "prompt": "Số bạn thích quả táo nhiều hơn số bạn thích dưa hấu là mấy bạn?",
+   "prompt": "Số bạn thích quả cam nhiều hơn số bạn thích quả chuối là mấy bạn?",
    "options": [
     "1",
+    "2",
     "3",
-    "4",
-    "6"
+    "5"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
-   "explain": "11 - 8 = 3",
+   "explain": "10 - 7 = 3",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/027.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả táo?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích chùm nho?",
    "options": [
     "3",
-    "6",
-    "7",
-    "8"
+    "4",
+    "5",
+    "6"
    ],
-   "answer": 1,
+   "answer": 0,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -445,9 +445,9 @@
    "image": "images/lop1/kiem_dem/028.webp",
    "prompt": "Quả nào được nhiều bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f34e.webp"
    ],
    "answer": 1,
    "grid": true,
@@ -457,421 +457,7 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/029.webp",
-   "prompt": "Số bạn thích dưa hấu nhiều hơn số bạn thích quả dứa là mấy bạn?",
-   "options": [
-    "1",
-    "2",
-    "4",
-    "6"
-   ],
-   "answer": 2,
-   "shuffle": false,
-   "explain": "7 - 3 = 4",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/030.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả táo?",
-   "options": [
-    "5",
-    "6",
-    "7",
-    "8"
-   ],
-   "answer": 0,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/031.webp",
-   "prompt": "Quả nào được ít bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp"
-   ],
-   "answer": 2,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/032.webp",
-   "prompt": "Số bạn thích quả táo nhiều hơn số bạn thích dưa hấu là mấy bạn?",
-   "options": [
-    "3",
-    "6",
-    "7",
-    "9"
-   ],
-   "answer": 1,
-   "shuffle": false,
-   "explain": "12 - 6 = 6",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/033.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả táo?",
-   "options": [
-    "9",
-    "10",
-    "11",
-    "13"
-   ],
-   "answer": 2,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/034.webp",
-   "prompt": "Quả nào được nhiều bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/035.webp",
-   "prompt": "Số bạn thích quả lê nhiều hơn số bạn thích quả chuối là mấy bạn?",
-   "options": [
-    "4",
-    "6",
-    "7",
-    "9"
-   ],
-   "answer": 2,
-   "shuffle": false,
-   "explain": "12 - 5 = 7",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/036.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
-   "options": [
-    "1",
-    "3",
-    "4",
-    "5"
-   ],
-   "answer": 1,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/037.webp",
-   "prompt": "Quả nào được ít bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/038.webp",
-   "prompt": "Số bạn thích quả táo nhiều hơn số bạn thích quả lê là mấy bạn?",
-   "options": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "answer": 0,
-   "shuffle": false,
-   "explain": "5 - 4 = 1",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/039.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả dứa?",
-   "options": [
-    "2",
-    "4",
-    "5",
-    "6"
-   ],
-   "answer": 1,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/040.webp",
-   "prompt": "Quả nào được nhiều bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp"
-   ],
-   "answer": 1,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/041.webp",
-   "prompt": "Số bạn thích dưa hấu nhiều hơn số bạn thích quả dứa là mấy bạn?",
-   "options": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "answer": 1,
-   "shuffle": false,
-   "explain": "10 - 8 = 2",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/042.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả táo?",
-   "options": [
-    "8",
-    "10",
-    "11",
-    "13"
-   ],
-   "answer": 1,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/043.webp",
-   "prompt": "Quả nào được ít bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
-   ],
-   "answer": 2,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/044.webp",
-   "prompt": "Số bạn thích quả táo nhiều hơn số bạn thích dưa hấu là mấy bạn?",
-   "options": [
-    "6",
-    "7",
-    "8",
-    "11"
-   ],
-   "answer": 2,
-   "shuffle": false,
-   "explain": "12 - 4 = 8",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/045.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
-   "options": [
-    "7",
-    "8",
-    "9",
-    "11"
-   ],
-   "answer": 2,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/046.webp",
-   "prompt": "Quả nào được nhiều bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
-   ],
-   "answer": 2,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/047.webp",
-   "prompt": "Số bạn thích quả táo nhiều hơn số bạn thích dưa hấu là mấy bạn?",
-   "options": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "answer": 2,
-   "shuffle": false,
-   "explain": "11 - 8 = 3",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/048.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
-   "options": [
-    "5",
-    "6",
-    "7",
-    "8"
-   ],
-   "answer": 0,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/049.webp",
-   "prompt": "Quả nào được ít bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/050.webp",
-   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích quả lê là mấy bạn?",
-   "options": [
-    "2",
-    "3",
-    "5",
-    "6"
-   ],
-   "answer": 1,
-   "shuffle": false,
-   "explain": "11 - 8 = 3",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/051.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
-   "options": [
-    "5",
-    "7",
-    "8",
-    "11"
-   ],
-   "answer": 2,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/052.webp",
-   "prompt": "Quả nào được nhiều bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
-   ],
-   "answer": 1,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/053.webp",
-   "prompt": "Số bạn thích quả lê nhiều hơn số bạn thích dưa hấu là mấy bạn?",
-   "options": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "answer": 0,
-   "shuffle": false,
-   "explain": "8 - 7 = 1",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/054.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả lê?",
-   "options": [
-    "8",
-    "9",
-    "10",
-    "11"
-   ],
-   "answer": 3,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/055.webp",
-   "prompt": "Quả nào được ít bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp"
-   ],
-   "answer": 2,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/056.webp",
-   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích quả táo là mấy bạn?",
+   "prompt": "Số bạn thích quả lê nhiều hơn số bạn thích chùm nho là mấy bạn?",
    "options": [
     "1",
     "2",
@@ -886,13 +472,427 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/kiem_dem/057.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả dứa?",
+   "image": "images/lop1/kiem_dem/030.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả cam?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/031.webp",
+   "prompt": "Quả nào được ít bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1f34c.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/032.webp",
+   "prompt": "Số bạn thích quả táo nhiều hơn số bạn thích quả dứa là mấy bạn?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "12 - 9 = 3",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/033.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích chùm nho?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/034.webp",
+   "prompt": "Quả nào được nhiều bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f34d.webp"
+   ],
+   "answer": 1,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/035.webp",
+   "prompt": "Số bạn thích quả lê nhiều hơn số bạn thích quả chuối là mấy bạn?",
+   "options": [
+    "2",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "10 - 5 = 5",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/036.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích chùm nho?",
+   "options": [
+    "8",
+    "9",
+    "11",
+    "13"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/037.webp",
+   "prompt": "Quả nào được ít bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f347.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/038.webp",
+   "prompt": "Số bạn thích dưa hấu nhiều hơn số bạn thích quả dứa là mấy bạn?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "12 - 11 = 1",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/039.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả lê?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/040.webp",
+   "prompt": "Quả nào được nhiều bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f347.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/041.webp",
+   "prompt": "Số bạn thích chùm nho nhiều hơn số bạn thích quả cam là mấy bạn?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "11 - 10 = 1",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/042.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
    "options": [
     "9",
-    "12",
-    "13",
-    "15"
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/043.webp",
+   "prompt": "Quả nào được ít bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f34e.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/044.webp",
+   "prompt": "Số bạn thích quả lê nhiều hơn số bạn thích quả táo là mấy bạn?",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "11 - 8 = 3",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/045.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
+   "options": [
+    "7",
+    "8",
+    "10",
+    "13"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/046.webp",
+   "prompt": "Quả nào được nhiều bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1f34a.webp"
+   ],
+   "answer": 1,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/047.webp",
+   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích quả táo là mấy bạn?",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "11 - 6 = 5",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/048.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích chùm nho?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/049.webp",
+   "prompt": "Quả nào được ít bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f34c.webp"
+   ],
+   "answer": 1,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/050.webp",
+   "prompt": "Số bạn thích chùm nho nhiều hơn số bạn thích quả dứa là mấy bạn?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "9"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "11 - 5 = 6",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/051.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích chùm nho?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/052.webp",
+   "prompt": "Quả nào được nhiều bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1f347.webp"
+   ],
+   "answer": 1,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/053.webp",
+   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích dưa hấu là mấy bạn?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "8 - 5 = 3",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/054.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả cam?",
+   "options": [
+    "7",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/055.webp",
+   "prompt": "Quả nào được ít bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f350.webp"
+   ],
+   "answer": 2,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/056.webp",
+   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích quả cam là mấy bạn?",
+   "options": [
+    "2",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "11 - 7 = 4",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/057.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích dưa hấu?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "5"
    ],
    "answer": 1,
    "shuffle": false,
@@ -905,11 +905,11 @@
    "image": "images/lop1/kiem_dem/058.webp",
    "prompt": "Quả nào được nhiều bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f34d.webp"
    ],
-   "answer": 0,
+   "answer": 1,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -917,7 +917,7 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/059.webp",
-   "prompt": "Số bạn thích quả lê nhiều hơn số bạn thích quả táo là mấy bạn?",
+   "prompt": "Số bạn thích dưa hấu nhiều hơn số bạn thích quả chuối là mấy bạn?",
    "options": [
     "1",
     "2",
@@ -933,14 +933,14 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/060.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả táo?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
    "options": [
-    "1",
-    "2",
-    "4",
-    "5"
+    "10",
+    "11",
+    "12",
+    "15"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -951,9 +951,9 @@
    "image": "images/lop1/kiem_dem/061.webp",
    "prompt": "Quả nào được ít bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp"
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f347.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -963,30 +963,30 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/062.webp",
-   "prompt": "Số bạn thích quả dứa nhiều hơn số bạn thích quả chuối là mấy bạn?",
+   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích dưa hấu là mấy bạn?",
    "options": [
-    "1",
-    "2",
     "4",
-    "5"
+    "5",
+    "6",
+    "7"
    ],
-   "answer": 2,
+   "answer": 0,
    "shuffle": false,
-   "explain": "8 - 4 = 4",
+   "explain": "9 - 5 = 4",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/063.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích chùm nho?",
    "options": [
+    "4",
+    "5",
     "7",
-    "8",
-    "9",
-    "10"
+    "9"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -997,9 +997,9 @@
    "image": "images/lop1/kiem_dem/064.webp",
    "prompt": "Quả nào được nhiều bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp"
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1f349.webp"
    ],
    "answer": 0,
    "grid": true,
@@ -1009,99 +1009,7 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/065.webp",
-   "prompt": "Số bạn thích quả lê nhiều hơn số bạn thích quả dứa là mấy bạn?",
-   "options": [
-    "1",
-    "2",
-    "3",
-    "4"
-   ],
-   "answer": 0,
-   "shuffle": false,
-   "explain": "6 - 5 = 1",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/066.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả lê?",
-   "options": [
-    "1",
-    "2",
-    "3",
-    "6"
-   ],
-   "answer": 2,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/067.webp",
-   "prompt": "Quả nào được ít bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/068.webp",
-   "prompt": "Số bạn thích quả dứa nhiều hơn số bạn thích quả lê là mấy bạn?",
-   "options": [
-    "3",
-    "4",
-    "5",
-    "8"
-   ],
-   "answer": 2,
-   "shuffle": false,
-   "explain": "11 - 6 = 5",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/069.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích dưa hấu?",
-   "options": [
-    "7",
-    "8",
-    "9",
-    "12"
-   ],
-   "answer": 2,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/070.webp",
-   "prompt": "Quả nào được nhiều bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/071.webp",
-   "prompt": "Số bạn thích dưa hấu nhiều hơn số bạn thích quả lê là mấy bạn?",
+   "prompt": "Số bạn thích chùm nho nhiều hơn số bạn thích quả dứa là mấy bạn?",
    "options": [
     "1",
     "2",
@@ -1116,15 +1024,107 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/kiem_dem/072.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả táo?",
+   "image": "images/lop1/kiem_dem/066.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích dưa hấu?",
    "options": [
-    "9",
-    "10",
-    "11",
-    "12"
+    "1",
+    "2",
+    "3",
+    "4"
    ],
-   "answer": 3,
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/067.webp",
+   "prompt": "Quả nào được ít bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f350.webp"
+   ],
+   "answer": 1,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/068.webp",
+   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích quả táo là mấy bạn?",
+   "options": [
+    "1",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "12 - 8 = 4",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/069.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/070.webp",
+   "prompt": "Quả nào được nhiều bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f350.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/071.webp",
+   "prompt": "Số bạn thích quả lê nhiều hơn số bạn thích quả chuối là mấy bạn?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 0,
+   "shuffle": false,
+   "explain": "10 - 9 = 1",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/072.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích chùm nho?",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 1,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -1135,11 +1135,11 @@
    "image": "images/lop1/kiem_dem/073.webp",
    "prompt": "Quả nào được ít bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f349.webp"
    ],
-   "answer": 0,
+   "answer": 2,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -1147,16 +1147,16 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/074.webp",
-   "prompt": "Số bạn thích dưa hấu nhiều hơn số bạn thích quả chuối là mấy bạn?",
+   "prompt": "Số bạn thích quả dứa nhiều hơn số bạn thích chùm nho là mấy bạn?",
    "options": [
-    "1",
-    "3",
+    "2",
+    "4",
     "5",
-    "6"
+    "7"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
-   "explain": "11 - 8 = 3",
+   "explain": "9 - 4 = 5",
    "do_kho": 3,
    "loai": "dem"
   },
@@ -1165,12 +1165,12 @@
    "image": "images/lop1/kiem_dem/075.webp",
    "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
    "options": [
+    "7",
+    "8",
     "9",
-    "12",
-    "13",
-    "14"
+    "10"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -1181,9 +1181,9 @@
    "image": "images/lop1/kiem_dem/076.webp",
    "prompt": "Quả nào được nhiều bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp"
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f34d.webp"
    ],
    "answer": 2,
    "grid": true,
@@ -1193,30 +1193,30 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/077.webp",
-   "prompt": "Số bạn thích dưa hấu nhiều hơn số bạn thích quả dứa là mấy bạn?",
+   "prompt": "Số bạn thích quả dứa nhiều hơn số bạn thích quả cam là mấy bạn?",
    "options": [
-    "1",
-    "2",
-    "4",
-    "5"
+    "3",
+    "5",
+    "6",
+    "8"
    ],
-   "answer": 1,
+   "answer": 2,
    "shuffle": false,
-   "explain": "10 - 8 = 2",
+   "explain": "12 - 6 = 6",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/078.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả táo?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả lê?",
    "options": [
-    "1",
-    "2",
-    "3",
-    "6"
+    "11",
+    "12",
+    "13",
+    "15"
    ],
-   "answer": 2,
+   "answer": 1,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -1227,11 +1227,11 @@
    "image": "images/lop1/kiem_dem/079.webp",
    "prompt": "Quả nào được ít bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f34c.webp"
    ],
-   "answer": 1,
+   "answer": 0,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -1239,53 +1239,7 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/080.webp",
-   "prompt": "Số bạn thích dưa hấu nhiều hơn số bạn thích quả táo là mấy bạn?",
-   "options": [
-    "1",
-    "3",
-    "5",
-    "6"
-   ],
-   "answer": 1,
-   "shuffle": false,
-   "explain": "11 - 8 = 3",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/081.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả lê?",
-   "options": [
-    "7",
-    "8",
-    "9",
-    "10"
-   ],
-   "answer": 0,
-   "shuffle": false,
-   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/082.webp",
-   "prompt": "Quả nào được nhiều bạn thích nhất?",
-   "options": [
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp"
-   ],
-   "answer": 0,
-   "grid": true,
-   "do_kho": 2,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/083.webp",
-   "prompt": "Số bạn thích quả dứa nhiều hơn số bạn thích dưa hấu là mấy bạn?",
+   "prompt": "Số bạn thích quả lê nhiều hơn số bạn thích quả táo là mấy bạn?",
    "options": [
     "1",
     "2",
@@ -1300,13 +1254,59 @@
   },
   {
    "type": "choice",
-   "image": "images/lop1/kiem_dem/084.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả lê?",
+   "image": "images/lop1/kiem_dem/081.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
    "options": [
-    "5",
+    "4",
     "6",
     "7",
-    "9"
+    "8"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/082.webp",
+   "prompt": "Quả nào được nhiều bạn thích nhất?",
+   "options": [
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f349.webp"
+   ],
+   "answer": 1,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/083.webp",
+   "prompt": "Số bạn thích quả cam nhiều hơn số bạn thích quả táo là mấy bạn?",
+   "options": [
+    "2",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "12 - 7 = 5",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/084.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích chùm nho?",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "7"
    ],
    "answer": 1,
    "shuffle": false,
@@ -1319,11 +1319,11 @@
    "image": "images/lop1/kiem_dem/085.webp",
    "prompt": "Quả nào được ít bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f350.webp"
    ],
-   "answer": 0,
+   "answer": 1,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -1331,7 +1331,7 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/086.webp",
-   "prompt": "Số bạn thích quả dứa nhiều hơn số bạn thích dưa hấu là mấy bạn?",
+   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích dưa hấu là mấy bạn?",
    "options": [
     "1",
     "2",
@@ -1340,19 +1340,19 @@
    ],
    "answer": 0,
    "shuffle": false,
-   "explain": "8 - 7 = 1",
+   "explain": "12 - 11 = 1",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/087.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả táo?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích dưa hấu?",
    "options": [
-    "1",
-    "2",
     "3",
-    "4"
+    "5",
+    "6",
+    "7"
    ],
    "answer": 1,
    "shuffle": false,
@@ -1365,9 +1365,9 @@
    "image": "images/lop1/kiem_dem/088.webp",
    "prompt": "Quả nào được nhiều bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f349.webp"
    ],
    "answer": 2,
    "grid": true,
@@ -1377,28 +1377,28 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/089.webp",
-   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích dưa hấu là mấy bạn?",
+   "prompt": "Số bạn thích dưa hấu nhiều hơn số bạn thích quả cam là mấy bạn?",
    "options": [
+    "1",
+    "3",
     "4",
-    "7",
-    "8",
-    "9"
+    "5"
    ],
    "answer": 1,
    "shuffle": false,
-   "explain": "11 - 4 = 7",
+   "explain": "11 - 8 = 3",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/090.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả dứa?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích chùm nho?",
    "options": [
-    "5",
-    "6",
-    "8",
-    "11"
+    "9",
+    "11",
+    "12",
+    "15"
    ],
    "answer": 2,
    "shuffle": false,
@@ -1411,11 +1411,11 @@
    "image": "images/lop1/kiem_dem/091.webp",
    "prompt": "Quả nào được ít bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f34a.webp"
    ],
-   "answer": 0,
+   "answer": 2,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -1423,30 +1423,30 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/092.webp",
-   "prompt": "Số bạn thích quả lê nhiều hơn số bạn thích quả táo là mấy bạn?",
+   "prompt": "Số bạn thích quả cam nhiều hơn số bạn thích quả dứa là mấy bạn?",
    "options": [
-    "1",
+    "2",
     "3",
     "4",
     "6"
    ],
    "answer": 1,
    "shuffle": false,
-   "explain": "12 - 9 = 3",
+   "explain": "11 - 8 = 3",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/093.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả lê?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích dưa hấu?",
    "options": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "10",
+    "11",
+    "12",
+    "14"
    ],
-   "answer": 2,
+   "answer": 1,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -1457,11 +1457,11 @@
    "image": "images/lop1/kiem_dem/094.webp",
    "prompt": "Quả nào được nhiều bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong2/00_1/26_hinh.webp",
-    "img:images/bip/tim_bong2/00_1/41_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp"
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f34c.webp"
    ],
-   "answer": 1,
+   "answer": 2,
    "grid": true,
    "do_kho": 2,
    "loai": "dem"
@@ -1469,7 +1469,23 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/095.webp",
-   "prompt": "Số bạn thích quả táo nhiều hơn số bạn thích dưa hấu là mấy bạn?",
+   "prompt": "Số bạn thích quả cam nhiều hơn số bạn thích quả táo là mấy bạn?",
+   "options": [
+    "1",
+    "4",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "9 - 5 = 4",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "image": "images/lop1/kiem_dem/096.webp",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích dưa hấu?",
    "options": [
     "1",
     "2",
@@ -1477,22 +1493,6 @@
     "4"
    ],
    "answer": 1,
-   "shuffle": false,
-   "explain": "9 - 7 = 2",
-   "do_kho": 3,
-   "loai": "dem"
-  },
-  {
-   "type": "choice",
-   "image": "images/lop1/kiem_dem/096.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả chuối?",
-   "options": [
-    "4",
-    "5",
-    "6",
-    "9"
-   ],
-   "answer": 2,
    "shuffle": false,
    "explain": "Mỗi bó 5 vạch (có vạch chéo) là 5 bạn.",
    "do_kho": 2,
@@ -1503,9 +1503,9 @@
    "image": "images/lop1/kiem_dem/097.webp",
    "prompt": "Quả nào được ít bạn thích nhất?",
    "options": [
-    "img:images/bip/tim_bong/noi_bong/02_hinh.webp",
-    "img:images/bip/tim_bong/noi_bong/05_hinh.webp",
-    "img:images/bip/tim_bong/do_an/00_hinh.webp"
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f34d.webp"
    ],
    "answer": 1,
    "grid": true,
@@ -1515,28 +1515,28 @@
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/098.webp",
-   "prompt": "Số bạn thích quả táo nhiều hơn số bạn thích quả lê là mấy bạn?",
+   "prompt": "Số bạn thích quả chuối nhiều hơn số bạn thích dưa hấu là mấy bạn?",
    "options": [
-    "1",
-    "2",
-    "3",
-    "4"
+    "6",
+    "8",
+    "9",
+    "11"
    ],
-   "answer": 0,
+   "answer": 1,
    "shuffle": false,
-   "explain": "9 - 8 = 1",
+   "explain": "11 - 3 = 8",
    "do_kho": 3,
    "loai": "dem"
   },
   {
    "type": "choice",
    "image": "images/lop1/kiem_dem/099.webp",
-   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả táo?",
+   "prompt": "Bảng kiểm đếm số bạn thích từng loại quả. Có mấy bạn thích quả dứa?",
    "options": [
-    "6",
     "7",
-    "8",
-    "9"
+    "9",
+    "10",
+    "12"
    ],
    "answer": 1,
    "shuffle": false,

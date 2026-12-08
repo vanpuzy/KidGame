@@ -33,9 +33,17 @@ class Audio {
   late final AudioPlayer _voice = AudioPlayer();
   late final AudioPlayer _sfx = AudioPlayer();
 
+  /// Longer jingles (intro, fanfare) play beside the short effects.
+  late final AudioPlayer _jingle = AudioPlayer();
+  late final AudioPlayer _music = AudioPlayer();
+
   Lang lang = Lang.vi;
   bool voiceOn = true;
   bool sfxOn = true;
+
+  /// Background music (assets/music, tool/gen_music.py). It needs the sound
+  /// effects on too, so one switch can make the app quiet.
+  bool musicOn = true;
 
   /// "Giọng bé con": a higher, child-like voice.
   bool cuteVoice = true;
@@ -173,6 +181,8 @@ class Audio {
       _tts.setCancelHandler(_quiet);
       _tts.setErrorHandler((_) => _quiet());
     } catch (_) {}
+    // The music steps back while the buddy talks.
+    speaking.addListener(_duck);
     _voice.onPlayerStateChanged.listen((st) {
       // [stop] quiets the buddy itself; a late "stopped" event must not cut
       // off the next line.
@@ -410,13 +420,116 @@ class Audio {
     } catch (_) {}
   }
 
-  /// correct · wrong · star · complete · tap
+  /// correct · correct2 · correct3 · wrong · star · tap · pop · boing ·
+  /// whoosh (short effects), intro · complete · combo · chest (jingles).
   Future<void> sfx(String name) async {
     if (!sfxOn) return;
+    final long = const {'intro', 'complete', 'combo', 'chest'}.contains(name);
+    final p = long ? _jingle : _sfx;
     try {
-      await _sfx.stop();
-      await _sfx.play(AssetSource('sfx/$name.wav'), volume: 0.7);
+      await p.stop();
+      await p.play(AssetSource('sfx/$name.wav'), volume: long ? 0.8 : 0.7);
     } catch (_) {}
+  }
+
+  static final _rng = Random();
+
+  /// One of the "right answer" jingles, so it does not get boring.
+  Future<void> sfxCorrect() => sfx(const ['correct', 'correct2', 'correct3'][_rng.nextInt(3)]);
+
+  // ---------------------------------------------------------------- music
+
+  static const _musicVolume = 0.22;
+  static const _duckedVolume = 0.05;
+
+  /// The tune the screen asks for ('home', 'lesson'), and the one playing.
+  String? _track;
+  String? _playing;
+
+  /// Asks for a background tune; null for silence.
+  Future<void> music(String? name) async {
+    _track = name;
+    await _applyMusic();
+  }
+
+  /// Settings changed: start or stop the music to match.
+  Future<void> refreshMusic() => _applyMusic();
+
+  Future<void> _applyMusic() async {
+    final want = musicOn && sfxOn ? _track : null;
+    if (want == _playing) return;
+    try {
+      if (want == null) {
+        _playing = null;
+        await _music.stop();
+        return;
+      }
+      _playing = want;
+      await _music.setReleaseMode(ReleaseMode.loop);
+      await _music.play(AssetSource('music/$want.wav'), volume: speaking.value ? _duckedVolume : _musicVolume);
+    } catch (_) {
+      // Browsers refuse to play before the first tap: [unlock] tries again.
+      _playing = null;
+    }
+  }
+
+  // ---------------------------------------------------------------- songs
+
+  late final AudioPlayer _song = AudioPlayer();
+
+  /// Sings a stage song (assets/songs, tool/gen_songs.py) once, with the
+  /// background music off. False when it could not start (sound off, or the
+  /// browser waits for a tap).
+  Future<bool> playSong(String asset) async {
+    if (!sfxOn) return false;
+    await music(null);
+    try {
+      await _song.stop();
+      await _song.setReleaseMode(ReleaseMode.stop);
+      await _song.play(AssetSource(asset), volume: 0.9);
+      return true;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  Future<void> pauseSong(bool pause) async {
+    try {
+      pause ? await _song.pause() : await _song.resume();
+    } catch (_) {}
+  }
+
+  Future<void> stopSong() async {
+    try {
+      await _song.stop();
+    } catch (_) {}
+  }
+
+  /// Where the song is, for the karaoke words; null if unknown.
+  Future<Duration?> songPosition() async {
+    try {
+      return await _song.getCurrentPosition();
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// Called on every tap: starts the music the browser held back.
+  void unlock() {
+    if (_track != null && _playing == null && musicOn && sfxOn) _applyMusic();
+  }
+
+  /// The app went to the background (or came back).
+  Future<void> pauseMusic(bool pause) async {
+    if (_playing == null) return;
+    try {
+      pause ? await _music.pause() : await _music.resume();
+    } catch (_) {}
+  }
+
+  void _duck() {
+    if (_playing == null) return;
+    _music.setVolume(speaking.value ? _duckedVolume : _musicVolume).catchError((_) {});
   }
 }
 

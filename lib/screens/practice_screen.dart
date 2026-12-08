@@ -9,6 +9,7 @@ import '../data/profile.dart';
 import '../models/game.dart';
 import '../state/app_state.dart';
 import '../theme.dart';
+import '../widgets/cartoon.dart';
 import '../widgets/pressable.dart';
 import 'lesson_screen.dart';
 
@@ -37,7 +38,7 @@ class PracticeScreen extends StatelessWidget {
     await loadGames(games);
     if (!context.mounted) return;
     Navigator.of(context).push(
-      MaterialPageRoute<void>(
+      CartoonRoute<void>(
         builder: (_) => LessonScreen(questions: buildMixedLesson(games, s.gen(Random())), color: color, title: title),
       ),
     );
@@ -50,8 +51,8 @@ class PracticeScreen extends StatelessWidget {
     final questions = buildKindLesson(kind, s.gen(Random()));
     if (questions.isEmpty) return;
     Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) => LessonScreen(questions: questions, color: AppColors.green, title: '${kind.icon} ${kind.name}'),
+      CartoonRoute<void>(
+        builder: (_) => LessonScreen(questions: questions, color: AppColors.green, title: '${kind.icon} ${kind.name}', skill: kind.id),
       ),
     );
   }

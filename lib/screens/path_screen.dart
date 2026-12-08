@@ -12,6 +12,8 @@ import '../services/piper/piper.dart';
 import '../state/app_state.dart';
 import '../theme.dart';
 import '../widgets/buddy.dart';
+import '../widgets/cartoon.dart';
+import '../widgets/scene.dart';
 import '../widgets/pressable.dart';
 import '../widgets/stats_bar.dart';
 import 'lesson_screen.dart';
@@ -55,41 +57,49 @@ class _PathScreenState extends State<PathScreen> {
         if (ctx != null) Scrollable.ensureVisible(ctx, duration: const Duration(milliseconds: 400));
       });
     }
-    return SingleChildScrollView(
-      controller: _scroll,
-      padding: const EdgeInsets.only(top: 16, bottom: 48),
-      child: MaxWidth(
-        width: 560,
-        child: Column(
-          children: [
-            if (s.lang == Lang.vi && s.voiceOn) const _VoiceBanner(),
-            for (var l = 0; l < allLevels.length; l++)
-              _LevelSection(
-                key: _keys[l],
-                index: l,
-                level: allLevels[l],
-                statusOf: (i) {
-                  final done = s.completed(allLevels[l].id);
-                  if (i < done) return NodeStatus.done;
-                  if (l < current) return NodeStatus.open;
-                  if (l == current && i == done) return NodeStatus.current;
-                  return NodeStatus.locked;
-                },
+    return CartoonScene(
+      child: SingleChildScrollView(
+        controller: _scroll,
+        padding: const EdgeInsets.only(top: 16, bottom: 140),
+        child: MaxWidth(
+          width: 560,
+          child: Column(
+            children: [
+              if (s.lang == Lang.vi && s.voiceOn) const _VoiceBanner(),
+              for (var l = 0; l < allLevels.length; l++)
+                _LevelSection(
+                  key: _keys[l],
+                  index: l,
+                  level: allLevels[l],
+                  onLocked: () {
+                    final ctx = current < allLevels.length ? _keys[current].currentContext : null;
+                    if (ctx != null) Scrollable.ensureVisible(ctx, duration: const Duration(milliseconds: 500));
+                  },
+                  statusOf: (i) {
+                    final done = s.completed(allLevels[l].id);
+                    if (i < done) return NodeStatus.done;
+                    if (l < current || s.openAll) return NodeStatus.open;
+                    if (l == current && i == done) return NodeStatus.current;
+                    return NodeStatus.locked;
+                  },
+                ),
+              Padding(
+                padding: const EdgeInsets.all(32),
+                child: Column(
+                  children: [
+                    const Text('🏆', style: TextStyle(fontSize: 64)),
+                    Text(
+                      current == allLevels.length
+                          ? 'Bé đã hoàn thành cả ${allGames.length} trò chơi! Siêu quá!'
+                          : 'Hoàn thành ${allLevels.length} cấp độ để nhận cúp!',
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.text),
+                    ),
+                  ],
+                ),
               ),
-            Padding(
-              padding: const EdgeInsets.all(32),
-              child: Column(
-                children: [
-                  const Text('🏆', style: TextStyle(fontSize: 64)),
-                  Text(
-                    current == allLevels.length ? 'Bé đã hoàn thành cả ${allGames.length} trò chơi! Siêu quá!' : 'Hoàn thành ${allLevels.length} cấp độ để nhận cúp!',
-                    textAlign: TextAlign.center,
-                    style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.textLight),
-                  ),
-                ],
-              ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );
@@ -125,8 +135,8 @@ class _VoiceBanner extends StatelessWidget {
                 web
                     ? '🔇 Trình duyệt này chưa có giọng tiếng Việt. Hãy mở app bằng Microsoft Edge để bé nghe đọc câu hỏi.'
                     : downloading
-                        ? '⬇️ Đang tải giọng đọc tiếng Việt… ${(st.progress * 100).round()}%'
-                        : '🔇 Máy chưa có giọng đọc tiếng Việt. Tải giọng miễn phí ($piperModelMb MB, chỉ 1 lần) để bé nghe đọc câu hỏi.',
+                    ? '⬇️ Đang tải giọng đọc tiếng Việt… ${(st.progress * 100).round()}%'
+                    : '🔇 Máy chưa có giọng đọc tiếng Việt. Tải giọng miễn phí ($piperModelMb MB, chỉ 1 lần) để bé nghe đọc câu hỏi.',
                 style: const TextStyle(fontWeight: FontWeight.w700),
               ),
               if (downloading) ...[
@@ -153,7 +163,8 @@ class _VoiceBanner extends StatelessWidget {
 }
 
 class _LevelSection extends StatelessWidget {
-  const _LevelSection({super.key, required this.index, required this.level, required this.statusOf});
+  const _LevelSection({super.key, required this.index, required this.level, required this.statusOf, this.onLocked});
+  final VoidCallback? onLocked;
   final int index;
   final LevelDef level;
   final NodeStatus Function(int) statusOf;
@@ -185,26 +196,35 @@ class _LevelSection extends StatelessWidget {
                       spacing: 8,
                       crossAxisAlignment: WrapCrossAlignment.center,
                       children: [
-                        Text('CẤP ĐỘ ${level.level}',
-                            style: TextStyle(color: Colors.white.withValues(alpha: 0.85), fontWeight: FontWeight.w800, fontSize: 13, letterSpacing: 1)),
+                        Text(
+                          'CẤP ĐỘ ${level.level}',
+                          style: TextStyle(color: Colors.white.withValues(alpha: 0.85), fontWeight: FontWeight.w800, fontSize: 13, letterSpacing: 1),
+                        ),
                         Container(
                           padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-                          decoration: BoxDecoration(
-                            color: Colors.white.withValues(alpha: 0.25),
-                            borderRadius: BorderRadius.circular(10),
+                          decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.25), borderRadius: BorderRadius.circular(10)),
+                          child: Text(
+                            AgeBand.forLevel(level.level).label,
+                            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 12),
                           ),
-                          child: Text(AgeBand.forLevel(level.level).label,
-                              style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 12)),
                         ),
                       ],
                     ),
                     const SizedBox(height: 2),
-                    Text(level.displayName, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 20)),
+                    Text(
+                      level.displayName,
+                      style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 20),
+                    ),
                     if (level.displayNote.isNotEmpty)
-                      Text(level.displayNote,
-                          style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontWeight: FontWeight.w700, fontSize: 13, fontStyle: FontStyle.italic)),
+                      Text(
+                        level.displayNote,
+                        style: TextStyle(color: Colors.white.withValues(alpha: 0.9), fontWeight: FontWeight.w700, fontSize: 13, fontStyle: FontStyle.italic),
+                      ),
                     const SizedBox(height: 2),
-                    Text(level.displaySkill, style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 13)),
+                    Text(
+                      level.displaySkill,
+                      style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600, fontSize: 13),
+                    ),
                   ],
                 ),
               ),
@@ -212,8 +232,10 @@ class _LevelSection extends StatelessWidget {
               Column(
                 children: [
                   const Text('⭐', style: TextStyle(fontSize: 26)),
-                  Text('$stars/${level.games.length * 3}',
-                      style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13)),
+                  Text(
+                    '$stars/${level.games.length * 3}',
+                    style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13),
+                  ),
                 ],
               ),
             ],
@@ -230,12 +252,7 @@ class _LevelSection extends StatelessWidget {
                     padding: const EdgeInsets.only(bottom: 14),
                     child: Transform.translate(
                       offset: Offset(_offsets[i % _offsets.length] * mirror, 0),
-                      child: _GameNode(
-                        level: level,
-                        index: i,
-                        status: statusOf(i),
-                        buddyOnRight: _offsets[i % _offsets.length] * mirror <= 0,
-                      ),
+                      child: _GameNode(level: level, index: i, status: statusOf(i), buddyOnRight: _offsets[i % _offsets.length] * mirror <= 0, onLocked: onLocked),
                     ),
                   ),
                   // A treasure chest halfway through and at the end of each level.
@@ -252,12 +269,7 @@ class _LevelSection extends StatelessWidget {
                 top: top,
                 right: side * mirror > 0 ? 24 : null,
                 left: side * mirror < 0 ? 24 : null,
-                child: _Bobbing(
-                  child: Text(
-                    allChapters[(index * 2 + (side > 0 ? 0 : 1)) % allChapters.length].icon,
-                    style: const TextStyle(fontSize: 64),
-                  ),
-                ),
+                child: _Bobbing(child: Text(allChapters[(index * 2 + (side > 0 ? 0 : 1)) % allChapters.length].icon, style: const TextStyle(fontSize: 64))),
               ),
           ],
         ),
@@ -268,10 +280,13 @@ class _LevelSection extends StatelessWidget {
 }
 
 class _GameNode extends StatelessWidget {
-  const _GameNode({required this.level, required this.index, required this.status, this.buddyOnRight = true});
+  const _GameNode({required this.level, required this.index, required this.status, this.buddyOnRight = true, this.onLocked});
   final LevelDef level;
   final int index;
   final NodeStatus status;
+
+  /// A locked game was tapped: show the one to play now.
+  final VoidCallback? onLocked;
 
   /// The buddy waits beside the next game, on the side with more room.
   final bool buddyOnRight;
@@ -306,10 +321,7 @@ class _GameNode extends StatelessWidget {
       child: done || stars > 0
           ? Row(
               mainAxisSize: MainAxisSize.min,
-              children: [
-                for (var k = 0; k < 3; k++)
-                  Text(k < stars ? '⭐' : '☆', style: TextStyle(fontSize: 16, color: k < stars ? null : AppColors.greyMid)),
-              ],
+              children: [for (var k = 0; k < 3; k++) Text(k < stars ? '⭐' : '☆', style: TextStyle(fontSize: 16, color: k < stars ? null : AppColors.greyMid))],
             )
           : null,
     );
@@ -328,8 +340,10 @@ class _GameNode extends StatelessWidget {
                 borderRadius: BorderRadius.circular(12),
                 border: Border.all(color: AppColors.grey, width: 2),
               ),
-              child: Text(level.level == 1 && index == 0 ? 'BẮT ĐẦU' : 'CHƠI TIẾP',
-                  style: TextStyle(color: level.color, fontWeight: FontWeight.w800, fontSize: 15)),
+              child: Text(
+                level.level == 1 && index == 0 ? 'BẮT ĐẦU' : 'CHƠI TIẾP',
+                style: TextStyle(color: level.color, fontWeight: FontWeight.w800, fontSize: 15),
+              ),
             ),
           ),
           const SizedBox(height: 8),
@@ -348,9 +362,7 @@ class _GameNode extends StatelessWidget {
                 bottom: -6,
                 left: buddyOnRight ? null : -78,
                 right: buddyOnRight ? -78 : null,
-                child: IgnorePointer(
-                  child: Buddy(kind: BuddyKind.byName(s.buddy), size: 66, wave: true, listenToVoice: false),
-                ),
+                child: IgnorePointer(child: Buddy(kind: BuddyKind.byName(s.buddy), size: 66, wave: true, listenToVoice: false)),
               ),
             ],
           ),
@@ -362,11 +374,16 @@ class _GameNode extends StatelessWidget {
 
   void _open(BuildContext context) {
     if (status == NodeStatus.locked) {
+      // The child cannot read yet: say it, and show the game to play now.
+      Audio.instance.say('Trò này còn đang khóa. Bé chơi trò đang sáng trước nhé!');
+      onLocked?.call();
       ScaffoldMessenger.of(context)
         ..hideCurrentSnackBar()
         ..showSnackBar(const SnackBar(
-          content: Text('🔒 Hãy chơi xong trò trước để mở khóa nhé!'),
-          duration: Duration(seconds: 2),
+          behavior: SnackBarBehavior.floating,
+          content: Text('🔒 Trò này còn khóa: chơi xong trò đang sáng để mở. Bố mẹ có thể mở tất cả trong Góc phụ huynh.',
+              style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700)),
+          duration: Duration(seconds: 4),
         ));
       return;
     }
@@ -398,33 +415,42 @@ class _GameNode extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(game.fullTitle, style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w800)),
-                          Text('${game.chapter.name} · Trò ${index + 1}/${level.games.length}',
-                              style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w600)),
+                          Text(
+                            game.fullTitle,
+                            style: const TextStyle(color: Colors.white, fontSize: 20, fontWeight: FontWeight.w800),
+                          ),
+                          Text(
+                            '${game.chapter.name} · Trò ${index + 1}/${level.games.length}',
+                            style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w600),
+                          ),
                         ],
                       ),
                     ),
                   ],
                 ),
                 const SizedBox(height: 12),
-                Text('🎮 ${game.mechanic}', style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w700)),
+                Text(
+                  '🎮 ${game.mechanic}',
+                  style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w700),
+                ),
                 if (game.example != null) ...[
                   const SizedBox(height: 8),
                   Container(
                     width: double.infinity,
                     padding: const EdgeInsets.all(10),
-                    decoration: BoxDecoration(
-                      color: Colors.white.withValues(alpha: 0.18),
-                      borderRadius: BorderRadius.circular(12),
+                    decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.18), borderRadius: BorderRadius.circular(12)),
+                    child: Text(
+                      '💡 Ví dụ: ${game.example}',
+                      style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w600),
                     ),
-                    child: Text('💡 Ví dụ: ${game.example}',
-                        style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.w600)),
                   ),
                 ],
                 if (stars > 0) ...[
                   const SizedBox(height: 6),
-                  Text('Kỷ lục: ${'⭐' * stars}${'☆' * (3 - stars)}',
-                      style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w700)),
+                  Text(
+                    'Kỷ lục: ${'⭐' * stars}${'☆' * (3 - stars)}',
+                    style: const TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w700),
+                  ),
                 ],
                 const SizedBox(height: 18),
                 ChunkyButton(
@@ -458,17 +484,19 @@ Future<void> startGame(BuildContext context, LevelDef level, int index) async {
   await loadGames([game]);
   if (!context.mounted) return;
   final questions = buildGameLesson(game, s.gen(Random()));
-  Navigator.of(context).push(MaterialPageRoute<void>(
-    builder: (_) => LessonScreen(
-      questions: questions,
-      color: level.color,
-      title: game.title,
-      levelId: level.id,
-      gameIndex: index,
-      gameCode: game.code,
-      replay: s.completed(level.id) > index,
+  Navigator.of(context).push(
+    CartoonRoute<void>(
+      builder: (_) => LessonScreen(
+        questions: questions,
+        color: level.color,
+        title: game.title,
+        levelId: level.id,
+        gameIndex: index,
+        gameCode: game.code,
+        replay: s.completed(level.id) > index,
+      ),
     ),
-  ));
+  );
 }
 
 /// Treasure chest on the path: opens once for a few gems.
@@ -513,8 +541,7 @@ class _Bobbing extends StatefulWidget {
 }
 
 class _BobbingState extends State<_Bobbing> with SingleTickerProviderStateMixin {
-  late final AnimationController _c =
-      AnimationController(vsync: this, duration: const Duration(milliseconds: 1100))..repeat(reverse: true);
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 1100))..repeat(reverse: true);
 
   @override
   void dispose() {
@@ -524,11 +551,8 @@ class _BobbingState extends State<_Bobbing> with SingleTickerProviderStateMixin 
 
   @override
   Widget build(BuildContext context) => AnimatedBuilder(
-        animation: _c,
-        builder: (context, child) => Transform.translate(
-          offset: Offset(0, -6 * Curves.easeInOut.transform(_c.value)),
-          child: child,
-        ),
-        child: widget.child,
-      );
+    animation: _c,
+    builder: (context, child) => Transform.translate(offset: Offset(0, -6 * Curves.easeInOut.transform(_c.value)), child: child),
+    child: widget.child,
+  );
 }

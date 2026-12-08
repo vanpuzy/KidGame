@@ -1,0 +1,375 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Câu hỏi sinh tự động từ kho hình emoji (lật thẻ, đèn pin, đếm, phân loại, sudoku, mê cung, ghép hình...).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L9_G14",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa gấu trúc tới chùm nho. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f43c.webp",
+   "goal": "img:images/own/hinh/1f347.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con gấu tới quả xoài. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f43b.webp",
+   "goal": "img:images/own/hinh/1f96d.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa khỉ đột tới súp lơ xanh. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f98d.webp",
+   "goal": "img:images/own/hinh/1f966.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con voi tới bánh donut. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f418.webp",
+   "goal": "img:images/own/hinh/1f369.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con chó tới mật ong. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f415.webp",
+   "goal": "img:images/own/hinh/1f36f.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con mèo tới quả cà tím. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f408.webp",
+   "goal": "img:images/own/hinh/1f346.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con mèo tới quả cam. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f408.webp",
+   "goal": "img:images/own/hinh/1f34a.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con vịt tới bánh donut. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f986.webp",
+   "goal": "img:images/own/hinh/1f369.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con kiến tới bánh mì. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f41c.webp",
+   "goal": "img:images/own/hinh/1f35e.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con tôm tới bắp ngô. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f990.webp",
+   "goal": "img:images/own/hinh/1f33d.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa rái cá tới kẹo mút. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f9a6.webp",
+   "goal": "img:images/own/hinh/1f36d.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con thỏ tới củ cà rốt. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f407.webp",
+   "goal": "img:images/own/hinh/1f955.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa châu chấu tới bánh mì. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f997.webp",
+   "goal": "img:images/own/hinh/1f35e.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa kỳ nhông tới kẹo mút. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f98e.webp",
+   "goal": "img:images/own/hinh/1f36d.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa cá sấu tới quả cam. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f40a.webp",
+   "goal": "img:images/own/hinh/1f34a.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con khỉ tới chùm nho. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f412.webp",
+   "goal": "img:images/own/hinh/1f347.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa bọ cánh cứng tới hạt dẻ. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1fab2.webp",
+   "goal": "img:images/own/hinh/1f330.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con ong tới sữa. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f41d.webp",
+   "goal": "img:images/own/hinh/1f95b.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa ngựa vằn tới khoai tây chiên. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f993.webp",
+   "goal": "img:images/own/hinh/1f35f.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa lạc đà tới dưa hấu. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f42a.webp",
+   "goal": "img:images/own/hinh/1f349.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con bò tới quả dưa chuột. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f404.webp",
+   "goal": "img:images/own/hinh/1f952.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con hổ tới quả đào. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f405.webp",
+   "goal": "img:images/own/hinh/1f351.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con lười tới quả đào. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f9a5.webp",
+   "goal": "img:images/own/hinh/1f351.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa cá heo tới cốc cà phê. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f42c.webp",
+   "goal": "img:images/own/hinh/2615.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con cừu tới bánh flan. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f411.webp",
+   "goal": "img:images/own/hinh/1f36e.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa tê giác tới quả cam. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f98f.webp",
+   "goal": "img:images/own/hinh/1f34a.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa chim cánh cụt tới quả cà tím. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f427.webp",
+   "goal": "img:images/own/hinh/1f346.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con khỉ tới mật ong. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f412.webp",
+   "goal": "img:images/own/hinh/1f36f.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa gấu koala tới cốc cà phê. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f428.webp",
+   "goal": "img:images/own/hinh/2615.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa cá voi tới xúc xích. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f40b.webp",
+   "goal": "img:images/own/hinh/1f32d.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa sư tử tới cơm nắm. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f981.webp",
+   "goal": "img:images/own/hinh/1f359.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con sóc tới bánh kem. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f43f.webp",
+   "goal": "img:images/own/hinh/1f370.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con cú tới bánh flan. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f989.webp",
+   "goal": "img:images/own/hinh/1f36e.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con ếch tới quả bí ngô. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f438.webp",
+   "goal": "img:images/own/hinh/1f383.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa đại bàng tới bánh sừng bò. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f985.webp",
+   "goal": "img:images/own/hinh/1f950.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa bọ cánh cứng tới kem ốc quế. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1fab2.webp",
+   "goal": "img:images/own/hinh/1f366.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa rái cá tới sữa. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f9a6.webp",
+   "goal": "img:images/own/hinh/1f95b.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con bướm tới quả anh đào. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f98b.webp",
+   "goal": "img:images/own/hinh/1f352.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa con mèo tới quả bơ. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f408.webp",
+   "goal": "img:images/own/hinh/1f951.webp",
+   "size": 6,
+   "do_kho": 2,
+   "loai": "me_cung"
+  },
+  {
+   "type": "maze",
+   "prompt": "Chạm từng ô để đưa hồng hạc tới bánh pizza. Không đi vào cây nhé!",
+   "walker": "img:images/own/hinh/1f9a9.webp",
+   "goal": "img:images/own/hinh/1f355.webp",
+   "size": 7,
+   "do_kho": 3,
+   "loai": "me_cung"
+  }
+ ]
+}

@@ -27,10 +27,18 @@ class _CounterViewState extends QuestionViewState<CounterView> {
   int get _used => _counts.fold(0, (a, b) => a + b);
   int? get _left => q.pool == null ? null : q.pool! - _used;
 
+  bool get _right =>
+      [for (var i = 0; i < q.plates.length; i++) !q.plates[i].editable || _counts[i] == q.plates[i].target].every((x) => x);
+
+  /// Right: graded at once. Not yet: the child may still be counting, so
+  /// wait until they stop tapping for a while.
+  @override
+  Duration get settle => _right ? const Duration(milliseconds: 700) : const Duration(seconds: 3);
+
   @override
   bool evaluate() {
     setState(() {});
-    return [for (var i = 0; i < q.plates.length; i++) !q.plates[i].editable || _counts[i] == q.plates[i].target].every((x) => x);
+    return _right;
   }
 
   void _change(int i, int d) {

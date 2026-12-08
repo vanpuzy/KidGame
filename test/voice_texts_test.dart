@@ -16,6 +16,7 @@ import 'package:game_kid/activities/coloring.dart';
 import 'package:game_kid/activities/tracing.dart';
 import 'package:game_kid/data/ages.dart';
 import 'package:game_kid/data/content_pack.dart';
+import 'package:game_kid/data/exam.dart';
 import 'package:game_kid/data/levels.dart';
 import 'package:game_kid/models/game.dart';
 import 'package:game_kid/services/audio.dart';
@@ -84,6 +85,26 @@ void main() {
       add(Lang.vi, coloringIntro(p));
       add(Lang.vi, p.vi);
     }
+    // Grade-1 review: the fixed tests, plus many draws of every kind.
+    void addExam(Iterable<ExamItem> items) {
+      for (final e in items) {
+        for (final t in speechTexts(e.question, Lang.vi)) {
+          add(Lang.vi, t);
+        }
+        if (e.question.explain != null) add(Lang.vi, e.question.explain!);
+      }
+    }
+    for (final level in ExamLevel.values) {
+      for (var n = 1; n <= examCount; n++) {
+        addExam(buildExam(level, n));
+      }
+    }
+    for (final t in examTypes) {
+      for (var seed = 0; seed < seeds; seed++) {
+        addExam(buildTypeReview(t, Random(seed)));
+      }
+    }
+    add(Lang.vi, 'Đúng rồi!');
     for (final s in traceSets) {
       for (final i in s.items) {
         add(Lang.vi, traceIntro(i));

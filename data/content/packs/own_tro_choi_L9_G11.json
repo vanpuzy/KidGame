@@ -1,0 +1,1054 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Câu hỏi sinh tự động từ kho hình emoji (lật thẻ, đèn pin, đếm, phân loại, sudoku, mê cung, ghép hình...).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L9_G11",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/000.webp",
+   "answer": [
+    "img:images/own/hinh/1f9e3.webp",
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/1f6b2.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/001.webp",
+   "answer": [
+    "img:images/own/hinh/1f355.webp",
+    "img:images/own/hinh/1f994.webp",
+    "img:images/own/hinh/1f966.webp",
+    "img:images/own/hinh/1f511.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/002.webp",
+   "answer": [
+    "img:images/own/hinh/1f99a.webp",
+    "img:images/own/hinh/1f990.webp",
+    "img:images/own/hinh/1f43b_200d_2744.webp",
+    "img:images/own/hinh/1f68c.webp",
+    "img:images/own/hinh/1fab4.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/003.webp",
+   "answer": [
+    "img:images/own/hinh/1f359.webp",
+    "img:images/own/hinh/1fab4.webp",
+    "img:images/own/hinh/2601.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/004.webp",
+   "answer": [
+    "img:images/own/hinh/1f412.webp",
+    "img:images/own/hinh/1f950.webp",
+    "img:images/own/hinh/1f98c.webp",
+    "img:images/own/hinh/1f344.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/005.webp",
+   "answer": [
+    "img:images/own/hinh/1f351.webp",
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/hinh/1f42c.webp",
+    "img:images/own/hinh/1f408.webp",
+    "img:images/own/hinh/1f414.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/006.webp",
+   "answer": [
+    "img:images/own/hinh/1f381.webp",
+    "img:images/own/hinh/1f422.webp",
+    "img:images/own/hinh/2601.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/007.webp",
+   "answer": [
+    "img:images/own/hinh/1f405.webp",
+    "img:images/own/hinh/1f341.webp",
+    "img:images/own/hinh/1f420.webp",
+    "img:images/own/hinh/1f980.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/008.webp",
+   "answer": [
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f457.webp",
+    "img:images/own/hinh/1f345.webp",
+    "img:images/own/hinh/1f9a9.webp",
+    "img:images/own/hinh/1f9a5.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/009.webp",
+   "answer": [
+    "img:images/own/hinh/1f411.webp",
+    "img:images/own/hinh/23f0.webp",
+    "img:images/own/hinh/1f680.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/010.webp",
+   "answer": [
+    "img:images/own/hinh/1f9e5.webp",
+    "img:images/own/hinh/1f680.webp",
+    "img:images/own/hinh/1f9c3.webp",
+    "img:images/own/hinh/1f990.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/011.webp",
+   "answer": [
+    "img:images/own/hinh/2702.webp",
+    "img:images/own/hinh/1f966.webp",
+    "img:images/own/hinh/1f9e5.webp",
+    "img:images/own/hinh/1f4da.webp",
+    "img:images/own/hinh/1f422.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/012.webp",
+   "answer": [
+    "img:images/own/hinh/1f334.webp",
+    "img:images/own/hinh/1f40d.webp",
+    "img:images/own/hinh/1f34b.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/013.webp",
+   "answer": [
+    "img:images/own/hinh/1f681.webp",
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/1fa71.webp",
+    "img:images/own/hinh/1f410.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/014.webp",
+   "answer": [
+    "img:images/own/hinh/1f3e0.webp",
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/1f9ad.webp",
+    "img:images/own/hinh/1f334.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/015.webp",
+   "answer": [
+    "img:images/own/hinh/1f6f4.webp",
+    "img:images/own/hinh/1f345.webp",
+    "img:images/own/hinh/1f966.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/016.webp",
+   "answer": [
+    "img:images/own/hinh/1f366.webp",
+    "img:images/own/hinh/1f330.webp",
+    "img:images/own/hinh/1f418.webp",
+    "img:images/own/hinh/1fab2.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/017.webp",
+   "answer": [
+    "img:images/own/hinh/1f952.webp",
+    "img:images/own/hinh/1f37f.webp",
+    "img:images/own/hinh/1f414.webp",
+    "img:images/own/hinh/1f35e.webp",
+    "img:images/own/hinh/1f9e6.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/018.webp",
+   "answer": [
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f68c.webp",
+    "img:images/own/hinh/1f98c.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/019.webp",
+   "answer": [
+    "img:images/own/hinh/26bd.webp",
+    "img:images/own/hinh/1f966.webp",
+    "img:images/own/hinh/1f40b.webp",
+    "img:images/own/hinh/1f34b.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/020.webp",
+   "answer": [
+    "img:images/own/hinh/1fa71.webp",
+    "img:images/own/hinh/1f9e2.webp",
+    "img:images/own/hinh/1f40e.webp",
+    "img:images/own/hinh/1f99a.webp",
+    "img:images/own/hinh/1f681.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/021.webp",
+   "answer": [
+    "img:images/own/hinh/1f99a.webp",
+    "img:images/own/hinh/1f408.webp",
+    "img:images/own/hinh/1f383.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/022.webp",
+   "answer": [
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f405.webp",
+    "img:images/own/hinh/1f401.webp",
+    "img:images/own/hinh/1fab4.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/023.webp",
+   "answer": [
+    "img:images/own/hinh/1f941.webp",
+    "img:images/own/hinh/1f53a.webp",
+    "img:images/own/hinh/1f41f.webp",
+    "img:images/own/hinh/1f36f.webp",
+    "img:images/own/hinh/1f9f8.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/024.webp",
+   "answer": [
+    "img:images/own/hinh/1f383.webp",
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/26bd.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/025.webp",
+   "answer": [
+    "img:images/own/hinh/1f456.webp",
+    "img:images/own/hinh/1fad1.webp",
+    "img:images/own/hinh/1f331.webp",
+    "img:images/own/hinh/1f41b.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/026.webp",
+   "answer": [
+    "img:images/own/hinh/1f308.webp",
+    "img:images/own/hinh/1f9f8.webp",
+    "img:images/own/hinh/1f98d.webp",
+    "img:images/own/hinh/2601.webp",
+    "img:images/own/hinh/1f405.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/027.webp",
+   "answer": [
+    "img:images/own/hinh/1fa86.webp",
+    "img:images/own/hinh/1f9e5.webp",
+    "img:images/own/hinh/1f37f.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/028.webp",
+   "answer": [
+    "img:images/own/hinh/1f995.webp",
+    "img:images/own/hinh/1f35f.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f966.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/029.webp",
+   "answer": [
+    "img:images/own/hinh/1f369.webp",
+    "img:images/own/hinh/1f36a.webp",
+    "img:images/own/hinh/1f68c.webp",
+    "img:images/own/hinh/1f41c.webp",
+    "img:images/own/hinh/1f347.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/030.webp",
+   "answer": [
+    "img:images/own/hinh/2708.webp",
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f9c3.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/031.webp",
+   "answer": [
+    "img:images/own/hinh/1f353.webp",
+    "img:images/own/hinh/1f40a.webp",
+    "img:images/own/hinh/1f95a.webp",
+    "img:images/own/hinh/1faa3.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/032.webp",
+   "answer": [
+    "img:images/own/hinh/1f9e4.webp",
+    "img:images/own/hinh/26bd.webp",
+    "img:images/own/hinh/270f.webp",
+    "img:images/own/hinh/1f9e3.webp",
+    "img:images/own/hinh/1f412.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/033.webp",
+   "answer": [
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/hinh/1f330.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/034.webp",
+   "answer": [
+    "img:images/own/hinh/270f.webp",
+    "img:images/own/hinh/1f993.webp",
+    "img:images/own/hinh/1f9ad.webp",
+    "img:images/own/hinh/1f455.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/035.webp",
+   "answer": [
+    "img:images/own/hinh/1f989.webp",
+    "img:images/own/hinh/1f985.webp",
+    "img:images/own/hinh/1f983.webp",
+    "img:images/own/hinh/1f354.webp",
+    "img:images/own/hinh/1f407.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/036.webp",
+   "answer": [
+    "img:images/own/hinh/1f40b.webp",
+    "img:images/own/hinh/1f993.webp",
+    "img:images/own/hinh/1f412.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/037.webp",
+   "answer": [
+    "img:images/own/hinh/1f438.webp",
+    "img:images/own/hinh/1f3e0.webp",
+    "img:images/own/hinh/1fa81.webp",
+    "img:images/own/hinh/1f98e.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/038.webp",
+   "answer": [
+    "img:images/own/hinh/1f36f.webp",
+    "img:images/own/hinh/1f455.webp",
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f330.webp",
+    "img:images/own/hinh/26bd.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/039.webp",
+   "answer": [
+    "img:images/own/hinh/1f428.webp",
+    "img:images/own/hinh/1f680.webp",
+    "img:images/own/hinh/1f334.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/040.webp",
+   "answer": [
+    "img:images/own/hinh/1f341.webp",
+    "img:images/own/hinh/1f40d.webp",
+    "img:images/own/hinh/1f941.webp",
+    "img:images/own/hinh/1f392.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/041.webp",
+   "answer": [
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/1f994.webp",
+    "img:images/own/hinh/1f455.webp",
+    "img:images/own/hinh/1fa80.webp",
+    "img:images/own/hinh/1f950.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/042.webp",
+   "answer": [
+    "img:images/own/hinh/1f35f.webp",
+    "img:images/own/hinh/1f990.webp",
+    "img:images/own/hinh/1f40a.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/043.webp",
+   "answer": [
+    "img:images/own/hinh/1f33d.webp",
+    "img:images/own/hinh/1f433.webp",
+    "img:images/own/hinh/1f454.webp",
+    "img:images/own/hinh/1f952.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/044.webp",
+   "answer": [
+    "img:images/own/hinh/1f337.webp",
+    "img:images/own/hinh/1f98a.webp",
+    "img:images/own/hinh/1f354.webp",
+    "img:images/own/hinh/2615.webp",
+    "img:images/own/hinh/1f341.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/045.webp",
+   "answer": [
+    "img:images/own/hinh/1f383.webp",
+    "img:images/own/hinh/23f0.webp",
+    "img:images/own/hinh/1f392.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/046.webp",
+   "answer": [
+    "img:images/own/hinh/1fab2.webp",
+    "img:images/own/hinh/1f419.webp",
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/hinh/1f454.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/047.webp",
+   "answer": [
+    "img:images/own/hinh/1f96d.webp",
+    "img:images/own/hinh/1f334.webp",
+    "img:images/own/hinh/1f40c.webp",
+    "img:images/own/hinh/1f98a.webp",
+    "img:images/own/hinh/1f43b.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/048.webp",
+   "answer": [
+    "img:images/own/hinh/1f428.webp",
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/2615.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/049.webp",
+   "answer": [
+    "img:images/own/hinh/1f6f4.webp",
+    "img:images/own/hinh/1fa86.webp",
+    "img:images/own/hinh/1f366.webp",
+    "img:images/own/hinh/1f99c.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/050.webp",
+   "answer": [
+    "img:images/own/hinh/1f43c.webp",
+    "img:images/own/hinh/2708.webp",
+    "img:images/own/hinh/1f955.webp",
+    "img:images/own/hinh/1f413.webp",
+    "img:images/own/hinh/1f439.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/051.webp",
+   "answer": [
+    "img:images/own/hinh/1f95b.webp",
+    "img:images/own/hinh/1f9e5.webp",
+    "img:images/own/hinh/1f41b.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/052.webp",
+   "answer": [
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1f370.webp",
+    "img:images/own/hinh/1f9c0.webp",
+    "img:images/own/hinh/1f680.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/053.webp",
+   "answer": [
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/1f9e3.webp",
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/hinh/1f41f.webp",
+    "img:images/own/hinh/1f454.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/054.webp",
+   "answer": [
+    "img:images/own/hinh/1f352.webp",
+    "img:images/own/hinh/2601.webp",
+    "img:images/own/hinh/1f9ad.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/055.webp",
+   "answer": [
+    "img:images/own/hinh/1f987.webp",
+    "img:images/own/hinh/1f993.webp",
+    "img:images/own/hinh/1f42a.webp",
+    "img:images/own/hinh/1fa81.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/056.webp",
+   "answer": [
+    "img:images/own/hinh/1f337.webp",
+    "img:images/own/hinh/1f9e6.webp",
+    "img:images/own/hinh/1f9a5.webp",
+    "img:images/own/hinh/1f345.webp",
+    "img:images/own/hinh/1f9e4.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/057.webp",
+   "answer": [
+    "img:images/own/hinh/1fa71.webp",
+    "img:images/own/hinh/1f401.webp",
+    "img:images/own/hinh/1f345.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/058.webp",
+   "answer": [
+    "img:images/own/hinh/1f43a.webp",
+    "img:images/own/hinh/1f36d.webp",
+    "img:images/own/hinh/1f343.webp",
+    "img:images/own/hinh/1f9c0.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/059.webp",
+   "answer": [
+    "img:images/own/hinh/1f352.webp",
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f9c1.webp",
+    "img:images/own/hinh/1f986.webp",
+    "img:images/own/hinh/1f98b.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/060.webp",
+   "answer": [
+    "img:images/own/hinh/1f408.webp",
+    "img:images/own/hinh/1f40b.webp",
+    "img:images/own/hinh/1f370.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/061.webp",
+   "answer": [
+    "img:images/own/hinh/1f439.webp",
+    "img:images/own/hinh/1f354.webp",
+    "img:images/own/hinh/2702.webp",
+    "img:images/own/hinh/1f989.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/062.webp",
+   "answer": [
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f370.webp",
+    "img:images/own/hinh/1f985.webp",
+    "img:images/own/hinh/1f36f.webp",
+    "img:images/own/hinh/1f454.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/063.webp",
+   "answer": [
+    "img:images/own/hinh/1f998.webp",
+    "img:images/own/hinh/1f36a.webp",
+    "img:images/own/hinh/1f985.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/064.webp",
+   "answer": [
+    "img:images/own/hinh/1f952.webp",
+    "img:images/own/hinh/1f33b.webp",
+    "img:images/own/hinh/1fad6.webp",
+    "img:images/own/hinh/1f34a.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/065.webp",
+   "answer": [
+    "img:images/own/hinh/1f392.webp",
+    "img:images/own/hinh/1f41d.webp",
+    "img:images/own/hinh/1f41f.webp",
+    "img:images/own/hinh/1f33d.webp",
+    "img:images/own/hinh/1f981.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/066.webp",
+   "answer": [
+    "img:images/own/hinh/1f456.webp",
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/1f404.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/067.webp",
+   "answer": [
+    "img:images/own/hinh/1f34b.webp",
+    "img:images/own/hinh/1f96d.webp",
+    "img:images/own/hinh/1f40b.webp",
+    "img:images/own/hinh/1f413.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/068.webp",
+   "answer": [
+    "img:images/own/hinh/1f359.webp",
+    "img:images/own/hinh/1f413.webp",
+    "img:images/own/hinh/1f353.webp",
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f98c.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/069.webp",
+   "answer": [
+    "img:images/own/hinh/1fab2.webp",
+    "img:images/own/hinh/1f370.webp",
+    "img:images/own/hinh/1f69c.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/070.webp",
+   "answer": [
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/hinh/1f96d.webp",
+    "img:images/own/hinh/1f9a5.webp",
+    "img:images/own/hinh/23f0.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/071.webp",
+   "answer": [
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f9e4.webp",
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/hinh/1f405.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/072.webp",
+   "answer": [
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/1f335.webp",
+    "img:images/own/hinh/1f359.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/073.webp",
+   "answer": [
+    "img:images/own/hinh/1f680.webp",
+    "img:images/own/hinh/1f344.webp",
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/hinh/1f454.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/074.webp",
+   "answer": [
+    "img:images/own/hinh/1f412.webp",
+    "img:images/own/hinh/1f3eb.webp",
+    "img:images/own/hinh/1f418.webp",
+    "img:images/own/hinh/1f369.webp",
+    "img:images/own/hinh/1f9f8.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/075.webp",
+   "answer": [
+    "img:images/own/hinh/1f980.webp",
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f347.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/076.webp",
+   "answer": [
+    "img:images/own/hinh/1f98f.webp",
+    "img:images/own/hinh/1f98a.webp",
+    "img:images/own/hinh/1f369.webp",
+    "img:images/own/hinh/1f428.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/077.webp",
+   "answer": [
+    "img:images/own/hinh/1f419.webp",
+    "img:images/own/hinh/1f41e.webp",
+    "img:images/own/hinh/270f.webp",
+    "img:images/own/hinh/1f9e4.webp",
+    "img:images/own/hinh/1f330.webp"
+   ],
+   "do_kho": 3,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/078.webp",
+   "answer": [
+    "img:images/own/hinh/1f9c3.webp",
+    "img:images/own/hinh/1f697.webp",
+    "img:images/own/hinh/1f359.webp"
+   ],
+   "do_kho": 1,
+   "loai": "theo_mau"
+  },
+  {
+   "type": "arrange",
+   "prompt": "Xếp các hình theo đúng thứ tự như mẫu",
+   "image": "images/own/tro_choi/mau/079.webp",
+   "answer": [
+    "img:images/own/hinh/1f462.webp",
+    "img:images/own/hinh/1f43c.webp",
+    "img:images/own/hinh/1f9e3.webp",
+    "img:images/own/hinh/1f410.webp"
+   ],
+   "do_kho": 2,
+   "loai": "theo_mau"
+  }
+ ]
+}

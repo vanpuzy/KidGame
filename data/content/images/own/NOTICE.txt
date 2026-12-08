@@ -1,0 +1,13 @@
+Hình trong thư mục này
+
+hinh/ và các hình suy ra từ đó (bóng, nửa hình, mảnh ghép, tranh đếm, đèn pin...):
+  Noto Emoji, Copyright 2013 Google LLC
+  https://github.com/googlefonts/noto-emoji
+  Licensed under the Apache License, Version 2.0
+  https://www.apache.org/licenses/LICENSE-2.0
+  Đã chỉnh sửa: cắt viền, thu nhỏ, đổi màu thành bóng, cắt mảnh, ghép thành tranh.
+
+mau_sac/vat/, mau_sac/hinh/ và khung, dấu ?: vẽ bằng code (tool/own/colorgames.py, tool/own/build.py).
+Chữ trong hình: font Nunito (SIL Open Font License 1.1, assets/fonts/OFL.txt).
+
+Tạo lại: .venv-tools/Scripts/python tool/own/library.py && .venv-tools/Scripts/python tool/own/build.py

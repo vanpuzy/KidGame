@@ -1,0 +1,2776 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Ghép nửa hình",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Hình emoji cắt đôi theo chiều dọc.",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L1_G04",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/000_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/000_phai.webp",
+    "img:images/own/nua_hinh/004_phai.webp",
+    "img:images/own/nua_hinh/037_phai.webp",
+    "img:images/own/nua_hinh/025_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con ong.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/001_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/001_phai.webp",
+    "img:images/own/nua_hinh/010_phai.webp",
+    "img:images/own/nua_hinh/016_phai.webp",
+    "img:images/own/nua_hinh/031_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con mèo.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/002_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/002_phai.webp",
+    "img:images/own/nua_hinh/122_phai.webp",
+    "img:images/own/nua_hinh/082_phai.webp",
+    "img:images/own/nua_hinh/105_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con voi.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/003_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/003_phai.webp",
+    "img:images/own/nua_hinh/034_phai.webp",
+    "img:images/own/nua_hinh/040_phai.webp",
+    "img:images/own/nua_hinh/025_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành chim cánh cụt.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/004_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/004_phai.webp",
+    "img:images/own/nua_hinh/010_phai.webp",
+    "img:images/own/nua_hinh/013_phai.webp",
+    "img:images/own/nua_hinh/000_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con hổ.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/005_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/005_phai.webp",
+    "img:images/own/nua_hinh/074_phai.webp",
+    "img:images/own/nua_hinh/063_phai.webp",
+    "img:images/own/nua_hinh/117_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con gà.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/006_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/006_phai.webp",
+    "img:images/own/nua_hinh/105_phai.webp",
+    "img:images/own/nua_hinh/125_phai.webp",
+    "img:images/own/nua_hinh/118_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con ếch.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/007_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/007_phai.webp",
+    "img:images/own/nua_hinh/111_phai.webp",
+    "img:images/own/nua_hinh/100_phai.webp",
+    "img:images/own/nua_hinh/085_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con thỏ.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/008_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/008_phai.webp",
+    "img:images/own/nua_hinh/097_phai.webp",
+    "img:images/own/nua_hinh/121_phai.webp",
+    "img:images/own/nua_hinh/122_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con cú.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/009_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/009_phai.webp",
+    "img:images/own/nua_hinh/022_phai.webp",
+    "img:images/own/nua_hinh/043_phai.webp",
+    "img:images/own/nua_hinh/019_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con rùa.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/010_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/010_phai.webp",
+    "img:images/own/nua_hinh/122_phai.webp",
+    "img:images/own/nua_hinh/071_phai.webp",
+    "img:images/own/nua_hinh/049_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con rắn.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/011_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/011_phai.webp",
+    "img:images/own/nua_hinh/103_phai.webp",
+    "img:images/own/nua_hinh/054_phai.webp",
+    "img:images/own/nua_hinh/081_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành ốc sên.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/012_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/012_phai.webp",
+    "img:images/own/nua_hinh/067_phai.webp",
+    "img:images/own/nua_hinh/114_phai.webp",
+    "img:images/own/nua_hinh/112_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành gấu trúc.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/013_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/013_phai.webp",
+    "img:images/own/nua_hinh/051_phai.webp",
+    "img:images/own/nua_hinh/072_phai.webp",
+    "img:images/own/nua_hinh/089_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con ngựa.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/014_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/014_phai.webp",
+    "img:images/own/nua_hinh/017_phai.webp",
+    "img:images/own/nua_hinh/035_phai.webp",
+    "img:images/own/nua_hinh/033_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con cừu.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/015_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/015_phai.webp",
+    "img:images/own/nua_hinh/090_phai.webp",
+    "img:images/own/nua_hinh/065_phai.webp",
+    "img:images/own/nua_hinh/121_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con khỉ.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/016_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/016_phai.webp",
+    "img:images/own/nua_hinh/049_phai.webp",
+    "img:images/own/nua_hinh/106_phai.webp",
+    "img:images/own/nua_hinh/054_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con chuột.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/017_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/017_phai.webp",
+    "img:images/own/nua_hinh/010_phai.webp",
+    "img:images/own/nua_hinh/007_phai.webp",
+    "img:images/own/nua_hinh/018_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cá heo.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/018_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/018_phai.webp",
+    "img:images/own/nua_hinh/027_phai.webp",
+    "img:images/own/nua_hinh/004_phai.webp",
+    "img:images/own/nua_hinh/028_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con bò.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/019_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/019_phai.webp",
+    "img:images/own/nua_hinh/026_phai.webp",
+    "img:images/own/nua_hinh/031_phai.webp",
+    "img:images/own/nua_hinh/013_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con cua.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/020_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/020_phai.webp",
+    "img:images/own/nua_hinh/089_phai.webp",
+    "img:images/own/nua_hinh/059_phai.webp",
+    "img:images/own/nua_hinh/077_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành kỳ nhông.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/021_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/021_phai.webp",
+    "img:images/own/nua_hinh/080_phai.webp",
+    "img:images/own/nua_hinh/082_phai.webp",
+    "img:images/own/nua_hinh/107_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành sư tử.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/022_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/022_phai.webp",
+    "img:images/own/nua_hinh/124_phai.webp",
+    "img:images/own/nua_hinh/085_phai.webp",
+    "img:images/own/nua_hinh/107_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con dơi.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/023_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/023_phai.webp",
+    "img:images/own/nua_hinh/004_phai.webp",
+    "img:images/own/nua_hinh/019_phai.webp",
+    "img:images/own/nua_hinh/035_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con cáo.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/024_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/024_phai.webp",
+    "img:images/own/nua_hinh/122_phai.webp",
+    "img:images/own/nua_hinh/107_phai.webp",
+    "img:images/own/nua_hinh/118_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con hươu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/025_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/025_phai.webp",
+    "img:images/own/nua_hinh/008_phai.webp",
+    "img:images/own/nua_hinh/047_phai.webp",
+    "img:images/own/nua_hinh/026_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành hà mã.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/026_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/026_phai.webp",
+    "img:images/own/nua_hinh/018_phai.webp",
+    "img:images/own/nua_hinh/040_phai.webp",
+    "img:images/own/nua_hinh/012_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành hải cẩu.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/027_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/027_phai.webp",
+    "img:images/own/nua_hinh/067_phai.webp",
+    "img:images/own/nua_hinh/110_phai.webp",
+    "img:images/own/nua_hinh/061_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con nhím.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/028_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/028_phai.webp",
+    "img:images/own/nua_hinh/003_phai.webp",
+    "img:images/own/nua_hinh/038_phai.webp",
+    "img:images/own/nua_hinh/012_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con sóc.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/029_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/029_phai.webp",
+    "img:images/own/nua_hinh/118_phai.webp",
+    "img:images/own/nua_hinh/056_phai.webp",
+    "img:images/own/nua_hinh/124_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con bướm.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/030_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/030_phai.webp",
+    "img:images/own/nua_hinh/025_phai.webp",
+    "img:images/own/nua_hinh/037_phai.webp",
+    "img:images/own/nua_hinh/045_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành sâu xanh.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/031_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/031_phai.webp",
+    "img:images/own/nua_hinh/110_phai.webp",
+    "img:images/own/nua_hinh/108_phai.webp",
+    "img:images/own/nua_hinh/070_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành vẹt.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/032_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/032_phai.webp",
+    "img:images/own/nua_hinh/035_phai.webp",
+    "img:images/own/nua_hinh/003_phai.webp",
+    "img:images/own/nua_hinh/012_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành đại bàng.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/033_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/033_phai.webp",
+    "img:images/own/nua_hinh/110_phai.webp",
+    "img:images/own/nua_hinh/100_phai.webp",
+    "img:images/own/nua_hinh/055_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con vịt.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/034_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/034_phai.webp",
+    "img:images/own/nua_hinh/087_phai.webp",
+    "img:images/own/nua_hinh/094_phai.webp",
+    "img:images/own/nua_hinh/048_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con sói.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/035_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/035_phai.webp",
+    "img:images/own/nua_hinh/112_phai.webp",
+    "img:images/own/nua_hinh/076_phai.webp",
+    "img:images/own/nua_hinh/124_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành châu chấu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/036_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/036_phai.webp",
+    "img:images/own/nua_hinh/043_phai.webp",
+    "img:images/own/nua_hinh/047_phai.webp",
+    "img:images/own/nua_hinh/027_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con lợn.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/037_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/037_phai.webp",
+    "img:images/own/nua_hinh/004_phai.webp",
+    "img:images/own/nua_hinh/035_phai.webp",
+    "img:images/own/nua_hinh/025_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con kiến.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/038_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/038_phai.webp",
+    "img:images/own/nua_hinh/035_phai.webp",
+    "img:images/own/nua_hinh/047_phai.webp",
+    "img:images/own/nua_hinh/043_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bạch tuộc.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/039_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/039_phai.webp",
+    "img:images/own/nua_hinh/084_phai.webp",
+    "img:images/own/nua_hinh/100_phai.webp",
+    "img:images/own/nua_hinh/058_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành tê giác.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/040_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/040_phai.webp",
+    "img:images/own/nua_hinh/052_phai.webp",
+    "img:images/own/nua_hinh/092_phai.webp",
+    "img:images/own/nua_hinh/076_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con dê.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/041_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/041_phai.webp",
+    "img:images/own/nua_hinh/008_phai.webp",
+    "img:images/own/nua_hinh/026_phai.webp",
+    "img:images/own/nua_hinh/029_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con chó.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/042_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/042_phai.webp",
+    "img:images/own/nua_hinh/047_phai.webp",
+    "img:images/own/nua_hinh/039_phai.webp",
+    "img:images/own/nua_hinh/030_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành lạc đà.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/043_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/043_phai.webp",
+    "img:images/own/nua_hinh/017_phai.webp",
+    "img:images/own/nua_hinh/045_phai.webp",
+    "img:images/own/nua_hinh/040_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con tôm.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/044_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/044_phai.webp",
+    "img:images/own/nua_hinh/124_phai.webp",
+    "img:images/own/nua_hinh/075_phai.webp",
+    "img:images/own/nua_hinh/106_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành hồng hạc.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/045_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/045_phai.webp",
+    "img:images/own/nua_hinh/020_phai.webp",
+    "img:images/own/nua_hinh/025_phai.webp",
+    "img:images/own/nua_hinh/030_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành khủng long.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/046_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/046_phai.webp",
+    "img:images/own/nua_hinh/085_phai.webp",
+    "img:images/own/nua_hinh/065_phai.webp",
+    "img:images/own/nua_hinh/105_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con lười.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/047_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/047_phai.webp",
+    "img:images/own/nua_hinh/086_phai.webp",
+    "img:images/own/nua_hinh/065_phai.webp",
+    "img:images/own/nua_hinh/064_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành thiên nga.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/048_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/048_phai.webp",
+    "img:images/own/nua_hinh/073_phai.webp",
+    "img:images/own/nua_hinh/078_phai.webp",
+    "img:images/own/nua_hinh/050_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả cà chua.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/049_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/049_phai.webp",
+    "img:images/own/nua_hinh/068_phai.webp",
+    "img:images/own/nua_hinh/079_phai.webp",
+    "img:images/own/nua_hinh/066_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả táo.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/050_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/050_phai.webp",
+    "img:images/own/nua_hinh/039_phai.webp",
+    "img:images/own/nua_hinh/093_phai.webp",
+    "img:images/own/nua_hinh/005_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành dưa hấu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/051_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/051_phai.webp",
+    "img:images/own/nua_hinh/100_phai.webp",
+    "img:images/own/nua_hinh/000_phai.webp",
+    "img:images/own/nua_hinh/020_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành khoai tây chiên.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/052_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/052_phai.webp",
+    "img:images/own/nua_hinh/060_phai.webp",
+    "img:images/own/nua_hinh/059_phai.webp",
+    "img:images/own/nua_hinh/068_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bánh cupcake.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/053_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/053_phai.webp",
+    "img:images/own/nua_hinh/101_phai.webp",
+    "img:images/own/nua_hinh/032_phai.webp",
+    "img:images/own/nua_hinh/050_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cây nấm.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/054_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/054_phai.webp",
+    "img:images/own/nua_hinh/023_phai.webp",
+    "img:images/own/nua_hinh/120_phai.webp",
+    "img:images/own/nua_hinh/000_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả chuối.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/055_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/055_phai.webp",
+    "img:images/own/nua_hinh/080_phai.webp",
+    "img:images/own/nua_hinh/073_phai.webp",
+    "img:images/own/nua_hinh/069_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả cam.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/056_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/056_phai.webp",
+    "img:images/own/nua_hinh/057_phai.webp",
+    "img:images/own/nua_hinh/069_phai.webp",
+    "img:images/own/nua_hinh/074_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả dứa.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/057_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/057_phai.webp",
+    "img:images/own/nua_hinh/004_phai.webp",
+    "img:images/own/nua_hinh/018_phai.webp",
+    "img:images/own/nua_hinh/122_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bánh mì.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/058_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/058_phai.webp",
+    "img:images/own/nua_hinh/047_phai.webp",
+    "img:images/own/nua_hinh/090_phai.webp",
+    "img:images/own/nua_hinh/091_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành phô mai.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/059_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/059_phai.webp",
+    "img:images/own/nua_hinh/043_phai.webp",
+    "img:images/own/nua_hinh/105_phai.webp",
+    "img:images/own/nua_hinh/017_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bánh donut.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/060_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/060_phai.webp",
+    "img:images/own/nua_hinh/056_phai.webp",
+    "img:images/own/nua_hinh/062_phai.webp",
+    "img:images/own/nua_hinh/072_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bánh hamburger.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/061_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/061_phai.webp",
+    "img:images/own/nua_hinh/081_phai.webp",
+    "img:images/own/nua_hinh/092_phai.webp",
+    "img:images/own/nua_hinh/095_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bánh pizza.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/062_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/062_phai.webp",
+    "img:images/own/nua_hinh/120_phai.webp",
+    "img:images/own/nua_hinh/028_phai.webp",
+    "img:images/own/nua_hinh/106_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bánh quy.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/063_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/063_phai.webp",
+    "img:images/own/nua_hinh/125_phai.webp",
+    "img:images/own/nua_hinh/042_phai.webp",
+    "img:images/own/nua_hinh/107_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành xúc xích.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/064_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/064_phai.webp",
+    "img:images/own/nua_hinh/096_phai.webp",
+    "img:images/own/nua_hinh/009_phai.webp",
+    "img:images/own/nua_hinh/093_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bỏng ngô.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/065_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/065_phai.webp",
+    "img:images/own/nua_hinh/072_phai.webp",
+    "img:images/own/nua_hinh/076_phai.webp",
+    "img:images/own/nua_hinh/062_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bánh flan.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/066_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/066_phai.webp",
+    "img:images/own/nua_hinh/016_phai.webp",
+    "img:images/own/nua_hinh/014_phai.webp",
+    "img:images/own/nua_hinh/125_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành sữa.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/067_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/067_phai.webp",
+    "img:images/own/nua_hinh/076_phai.webp",
+    "img:images/own/nua_hinh/078_phai.webp",
+    "img:images/own/nua_hinh/068_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả lê.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/068_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/068_phai.webp",
+    "img:images/own/nua_hinh/066_phai.webp",
+    "img:images/own/nua_hinh/069_phai.webp",
+    "img:images/own/nua_hinh/052_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành hạt dẻ.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/069_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/069_phai.webp",
+    "img:images/own/nua_hinh/034_phai.webp",
+    "img:images/own/nua_hinh/040_phai.webp",
+    "img:images/own/nua_hinh/044_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành chùm nho.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/070_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/070_phai.webp",
+    "img:images/own/nua_hinh/004_phai.webp",
+    "img:images/own/nua_hinh/020_phai.webp",
+    "img:images/own/nua_hinh/089_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành kẹo mút.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/071_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/071_phai.webp",
+    "img:images/own/nua_hinh/067_phai.webp",
+    "img:images/own/nua_hinh/066_phai.webp",
+    "img:images/own/nua_hinh/079_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành ớt chuông.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/072_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/072_phai.webp",
+    "img:images/own/nua_hinh/118_phai.webp",
+    "img:images/own/nua_hinh/108_phai.webp",
+    "img:images/own/nua_hinh/113_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả anh đào.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/073_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/073_phai.webp",
+    "img:images/own/nua_hinh/087_phai.webp",
+    "img:images/own/nua_hinh/114_phai.webp",
+    "img:images/own/nua_hinh/109_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả trứng.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/074_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/074_phai.webp",
+    "img:images/own/nua_hinh/065_phai.webp",
+    "img:images/own/nua_hinh/072_phai.webp",
+    "img:images/own/nua_hinh/080_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả chanh.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/075_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/075_phai.webp",
+    "img:images/own/nua_hinh/062_phai.webp",
+    "img:images/own/nua_hinh/058_phai.webp",
+    "img:images/own/nua_hinh/080_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả dừa.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/076_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/076_phai.webp",
+    "img:images/own/nua_hinh/036_phai.webp",
+    "img:images/own/nua_hinh/013_phai.webp",
+    "img:images/own/nua_hinh/000_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả bơ.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/077_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/077_phai.webp",
+    "img:images/own/nua_hinh/066_phai.webp",
+    "img:images/own/nua_hinh/051_phai.webp",
+    "img:images/own/nua_hinh/061_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả xoài.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/078_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/078_phai.webp",
+    "img:images/own/nua_hinh/099_phai.webp",
+    "img:images/own/nua_hinh/102_phai.webp",
+    "img:images/own/nua_hinh/019_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bánh kem.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/079_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/079_phai.webp",
+    "img:images/own/nua_hinh/013_phai.webp",
+    "img:images/own/nua_hinh/026_phai.webp",
+    "img:images/own/nua_hinh/104_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cơm nắm.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/080_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/080_phai.webp",
+    "img:images/own/nua_hinh/069_phai.webp",
+    "img:images/own/nua_hinh/076_phai.webp",
+    "img:images/own/nua_hinh/075_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành hộp nước quả.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/081_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/081_phai.webp",
+    "img:images/own/nua_hinh/091_phai.webp",
+    "img:images/own/nua_hinh/088_phai.webp",
+    "img:images/own/nua_hinh/095_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cái ô.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/082_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/082_phai.webp",
+    "img:images/own/nua_hinh/121_phai.webp",
+    "img:images/own/nua_hinh/041_phai.webp",
+    "img:images/own/nua_hinh/039_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành váy.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/083_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/083_phai.webp",
+    "img:images/own/nua_hinh/026_phai.webp",
+    "img:images/own/nua_hinh/111_phai.webp",
+    "img:images/own/nua_hinh/125_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành mũ.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/084_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/084_phai.webp",
+    "img:images/own/nua_hinh/092_phai.webp",
+    "img:images/own/nua_hinh/081_phai.webp",
+    "img:images/own/nua_hinh/085_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quần.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/085_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/085_phai.webp",
+    "img:images/own/nua_hinh/089_phai.webp",
+    "img:images/own/nua_hinh/093_phai.webp",
+    "img:images/own/nua_hinh/087_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành đôi ủng.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/086_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/086_phai.webp",
+    "img:images/own/nua_hinh/074_phai.webp",
+    "img:images/own/nua_hinh/120_phai.webp",
+    "img:images/own/nua_hinh/021_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành áo khoác.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/087_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/087_phai.webp",
+    "img:images/own/nua_hinh/083_phai.webp",
+    "img:images/own/nua_hinh/092_phai.webp",
+    "img:images/own/nua_hinh/089_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành áo phông.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/088_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/088_phai.webp",
+    "img:images/own/nua_hinh/104_phai.webp",
+    "img:images/own/nua_hinh/027_phai.webp",
+    "img:images/own/nua_hinh/005_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành áo gile.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/089_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/089_phai.webp",
+    "img:images/own/nua_hinh/083_phai.webp",
+    "img:images/own/nua_hinh/097_phai.webp",
+    "img:images/own/nua_hinh/093_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành găng tay.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/090_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/090_phai.webp",
+    "img:images/own/nua_hinh/118_phai.webp",
+    "img:images/own/nua_hinh/067_phai.webp",
+    "img:images/own/nua_hinh/121_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành áo sơ mi.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/091_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/091_phai.webp",
+    "img:images/own/nua_hinh/093_phai.webp",
+    "img:images/own/nua_hinh/094_phai.webp",
+    "img:images/own/nua_hinh/092_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quần đùi.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/092_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/092_phai.webp",
+    "img:images/own/nua_hinh/091_phai.webp",
+    "img:images/own/nua_hinh/086_phai.webp",
+    "img:images/own/nua_hinh/090_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành đôi tất.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/093_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/093_phai.webp",
+    "img:images/own/nua_hinh/087_phai.webp",
+    "img:images/own/nua_hinh/085_phai.webp",
+    "img:images/own/nua_hinh/094_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành khăn quàng.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/094_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/094_phai.webp",
+    "img:images/own/nua_hinh/095_phai.webp",
+    "img:images/own/nua_hinh/093_phai.webp",
+    "img:images/own/nua_hinh/092_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành giày thể thao.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/095_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/095_phai.webp",
+    "img:images/own/nua_hinh/085_phai.webp",
+    "img:images/own/nua_hinh/087_phai.webp",
+    "img:images/own/nua_hinh/084_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành đồ bơi.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/096_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/096_phai.webp",
+    "img:images/own/nua_hinh/077_phai.webp",
+    "img:images/own/nua_hinh/111_phai.webp",
+    "img:images/own/nua_hinh/028_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành ba lô.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/097_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/097_phai.webp",
+    "img:images/own/nua_hinh/082_phai.webp",
+    "img:images/own/nua_hinh/088_phai.webp",
+    "img:images/own/nua_hinh/089_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành kính râm.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/098_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/098_phai.webp",
+    "img:images/own/nua_hinh/106_phai.webp",
+    "img:images/own/nua_hinh/112_phai.webp",
+    "img:images/own/nua_hinh/100_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành ngôi nhà.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/099_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/099_phai.webp",
+    "img:images/own/nua_hinh/036_phai.webp",
+    "img:images/own/nua_hinh/125_phai.webp",
+    "img:images/own/nua_hinh/023_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành con tàu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/100_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/100_phai.webp",
+    "img:images/own/nua_hinh/061_phai.webp",
+    "img:images/own/nua_hinh/008_phai.webp",
+    "img:images/own/nua_hinh/086_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành chậu cây.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/101_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/101_phai.webp",
+    "img:images/own/nua_hinh/117_phai.webp",
+    "img:images/own/nua_hinh/109_phai.webp",
+    "img:images/own/nua_hinh/106_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành trường học.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/102_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/102_phai.webp",
+    "img:images/own/nua_hinh/081_phai.webp",
+    "img:images/own/nua_hinh/064_phai.webp",
+    "img:images/own/nua_hinh/069_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành búp bê.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/103_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/103_phai.webp",
+    "img:images/own/nua_hinh/126_phai.webp",
+    "img:images/own/nua_hinh/027_phai.webp",
+    "img:images/own/nua_hinh/120_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành trực thăng.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/104_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/104_phai.webp",
+    "img:images/own/nua_hinh/118_phai.webp",
+    "img:images/own/nua_hinh/101_phai.webp",
+    "img:images/own/nua_hinh/107_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành máy cày.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/105_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/105_phai.webp",
+    "img:images/own/nua_hinh/092_phai.webp",
+    "img:images/own/nua_hinh/069_phai.webp",
+    "img:images/own/nua_hinh/001_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cái yo-yo.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/106_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/106_phai.webp",
+    "img:images/own/nua_hinh/110_phai.webp",
+    "img:images/own/nua_hinh/114_phai.webp",
+    "img:images/own/nua_hinh/118_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành ấm trà.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/107_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/107_phai.webp",
+    "img:images/own/nua_hinh/110_phai.webp",
+    "img:images/own/nua_hinh/104_phai.webp",
+    "img:images/own/nua_hinh/106_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quả bóng.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/108_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/108_phai.webp",
+    "img:images/own/nua_hinh/029_phai.webp",
+    "img:images/own/nua_hinh/019_phai.webp",
+    "img:images/own/nua_hinh/088_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cái diều.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/109_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/109_phai.webp",
+    "img:images/own/nua_hinh/114_phai.webp",
+    "img:images/own/nua_hinh/115_phai.webp",
+    "img:images/own/nua_hinh/108_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành xe đạp.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/110_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/110_phai.webp",
+    "img:images/own/nua_hinh/052_phai.webp",
+    "img:images/own/nua_hinh/042_phai.webp",
+    "img:images/own/nua_hinh/122_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bút chì.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/111_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/111_phai.webp",
+    "img:images/own/nua_hinh/110_phai.webp",
+    "img:images/own/nua_hinh/112_phai.webp",
+    "img:images/own/nua_hinh/109_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành quyển sách.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/112_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/112_phai.webp",
+    "img:images/own/nua_hinh/115_phai.webp",
+    "img:images/own/nua_hinh/105_phai.webp",
+    "img:images/own/nua_hinh/101_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành đồng hồ.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/113_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/113_phai.webp",
+    "img:images/own/nua_hinh/066_phai.webp",
+    "img:images/own/nua_hinh/087_phai.webp",
+    "img:images/own/nua_hinh/047_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành chìa khóa.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/114_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/114_phai.webp",
+    "img:images/own/nua_hinh/103_phai.webp",
+    "img:images/own/nua_hinh/115_phai.webp",
+    "img:images/own/nua_hinh/105_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cái kéo.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/115_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/115_phai.webp",
+    "img:images/own/nua_hinh/109_phai.webp",
+    "img:images/own/nua_hinh/098_phai.webp",
+    "img:images/own/nua_hinh/103_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cái trống.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/116_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/116_phai.webp",
+    "img:images/own/nua_hinh/049_phai.webp",
+    "img:images/own/nua_hinh/090_phai.webp",
+    "img:images/own/nua_hinh/071_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành đàn ghi ta.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/117_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/117_phai.webp",
+    "img:images/own/nua_hinh/116_phai.webp",
+    "img:images/own/nua_hinh/119_phai.webp",
+    "img:images/own/nua_hinh/112_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành tên lửa.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/118_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/118_phai.webp",
+    "img:images/own/nua_hinh/063_phai.webp",
+    "img:images/own/nua_hinh/081_phai.webp",
+    "img:images/own/nua_hinh/091_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành đèn pin.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/119_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/119_phai.webp",
+    "img:images/own/nua_hinh/105_phai.webp",
+    "img:images/own/nua_hinh/106_phai.webp",
+    "img:images/own/nua_hinh/110_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cái xô.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/120_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/120_phai.webp",
+    "img:images/own/nua_hinh/106_phai.webp",
+    "img:images/own/nua_hinh/060_phai.webp",
+    "img:images/own/nua_hinh/015_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành chiếc lá.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/121_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/121_phai.webp",
+    "img:images/own/nua_hinh/103_phai.webp",
+    "img:images/own/nua_hinh/068_phai.webp",
+    "img:images/own/nua_hinh/106_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cây.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/122_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/122_phai.webp",
+    "img:images/own/nua_hinh/127_phai.webp",
+    "img:images/own/nua_hinh/125_phai.webp",
+    "img:images/own/nua_hinh/053_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành bông hoa.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/123_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/123_phai.webp",
+    "img:images/own/nua_hinh/053_phai.webp",
+    "img:images/own/nua_hinh/124_phai.webp",
+    "img:images/own/nua_hinh/127_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành đám mây.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/124_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/124_phai.webp",
+    "img:images/own/nua_hinh/095_phai.webp",
+    "img:images/own/nua_hinh/082_phai.webp",
+    "img:images/own/nua_hinh/087_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành mầm cây.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/125_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/125_phai.webp",
+    "img:images/own/nua_hinh/122_phai.webp",
+    "img:images/own/nua_hinh/126_phai.webp",
+    "img:images/own/nua_hinh/053_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cây xương rồng.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/126_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/126_phai.webp",
+    "img:images/own/nua_hinh/121_phai.webp",
+    "img:images/own/nua_hinh/127_phai.webp",
+    "img:images/own/nua_hinh/125_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành mặt trăng.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Chọn nửa còn lại của hình",
+   "image": "images/own/nua_hinh/127_trai.webp",
+   "options": [
+    "img:images/own/nua_hinh/127_phai.webp",
+    "img:images/own/nua_hinh/084_phai.webp",
+    "img:images/own/nua_hinh/036_phai.webp",
+    "img:images/own/nua_hinh/100_phai.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Hai nửa ghép lại thành cầu vồng.",
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/071_trai.webp",
+     "img:images/own/nua_hinh/071_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/015_trai.webp",
+     "img:images/own/nua_hinh/015_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/017_trai.webp",
+     "img:images/own/nua_hinh/017_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/088_trai.webp",
+     "img:images/own/nua_hinh/088_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/026_trai.webp",
+     "img:images/own/nua_hinh/026_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/032_trai.webp",
+     "img:images/own/nua_hinh/032_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/073_trai.webp",
+     "img:images/own/nua_hinh/073_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/037_trai.webp",
+     "img:images/own/nua_hinh/037_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/100_trai.webp",
+     "img:images/own/nua_hinh/100_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/123_trai.webp",
+     "img:images/own/nua_hinh/123_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/076_trai.webp",
+     "img:images/own/nua_hinh/076_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/036_trai.webp",
+     "img:images/own/nua_hinh/036_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/068_trai.webp",
+     "img:images/own/nua_hinh/068_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/061_trai.webp",
+     "img:images/own/nua_hinh/061_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/090_trai.webp",
+     "img:images/own/nua_hinh/090_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/123_trai.webp",
+     "img:images/own/nua_hinh/123_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/019_trai.webp",
+     "img:images/own/nua_hinh/019_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/002_trai.webp",
+     "img:images/own/nua_hinh/002_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/054_trai.webp",
+     "img:images/own/nua_hinh/054_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/047_trai.webp",
+     "img:images/own/nua_hinh/047_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/097_trai.webp",
+     "img:images/own/nua_hinh/097_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/029_trai.webp",
+     "img:images/own/nua_hinh/029_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/084_trai.webp",
+     "img:images/own/nua_hinh/084_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/081_trai.webp",
+     "img:images/own/nua_hinh/081_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/021_trai.webp",
+     "img:images/own/nua_hinh/021_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/069_trai.webp",
+     "img:images/own/nua_hinh/069_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/101_trai.webp",
+     "img:images/own/nua_hinh/101_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/036_trai.webp",
+     "img:images/own/nua_hinh/036_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/006_trai.webp",
+     "img:images/own/nua_hinh/006_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/099_trai.webp",
+     "img:images/own/nua_hinh/099_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/060_trai.webp",
+     "img:images/own/nua_hinh/060_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/062_trai.webp",
+     "img:images/own/nua_hinh/062_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/031_trai.webp",
+     "img:images/own/nua_hinh/031_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/089_trai.webp",
+     "img:images/own/nua_hinh/089_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/008_trai.webp",
+     "img:images/own/nua_hinh/008_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/043_trai.webp",
+     "img:images/own/nua_hinh/043_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/012_trai.webp",
+     "img:images/own/nua_hinh/012_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/025_trai.webp",
+     "img:images/own/nua_hinh/025_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/011_trai.webp",
+     "img:images/own/nua_hinh/011_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/022_trai.webp",
+     "img:images/own/nua_hinh/022_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/013_trai.webp",
+     "img:images/own/nua_hinh/013_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/074_trai.webp",
+     "img:images/own/nua_hinh/074_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/079_trai.webp",
+     "img:images/own/nua_hinh/079_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/027_trai.webp",
+     "img:images/own/nua_hinh/027_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/101_trai.webp",
+     "img:images/own/nua_hinh/101_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/049_trai.webp",
+     "img:images/own/nua_hinh/049_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/035_trai.webp",
+     "img:images/own/nua_hinh/035_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/041_trai.webp",
+     "img:images/own/nua_hinh/041_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/003_trai.webp",
+     "img:images/own/nua_hinh/003_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/016_trai.webp",
+     "img:images/own/nua_hinh/016_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/009_trai.webp",
+     "img:images/own/nua_hinh/009_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/118_trai.webp",
+     "img:images/own/nua_hinh/118_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/010_trai.webp",
+     "img:images/own/nua_hinh/010_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/081_trai.webp",
+     "img:images/own/nua_hinh/081_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/050_trai.webp",
+     "img:images/own/nua_hinh/050_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/020_trai.webp",
+     "img:images/own/nua_hinh/020_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/085_trai.webp",
+     "img:images/own/nua_hinh/085_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/114_trai.webp",
+     "img:images/own/nua_hinh/114_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/031_trai.webp",
+     "img:images/own/nua_hinh/031_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/029_trai.webp",
+     "img:images/own/nua_hinh/029_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/000_trai.webp",
+     "img:images/own/nua_hinh/000_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/006_trai.webp",
+     "img:images/own/nua_hinh/006_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/007_trai.webp",
+     "img:images/own/nua_hinh/007_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/041_trai.webp",
+     "img:images/own/nua_hinh/041_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/097_trai.webp",
+     "img:images/own/nua_hinh/097_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/015_trai.webp",
+     "img:images/own/nua_hinh/015_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/056_trai.webp",
+     "img:images/own/nua_hinh/056_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/076_trai.webp",
+     "img:images/own/nua_hinh/076_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/043_trai.webp",
+     "img:images/own/nua_hinh/043_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/115_trai.webp",
+     "img:images/own/nua_hinh/115_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/031_trai.webp",
+     "img:images/own/nua_hinh/031_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/087_trai.webp",
+     "img:images/own/nua_hinh/087_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/122_trai.webp",
+     "img:images/own/nua_hinh/122_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/051_trai.webp",
+     "img:images/own/nua_hinh/051_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/007_trai.webp",
+     "img:images/own/nua_hinh/007_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/107_trai.webp",
+     "img:images/own/nua_hinh/107_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/055_trai.webp",
+     "img:images/own/nua_hinh/055_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/123_trai.webp",
+     "img:images/own/nua_hinh/123_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/005_trai.webp",
+     "img:images/own/nua_hinh/005_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/119_trai.webp",
+     "img:images/own/nua_hinh/119_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/054_trai.webp",
+     "img:images/own/nua_hinh/054_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/017_trai.webp",
+     "img:images/own/nua_hinh/017_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/004_trai.webp",
+     "img:images/own/nua_hinh/004_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/071_trai.webp",
+     "img:images/own/nua_hinh/071_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/092_trai.webp",
+     "img:images/own/nua_hinh/092_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/035_trai.webp",
+     "img:images/own/nua_hinh/035_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/097_trai.webp",
+     "img:images/own/nua_hinh/097_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/125_trai.webp",
+     "img:images/own/nua_hinh/125_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/092_trai.webp",
+     "img:images/own/nua_hinh/092_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/052_trai.webp",
+     "img:images/own/nua_hinh/052_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/086_trai.webp",
+     "img:images/own/nua_hinh/086_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/118_trai.webp",
+     "img:images/own/nua_hinh/118_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/092_trai.webp",
+     "img:images/own/nua_hinh/092_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/074_trai.webp",
+     "img:images/own/nua_hinh/074_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/046_trai.webp",
+     "img:images/own/nua_hinh/046_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/061_trai.webp",
+     "img:images/own/nua_hinh/061_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/005_trai.webp",
+     "img:images/own/nua_hinh/005_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/048_trai.webp",
+     "img:images/own/nua_hinh/048_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/063_trai.webp",
+     "img:images/own/nua_hinh/063_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/121_trai.webp",
+     "img:images/own/nua_hinh/121_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/109_trai.webp",
+     "img:images/own/nua_hinh/109_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/104_trai.webp",
+     "img:images/own/nua_hinh/104_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/082_trai.webp",
+     "img:images/own/nua_hinh/082_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/044_trai.webp",
+     "img:images/own/nua_hinh/044_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/013_trai.webp",
+     "img:images/own/nua_hinh/013_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/045_trai.webp",
+     "img:images/own/nua_hinh/045_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/057_trai.webp",
+     "img:images/own/nua_hinh/057_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/007_trai.webp",
+     "img:images/own/nua_hinh/007_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/037_trai.webp",
+     "img:images/own/nua_hinh/037_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/005_trai.webp",
+     "img:images/own/nua_hinh/005_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/038_trai.webp",
+     "img:images/own/nua_hinh/038_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/091_trai.webp",
+     "img:images/own/nua_hinh/091_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/004_trai.webp",
+     "img:images/own/nua_hinh/004_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/069_trai.webp",
+     "img:images/own/nua_hinh/069_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/072_trai.webp",
+     "img:images/own/nua_hinh/072_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/011_trai.webp",
+     "img:images/own/nua_hinh/011_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/107_trai.webp",
+     "img:images/own/nua_hinh/107_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/076_trai.webp",
+     "img:images/own/nua_hinh/076_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/008_trai.webp",
+     "img:images/own/nua_hinh/008_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/089_trai.webp",
+     "img:images/own/nua_hinh/089_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/002_trai.webp",
+     "img:images/own/nua_hinh/002_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/107_trai.webp",
+     "img:images/own/nua_hinh/107_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/045_trai.webp",
+     "img:images/own/nua_hinh/045_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/051_trai.webp",
+     "img:images/own/nua_hinh/051_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/118_trai.webp",
+     "img:images/own/nua_hinh/118_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/008_trai.webp",
+     "img:images/own/nua_hinh/008_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/109_trai.webp",
+     "img:images/own/nua_hinh/109_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/083_trai.webp",
+     "img:images/own/nua_hinh/083_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/091_trai.webp",
+     "img:images/own/nua_hinh/091_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/020_trai.webp",
+     "img:images/own/nua_hinh/020_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/071_trai.webp",
+     "img:images/own/nua_hinh/071_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/090_trai.webp",
+     "img:images/own/nua_hinh/090_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/057_trai.webp",
+     "img:images/own/nua_hinh/057_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/081_trai.webp",
+     "img:images/own/nua_hinh/081_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/067_trai.webp",
+     "img:images/own/nua_hinh/067_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/015_trai.webp",
+     "img:images/own/nua_hinh/015_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối hai nửa của cùng một hình",
+   "pairs": [
+    [
+     "img:images/own/nua_hinh/097_trai.webp",
+     "img:images/own/nua_hinh/097_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/000_trai.webp",
+     "img:images/own/nua_hinh/000_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/068_trai.webp",
+     "img:images/own/nua_hinh/068_phai.webp"
+    ],
+    [
+     "img:images/own/nua_hinh/039_trai.webp",
+     "img:images/own/nua_hinh/039_phai.webp"
+    ]
+   ],
+   "do_kho": 2
+  }
+ ]
+}

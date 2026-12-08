@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -6,6 +7,7 @@ import '../models/game.dart';
 import '../services/audio.dart';
 import '../state/app_state.dart';
 import '../theme.dart';
+import '../widgets/cartoon.dart';
 import '../widgets/pressable.dart';
 import 'activity.dart';
 
@@ -34,7 +36,7 @@ class ColoringScreen extends StatelessWidget {
                 OptionTile(
                   key: ValueKey('pic_${p.id}'),
                   padding: const EdgeInsets.all(10),
-                  onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => ColoringPage(picture: p))),
+                  onTap: () => Navigator.of(context).push(CartoonRoute<void>(builder: (_) => ColoringPage(picture: p))),
                   child: Column(
                     children: [
                       Expanded(
@@ -85,6 +87,10 @@ class _ColoringPageState extends State<ColoringPage> {
   ];
 
   final Map<int, Color> _fills = {};
+
+  /// Every area coloured: celebrate by itself a moment later.
+  Timer? _auto;
+  bool _finishing = false;
   final List<(int, Color?)> _history = [];
   int _color = 0;
 
@@ -111,6 +117,8 @@ class _ColoringPageState extends State<ColoringPage> {
           _fills[i] = c;
         });
         Audio.instance.sfx('tap');
+        _auto?.cancel();
+        if (_fills.length == p.regions.length) _auto = Timer(const Duration(milliseconds: 1500), _done);
         return;
       }
     }
@@ -122,7 +130,15 @@ class _ColoringPageState extends State<ColoringPage> {
     setState(() => c == null ? _fills.remove(i) : _fills[i] = c);
   }
 
+  @override
+  void dispose() {
+    _auto?.cancel();
+    super.dispose();
+  }
+
   Future<void> _done() async {
+    _auto?.cancel();
+    if (_finishing || !mounted) return;
     final done = _fills.length / p.regions.length;
     if (done < 0.5) {
       Audio.instance.say('Tô thêm vài chỗ nữa nhé!');
@@ -132,7 +148,9 @@ class _ColoringPageState extends State<ColoringPage> {
       return;
     }
     final name = AppScope.read(context).callName;
+    _finishing = true;
     final again = await finishActivity(context, 'coloring', icon: '🖼️', message: 'Bức tranh đẹp quá, $name!', stars: done >= 0.9 ? 3 : 2);
+    _finishing = false;
     if (!mounted) return;
     if (again) {
       setState(() {
@@ -212,7 +230,7 @@ class _ColoringPageState extends State<ColoringPage> {
                   ),
               ],
             );
-            final done = ChunkyButton(key: const ValueKey('coloringDone'), label: 'Xong rồi!', onPressed: _fills.isEmpty ? null : _done);
+            final done = ChunkyButton(key: const ValueKey('coloringDone'), label: '✅', onPressed: _fills.isEmpty ? null : _done);
             if (wide) {
               return Row(
                 children: [
@@ -323,6 +341,42 @@ Path _star(double cx, double cy, double r1, double r2, [int n = 5]) {
   }
   return _poly(pts);
 }
+
+/// One triangle ray of a sun at [deg] degrees around ([cx], [cy]).
+Path _ray(double cx, double cy, double deg, double r1, double r2, [double spread = 11]) {
+  Offset at(double d, double r) => Offset(cx + r * cos(d * pi / 180), cy + r * sin(d * pi / 180));
+  final a = at(deg - spread, r1), b = at(deg, r2), c = at(deg + spread, r1);
+  return _poly([a.dx, a.dy, b.dx, b.dy, c.dx, c.dy]);
+}
+
+/// Several circles merged into one area (clouds, tree crowns).
+Path _blob(List<double> xyr) {
+  var p = _circle(xyr[0], xyr[1], xyr[2]);
+  for (var i = 3; i < xyr.length; i += 3) {
+    p = Path.combine(PathOperation.union, p, _circle(xyr[i], xyr[i + 1], xyr[i + 2]));
+  }
+  return p;
+}
+
+/// A half ring (rainbow band): upper half between radii [r1] > [r2].
+Path _band(double cx, double cy, double r1, double r2) => Path()
+  ..moveTo(cx - r1, cy)
+  ..arcTo(Rect.fromCircle(center: Offset(cx, cy), radius: r1), pi, pi, false)
+  ..lineTo(cx + r2, cy)
+  ..arcTo(Rect.fromCircle(center: Offset(cx, cy), radius: r2), 0, -pi, false)
+  ..close();
+
+/// The lower half of a circle (a slice of watermelon).
+Path _bowl(double cx, double cy, double r) => Path()
+  ..moveTo(cx - r, cy)
+  ..arcTo(Rect.fromCircle(center: Offset(cx, cy), radius: r), pi, -pi, false)
+  ..close();
+
+/// The upper half of an ellipse (an umbrella).
+Path _dome(double cx, double cy, double rx, double ry) => Path()
+  ..moveTo(cx - rx, cy)
+  ..arcTo(Rect.fromCenter(center: Offset(cx, cy), width: rx * 2, height: ry * 2), pi, pi, false)
+  ..close();
 
 final coloringPictures = <ColoringPicture>[
   ColoringPicture('house', 'Ngôi nhà', [
@@ -445,6 +499,201 @@ final coloringPictures = <ColoringPicture>[
       _circle(62, 62, 5.5),
     ],
     [_dot(85, 60, 1.6), _curve(84, 65, 88, 67, 91, 63)],
+  ),
+  ColoringPicture(
+    'cat',
+    'Chú mèo',
+    [
+      _rect(0, 90, 100, 10),
+      _oval(80, 64, 5, 17, 25),
+      _oval(50, 72, 25, 18),
+      _poly([31, 34, 33, 12, 46, 22]),
+      _poly([54, 22, 67, 12, 69, 34]),
+      _circle(50, 40, 20),
+      _oval(40, 88, 8, 5),
+      _oval(60, 88, 8, 5),
+      _oval(50, 46, 4, 3),
+    ],
+    [
+      _dot(42, 37, 2.4),
+      _dot(58, 37, 2.4),
+      _curve(45, 52, 50, 55, 55, 52),
+      _curve(28, 44, 34, 45, 40, 46),
+      _curve(28, 50, 34, 49, 40, 48),
+      _curve(72, 44, 66, 45, 60, 46),
+      _curve(72, 50, 66, 49, 60, 48),
+    ],
+  ),
+  ColoringPicture(
+    'sun',
+    'Ông mặt trời',
+    [
+      for (var i = 0; i < 8; i++) _ray(50, 50, i * 45.0, 27, 47),
+      _circle(50, 50, 25),
+      _circle(37, 56, 4.5),
+      _circle(63, 56, 4.5),
+    ],
+    [_dot(42, 45, 2.6), _dot(58, 45, 2.6), _curve(42, 58, 50, 66, 58, 58)],
+  ),
+  ColoringPicture('tree', 'Cây táo', [
+    _rect(0, 88, 100, 12),
+    _rect(44, 54, 12, 36, 2),
+    _blob([50, 30, 22, 30, 44, 16, 70, 44, 16, 40, 52, 14, 60, 52, 14]),
+    _circle(38, 30, 4.5),
+    _circle(60, 24, 4.5),
+    _circle(30, 48, 4.5),
+    _circle(52, 42, 4.5),
+    _circle(72, 46, 4.5),
+    _circle(20, 84, 4.5),
+  ]),
+  ColoringPicture(
+    'boat',
+    'Thuyền buồm',
+    [
+      _rect(0, 76, 100, 24),
+      _circle(84, 16, 9),
+      _rect(48, 14, 3, 52),
+      _poly([46, 18, 46, 60, 18, 60]),
+      _poly([54, 24, 54, 60, 78, 60]),
+      _poly([51, 14, 63, 18, 51, 22]),
+      _poly([12, 64, 88, 64, 76, 82, 24, 82]),
+      _circle(36, 72, 3.5),
+      _circle(50, 72, 3.5),
+      _circle(64, 72, 3.5),
+    ],
+    [_curve(10, 22, 15, 17, 20, 22), _curve(20, 22, 25, 17, 30, 22), _curve(4, 90, 12, 86, 20, 90), _curve(76, 92, 84, 88, 92, 92)],
+  ),
+  ColoringPicture(
+    'chick',
+    'Gà con',
+    [
+      _rect(0, 86, 100, 14),
+      _circle(56, 62, 23),
+      _poly([30, 26, 34, 18, 38, 25, 42, 17, 44, 27]),
+      _circle(38, 38, 14),
+      _oval(60, 64, 12, 8, -15),
+      _poly([25, 35, 14, 40, 25, 45]),
+    ],
+    [
+      _dot(34, 35, 2.2),
+      _curve(50, 84, 50, 88, 46, 92),
+      _curve(62, 84, 62, 88, 66, 92),
+      _curve(78, 56, 86, 50, 84, 62),
+    ],
+  ),
+  ColoringPicture(
+    'apple',
+    'Quả táo',
+    [
+      _rect(48, 14, 4, 18, 2),
+      _oval(64, 20, 12, 6, -25),
+      Path()
+        ..moveTo(50, 36)
+        ..cubicTo(30, 22, 8, 40, 16, 66)
+        ..cubicTo(22, 86, 40, 94, 50, 88)
+        ..cubicTo(60, 94, 78, 86, 84, 66)
+        ..cubicTo(92, 40, 70, 22, 50, 36)
+        ..close(),
+      _oval(32, 54, 5, 10, 20),
+    ],
+    [_curve(56, 24, 64, 19, 74, 17)],
+  ),
+  ColoringPicture('train', 'Tàu hỏa', [
+    _rect(0, 84, 100, 16),
+    _circle(48, 24, 5),
+    _circle(56, 13, 6.5),
+    _rect(44, 32, 8, 18, 1),
+    _rect(4, 48, 32, 28, 3),
+    _rect(38, 48, 30, 28, 3),
+    _rect(66, 28, 28, 48, 3),
+    _rect(72, 34, 16, 13, 2),
+    _rect(10, 54, 9, 9, 1),
+    _rect(22, 54, 9, 9, 1),
+    _circle(14, 78, 6),
+    _circle(28, 78, 6),
+    _circle(46, 78, 6),
+    _circle(60, 78, 6),
+    _circle(80, 77, 8),
+  ]),
+  ColoringPicture('rainbow', 'Cầu vồng', [
+    _band(50, 76, 46, 39),
+    _band(50, 76, 39, 32),
+    _band(50, 76, 32, 25),
+    _band(50, 76, 25, 18),
+    _blob([8, 78, 9, 18, 74, 11, 28, 80, 8, 16, 84, 8]),
+    _blob([92, 78, 9, 82, 74, 11, 72, 80, 8, 84, 84, 8]),
+  ]),
+  ColoringPicture(
+    'snail',
+    'Ốc sên',
+    [
+      _rect(0, 86, 100, 14),
+      _rect(8, 68, 80, 16, 8),
+      _circle(54, 52, 24),
+      _circle(54, 52, 14),
+      _circle(54, 52, 6),
+    ],
+    [
+      _curve(16, 70, 14, 60, 10, 52),
+      _curve(22, 70, 22, 60, 24, 52),
+      _dot(10, 51, 2.2),
+      _dot(24, 51, 2.2),
+      _curve(10, 76, 14, 79, 18, 76),
+    ],
+  ),
+  ColoringPicture(
+    'umbrella',
+    'Cái ô',
+    [
+      _oval(14, 14, 2.5, 4.5),
+      _oval(86, 12, 2.5, 4.5),
+      _oval(10, 78, 2.5, 4.5),
+      _oval(88, 74, 2.5, 4.5),
+      _rect(48, 50, 4, 32),
+      _rect(36, 80, 16, 4, 2),
+      _dome(50, 50, 40, 34),
+      _poly([50, 16, 36, 50, 64, 50]),
+      _circle(50, 15, 3),
+    ],
+  ),
+  ColoringPicture('banhchung', 'Bánh chưng', [
+    _oval(50, 86, 46, 9),
+    _rect(18, 20, 64, 64, 4),
+    _rect(29, 31, 42, 42, 2),
+    _rect(46, 16, 8, 72, 1),
+    _rect(14, 48, 72, 8, 1),
+  ]),
+  ColoringPicture(
+    'pig',
+    'Chú heo',
+    [
+      _rect(0, 88, 100, 12),
+      _rect(40, 70, 9, 18, 3),
+      _rect(70, 70, 9, 18, 3),
+      _oval(60, 58, 30, 20),
+      _poly([18, 36, 20, 20, 32, 30]),
+      _circle(30, 48, 17),
+      _poly([36, 32, 44, 22, 44, 38]),
+      _oval(20, 52, 8, 6),
+    ],
+    [_dot(28, 42, 2.2), _dot(18, 52, 1.5), _dot(23, 52, 1.5), _curve(90, 52, 98, 46, 94, 56), _curve(28, 60, 32, 62, 36, 59)],
+  ),
+  ColoringPicture(
+    'watermelon',
+    'Dưa hấu',
+    [
+      _bowl(50, 40, 44),
+      _bowl(50, 40, 38),
+      _bowl(50, 40, 33),
+    ],
+    [
+      _dot(36, 50, 2),
+      _dot(50, 56, 2),
+      _dot(64, 50, 2),
+      _dot(43, 62, 2),
+      _dot(57, 62, 2),
+      _dot(50, 46, 2),
+    ],
   ),
 ];
 

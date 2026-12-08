@@ -1,0 +1,1191 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Câu hỏi sinh tự động từ kho hình emoji (lật thẻ, đèn pin, đếm, phân loại, sudoku, mê cung, ghép hình...).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L3_G11",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f415.webp",
+     "img:images/own/hinh/1f415.webp"
+    ],
+    [
+     "img:images/own/hinh/1f99a.webp",
+     "img:images/own/hinh/1f99a.webp"
+    ],
+    [
+     "img:images/own/hinh/1fa81.webp",
+     "img:images/own/hinh/1fa81.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9ba.webp",
+     "img:images/own/hinh/1f9ba.webp"
+    ],
+    [
+     "img:images/own/hinh/1f981.webp",
+     "img:images/own/hinh/1f981.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f34b.webp",
+     "img:images/own/hinh/1f34b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34e.webp",
+     "img:images/own/hinh/1f34e.webp"
+    ],
+    [
+     "img:images/own/hinh/1f951.webp",
+     "img:images/own/hinh/1f951.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9a2.webp",
+     "img:images/own/hinh/1f9a2.webp"
+    ],
+    [
+     "img:images/own/hinh/1f333.webp",
+     "img:images/own/hinh/1f333.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f43b.webp",
+     "img:images/own/hinh/1f43b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f381.webp",
+     "img:images/own/hinh/1f381.webp"
+    ],
+    [
+     "img:images/own/hinh/1f3b8.webp",
+     "img:images/own/hinh/1f3b8.webp"
+    ],
+    [
+     "img:images/own/hinh/1f96d.webp",
+     "img:images/own/hinh/1f96d.webp"
+    ],
+    [
+     "img:images/own/hinh/1fa80.webp",
+     "img:images/own/hinh/1fa80.webp"
+    ],
+    [
+     "img:images/own/hinh/1f680.webp",
+     "img:images/own/hinh/1f680.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f354.webp",
+     "img:images/own/hinh/1f354.webp"
+    ],
+    [
+     "img:images/own/hinh/1f4da.webp",
+     "img:images/own/hinh/1f4da.webp"
+    ],
+    [
+     "img:images/own/hinh/1fad1.webp",
+     "img:images/own/hinh/1fad1.webp"
+    ],
+    [
+     "img:images/own/hinh/1f993.webp",
+     "img:images/own/hinh/1f993.webp"
+    ],
+    [
+     "img:images/own/hinh/1f98e.webp",
+     "img:images/own/hinh/1f98e.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f954.webp",
+     "img:images/own/hinh/1f954.webp"
+    ],
+    [
+     "img:images/own/hinh/1f98d.webp",
+     "img:images/own/hinh/1f98d.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36d.webp",
+     "img:images/own/hinh/1f36d.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9f8.webp",
+     "img:images/own/hinh/1f9f8.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e5.webp",
+     "img:images/own/hinh/1f9e5.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f401.webp",
+     "img:images/own/hinh/1f401.webp"
+    ],
+    [
+     "img:images/own/hinh/1f345.webp",
+     "img:images/own/hinh/1f345.webp"
+    ],
+    [
+     "img:images/own/hinh/1f338.webp",
+     "img:images/own/hinh/1f338.webp"
+    ],
+    [
+     "img:images/own/hinh/1f347.webp",
+     "img:images/own/hinh/1f347.webp"
+    ],
+    [
+     "img:images/own/hinh/1f319.webp",
+     "img:images/own/hinh/1f319.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f989.webp",
+     "img:images/own/hinh/1f989.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9a6.webp",
+     "img:images/own/hinh/1f9a6.webp"
+    ],
+    [
+     "img:images/own/hinh/1f6f4.webp",
+     "img:images/own/hinh/1f6f4.webp"
+    ],
+    [
+     "img:images/own/hinh/1f992.webp",
+     "img:images/own/hinh/1f992.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9ad.webp",
+     "img:images/own/hinh/1f9ad.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f426.webp",
+     "img:images/own/hinh/1f426.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34b.webp",
+     "img:images/own/hinh/1f34b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f335.webp",
+     "img:images/own/hinh/1f335.webp"
+    ],
+    [
+     "img:images/own/hinh/1f576.webp",
+     "img:images/own/hinh/1f576.webp"
+    ],
+    [
+     "img:images/own/hinh/1f989.webp",
+     "img:images/own/hinh/1f989.webp"
+    ],
+    [
+     "img:images/own/hinh/1f334.webp",
+     "img:images/own/hinh/1f334.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/2764.webp",
+     "img:images/own/hinh/2764.webp"
+    ],
+    [
+     "img:images/own/hinh/1f40d.webp",
+     "img:images/own/hinh/1f40d.webp"
+    ],
+    [
+     "img:images/own/hinh/1f96d.webp",
+     "img:images/own/hinh/1f96d.webp"
+    ],
+    [
+     "img:images/own/hinh/1f345.webp",
+     "img:images/own/hinh/1f345.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34b.webp",
+     "img:images/own/hinh/1f34b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f987.webp",
+     "img:images/own/hinh/1f987.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f9a6.webp",
+     "img:images/own/hinh/1f9a6.webp"
+    ],
+    [
+     "img:images/own/hinh/1f98b.webp",
+     "img:images/own/hinh/1f98b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f405.webp",
+     "img:images/own/hinh/1f405.webp"
+    ],
+    [
+     "img:images/own/hinh/1f410.webp",
+     "img:images/own/hinh/1f410.webp"
+    ],
+    [
+     "img:images/own/hinh/1f388.webp",
+     "img:images/own/hinh/1f388.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36a.webp",
+     "img:images/own/hinh/1f36a.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f954.webp",
+     "img:images/own/hinh/1f954.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9a2.webp",
+     "img:images/own/hinh/1f9a2.webp"
+    ],
+    [
+     "img:images/own/hinh/1f370.webp",
+     "img:images/own/hinh/1f370.webp"
+    ],
+    [
+     "img:images/own/hinh/270f.webp",
+     "img:images/own/hinh/270f.webp"
+    ],
+    [
+     "img:images/own/hinh/1f952.webp",
+     "img:images/own/hinh/1f952.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f355.webp",
+     "img:images/own/hinh/1f355.webp"
+    ],
+    [
+     "img:images/own/hinh/1f410.webp",
+     "img:images/own/hinh/1f410.webp"
+    ],
+    [
+     "img:images/own/hinh/1f95a.webp",
+     "img:images/own/hinh/1f95a.webp"
+    ],
+    [
+     "img:images/own/hinh/1fa86.webp",
+     "img:images/own/hinh/1fa86.webp"
+    ],
+    [
+     "img:images/own/hinh/1f37f.webp",
+     "img:images/own/hinh/1f37f.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f456.webp",
+     "img:images/own/hinh/1f456.webp"
+    ],
+    [
+     "img:images/own/hinh/1f682.webp",
+     "img:images/own/hinh/1f682.webp"
+    ],
+    [
+     "img:images/own/hinh/1f983.webp",
+     "img:images/own/hinh/1f983.webp"
+    ],
+    [
+     "img:images/own/hinh/1f334.webp",
+     "img:images/own/hinh/1f334.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e5.webp",
+     "img:images/own/hinh/1f9e5.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f345.webp",
+     "img:images/own/hinh/1f345.webp"
+    ],
+    [
+     "img:images/own/hinh/270f.webp",
+     "img:images/own/hinh/270f.webp"
+    ],
+    [
+     "img:images/own/hinh/1f41d.webp",
+     "img:images/own/hinh/1f41d.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34b.webp",
+     "img:images/own/hinh/1f34b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f40a.webp",
+     "img:images/own/hinh/1f40a.webp"
+    ],
+    [
+     "img:images/own/hinh/1f987.webp",
+     "img:images/own/hinh/1f987.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f381.webp",
+     "img:images/own/hinh/1f381.webp"
+    ],
+    [
+     "img:images/own/hinh/1f333.webp",
+     "img:images/own/hinh/1f333.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e3.webp",
+     "img:images/own/hinh/1f9e3.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36d.webp",
+     "img:images/own/hinh/1f36d.webp"
+    ],
+    [
+     "img:images/own/hinh/1f950.webp",
+     "img:images/own/hinh/1f950.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f941.webp",
+     "img:images/own/hinh/1f941.webp"
+    ],
+    [
+     "img:images/own/hinh/1fab4.webp",
+     "img:images/own/hinh/1fab4.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36a.webp",
+     "img:images/own/hinh/1f36a.webp"
+    ],
+    [
+     "img:images/own/hinh/1f353.webp",
+     "img:images/own/hinh/1f353.webp"
+    ],
+    [
+     "img:images/own/hinh/1f412.webp",
+     "img:images/own/hinh/1f412.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f40c.webp",
+     "img:images/own/hinh/1f40c.webp"
+    ],
+    [
+     "img:images/own/hinh/1f422.webp",
+     "img:images/own/hinh/1f422.webp"
+    ],
+    [
+     "img:images/own/hinh/1f986.webp",
+     "img:images/own/hinh/1f986.webp"
+    ],
+    [
+     "img:images/own/hinh/26f5.webp",
+     "img:images/own/hinh/26f5.webp"
+    ],
+    [
+     "img:images/own/hinh/1f40d.webp",
+     "img:images/own/hinh/1f40d.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f955.webp",
+     "img:images/own/hinh/1f955.webp"
+    ],
+    [
+     "img:images/own/hinh/1f347.webp",
+     "img:images/own/hinh/1f347.webp"
+    ],
+    [
+     "img:images/own/hinh/1f355.webp",
+     "img:images/own/hinh/1f355.webp"
+    ],
+    [
+     "img:images/own/hinh/1f407.webp",
+     "img:images/own/hinh/1f407.webp"
+    ],
+    [
+     "img:images/own/hinh/1f433.webp",
+     "img:images/own/hinh/1f433.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f4da.webp",
+     "img:images/own/hinh/1f4da.webp"
+    ],
+    [
+     "img:images/own/hinh/1f989.webp",
+     "img:images/own/hinh/1f989.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9c0.webp",
+     "img:images/own/hinh/1f9c0.webp"
+    ],
+    [
+     "img:images/own/hinh/1f422.webp",
+     "img:images/own/hinh/1f422.webp"
+    ],
+    [
+     "img:images/own/hinh/1f99c.webp",
+     "img:images/own/hinh/1f99c.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f407.webp",
+     "img:images/own/hinh/1f407.webp"
+    ],
+    [
+     "img:images/own/hinh/1f35f.webp",
+     "img:images/own/hinh/1f35f.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36e.webp",
+     "img:images/own/hinh/1f36e.webp"
+    ],
+    [
+     "img:images/own/hinh/1fa80.webp",
+     "img:images/own/hinh/1fa80.webp"
+    ],
+    [
+     "img:images/own/hinh/1f457.webp",
+     "img:images/own/hinh/1f457.webp"
+    ],
+    [
+     "img:images/own/hinh/1f950.webp",
+     "img:images/own/hinh/1f950.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f6b2.webp",
+     "img:images/own/hinh/1f6b2.webp"
+    ],
+    [
+     "img:images/own/hinh/1f998.webp",
+     "img:images/own/hinh/1f998.webp"
+    ],
+    [
+     "img:images/own/hinh/1f43f.webp",
+     "img:images/own/hinh/1f43f.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e4.webp",
+     "img:images/own/hinh/1f9e4.webp"
+    ],
+    [
+     "img:images/own/hinh/1f989.webp",
+     "img:images/own/hinh/1f989.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f388.webp",
+     "img:images/own/hinh/1f388.webp"
+    ],
+    [
+     "img:images/own/hinh/1f42a.webp",
+     "img:images/own/hinh/1f42a.webp"
+    ],
+    [
+     "img:images/own/hinh/1f359.webp",
+     "img:images/own/hinh/1f359.webp"
+    ],
+    [
+     "img:images/own/hinh/270f.webp",
+     "img:images/own/hinh/270f.webp"
+    ],
+    [
+     "img:images/own/hinh/1f419.webp",
+     "img:images/own/hinh/1f419.webp"
+    ],
+    [
+     "img:images/own/hinh/1fa71.webp",
+     "img:images/own/hinh/1fa71.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f43b_200d_2744.webp",
+     "img:images/own/hinh/1f43b_200d_2744.webp"
+    ],
+    [
+     "img:images/own/hinh/1f343.webp",
+     "img:images/own/hinh/1f343.webp"
+    ],
+    [
+     "img:images/own/hinh/1f33d.webp",
+     "img:images/own/hinh/1f33d.webp"
+    ],
+    [
+     "img:images/own/hinh/1f41c.webp",
+     "img:images/own/hinh/1f41c.webp"
+    ],
+    [
+     "img:images/own/hinh/1f370.webp",
+     "img:images/own/hinh/1f370.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f454.webp",
+     "img:images/own/hinh/1f454.webp"
+    ],
+    [
+     "img:images/own/hinh/1f3b8.webp",
+     "img:images/own/hinh/1f3b8.webp"
+    ],
+    [
+     "img:images/own/hinh/1fa71.webp",
+     "img:images/own/hinh/1fa71.webp"
+    ],
+    [
+     "img:images/own/hinh/1f405.webp",
+     "img:images/own/hinh/1f405.webp"
+    ],
+    [
+     "img:images/own/hinh/1f414.webp",
+     "img:images/own/hinh/1f414.webp"
+    ],
+    [
+     "img:images/own/hinh/1f353.webp",
+     "img:images/own/hinh/1f353.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f43f.webp",
+     "img:images/own/hinh/1f43f.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34c.webp",
+     "img:images/own/hinh/1f34c.webp"
+    ],
+    [
+     "img:images/own/hinh/1f697.webp",
+     "img:images/own/hinh/1f697.webp"
+    ],
+    [
+     "img:images/own/hinh/1f3b8.webp",
+     "img:images/own/hinh/1f3b8.webp"
+    ],
+    [
+     "img:images/own/hinh/1f369.webp",
+     "img:images/own/hinh/1f369.webp"
+    ],
+    [
+     "img:images/own/hinh/1f457.webp",
+     "img:images/own/hinh/1f457.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f43a.webp",
+     "img:images/own/hinh/1f43a.webp"
+    ],
+    [
+     "img:images/own/hinh/1f40b.webp",
+     "img:images/own/hinh/1f40b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f32d.webp",
+     "img:images/own/hinh/1f32d.webp"
+    ],
+    [
+     "img:images/own/hinh/1f955.webp",
+     "img:images/own/hinh/1f955.webp"
+    ],
+    [
+     "img:images/own/hinh/1f682.webp",
+     "img:images/own/hinh/1f682.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f36e.webp",
+     "img:images/own/hinh/1f36e.webp"
+    ],
+    [
+     "img:images/own/hinh/1f415.webp",
+     "img:images/own/hinh/1f415.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36f.webp",
+     "img:images/own/hinh/1f36f.webp"
+    ],
+    [
+     "img:images/own/hinh/1f98c.webp",
+     "img:images/own/hinh/1f98c.webp"
+    ],
+    [
+     "img:images/own/hinh/1f350.webp",
+     "img:images/own/hinh/1f350.webp"
+    ],
+    [
+     "img:images/own/hinh/1f69c.webp",
+     "img:images/own/hinh/1f69c.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f41b.webp",
+     "img:images/own/hinh/1f41b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f998.webp",
+     "img:images/own/hinh/1f998.webp"
+    ],
+    [
+     "img:images/own/hinh/1f32d.webp",
+     "img:images/own/hinh/1f32d.webp"
+    ],
+    [
+     "img:images/own/hinh/1f4da.webp",
+     "img:images/own/hinh/1f4da.webp"
+    ],
+    [
+     "img:images/own/hinh/1f6f4.webp",
+     "img:images/own/hinh/1f6f4.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f346.webp",
+     "img:images/own/hinh/1f346.webp"
+    ],
+    [
+     "img:images/own/hinh/1f335.webp",
+     "img:images/own/hinh/1f335.webp"
+    ],
+    [
+     "img:images/own/hinh/1f420.webp",
+     "img:images/own/hinh/1f420.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34a.webp",
+     "img:images/own/hinh/1f34a.webp"
+    ],
+    [
+     "img:images/own/hinh/1faa3.webp",
+     "img:images/own/hinh/1faa3.webp"
+    ],
+    [
+     "img:images/own/hinh/1f404.webp",
+     "img:images/own/hinh/1f404.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/2702.webp",
+     "img:images/own/hinh/2702.webp"
+    ],
+    [
+     "img:images/own/hinh/1f511.webp",
+     "img:images/own/hinh/1f511.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e6.webp",
+     "img:images/own/hinh/1f9e6.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36f.webp",
+     "img:images/own/hinh/1f36f.webp"
+    ],
+    [
+     "img:images/own/hinh/1f40e.webp",
+     "img:images/own/hinh/1f40e.webp"
+    ],
+    [
+     "img:images/own/hinh/1f344.webp",
+     "img:images/own/hinh/1f344.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f988.webp",
+     "img:images/own/hinh/1f988.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9c0.webp",
+     "img:images/own/hinh/1f9c0.webp"
+    ],
+    [
+     "img:images/own/hinh/1f994.webp",
+     "img:images/own/hinh/1f994.webp"
+    ],
+    [
+     "img:images/own/hinh/1f401.webp",
+     "img:images/own/hinh/1f401.webp"
+    ],
+    [
+     "img:images/own/hinh/2b50.webp",
+     "img:images/own/hinh/2b50.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f345.webp",
+     "img:images/own/hinh/1f345.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34b.webp",
+     "img:images/own/hinh/1f34b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f455.webp",
+     "img:images/own/hinh/1f455.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9ad.webp",
+     "img:images/own/hinh/1f9ad.webp"
+    ],
+    [
+     "img:images/own/hinh/1f428.webp",
+     "img:images/own/hinh/1f428.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f427.webp",
+     "img:images/own/hinh/1f427.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9ba.webp",
+     "img:images/own/hinh/1f9ba.webp"
+    ],
+    [
+     "img:images/own/hinh/1f983.webp",
+     "img:images/own/hinh/1f983.webp"
+    ],
+    [
+     "img:images/own/hinh/1f33b.webp",
+     "img:images/own/hinh/1f33b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f35e.webp",
+     "img:images/own/hinh/1f35e.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/23f0.webp",
+     "img:images/own/hinh/23f0.webp"
+    ],
+    [
+     "img:images/own/hinh/1f410.webp",
+     "img:images/own/hinh/1f410.webp"
+    ],
+    [
+     "img:images/own/hinh/1f427.webp",
+     "img:images/own/hinh/1f427.webp"
+    ],
+    [
+     "img:images/own/hinh/1f3e0.webp",
+     "img:images/own/hinh/1f3e0.webp"
+    ],
+    [
+     "img:images/own/hinh/1f408.webp",
+     "img:images/own/hinh/1f408.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f9a2.webp",
+     "img:images/own/hinh/1f9a2.webp"
+    ],
+    [
+     "img:images/own/hinh/1f319.webp",
+     "img:images/own/hinh/1f319.webp"
+    ],
+    [
+     "img:images/own/hinh/1f455.webp",
+     "img:images/own/hinh/1f455.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34c.webp",
+     "img:images/own/hinh/1f34c.webp"
+    ],
+    [
+     "img:images/own/hinh/1f98b.webp",
+     "img:images/own/hinh/1f98b.webp"
+    ],
+    [
+     "img:images/own/hinh/1fa71.webp",
+     "img:images/own/hinh/1fa71.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f333.webp",
+     "img:images/own/hinh/1f333.webp"
+    ],
+    [
+     "img:images/own/hinh/1f452.webp",
+     "img:images/own/hinh/1f452.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e6.webp",
+     "img:images/own/hinh/1f9e6.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34b.webp",
+     "img:images/own/hinh/1f34b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f43f.webp",
+     "img:images/own/hinh/1f43f.webp"
+    ],
+    [
+     "img:images/own/hinh/1f42a.webp",
+     "img:images/own/hinh/1f42a.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f41c.webp",
+     "img:images/own/hinh/1f41c.webp"
+    ],
+    [
+     "img:images/own/hinh/1f43b.webp",
+     "img:images/own/hinh/1f43b.webp"
+    ],
+    [
+     "img:images/own/hinh/1f37f.webp",
+     "img:images/own/hinh/1f37f.webp"
+    ],
+    [
+     "img:images/own/hinh/1f407.webp",
+     "img:images/own/hinh/1f407.webp"
+    ],
+    [
+     "img:images/own/hinh/1f414.webp",
+     "img:images/own/hinh/1f414.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f511.webp",
+     "img:images/own/hinh/1f511.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9a5.webp",
+     "img:images/own/hinh/1f9a5.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e6.webp",
+     "img:images/own/hinh/1f9e6.webp"
+    ],
+    [
+     "img:images/own/hinh/1f32d.webp",
+     "img:images/own/hinh/1f32d.webp"
+    ],
+    [
+     "img:images/own/hinh/1f350.webp",
+     "img:images/own/hinh/1f350.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f383.webp",
+     "img:images/own/hinh/1f383.webp"
+    ],
+    [
+     "img:images/own/hinh/1f981.webp",
+     "img:images/own/hinh/1f981.webp"
+    ],
+    [
+     "img:images/own/hinh/1f69c.webp",
+     "img:images/own/hinh/1f69c.webp"
+    ],
+    [
+     "img:images/own/hinh/1f45f.webp",
+     "img:images/own/hinh/1f45f.webp"
+    ],
+    [
+     "img:images/own/hinh/1f53a.webp",
+     "img:images/own/hinh/1f53a.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  },
+  {
+   "type": "memory",
+   "prompt": "Lật 2 thẻ giống nhau để ghép đôi",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f410.webp",
+     "img:images/own/hinh/1f410.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34e.webp",
+     "img:images/own/hinh/1f34e.webp"
+    ],
+    [
+     "img:images/own/hinh/1f986.webp",
+     "img:images/own/hinh/1f986.webp"
+    ],
+    [
+     "img:images/own/hinh/1f955.webp",
+     "img:images/own/hinh/1f955.webp"
+    ],
+    [
+     "img:images/own/hinh/1f35f.webp",
+     "img:images/own/hinh/1f35f.webp"
+    ]
+   ],
+   "do_kho": 3,
+   "loai": "tri_nho"
+  }
+ ]
+}

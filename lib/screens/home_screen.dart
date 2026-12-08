@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 
+import '../services/audio.dart';
 import '../state/app_state.dart';
 import '../theme.dart';
 import '../widgets/pressable.dart';
 import '../widgets/stats_bar.dart';
+import 'exam_screen.dart';
 import 'explore_screen.dart';
 import 'onboarding_screen.dart';
 import 'path_screen.dart';
@@ -11,10 +13,14 @@ import 'practice_screen.dart';
 import 'profile_screen.dart';
 import 'quests_screen.dart';
 import 'shop_screen.dart';
+import 'stage_screen.dart';
 
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({super.key, this.initialTab = 0});
+  const HomeScreen({super.key, this.initialTab = 0, this.stageFirst = false});
   final int initialTab;
+
+  /// Open on the stage (friends singing) before the lessons: the app start.
+  final bool stageFirst;
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -22,17 +28,41 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   late int _tab = widget.initialTab;
+  late bool _onStage = widget.stageFirst;
+  bool _greeting = false;
 
-  static const _tabs = [('🏠', 'Học'), ('🧭', 'Khám phá'), ('🏋️', 'Luyện tập'), ('🎯', 'Nhiệm vụ'), ('🛍️', 'Cửa hàng'), ('👤', 'Hồ sơ')];
+  @override
+  void initState() {
+    super.initState();
+    Audio.instance.music('home');
+  }
+
+  static const _tabs = [('🏠', 'Học'), ('🧭', 'Khám phá'), ('🏋️', 'Luyện tập'), ('🎓', 'Ôn thi'), ('🎯', 'Nhiệm vụ'), ('🛍️', 'Cửa hàng'), ('👤', 'Hồ sơ')];
 
   @override
   Widget build(BuildContext context) {
     final s = AppScope.of(context);
     // First launch: the welcome steps for the parent come first.
     if (!s.onboarded || s.ageId == null) return const OnboardingScreen();
+    if (_onStage) {
+      return StageScreen(onEnter: () {
+        setState(() => _onStage = false);
+        Audio.instance.music('home');
+      });
+    }
+    // Enough stars for a hidden friend: introduce it.
+    final fresh = s.newBuddies;
+    if (fresh.isNotEmpty && !_greeting) {
+      _greeting = true;
+      WidgetsBinding.instance.addPostFrameCallback((_) async {
+        if (!mounted) return;
+        await showNewBuddies(context, fresh);
+        _greeting = false;
+      });
+    }
     final toClaim = s.questsToClaim;
-    const pages = [PathScreen(), ExploreScreen(), PracticeScreen(), QuestsScreen(), ShopScreen(), ProfileScreen()];
-    const questsTab = 3;
+    const pages = [PathScreen(), ExploreScreen(), PracticeScreen(), ExamHomeScreen(), QuestsScreen(), ShopScreen(), ProfileScreen()];
+    const questsTab = 4;
     final wide = MediaQuery.sizeOf(context).width >= 900;
     Widget item(int i, {bool side = false}) => _NavItem(
       key: ValueKey('tab_$i'),
@@ -41,7 +71,10 @@ class _HomeScreenState extends State<HomeScreen> {
       selected: _tab == i,
       badge: i == questsTab ? toClaim : 0,
       horizontal: side,
-      onTap: () => setState(() => _tab = i),
+      onTap: () {
+        if (_tab != i) Audio.instance.sfx('pop');
+        setState(() => _tab = i);
+      },
     );
     final content = Column(
       children: [

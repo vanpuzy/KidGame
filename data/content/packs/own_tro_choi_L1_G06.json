@@ -1,0 +1,1096 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Câu hỏi sinh tự động từ kho hình emoji (lật thẻ, đèn pin, đếm, phân loại, sudoku, mê cung, ghép hình...).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L1_G06",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/000_100.webp",
+    "img:images/own/tro_choi/to_nho/000_60.webp",
+    "img:images/own/tro_choi/to_nho/000_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/001_100.webp",
+    "img:images/own/tro_choi/to_nho/001_82.webp",
+    "img:images/own/tro_choi/to_nho/001_66.webp",
+    "img:images/own/tro_choi/to_nho/001_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/002_35.webp",
+    "img:images/own/tro_choi/to_nho/002_60.webp",
+    "img:images/own/tro_choi/to_nho/002_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/003_50.webp",
+    "img:images/own/tro_choi/to_nho/003_66.webp",
+    "img:images/own/tro_choi/to_nho/003_82.webp",
+    "img:images/own/tro_choi/to_nho/003_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/004_100.webp",
+    "img:images/own/tro_choi/to_nho/004_60.webp",
+    "img:images/own/tro_choi/to_nho/004_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/005_100.webp",
+    "img:images/own/tro_choi/to_nho/005_82.webp",
+    "img:images/own/tro_choi/to_nho/005_66.webp",
+    "img:images/own/tro_choi/to_nho/005_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/006_35.webp",
+    "img:images/own/tro_choi/to_nho/006_60.webp",
+    "img:images/own/tro_choi/to_nho/006_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/007_50.webp",
+    "img:images/own/tro_choi/to_nho/007_66.webp",
+    "img:images/own/tro_choi/to_nho/007_82.webp",
+    "img:images/own/tro_choi/to_nho/007_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/008_100.webp",
+    "img:images/own/tro_choi/to_nho/008_60.webp",
+    "img:images/own/tro_choi/to_nho/008_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/009_100.webp",
+    "img:images/own/tro_choi/to_nho/009_82.webp",
+    "img:images/own/tro_choi/to_nho/009_66.webp",
+    "img:images/own/tro_choi/to_nho/009_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/010_35.webp",
+    "img:images/own/tro_choi/to_nho/010_60.webp",
+    "img:images/own/tro_choi/to_nho/010_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/011_50.webp",
+    "img:images/own/tro_choi/to_nho/011_66.webp",
+    "img:images/own/tro_choi/to_nho/011_82.webp",
+    "img:images/own/tro_choi/to_nho/011_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/012_100.webp",
+    "img:images/own/tro_choi/to_nho/012_60.webp",
+    "img:images/own/tro_choi/to_nho/012_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/013_100.webp",
+    "img:images/own/tro_choi/to_nho/013_82.webp",
+    "img:images/own/tro_choi/to_nho/013_66.webp",
+    "img:images/own/tro_choi/to_nho/013_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/014_35.webp",
+    "img:images/own/tro_choi/to_nho/014_60.webp",
+    "img:images/own/tro_choi/to_nho/014_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/015_50.webp",
+    "img:images/own/tro_choi/to_nho/015_66.webp",
+    "img:images/own/tro_choi/to_nho/015_82.webp",
+    "img:images/own/tro_choi/to_nho/015_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/016_100.webp",
+    "img:images/own/tro_choi/to_nho/016_60.webp",
+    "img:images/own/tro_choi/to_nho/016_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/017_100.webp",
+    "img:images/own/tro_choi/to_nho/017_82.webp",
+    "img:images/own/tro_choi/to_nho/017_66.webp",
+    "img:images/own/tro_choi/to_nho/017_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/018_35.webp",
+    "img:images/own/tro_choi/to_nho/018_60.webp",
+    "img:images/own/tro_choi/to_nho/018_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/019_50.webp",
+    "img:images/own/tro_choi/to_nho/019_66.webp",
+    "img:images/own/tro_choi/to_nho/019_82.webp",
+    "img:images/own/tro_choi/to_nho/019_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/020_100.webp",
+    "img:images/own/tro_choi/to_nho/020_60.webp",
+    "img:images/own/tro_choi/to_nho/020_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/021_100.webp",
+    "img:images/own/tro_choi/to_nho/021_82.webp",
+    "img:images/own/tro_choi/to_nho/021_66.webp",
+    "img:images/own/tro_choi/to_nho/021_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/022_35.webp",
+    "img:images/own/tro_choi/to_nho/022_60.webp",
+    "img:images/own/tro_choi/to_nho/022_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/023_50.webp",
+    "img:images/own/tro_choi/to_nho/023_66.webp",
+    "img:images/own/tro_choi/to_nho/023_82.webp",
+    "img:images/own/tro_choi/to_nho/023_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/024_100.webp",
+    "img:images/own/tro_choi/to_nho/024_60.webp",
+    "img:images/own/tro_choi/to_nho/024_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/025_100.webp",
+    "img:images/own/tro_choi/to_nho/025_82.webp",
+    "img:images/own/tro_choi/to_nho/025_66.webp",
+    "img:images/own/tro_choi/to_nho/025_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/026_35.webp",
+    "img:images/own/tro_choi/to_nho/026_60.webp",
+    "img:images/own/tro_choi/to_nho/026_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/027_50.webp",
+    "img:images/own/tro_choi/to_nho/027_66.webp",
+    "img:images/own/tro_choi/to_nho/027_82.webp",
+    "img:images/own/tro_choi/to_nho/027_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/028_100.webp",
+    "img:images/own/tro_choi/to_nho/028_60.webp",
+    "img:images/own/tro_choi/to_nho/028_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/029_100.webp",
+    "img:images/own/tro_choi/to_nho/029_82.webp",
+    "img:images/own/tro_choi/to_nho/029_66.webp",
+    "img:images/own/tro_choi/to_nho/029_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/030_35.webp",
+    "img:images/own/tro_choi/to_nho/030_60.webp",
+    "img:images/own/tro_choi/to_nho/030_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/031_50.webp",
+    "img:images/own/tro_choi/to_nho/031_66.webp",
+    "img:images/own/tro_choi/to_nho/031_82.webp",
+    "img:images/own/tro_choi/to_nho/031_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/032_100.webp",
+    "img:images/own/tro_choi/to_nho/032_60.webp",
+    "img:images/own/tro_choi/to_nho/032_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/033_100.webp",
+    "img:images/own/tro_choi/to_nho/033_82.webp",
+    "img:images/own/tro_choi/to_nho/033_66.webp",
+    "img:images/own/tro_choi/to_nho/033_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/034_35.webp",
+    "img:images/own/tro_choi/to_nho/034_60.webp",
+    "img:images/own/tro_choi/to_nho/034_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/035_50.webp",
+    "img:images/own/tro_choi/to_nho/035_66.webp",
+    "img:images/own/tro_choi/to_nho/035_82.webp",
+    "img:images/own/tro_choi/to_nho/035_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/036_100.webp",
+    "img:images/own/tro_choi/to_nho/036_60.webp",
+    "img:images/own/tro_choi/to_nho/036_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/037_100.webp",
+    "img:images/own/tro_choi/to_nho/037_82.webp",
+    "img:images/own/tro_choi/to_nho/037_66.webp",
+    "img:images/own/tro_choi/to_nho/037_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/038_35.webp",
+    "img:images/own/tro_choi/to_nho/038_60.webp",
+    "img:images/own/tro_choi/to_nho/038_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/039_50.webp",
+    "img:images/own/tro_choi/to_nho/039_66.webp",
+    "img:images/own/tro_choi/to_nho/039_82.webp",
+    "img:images/own/tro_choi/to_nho/039_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/040_100.webp",
+    "img:images/own/tro_choi/to_nho/040_60.webp",
+    "img:images/own/tro_choi/to_nho/040_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/041_100.webp",
+    "img:images/own/tro_choi/to_nho/041_82.webp",
+    "img:images/own/tro_choi/to_nho/041_66.webp",
+    "img:images/own/tro_choi/to_nho/041_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/042_35.webp",
+    "img:images/own/tro_choi/to_nho/042_60.webp",
+    "img:images/own/tro_choi/to_nho/042_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/043_50.webp",
+    "img:images/own/tro_choi/to_nho/043_66.webp",
+    "img:images/own/tro_choi/to_nho/043_82.webp",
+    "img:images/own/tro_choi/to_nho/043_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/044_100.webp",
+    "img:images/own/tro_choi/to_nho/044_60.webp",
+    "img:images/own/tro_choi/to_nho/044_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/045_100.webp",
+    "img:images/own/tro_choi/to_nho/045_82.webp",
+    "img:images/own/tro_choi/to_nho/045_66.webp",
+    "img:images/own/tro_choi/to_nho/045_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/046_35.webp",
+    "img:images/own/tro_choi/to_nho/046_60.webp",
+    "img:images/own/tro_choi/to_nho/046_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/047_50.webp",
+    "img:images/own/tro_choi/to_nho/047_66.webp",
+    "img:images/own/tro_choi/to_nho/047_82.webp",
+    "img:images/own/tro_choi/to_nho/047_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/048_100.webp",
+    "img:images/own/tro_choi/to_nho/048_60.webp",
+    "img:images/own/tro_choi/to_nho/048_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/049_100.webp",
+    "img:images/own/tro_choi/to_nho/049_82.webp",
+    "img:images/own/tro_choi/to_nho/049_66.webp",
+    "img:images/own/tro_choi/to_nho/049_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/050_35.webp",
+    "img:images/own/tro_choi/to_nho/050_60.webp",
+    "img:images/own/tro_choi/to_nho/050_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/051_50.webp",
+    "img:images/own/tro_choi/to_nho/051_66.webp",
+    "img:images/own/tro_choi/to_nho/051_82.webp",
+    "img:images/own/tro_choi/to_nho/051_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/052_100.webp",
+    "img:images/own/tro_choi/to_nho/052_60.webp",
+    "img:images/own/tro_choi/to_nho/052_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/053_100.webp",
+    "img:images/own/tro_choi/to_nho/053_82.webp",
+    "img:images/own/tro_choi/to_nho/053_66.webp",
+    "img:images/own/tro_choi/to_nho/053_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/054_35.webp",
+    "img:images/own/tro_choi/to_nho/054_60.webp",
+    "img:images/own/tro_choi/to_nho/054_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/055_50.webp",
+    "img:images/own/tro_choi/to_nho/055_66.webp",
+    "img:images/own/tro_choi/to_nho/055_82.webp",
+    "img:images/own/tro_choi/to_nho/055_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/056_100.webp",
+    "img:images/own/tro_choi/to_nho/056_60.webp",
+    "img:images/own/tro_choi/to_nho/056_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/057_100.webp",
+    "img:images/own/tro_choi/to_nho/057_82.webp",
+    "img:images/own/tro_choi/to_nho/057_66.webp",
+    "img:images/own/tro_choi/to_nho/057_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/058_35.webp",
+    "img:images/own/tro_choi/to_nho/058_60.webp",
+    "img:images/own/tro_choi/to_nho/058_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/059_50.webp",
+    "img:images/own/tro_choi/to_nho/059_66.webp",
+    "img:images/own/tro_choi/to_nho/059_82.webp",
+    "img:images/own/tro_choi/to_nho/059_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/060_100.webp",
+    "img:images/own/tro_choi/to_nho/060_60.webp",
+    "img:images/own/tro_choi/to_nho/060_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/061_100.webp",
+    "img:images/own/tro_choi/to_nho/061_82.webp",
+    "img:images/own/tro_choi/to_nho/061_66.webp",
+    "img:images/own/tro_choi/to_nho/061_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/062_35.webp",
+    "img:images/own/tro_choi/to_nho/062_60.webp",
+    "img:images/own/tro_choi/to_nho/062_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/063_50.webp",
+    "img:images/own/tro_choi/to_nho/063_66.webp",
+    "img:images/own/tro_choi/to_nho/063_82.webp",
+    "img:images/own/tro_choi/to_nho/063_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/064_100.webp",
+    "img:images/own/tro_choi/to_nho/064_60.webp",
+    "img:images/own/tro_choi/to_nho/064_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/065_100.webp",
+    "img:images/own/tro_choi/to_nho/065_82.webp",
+    "img:images/own/tro_choi/to_nho/065_66.webp",
+    "img:images/own/tro_choi/to_nho/065_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/066_35.webp",
+    "img:images/own/tro_choi/to_nho/066_60.webp",
+    "img:images/own/tro_choi/to_nho/066_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/067_50.webp",
+    "img:images/own/tro_choi/to_nho/067_66.webp",
+    "img:images/own/tro_choi/to_nho/067_82.webp",
+    "img:images/own/tro_choi/to_nho/067_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/068_100.webp",
+    "img:images/own/tro_choi/to_nho/068_60.webp",
+    "img:images/own/tro_choi/to_nho/068_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/069_100.webp",
+    "img:images/own/tro_choi/to_nho/069_82.webp",
+    "img:images/own/tro_choi/to_nho/069_66.webp",
+    "img:images/own/tro_choi/to_nho/069_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/070_35.webp",
+    "img:images/own/tro_choi/to_nho/070_60.webp",
+    "img:images/own/tro_choi/to_nho/070_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/071_50.webp",
+    "img:images/own/tro_choi/to_nho/071_66.webp",
+    "img:images/own/tro_choi/to_nho/071_82.webp",
+    "img:images/own/tro_choi/to_nho/071_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/072_100.webp",
+    "img:images/own/tro_choi/to_nho/072_60.webp",
+    "img:images/own/tro_choi/to_nho/072_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/073_100.webp",
+    "img:images/own/tro_choi/to_nho/073_82.webp",
+    "img:images/own/tro_choi/to_nho/073_66.webp",
+    "img:images/own/tro_choi/to_nho/073_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/074_35.webp",
+    "img:images/own/tro_choi/to_nho/074_60.webp",
+    "img:images/own/tro_choi/to_nho/074_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/075_50.webp",
+    "img:images/own/tro_choi/to_nho/075_66.webp",
+    "img:images/own/tro_choi/to_nho/075_82.webp",
+    "img:images/own/tro_choi/to_nho/075_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/076_100.webp",
+    "img:images/own/tro_choi/to_nho/076_60.webp",
+    "img:images/own/tro_choi/to_nho/076_35.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình to nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/077_100.webp",
+    "img:images/own/tro_choi/to_nho/077_82.webp",
+    "img:images/own/tro_choi/to_nho/077_66.webp",
+    "img:images/own/tro_choi/to_nho/077_50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/078_35.webp",
+    "img:images/own/tro_choi/to_nho/078_60.webp",
+    "img:images/own/tro_choi/to_nho/078_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 1,
+   "loai": "so_sanh"
+  },
+  {
+   "type": "choice",
+   "prompt": "Chạm vào hình nhỏ nhất",
+   "options": [
+    "img:images/own/tro_choi/to_nho/079_50.webp",
+    "img:images/own/tro_choi/to_nho/079_66.webp",
+    "img:images/own/tro_choi/to_nho/079_82.webp",
+    "img:images/own/tro_choi/to_nho/079_100.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "do_kho": 2,
+   "loai": "so_sanh"
+  }
+ ]
+}

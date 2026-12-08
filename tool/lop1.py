@@ -5,7 +5,7 @@ living things, weather, rooms, punctuation, story order, word search...).
 
 The workbooks are in English and made to be printed, cut and coloured, so
 their pages are not cut out: each kind of exercise is rebuilt here in
-Vietnamese, with pictures drawn here or taken from tool/bip/library.json.
+Vietnamese, with pictures drawn here or taken from tool/own/library.py (Noto emoji).
 
     .venv-tools/Scripts/python tool/lop1.py
 writes data/content/packs/lop1_<code>.json and data/content/images/lop1/.
@@ -23,13 +23,13 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'tool' / 'bip'))
+sys.path.insert(0, str(ROOT / 'tool' / 'own'))
 from games import load, unique_names  # noqa: E402
 
 CONTENT = ROOT / 'data' / 'content'
 OUT = CONTENT / 'images' / 'lop1'
 PACKS = CONTENT / 'packs'
-FONT = 'C:/Windows/Fonts/arialbd.ttf'
+FONT = str(ROOT / 'assets' / 'fonts' / 'Nunito-ExtraBold.ttf')
 WORKBOOKS = 'data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC'
 
 rnd = random.Random(13)
@@ -851,7 +851,7 @@ def main() -> None:
             '_thong_tin': {
                 'bo_cau_hoi': 'Lớp 1 (6-7 tuổi): dạng bài theo bộ workbook mẫu giáo lớn - tiểu học',
                 'nguon': [WORKBOOKS],
-                'ghi_chu': 'Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.',
+                'ghi_chu': 'Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ kho emoji tool/own/library.py.',
                 'tao_boi': 'tool/lop1.py (chạy lại sẽ ghi đè file này)',
             },
             'code': code,
@@ -860,9 +860,8 @@ def main() -> None:
         }
         (PACKS / f'lop1_{code}.json').write_text(json.dumps(data, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
         print(f'  {code}: {len(qs)} câu')
-    sys.argv = ['extract.py']
-    import extract
-    extract.update_pubspec()
+    import build
+    build.update_pubspec()
 
 
 if __name__ == '__main__':

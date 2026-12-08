@@ -265,6 +265,40 @@ class PathQuestion extends Question {
   String get key => 'path|$prompt|${cells.join(',')}';
 }
 
+/// Several friends, each to its own goal, on one grid: drag a line from each
+/// friend to its goal. Lines may not cross, share a square or go through a
+/// wall ([wall] cells).
+class MultiPathQuestion extends Question {
+  const MultiPathQuestion({
+    required super.prompt,
+    super.explain,
+    super.speech,
+    required this.rows,
+    required this.cols,
+    required this.walls,
+    required this.pairs,
+    this.solution = const [],
+    this.wall = '🌳',
+  });
+
+  final int rows;
+  final int cols;
+  final Set<int> walls;
+
+  /// (start cell, goal cell, walker, goal icon) for each friend.
+  final List<(int, int, String, String)> pairs;
+
+  /// One way to solve it (made with the puzzle; used by tests).
+  final List<List<int>> solution;
+  final String wall;
+
+  @override
+  String? get answerText => null;
+
+  @override
+  String get key => 'multipath|$rows|${pairs.map((p) => '${p.$1}-${p.$2}').join(',')}|${(walls.toList()..sort()).join(',')}';
+}
+
 /// Latin-square / sudoku: fill every empty cell so no row or column repeats.
 class GridFillQuestion extends Question {
   const GridFillQuestion({

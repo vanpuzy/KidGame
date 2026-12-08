@@ -1,0 +1,1936 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Tìm bóng - Nối bóng",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Bóng = hình emoji tô một màu tối; đáp án sai có đường viền khác rõ (trùng < 80%).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L1_G03",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f41d.webp",
+   "options": [
+    "img:images/own/tim_bong/000_bong.webp",
+    "img:images/own/tim_bong/010_bong.webp",
+    "img:images/own/tim_bong/026_bong.webp",
+    "img:images/own/tim_bong/042_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con ong.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f408.webp",
+   "options": [
+    "img:images/own/tim_bong/001_bong.webp",
+    "img:images/own/tim_bong/046_bong.webp",
+    "img:images/own/tim_bong/005_bong.webp",
+    "img:images/own/tim_bong/037_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con mèo.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f418.webp",
+   "options": [
+    "img:images/own/tim_bong/002_bong.webp",
+    "img:images/own/tim_bong/106_bong.webp",
+    "img:images/own/tim_bong/056_bong.webp",
+    "img:images/own/tim_bong/059_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con voi.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f427.webp",
+   "options": [
+    "img:images/own/tim_bong/003_bong.webp",
+    "img:images/own/tim_bong/118_bong.webp",
+    "img:images/own/tim_bong/077_bong.webp",
+    "img:images/own/tim_bong/056_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt chim cánh cụt.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f405.webp",
+   "options": [
+    "img:images/own/tim_bong/004_bong.webp",
+    "img:images/own/tim_bong/099_bong.webp",
+    "img:images/own/tim_bong/077_bong.webp",
+    "img:images/own/tim_bong/073_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con hổ.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f414.webp",
+   "options": [
+    "img:images/own/tim_bong/005_bong.webp",
+    "img:images/own/tim_bong/123_bong.webp",
+    "img:images/own/tim_bong/089_bong.webp",
+    "img:images/own/tim_bong/081_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con gà.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f438.webp",
+   "options": [
+    "img:images/own/tim_bong/006_bong.webp",
+    "img:images/own/tim_bong/023_bong.webp",
+    "img:images/own/tim_bong/009_bong.webp",
+    "img:images/own/tim_bong/011_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con ếch.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f407.webp",
+   "options": [
+    "img:images/own/tim_bong/007_bong.webp",
+    "img:images/own/tim_bong/015_bong.webp",
+    "img:images/own/tim_bong/006_bong.webp",
+    "img:images/own/tim_bong/005_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con thỏ.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f989.webp",
+   "options": [
+    "img:images/own/tim_bong/008_bong.webp",
+    "img:images/own/tim_bong/087_bong.webp",
+    "img:images/own/tim_bong/055_bong.webp",
+    "img:images/own/tim_bong/077_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con cú.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f422.webp",
+   "options": [
+    "img:images/own/tim_bong/009_bong.webp",
+    "img:images/own/tim_bong/022_bong.webp",
+    "img:images/own/tim_bong/036_bong.webp",
+    "img:images/own/tim_bong/021_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con rùa.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f40d.webp",
+   "options": [
+    "img:images/own/tim_bong/010_bong.webp",
+    "img:images/own/tim_bong/113_bong.webp",
+    "img:images/own/tim_bong/102_bong.webp",
+    "img:images/own/tim_bong/112_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con rắn.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f40c.webp",
+   "options": [
+    "img:images/own/tim_bong/011_bong.webp",
+    "img:images/own/tim_bong/118_bong.webp",
+    "img:images/own/tim_bong/073_bong.webp",
+    "img:images/own/tim_bong/087_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt ốc sên.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f43c.webp",
+   "options": [
+    "img:images/own/tim_bong/012_bong.webp",
+    "img:images/own/tim_bong/070_bong.webp",
+    "img:images/own/tim_bong/115_bong.webp",
+    "img:images/own/tim_bong/083_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt gấu trúc.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f40e.webp",
+   "options": [
+    "img:images/own/tim_bong/013_bong.webp",
+    "img:images/own/tim_bong/022_bong.webp",
+    "img:images/own/tim_bong/036_bong.webp",
+    "img:images/own/tim_bong/005_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con ngựa.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f411.webp",
+   "options": [
+    "img:images/own/tim_bong/014_bong.webp",
+    "img:images/own/tim_bong/124_bong.webp",
+    "img:images/own/tim_bong/115_bong.webp",
+    "img:images/own/tim_bong/113_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con cừu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f412.webp",
+   "options": [
+    "img:images/own/tim_bong/015_bong.webp",
+    "img:images/own/tim_bong/077_bong.webp",
+    "img:images/own/tim_bong/111_bong.webp",
+    "img:images/own/tim_bong/052_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con khỉ.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f401.webp",
+   "options": [
+    "img:images/own/tim_bong/016_bong.webp",
+    "img:images/own/tim_bong/046_bong.webp",
+    "img:images/own/tim_bong/031_bong.webp",
+    "img:images/own/tim_bong/012_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con chuột.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f42c.webp",
+   "options": [
+    "img:images/own/tim_bong/017_bong.webp",
+    "img:images/own/tim_bong/103_bong.webp",
+    "img:images/own/tim_bong/111_bong.webp",
+    "img:images/own/tim_bong/064_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cá heo.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f404.webp",
+   "options": [
+    "img:images/own/tim_bong/018_bong.webp",
+    "img:images/own/tim_bong/077_bong.webp",
+    "img:images/own/tim_bong/105_bong.webp",
+    "img:images/own/tim_bong/095_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con bò.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f980.webp",
+   "options": [
+    "img:images/own/tim_bong/019_bong.webp",
+    "img:images/own/tim_bong/103_bong.webp",
+    "img:images/own/tim_bong/068_bong.webp",
+    "img:images/own/tim_bong/102_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con cua.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f98e.webp",
+   "options": [
+    "img:images/own/tim_bong/020_bong.webp",
+    "img:images/own/tim_bong/040_bong.webp",
+    "img:images/own/tim_bong/032_bong.webp",
+    "img:images/own/tim_bong/030_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt kỳ nhông.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f981.webp",
+   "options": [
+    "img:images/own/tim_bong/021_bong.webp",
+    "img:images/own/tim_bong/089_bong.webp",
+    "img:images/own/tim_bong/077_bong.webp",
+    "img:images/own/tim_bong/098_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt sư tử.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f987.webp",
+   "options": [
+    "img:images/own/tim_bong/022_bong.webp",
+    "img:images/own/tim_bong/122_bong.webp",
+    "img:images/own/tim_bong/088_bong.webp",
+    "img:images/own/tim_bong/048_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con dơi.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f98a.webp",
+   "options": [
+    "img:images/own/tim_bong/023_bong.webp",
+    "img:images/own/tim_bong/113_bong.webp",
+    "img:images/own/tim_bong/102_bong.webp",
+    "img:images/own/tim_bong/070_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con cáo.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f98c.webp",
+   "options": [
+    "img:images/own/tim_bong/024_bong.webp",
+    "img:images/own/tim_bong/068_bong.webp",
+    "img:images/own/tim_bong/092_bong.webp",
+    "img:images/own/tim_bong/066_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con hươu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f99b.webp",
+   "options": [
+    "img:images/own/tim_bong/025_bong.webp",
+    "img:images/own/tim_bong/006_bong.webp",
+    "img:images/own/tim_bong/033_bong.webp",
+    "img:images/own/tim_bong/011_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hà mã.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9ad.webp",
+   "options": [
+    "img:images/own/tim_bong/026_bong.webp",
+    "img:images/own/tim_bong/039_bong.webp",
+    "img:images/own/tim_bong/045_bong.webp",
+    "img:images/own/tim_bong/047_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hải cẩu.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f994.webp",
+   "options": [
+    "img:images/own/tim_bong/027_bong.webp",
+    "img:images/own/tim_bong/013_bong.webp",
+    "img:images/own/tim_bong/024_bong.webp",
+    "img:images/own/tim_bong/046_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con nhím.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f43f.webp",
+   "options": [
+    "img:images/own/tim_bong/028_bong.webp",
+    "img:images/own/tim_bong/020_bong.webp",
+    "img:images/own/tim_bong/016_bong.webp",
+    "img:images/own/tim_bong/041_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con sóc.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f98b.webp",
+   "options": [
+    "img:images/own/tim_bong/029_bong.webp",
+    "img:images/own/tim_bong/063_bong.webp",
+    "img:images/own/tim_bong/126_bong.webp",
+    "img:images/own/tim_bong/093_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con bướm.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f41b.webp",
+   "options": [
+    "img:images/own/tim_bong/030_bong.webp",
+    "img:images/own/tim_bong/074_bong.webp",
+    "img:images/own/tim_bong/057_bong.webp",
+    "img:images/own/tim_bong/085_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt sâu xanh.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f99c.webp",
+   "options": [
+    "img:images/own/tim_bong/031_bong.webp",
+    "img:images/own/tim_bong/034_bong.webp",
+    "img:images/own/tim_bong/036_bong.webp",
+    "img:images/own/tim_bong/013_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt vẹt.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f985.webp",
+   "options": [
+    "img:images/own/tim_bong/032_bong.webp",
+    "img:images/own/tim_bong/117_bong.webp",
+    "img:images/own/tim_bong/126_bong.webp",
+    "img:images/own/tim_bong/096_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt đại bàng.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f986.webp",
+   "options": [
+    "img:images/own/tim_bong/033_bong.webp",
+    "img:images/own/tim_bong/080_bong.webp",
+    "img:images/own/tim_bong/054_bong.webp",
+    "img:images/own/tim_bong/052_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con vịt.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f43a.webp",
+   "options": [
+    "img:images/own/tim_bong/034_bong.webp",
+    "img:images/own/tim_bong/003_bong.webp",
+    "img:images/own/tim_bong/045_bong.webp",
+    "img:images/own/tim_bong/026_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con sói.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f997.webp",
+   "options": [
+    "img:images/own/tim_bong/035_bong.webp",
+    "img:images/own/tim_bong/095_bong.webp",
+    "img:images/own/tim_bong/107_bong.webp",
+    "img:images/own/tim_bong/058_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt châu chấu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f416.webp",
+   "options": [
+    "img:images/own/tim_bong/036_bong.webp",
+    "img:images/own/tim_bong/061_bong.webp",
+    "img:images/own/tim_bong/110_bong.webp",
+    "img:images/own/tim_bong/090_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con lợn.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f41c.webp",
+   "options": [
+    "img:images/own/tim_bong/037_bong.webp",
+    "img:images/own/tim_bong/094_bong.webp",
+    "img:images/own/tim_bong/103_bong.webp",
+    "img:images/own/tim_bong/081_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con kiến.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f419.webp",
+   "options": [
+    "img:images/own/tim_bong/038_bong.webp",
+    "img:images/own/tim_bong/028_bong.webp",
+    "img:images/own/tim_bong/033_bong.webp",
+    "img:images/own/tim_bong/004_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bạch tuộc.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f98f.webp",
+   "options": [
+    "img:images/own/tim_bong/039_bong.webp",
+    "img:images/own/tim_bong/029_bong.webp",
+    "img:images/own/tim_bong/031_bong.webp",
+    "img:images/own/tim_bong/037_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt tê giác.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f410.webp",
+   "options": [
+    "img:images/own/tim_bong/040_bong.webp",
+    "img:images/own/tim_bong/027_bong.webp",
+    "img:images/own/tim_bong/043_bong.webp",
+    "img:images/own/tim_bong/041_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con dê.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f415.webp",
+   "options": [
+    "img:images/own/tim_bong/041_bong.webp",
+    "img:images/own/tim_bong/037_bong.webp",
+    "img:images/own/tim_bong/034_bong.webp",
+    "img:images/own/tim_bong/009_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con chó.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f42a.webp",
+   "options": [
+    "img:images/own/tim_bong/042_bong.webp",
+    "img:images/own/tim_bong/110_bong.webp",
+    "img:images/own/tim_bong/082_bong.webp",
+    "img:images/own/tim_bong/084_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt lạc đà.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f990.webp",
+   "options": [
+    "img:images/own/tim_bong/043_bong.webp",
+    "img:images/own/tim_bong/021_bong.webp",
+    "img:images/own/tim_bong/020_bong.webp",
+    "img:images/own/tim_bong/038_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con tôm.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9a9.webp",
+   "options": [
+    "img:images/own/tim_bong/044_bong.webp",
+    "img:images/own/tim_bong/023_bong.webp",
+    "img:images/own/tim_bong/004_bong.webp",
+    "img:images/own/tim_bong/019_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hồng hạc.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f995.webp",
+   "options": [
+    "img:images/own/tim_bong/045_bong.webp",
+    "img:images/own/tim_bong/100_bong.webp",
+    "img:images/own/tim_bong/125_bong.webp",
+    "img:images/own/tim_bong/063_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt khủng long.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9a5.webp",
+   "options": [
+    "img:images/own/tim_bong/046_bong.webp",
+    "img:images/own/tim_bong/021_bong.webp",
+    "img:images/own/tim_bong/028_bong.webp",
+    "img:images/own/tim_bong/038_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con lười.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9a2.webp",
+   "options": [
+    "img:images/own/tim_bong/047_bong.webp",
+    "img:images/own/tim_bong/013_bong.webp",
+    "img:images/own/tim_bong/025_bong.webp",
+    "img:images/own/tim_bong/024_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt thiên nga.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f345.webp",
+   "options": [
+    "img:images/own/tim_bong/048_bong.webp",
+    "img:images/own/tim_bong/063_bong.webp",
+    "img:images/own/tim_bong/054_bong.webp",
+    "img:images/own/tim_bong/060_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả cà chua.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f34e.webp",
+   "options": [
+    "img:images/own/tim_bong/049_bong.webp",
+    "img:images/own/tim_bong/124_bong.webp",
+    "img:images/own/tim_bong/047_bong.webp",
+    "img:images/own/tim_bong/087_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả táo.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f349.webp",
+   "options": [
+    "img:images/own/tim_bong/050_bong.webp",
+    "img:images/own/tim_bong/031_bong.webp",
+    "img:images/own/tim_bong/007_bong.webp",
+    "img:images/own/tim_bong/021_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt dưa hấu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f35f.webp",
+   "options": [
+    "img:images/own/tim_bong/051_bong.webp",
+    "img:images/own/tim_bong/080_bong.webp",
+    "img:images/own/tim_bong/070_bong.webp",
+    "img:images/own/tim_bong/066_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt khoai tây chiên.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9c1.webp",
+   "options": [
+    "img:images/own/tim_bong/052_bong.webp",
+    "img:images/own/tim_bong/054_bong.webp",
+    "img:images/own/tim_bong/057_bong.webp",
+    "img:images/own/tim_bong/067_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bánh cupcake.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f344.webp",
+   "options": [
+    "img:images/own/tim_bong/053_bong.webp",
+    "img:images/own/tim_bong/122_bong.webp",
+    "img:images/own/tim_bong/126_bong.webp",
+    "img:images/own/tim_bong/123_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cây nấm.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f34c.webp",
+   "options": [
+    "img:images/own/tim_bong/054_bong.webp",
+    "img:images/own/tim_bong/071_bong.webp",
+    "img:images/own/tim_bong/049_bong.webp",
+    "img:images/own/tim_bong/066_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả chuối.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f34a.webp",
+   "options": [
+    "img:images/own/tim_bong/055_bong.webp",
+    "img:images/own/tim_bong/119_bong.webp",
+    "img:images/own/tim_bong/011_bong.webp",
+    "img:images/own/tim_bong/008_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả cam.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f34d.webp",
+   "options": [
+    "img:images/own/tim_bong/056_bong.webp",
+    "img:images/own/tim_bong/078_bong.webp",
+    "img:images/own/tim_bong/052_bong.webp",
+    "img:images/own/tim_bong/068_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả dứa.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f35e.webp",
+   "options": [
+    "img:images/own/tim_bong/057_bong.webp",
+    "img:images/own/tim_bong/085_bong.webp",
+    "img:images/own/tim_bong/017_bong.webp",
+    "img:images/own/tim_bong/127_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bánh mì.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9c0.webp",
+   "options": [
+    "img:images/own/tim_bong/058_bong.webp",
+    "img:images/own/tim_bong/056_bong.webp",
+    "img:images/own/tim_bong/064_bong.webp",
+    "img:images/own/tim_bong/069_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt phô mai.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f369.webp",
+   "options": [
+    "img:images/own/tim_bong/059_bong.webp",
+    "img:images/own/tim_bong/020_bong.webp",
+    "img:images/own/tim_bong/010_bong.webp",
+    "img:images/own/tim_bong/042_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bánh donut.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f354.webp",
+   "options": [
+    "img:images/own/tim_bong/060_bong.webp",
+    "img:images/own/tim_bong/071_bong.webp",
+    "img:images/own/tim_bong/072_bong.webp",
+    "img:images/own/tim_bong/051_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bánh hamburger.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f355.webp",
+   "options": [
+    "img:images/own/tim_bong/061_bong.webp",
+    "img:images/own/tim_bong/071_bong.webp",
+    "img:images/own/tim_bong/075_bong.webp",
+    "img:images/own/tim_bong/059_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bánh pizza.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f36a.webp",
+   "options": [
+    "img:images/own/tim_bong/062_bong.webp",
+    "img:images/own/tim_bong/061_bong.webp",
+    "img:images/own/tim_bong/063_bong.webp",
+    "img:images/own/tim_bong/080_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bánh quy.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f32d.webp",
+   "options": [
+    "img:images/own/tim_bong/063_bong.webp",
+    "img:images/own/tim_bong/115_bong.webp",
+    "img:images/own/tim_bong/039_bong.webp",
+    "img:images/own/tim_bong/116_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt xúc xích.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f37f.webp",
+   "options": [
+    "img:images/own/tim_bong/064_bong.webp",
+    "img:images/own/tim_bong/048_bong.webp",
+    "img:images/own/tim_bong/074_bong.webp",
+    "img:images/own/tim_bong/061_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bỏng ngô.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f36e.webp",
+   "options": [
+    "img:images/own/tim_bong/065_bong.webp",
+    "img:images/own/tim_bong/061_bong.webp",
+    "img:images/own/tim_bong/054_bong.webp",
+    "img:images/own/tim_bong/070_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bánh flan.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f95b.webp",
+   "options": [
+    "img:images/own/tim_bong/066_bong.webp",
+    "img:images/own/tim_bong/086_bong.webp",
+    "img:images/own/tim_bong/046_bong.webp",
+    "img:images/own/tim_bong/004_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt sữa.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f350.webp",
+   "options": [
+    "img:images/own/tim_bong/067_bong.webp",
+    "img:images/own/tim_bong/032_bong.webp",
+    "img:images/own/tim_bong/121_bong.webp",
+    "img:images/own/tim_bong/111_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả lê.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f330.webp",
+   "options": [
+    "img:images/own/tim_bong/068_bong.webp",
+    "img:images/own/tim_bong/076_bong.webp",
+    "img:images/own/tim_bong/069_bong.webp",
+    "img:images/own/tim_bong/051_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hạt dẻ.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f347.webp",
+   "options": [
+    "img:images/own/tim_bong/069_bong.webp",
+    "img:images/own/tim_bong/053_bong.webp",
+    "img:images/own/tim_bong/032_bong.webp",
+    "img:images/own/tim_bong/002_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt chùm nho.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f36d.webp",
+   "options": [
+    "img:images/own/tim_bong/070_bong.webp",
+    "img:images/own/tim_bong/105_bong.webp",
+    "img:images/own/tim_bong/001_bong.webp",
+    "img:images/own/tim_bong/013_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt kẹo mút.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1fad1.webp",
+   "options": [
+    "img:images/own/tim_bong/071_bong.webp",
+    "img:images/own/tim_bong/078_bong.webp",
+    "img:images/own/tim_bong/072_bong.webp",
+    "img:images/own/tim_bong/080_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt ớt chuông.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f352.webp",
+   "options": [
+    "img:images/own/tim_bong/072_bong.webp",
+    "img:images/own/tim_bong/019_bong.webp",
+    "img:images/own/tim_bong/007_bong.webp",
+    "img:images/own/tim_bong/121_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả anh đào.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f95a.webp",
+   "options": [
+    "img:images/own/tim_bong/073_bong.webp",
+    "img:images/own/tim_bong/070_bong.webp",
+    "img:images/own/tim_bong/051_bong.webp",
+    "img:images/own/tim_bong/054_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả trứng.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f34b.webp",
+   "options": [
+    "img:images/own/tim_bong/074_bong.webp",
+    "img:images/own/tim_bong/046_bong.webp",
+    "img:images/own/tim_bong/010_bong.webp",
+    "img:images/own/tim_bong/053_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả chanh.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f965.webp",
+   "options": [
+    "img:images/own/tim_bong/075_bong.webp",
+    "img:images/own/tim_bong/004_bong.webp",
+    "img:images/own/tim_bong/012_bong.webp",
+    "img:images/own/tim_bong/033_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả dừa.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f951.webp",
+   "options": [
+    "img:images/own/tim_bong/076_bong.webp",
+    "img:images/own/tim_bong/060_bong.webp",
+    "img:images/own/tim_bong/065_bong.webp",
+    "img:images/own/tim_bong/054_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả bơ.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f96d.webp",
+   "options": [
+    "img:images/own/tim_bong/077_bong.webp",
+    "img:images/own/tim_bong/052_bong.webp",
+    "img:images/own/tim_bong/061_bong.webp",
+    "img:images/own/tim_bong/054_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả xoài.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f370.webp",
+   "options": [
+    "img:images/own/tim_bong/078_bong.webp",
+    "img:images/own/tim_bong/063_bong.webp",
+    "img:images/own/tim_bong/070_bong.webp",
+    "img:images/own/tim_bong/054_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bánh kem.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f359.webp",
+   "options": [
+    "img:images/own/tim_bong/079_bong.webp",
+    "img:images/own/tim_bong/017_bong.webp",
+    "img:images/own/tim_bong/114_bong.webp",
+    "img:images/own/tim_bong/083_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cơm nắm.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9c3.webp",
+   "options": [
+    "img:images/own/tim_bong/080_bong.webp",
+    "img:images/own/tim_bong/092_bong.webp",
+    "img:images/own/tim_bong/034_bong.webp",
+    "img:images/own/tim_bong/014_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt hộp nước quả.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/2602.webp",
+   "options": [
+    "img:images/own/tim_bong/081_bong.webp",
+    "img:images/own/tim_bong/016_bong.webp",
+    "img:images/own/tim_bong/099_bong.webp",
+    "img:images/own/tim_bong/107_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cái ô.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f457.webp",
+   "options": [
+    "img:images/own/tim_bong/082_bong.webp",
+    "img:images/own/tim_bong/118_bong.webp",
+    "img:images/own/tim_bong/107_bong.webp",
+    "img:images/own/tim_bong/112_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt váy.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9e2.webp",
+   "options": [
+    "img:images/own/tim_bong/083_bong.webp",
+    "img:images/own/tim_bong/099_bong.webp",
+    "img:images/own/tim_bong/105_bong.webp",
+    "img:images/own/tim_bong/108_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt mũ.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f456.webp",
+   "options": [
+    "img:images/own/tim_bong/084_bong.webp",
+    "img:images/own/tim_bong/086_bong.webp",
+    "img:images/own/tim_bong/096_bong.webp",
+    "img:images/own/tim_bong/095_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quần.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f462.webp",
+   "options": [
+    "img:images/own/tim_bong/085_bong.webp",
+    "img:images/own/tim_bong/088_bong.webp",
+    "img:images/own/tim_bong/090_bong.webp",
+    "img:images/own/tim_bong/097_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt đôi ủng.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9e5.webp",
+   "options": [
+    "img:images/own/tim_bong/086_bong.webp",
+    "img:images/own/tim_bong/037_bong.webp",
+    "img:images/own/tim_bong/056_bong.webp",
+    "img:images/own/tim_bong/032_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt áo khoác.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f455.webp",
+   "options": [
+    "img:images/own/tim_bong/087_bong.webp",
+    "img:images/own/tim_bong/059_bong.webp",
+    "img:images/own/tim_bong/022_bong.webp",
+    "img:images/own/tim_bong/012_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt áo phông.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9ba.webp",
+   "options": [
+    "img:images/own/tim_bong/088_bong.webp",
+    "img:images/own/tim_bong/082_bong.webp",
+    "img:images/own/tim_bong/085_bong.webp",
+    "img:images/own/tim_bong/086_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt áo gile.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9e4.webp",
+   "options": [
+    "img:images/own/tim_bong/089_bong.webp",
+    "img:images/own/tim_bong/072_bong.webp",
+    "img:images/own/tim_bong/078_bong.webp",
+    "img:images/own/tim_bong/048_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt găng tay.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f454.webp",
+   "options": [
+    "img:images/own/tim_bong/090_bong.webp",
+    "img:images/own/tim_bong/081_bong.webp",
+    "img:images/own/tim_bong/083_bong.webp",
+    "img:images/own/tim_bong/094_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt áo sơ mi.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1fa73.webp",
+   "options": [
+    "img:images/own/tim_bong/091_bong.webp",
+    "img:images/own/tim_bong/037_bong.webp",
+    "img:images/own/tim_bong/055_bong.webp",
+    "img:images/own/tim_bong/021_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quần đùi.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9e6.webp",
+   "options": [
+    "img:images/own/tim_bong/092_bong.webp",
+    "img:images/own/tim_bong/078_bong.webp",
+    "img:images/own/tim_bong/053_bong.webp",
+    "img:images/own/tim_bong/099_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt đôi tất.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f9e3.webp",
+   "options": [
+    "img:images/own/tim_bong/093_bong.webp",
+    "img:images/own/tim_bong/085_bong.webp",
+    "img:images/own/tim_bong/084_bong.webp",
+    "img:images/own/tim_bong/094_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt khăn quàng.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f45f.webp",
+   "options": [
+    "img:images/own/tim_bong/094_bong.webp",
+    "img:images/own/tim_bong/059_bong.webp",
+    "img:images/own/tim_bong/030_bong.webp",
+    "img:images/own/tim_bong/115_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt giày thể thao.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1fa71.webp",
+   "options": [
+    "img:images/own/tim_bong/095_bong.webp",
+    "img:images/own/tim_bong/083_bong.webp",
+    "img:images/own/tim_bong/097_bong.webp",
+    "img:images/own/tim_bong/087_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt đồ bơi.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f392.webp",
+   "options": [
+    "img:images/own/tim_bong/096_bong.webp",
+    "img:images/own/tim_bong/087_bong.webp",
+    "img:images/own/tim_bong/097_bong.webp",
+    "img:images/own/tim_bong/086_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt ba lô.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f576.webp",
+   "options": [
+    "img:images/own/tim_bong/097_bong.webp",
+    "img:images/own/tim_bong/083_bong.webp",
+    "img:images/own/tim_bong/091_bong.webp",
+    "img:images/own/tim_bong/094_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt kính râm.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f3e0.webp",
+   "options": [
+    "img:images/own/tim_bong/098_bong.webp",
+    "img:images/own/tim_bong/116_bong.webp",
+    "img:images/own/tim_bong/115_bong.webp",
+    "img:images/own/tim_bong/104_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt ngôi nhà.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/26f5.webp",
+   "options": [
+    "img:images/own/tim_bong/099_bong.webp",
+    "img:images/own/tim_bong/041_bong.webp",
+    "img:images/own/tim_bong/029_bong.webp",
+    "img:images/own/tim_bong/040_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt con tàu.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1fab4.webp",
+   "options": [
+    "img:images/own/tim_bong/100_bong.webp",
+    "img:images/own/tim_bong/054_bong.webp",
+    "img:images/own/tim_bong/011_bong.webp",
+    "img:images/own/tim_bong/023_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt chậu cây.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f3eb.webp",
+   "options": [
+    "img:images/own/tim_bong/101_bong.webp",
+    "img:images/own/tim_bong/105_bong.webp",
+    "img:images/own/tim_bong/106_bong.webp",
+    "img:images/own/tim_bong/110_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt trường học.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1fa86.webp",
+   "options": [
+    "img:images/own/tim_bong/102_bong.webp",
+    "img:images/own/tim_bong/108_bong.webp",
+    "img:images/own/tim_bong/112_bong.webp",
+    "img:images/own/tim_bong/104_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt búp bê.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f681.webp",
+   "options": [
+    "img:images/own/tim_bong/103_bong.webp",
+    "img:images/own/tim_bong/110_bong.webp",
+    "img:images/own/tim_bong/111_bong.webp",
+    "img:images/own/tim_bong/100_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt trực thăng.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f69c.webp",
+   "options": [
+    "img:images/own/tim_bong/104_bong.webp",
+    "img:images/own/tim_bong/020_bong.webp",
+    "img:images/own/tim_bong/070_bong.webp",
+    "img:images/own/tim_bong/083_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt máy cày.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1fa80.webp",
+   "options": [
+    "img:images/own/tim_bong/105_bong.webp",
+    "img:images/own/tim_bong/103_bong.webp",
+    "img:images/own/tim_bong/101_bong.webp",
+    "img:images/own/tim_bong/114_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cái yo-yo.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1fad6.webp",
+   "options": [
+    "img:images/own/tim_bong/106_bong.webp",
+    "img:images/own/tim_bong/098_bong.webp",
+    "img:images/own/tim_bong/103_bong.webp",
+    "img:images/own/tim_bong/118_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt ấm trà.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/26bd.webp",
+   "options": [
+    "img:images/own/tim_bong/107_bong.webp",
+    "img:images/own/tim_bong/120_bong.webp",
+    "img:images/own/tim_bong/025_bong.webp",
+    "img:images/own/tim_bong/010_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quả bóng.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1fa81.webp",
+   "options": [
+    "img:images/own/tim_bong/108_bong.webp",
+    "img:images/own/tim_bong/077_bong.webp",
+    "img:images/own/tim_bong/055_bong.webp",
+    "img:images/own/tim_bong/056_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cái diều.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f6b2.webp",
+   "options": [
+    "img:images/own/tim_bong/109_bong.webp",
+    "img:images/own/tim_bong/051_bong.webp",
+    "img:images/own/tim_bong/021_bong.webp",
+    "img:images/own/tim_bong/017_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt xe đạp.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/270f.webp",
+   "options": [
+    "img:images/own/tim_bong/110_bong.webp",
+    "img:images/own/tim_bong/034_bong.webp",
+    "img:images/own/tim_bong/065_bong.webp",
+    "img:images/own/tim_bong/018_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bút chì.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f4da.webp",
+   "options": [
+    "img:images/own/tim_bong/111_bong.webp",
+    "img:images/own/tim_bong/116_bong.webp",
+    "img:images/own/tim_bong/104_bong.webp",
+    "img:images/own/tim_bong/119_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt quyển sách.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/23f0.webp",
+   "options": [
+    "img:images/own/tim_bong/112_bong.webp",
+    "img:images/own/tim_bong/108_bong.webp",
+    "img:images/own/tim_bong/110_bong.webp",
+    "img:images/own/tim_bong/109_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt đồng hồ.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f511.webp",
+   "options": [
+    "img:images/own/tim_bong/113_bong.webp",
+    "img:images/own/tim_bong/033_bong.webp",
+    "img:images/own/tim_bong/080_bong.webp",
+    "img:images/own/tim_bong/012_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt chìa khóa.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/2702.webp",
+   "options": [
+    "img:images/own/tim_bong/114_bong.webp",
+    "img:images/own/tim_bong/065_bong.webp",
+    "img:images/own/tim_bong/069_bong.webp",
+    "img:images/own/tim_bong/048_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cái kéo.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f941.webp",
+   "options": [
+    "img:images/own/tim_bong/115_bong.webp",
+    "img:images/own/tim_bong/118_bong.webp",
+    "img:images/own/tim_bong/119_bong.webp",
+    "img:images/own/tim_bong/106_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cái trống.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f3b8.webp",
+   "options": [
+    "img:images/own/tim_bong/116_bong.webp",
+    "img:images/own/tim_bong/112_bong.webp",
+    "img:images/own/tim_bong/107_bong.webp",
+    "img:images/own/tim_bong/111_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt đàn ghi ta.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f680.webp",
+   "options": [
+    "img:images/own/tim_bong/117_bong.webp",
+    "img:images/own/tim_bong/113_bong.webp",
+    "img:images/own/tim_bong/112_bong.webp",
+    "img:images/own/tim_bong/098_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt tên lửa.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f526.webp",
+   "options": [
+    "img:images/own/tim_bong/118_bong.webp",
+    "img:images/own/tim_bong/088_bong.webp",
+    "img:images/own/tim_bong/000_bong.webp",
+    "img:images/own/tim_bong/008_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt đèn pin.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1faa3.webp",
+   "options": [
+    "img:images/own/tim_bong/119_bong.webp",
+    "img:images/own/tim_bong/044_bong.webp",
+    "img:images/own/tim_bong/084_bong.webp",
+    "img:images/own/tim_bong/019_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cái xô.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f343.webp",
+   "options": [
+    "img:images/own/tim_bong/120_bong.webp",
+    "img:images/own/tim_bong/003_bong.webp",
+    "img:images/own/tim_bong/080_bong.webp",
+    "img:images/own/tim_bong/097_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt chiếc lá.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f333.webp",
+   "options": [
+    "img:images/own/tim_bong/121_bong.webp",
+    "img:images/own/tim_bong/120_bong.webp",
+    "img:images/own/tim_bong/123_bong.webp",
+    "img:images/own/tim_bong/126_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cây.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f338.webp",
+   "options": [
+    "img:images/own/tim_bong/122_bong.webp",
+    "img:images/own/tim_bong/124_bong.webp",
+    "img:images/own/tim_bong/123_bong.webp",
+    "img:images/own/tim_bong/120_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt bông hoa.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/2601.webp",
+   "options": [
+    "img:images/own/tim_bong/123_bong.webp",
+    "img:images/own/tim_bong/115_bong.webp",
+    "img:images/own/tim_bong/001_bong.webp",
+    "img:images/own/tim_bong/014_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt đám mây.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f331.webp",
+   "options": [
+    "img:images/own/tim_bong/124_bong.webp",
+    "img:images/own/tim_bong/122_bong.webp",
+    "img:images/own/tim_bong/127_bong.webp",
+    "img:images/own/tim_bong/120_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt mầm cây.",
+   "do_kho": 2
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f335.webp",
+   "options": [
+    "img:images/own/tim_bong/125_bong.webp",
+    "img:images/own/tim_bong/072_bong.webp",
+    "img:images/own/tim_bong/035_bong.webp",
+    "img:images/own/tim_bong/107_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cây xương rồng.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f319.webp",
+   "options": [
+    "img:images/own/tim_bong/126_bong.webp",
+    "img:images/own/tim_bong/060_bong.webp",
+    "img:images/own/tim_bong/032_bong.webp",
+    "img:images/own/tim_bong/105_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt mặt trăng.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Đâu là cái bóng của hình này?",
+   "image": "images/own/hinh/1f308.webp",
+   "options": [
+    "img:images/own/tim_bong/127_bong.webp",
+    "img:images/own/tim_bong/077_bong.webp",
+    "img:images/own/tim_bong/088_bong.webp",
+    "img:images/own/tim_bong/066_bong.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Bóng có hình dáng giống hệt cầu vồng.",
+   "do_kho": 1
+  }
+ ]
+}

@@ -42,6 +42,9 @@ class _ArrangeViewState extends QuestionViewState<ArrangeView> {
   }
 
   @override
+  bool get complete => _chosen.length == q.answer.length;
+
+  @override
   bool evaluate() {
     setState(() {});
     return listEquals(_chosen.map((i) => _tokens[i]).toList(), q.answer);

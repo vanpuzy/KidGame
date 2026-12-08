@@ -4,7 +4,7 @@
   "nguon": [
    "data/Tailieu/MIỄN PHÍ TẢI 200+ CUỐN WORKBOOK CHO TRẺ MẪU GIÁO LỚN VÀ TIỂU HỌC"
   ],
-  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ tool/bip/library.json.",
+  "ghi_chu": "Workbook tiếng Anh, làm lại bằng tiếng Việt; hình vẽ bằng code hoặc lấy từ kho emoji tool/own/library.py.",
   "tao_boi": "tool/lop1.py (chạy lại sẽ ghi đè file này)"
  },
  "code": "L14_G07",
@@ -17,8 +17,8 @@
    "after": "",
    "options": [
     "á",
-    "út",
-    "ong"
+    "ánh",
+    "uột"
    ],
    "answer": 0,
    "inline": true,
@@ -33,8 +33,8 @@
    "after": "",
    "options": [
     "ò",
-    "ắn",
-    "ịt"
+    "ua",
+    "ô"
    ],
    "answer": 0,
    "inline": true,
@@ -49,7 +49,7 @@
    "after": "",
    "options": [
     "áo",
-    "ách",
+    "ao",
     "ính"
    ],
    "answer": 0,
@@ -65,8 +65,8 @@
    "after": "",
    "options": [
     "à",
-    "ính",
-    "im"
+    "ò",
+    "ách"
    ],
    "answer": 0,
    "inline": true,
@@ -81,8 +81,8 @@
    "after": "",
    "options": [
     "à",
-    "ùa",
-    "ính"
+    "ách",
+    "ắng"
    ],
    "answer": 0,
    "inline": true,
@@ -97,8 +97,8 @@
    "after": "",
    "options": [
     "ăng",
-    "ổ",
-    "ao"
+    "ợn",
+    "èo"
    ],
    "answer": 0,
    "inline": true,
@@ -113,8 +113,8 @@
    "after": "",
    "options": [
     "ao",
-    "á",
-    "ách"
+    "à",
+    "ất"
    ],
    "answer": 0,
    "inline": true,
@@ -129,8 +129,8 @@
    "after": "",
    "options": [
     "èo",
-    "ô",
-    "ách"
+    "ắng",
+    "ăng"
    ],
    "answer": 0,
    "inline": true,
@@ -145,8 +145,8 @@
    "after": "",
    "options": [
     "ó",
-    "ánh",
-    "ách"
+    "ong",
+    "ùa"
    ],
    "answer": 0,
    "inline": true,
@@ -161,8 +161,8 @@
    "after": "",
    "options": [
     "ợn",
-    "ó",
-    "uông"
+    "ơm",
+    "uột"
    ],
    "answer": 0,
    "inline": true,
@@ -177,8 +177,8 @@
    "after": "",
    "options": [
     "ịt",
-    "e",
-    "ua"
+    "á",
+    "ách"
    ],
    "answer": 0,
    "inline": true,
@@ -193,8 +193,8 @@
    "after": "",
    "options": [
     "uối",
-    "ổ",
-    "ịt"
+    "ô",
+    "èo"
    ],
    "answer": 0,
    "inline": true,
@@ -209,8 +209,8 @@
    "after": "",
    "options": [
     "oa",
-    "ơm",
-    "ua"
+    "èo",
+    "am"
    ],
    "answer": 0,
    "inline": true,
@@ -225,8 +225,8 @@
    "after": "",
    "options": [
     "e",
-    "ếch",
-    "út"
+    "ổ",
+    "àu"
    ],
    "answer": 0,
    "inline": true,
@@ -241,8 +241,8 @@
    "after": "",
    "options": [
     "ong",
-    "am",
-    "ăng"
+    "uối",
+    "á"
    ],
    "answer": 0,
    "inline": true,
@@ -257,8 +257,8 @@
    "after": "",
    "options": [
     "ếch",
-    "óng",
-    "e"
+    "ưa",
+    "ợn"
    ],
    "answer": 0,
    "inline": true,
@@ -273,8 +273,8 @@
    "after": "",
    "options": [
     "ua",
-    "oi",
-    "ắng"
+    "uông",
+    "ó"
    ],
    "answer": 0,
    "inline": true,
@@ -289,8 +289,8 @@
    "after": "",
    "options": [
     "ắn",
-    "àu",
-    "ắng"
+    "am",
+    "ò"
    ],
    "answer": 0,
    "inline": true,
@@ -305,8 +305,8 @@
    "after": "",
    "options": [
     "oi",
-    "ao",
-    "ua"
+    "ất",
+    "ắng"
    ],
    "answer": 0,
    "inline": true,
@@ -321,8 +321,8 @@
    "after": "",
    "options": [
     "ổ",
-    "ất",
-    "àu"
+    "á",
+    "ó"
    ],
    "answer": 0,
    "inline": true,
@@ -337,8 +337,8 @@
    "after": "",
    "options": [
     "ưa",
-    "ợn",
-    "uông"
+    "ơm",
+    "oi"
    ],
    "answer": 0,
    "inline": true,
@@ -353,7 +353,7 @@
    "after": "",
    "options": [
     "ây",
-    "e",
+    "ua",
     "ăng"
    ],
    "answer": 0,
@@ -369,8 +369,8 @@
    "after": "",
    "options": [
     "ắng",
-    "àu",
-    "ợn"
+    "uột",
+    "ó"
    ],
    "answer": 0,
    "inline": true,
@@ -385,8 +385,8 @@
    "after": "",
    "options": [
     "ưa",
-    "o",
-    "ách"
+    "ợn",
+    "áo"
    ],
    "answer": 0,
    "inline": true,
@@ -401,8 +401,8 @@
    "after": "",
    "options": [
     "ứng",
-    "o",
-    "ợn"
+    "ăng",
+    "ịt"
    ],
    "answer": 0,
    "inline": true,
@@ -417,8 +417,8 @@
    "after": "",
    "options": [
     "ơm",
-    "à",
-    "ếch"
+    "ánh",
+    "ò"
    ],
    "answer": 0,
    "inline": true,
@@ -433,8 +433,8 @@
    "after": "",
    "options": [
     "uột",
-    "uối",
-    "út"
+    "im",
+    "ếch"
    ],
    "answer": 0,
    "inline": true,
@@ -449,8 +449,8 @@
    "after": "",
    "options": [
     "óng",
-    "àu",
-    "ăng"
+    "út",
+    "ơm"
    ],
    "answer": 0,
    "inline": true,
@@ -465,8 +465,8 @@
    "after": "",
    "options": [
     "ách",
-    "ây",
-    "ong"
+    "ong",
+    "ánh"
    ],
    "answer": 0,
    "inline": true,
@@ -481,8 +481,8 @@
    "after": "",
    "options": [
     "út",
-    "ô",
-    "ếch"
+    "á",
+    "o"
    ],
    "answer": 0,
    "inline": true,
@@ -497,8 +497,8 @@
    "after": "",
    "options": [
     "ính",
-    "ăng",
-    "á"
+    "ó",
+    "ùa"
    ],
    "answer": 0,
    "inline": true,
@@ -513,8 +513,8 @@
    "after": "",
    "options": [
     "ướm",
-    "uối",
-    "uột"
+    "ây",
+    "e"
    ],
    "answer": 0,
    "inline": true,
@@ -529,8 +529,8 @@
    "after": "",
    "options": [
     "ô",
-    "ướm",
-    "ò"
+    "ùa",
+    "ếch"
    ],
    "answer": 0,
    "inline": true,
@@ -545,8 +545,8 @@
    "after": "",
    "options": [
     "o",
-    "ịt",
-    "ợn"
+    "út",
+    "ưa"
    ],
    "answer": 0,
    "inline": true,
@@ -562,7 +562,7 @@
    "options": [
     "ất",
     "ánh",
-    "óng"
+    "ao"
    ],
    "answer": 0,
    "inline": true,
@@ -577,8 +577,8 @@
    "after": "",
    "options": [
     "áo",
-    "ướm",
-    "ánh"
+    "ong",
+    "ắng"
    ],
    "answer": 0,
    "inline": true,
@@ -593,8 +593,8 @@
    "after": "",
    "options": [
     "im",
-    "èo",
-    "ong"
+    "ó",
+    "ổ"
    ],
    "answer": 0,
    "inline": true,
@@ -609,8 +609,8 @@
    "after": "",
    "options": [
     "à",
-    "oi",
-    "am"
+    "áo",
+    "ính"
    ],
    "answer": 0,
    "inline": true,
@@ -625,8 +625,8 @@
    "after": "",
    "options": [
     "àu",
-    "oa",
-    "ủ"
+    "ò",
+    "ất"
    ],
    "answer": 0,
    "inline": true,
@@ -641,8 +641,8 @@
    "after": "",
    "options": [
     "ánh",
-    "ua",
-    "oa"
+    "óng",
+    "am"
    ],
    "answer": 0,
    "inline": true,
@@ -657,8 +657,8 @@
    "after": "",
    "options": [
     "óng",
-    "uột",
-    "uối"
+    "ô",
+    "oi"
    ],
    "answer": 0,
    "inline": true,
@@ -673,7 +673,7 @@
    "after": "",
    "options": [
     "ùa",
-    "ơm",
+    "ó",
     "oi"
    ],
    "answer": 0,
@@ -689,8 +689,8 @@
    "after": "",
    "options": [
     "am",
-    "ắng",
-    "uột"
+    "ó",
+    "èo"
    ],
    "answer": 0,
    "inline": true,
@@ -705,8 +705,8 @@
    "after": "",
    "options": [
     "ủ",
-    "ướm",
-    "ắng"
+    "e",
+    "ướm"
    ],
    "answer": 0,
    "inline": true,
@@ -721,8 +721,8 @@
    "after": "",
    "options": [
     "uông",
-    "ợn",
-    "ách"
+    "ếch",
+    "ắng"
    ],
    "answer": 0,
    "inline": true,
@@ -737,8 +737,8 @@
    "after": "á",
    "options": [
     "c",
-    "ng",
-    "m"
+    "r",
+    "b"
    ],
    "answer": 0,
    "inline": true,
@@ -753,8 +753,8 @@
    "after": "ò",
    "options": [
     "b",
-    "ng",
-    "ch"
+    "nh",
+    "t"
    ],
    "answer": 0,
    "inline": true,
@@ -769,8 +769,8 @@
    "after": "áo",
    "options": [
     "t",
-    "x",
-    "m"
+    "ch",
+    "x"
    ],
    "answer": 0,
    "inline": true,
@@ -785,7 +785,7 @@
    "after": "à",
    "options": [
     "nh",
-    "t",
+    "r",
     "c"
    ],
    "answer": 0,
@@ -801,8 +801,8 @@
    "after": "à",
    "options": [
     "g",
-    "ng",
-    "l"
+    "v",
+    "c"
    ],
    "answer": 0,
    "inline": true,
@@ -817,8 +817,8 @@
    "after": "ăng",
    "options": [
     "tr",
-    "k",
-    "x"
+    "nh",
+    "n"
    ],
    "answer": 0,
    "inline": true,
@@ -833,7 +833,7 @@
    "after": "ao",
    "options": [
     "s",
-    "l",
+    "r",
     "h"
    ],
    "answer": 0,
@@ -849,8 +849,8 @@
    "after": "èo",
    "options": [
     "m",
-    "c",
-    "n"
+    "tr",
+    "g"
    ],
    "answer": 0,
    "inline": true,
@@ -865,8 +865,8 @@
    "after": "ó",
    "options": [
     "ch",
-    "x",
-    "v"
+    "n",
+    "ng"
    ],
    "answer": 0,
    "inline": true,
@@ -881,8 +881,8 @@
    "after": "ợn",
    "options": [
     "l",
-    "v",
-    "tr"
+    "n",
+    "k"
    ],
    "answer": 0,
    "inline": true,
@@ -897,8 +897,8 @@
    "after": "ịt",
    "options": [
     "v",
-    "tr",
-    "nh"
+    "ch",
+    "b"
    ],
    "answer": 0,
    "inline": true,
@@ -913,8 +913,8 @@
    "after": "uối",
    "options": [
     "ch",
-    "nh",
-    "m"
+    "b",
+    "t"
    ],
    "answer": 0,
    "inline": true,
@@ -929,8 +929,8 @@
    "after": "oa",
    "options": [
     "h",
-    "k",
-    "g"
+    "x",
+    "ch"
    ],
    "answer": 0,
    "inline": true,
@@ -945,8 +945,8 @@
    "after": "e",
    "options": [
     "x",
-    "nh",
-    "b"
+    "l",
+    "nh"
    ],
    "answer": 0,
    "inline": true,
@@ -961,8 +961,8 @@
    "after": "ua",
    "options": [
     "c",
-    "ng",
-    "nh"
+    "m",
+    "r"
    ],
    "answer": 0,
    "inline": true,
@@ -977,8 +977,8 @@
    "after": "ắn",
    "options": [
     "r",
-    "l",
-    "x"
+    "tr",
+    "c"
    ],
    "answer": 0,
    "inline": true,
@@ -993,8 +993,8 @@
    "after": "oi",
    "options": [
     "v",
-    "x",
-    "n"
+    "h",
+    "k"
    ],
    "answer": 0,
    "inline": true,
@@ -1009,8 +1009,8 @@
    "after": "ổ",
    "options": [
     "h",
-    "k",
-    "v"
+    "tr",
+    "m"
    ],
    "answer": 0,
    "inline": true,
@@ -1025,8 +1025,8 @@
    "after": "ưa",
    "options": [
     "d",
-    "x",
-    "t"
+    "k",
+    "s"
    ],
    "answer": 0,
    "inline": true,
@@ -1041,8 +1041,8 @@
    "after": "ây",
    "options": [
     "c",
-    "g",
-    "s"
+    "x",
+    "v"
    ],
    "answer": 0,
    "inline": true,
@@ -1057,8 +1057,8 @@
    "after": "ắng",
    "options": [
     "n",
-    "tr",
-    "h"
+    "r",
+    "x"
    ],
    "answer": 0,
    "inline": true,
@@ -1073,8 +1073,8 @@
    "after": "ưa",
    "options": [
     "m",
-    "l",
-    "x"
+    "h",
+    "k"
    ],
    "answer": 0,
    "inline": true,
@@ -1089,8 +1089,8 @@
    "after": "ứng",
    "options": [
     "tr",
-    "nh",
-    "n"
+    "k",
+    "r"
    ],
    "answer": 0,
    "inline": true,
@@ -1105,8 +1105,8 @@
    "after": "ơm",
    "options": [
     "c",
-    "ng",
-    "b"
+    "d",
+    "k"
    ],
    "answer": 0,
    "inline": true,
@@ -1121,8 +1121,8 @@
    "after": "uột",
    "options": [
     "ch",
-    "l",
-    "h"
+    "d",
+    "tr"
    ],
    "answer": 0,
    "inline": true,
@@ -1137,8 +1137,8 @@
    "after": "óng",
    "options": [
     "b",
-    "l",
-    "tr"
+    "n",
+    "l"
    ],
    "answer": 0,
    "inline": true,
@@ -1153,8 +1153,8 @@
    "after": "ách",
    "options": [
     "s",
-    "g",
-    "ng"
+    "v",
+    "d"
    ],
    "answer": 0,
    "inline": true,
@@ -1169,8 +1169,8 @@
    "after": "út",
    "options": [
     "b",
-    "c",
-    "nh"
+    "g",
+    "h"
    ],
    "answer": 0,
    "inline": true,
@@ -1185,8 +1185,8 @@
    "after": "ính",
    "options": [
     "k",
-    "v",
-    "m"
+    "d",
+    "g"
    ],
    "answer": 0,
    "inline": true,
@@ -1201,8 +1201,8 @@
    "after": "ướm",
    "options": [
     "b",
-    "r",
-    "tr"
+    "d",
+    "h"
    ],
    "answer": 0,
    "inline": true,
@@ -1217,8 +1217,8 @@
    "after": "ô",
    "options": [
     "ng",
-    "d",
-    "g"
+    "v",
+    "x"
    ],
    "answer": 0,
    "inline": true,
@@ -1233,8 +1233,8 @@
    "after": "o",
    "options": [
     "nh",
-    "t",
-    "h"
+    "m",
+    "g"
    ],
    "answer": 0,
    "inline": true,
@@ -1249,8 +1249,8 @@
    "after": "ất",
    "options": [
     "t",
-    "nh",
-    "m"
+    "r",
+    "s"
    ],
    "answer": 0,
    "inline": true,
@@ -1265,8 +1265,8 @@
    "after": "im",
    "options": [
     "ch",
-    "t",
-    "n"
+    "x",
+    "g"
    ],
    "answer": 0,
    "inline": true,
@@ -1281,8 +1281,8 @@
    "after": "à",
    "options": [
     "tr",
-    "ng",
-    "c"
+    "x",
+    "h"
    ],
    "answer": 0,
    "inline": true,
@@ -1297,8 +1297,8 @@
    "after": "àu",
    "options": [
     "t",
-    "x",
-    "r"
+    "d",
+    "c"
    ],
    "answer": 0,
    "inline": true,
@@ -1313,8 +1313,8 @@
    "after": "ánh",
    "options": [
     "b",
-    "t",
-    "g"
+    "s",
+    "k"
    ],
    "answer": 0,
    "inline": true,
@@ -1329,8 +1329,8 @@
    "after": "óng",
    "options": [
     "s",
-    "l",
-    "x"
+    "r",
+    "ch"
    ],
    "answer": 0,
    "inline": true,
@@ -1345,8 +1345,8 @@
    "after": "ùa",
    "options": [
     "r",
-    "ch",
-    "ng"
+    "ng",
+    "h"
    ],
    "answer": 0,
    "inline": true,
@@ -1361,8 +1361,8 @@
    "after": "am",
    "options": [
     "c",
-    "nh",
-    "s"
+    "ng",
+    "v"
    ],
    "answer": 0,
    "inline": true,
@@ -1377,8 +1377,8 @@
    "after": "ủ",
    "options": [
     "c",
-    "ng",
-    "ch"
+    "r",
+    "l"
    ],
    "answer": 0,
    "inline": true,

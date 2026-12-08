@@ -689,7 +689,7 @@
   },
   "L1_G02": {
    "files": [
-    "data/content/packs/bip_mau_sac_L1_G02.json",
+    "data/content/packs/own_mau_sac_L1_G02.json",
     "data/content/questions/L1_G02.json"
    ],
    "mode": "mix",
@@ -710,8 +710,7 @@
   },
   "L1_G03": {
    "files": [
-    "data/content/packs/bip_tim_bong2_L1_G03.json",
-    "data/content/packs/bip_tim_bong_L1_G03.json",
+    "data/content/packs/own_tim_bong_L1_G03.json",
     "data/content/questions/L1_G03.json"
    ],
    "mode": "mix",
@@ -720,13 +719,19 @@
      "vi",
      null,
      1,
-     263
+     66
+    ],
+    [
+     "vi",
+     null,
+     2,
+     62
     ]
    ]
   },
   "L1_G04": {
    "files": [
-    "data/content/packs/bip_nua_hinh_L1_G04.json",
+    "data/content/packs/own_nua_hinh_L1_G04.json",
     "data/content/questions/L1_G04.json"
    ],
    "mode": "mix",
@@ -735,19 +740,19 @@
      "vi",
      null,
      1,
-     41
+     65
     ],
     [
      "vi",
      null,
      2,
-     10
+     103
     ]
    ]
   },
   "L1_G05": {
    "files": [
-    "data/content/packs/bip_mau_sac_L1_G05.json",
+    "data/content/packs/own_mau_sac_L1_G05.json",
     "data/content/questions/L1_G05.json"
    ],
    "mode": "mix",
@@ -774,7 +779,7 @@
   },
   "L1_G06": {
    "files": [
-    "data/content/packs/bip_tro_choi_L1_G06.json",
+    "data/content/packs/own_tro_choi_L1_G06.json",
     "data/content/questions/L1_G06.json"
    ],
    "mode": "mix",
@@ -802,7 +807,7 @@
   },
   "L1_G08": {
    "files": [
-    "data/content/packs/bip_tro_choi_L1_G08.json",
+    "data/content/packs/own_tro_choi_L1_G08.json",
     "data/content/questions/L1_G08.json"
    ],
    "mode": "mix",
@@ -837,7 +842,7 @@
   },
   "L1_G11": {
    "files": [
-    "data/content/packs/bip_tro_choi_L1_G11.json",
+    "data/content/packs/own_tro_choi_L1_G11.json",
     "data/content/questions/L1_G11.json"
    ],
    "mode": "custom",
@@ -858,7 +863,7 @@
   },
   "L1_G12": {
    "files": [
-    "data/content/packs/bip_tro_choi_L1_G12.json",
+    "data/content/packs/own_tro_choi_L1_G12.json",
     "data/content/questions/L1_G12.json"
    ],
    "mode": "custom",
@@ -867,13 +872,13 @@
      "vi",
      "nghe_goi_ten",
      1,
-     163
+     178
     ]
    ]
   },
   "L1_G13": {
    "files": [
-    "data/content/packs/bip_tro_choi_L1_G13.json",
+    "data/content/packs/own_tro_choi_L1_G13.json",
     "data/content/questions/L1_G13.json"
    ],
    "mode": "custom",
@@ -888,7 +893,7 @@
   },
   "L1_G14": {
    "files": [
-    "data/content/packs/bip_tim_bong2_L1_G14.json",
+    "data/content/packs/own_tim_bong_L1_G14.json",
     "data/content/questions/L1_G14.json"
    ],
    "mode": "custom",
@@ -897,13 +902,19 @@
      "vi",
      null,
      1,
-     142
+     66
+    ],
+    [
+     "vi",
+     null,
+     2,
+     62
     ]
    ]
   },
   "L1_G15": {
    "files": [
-    "data/content/packs/bip_mau_sac_L1_G15.json",
+    "data/content/packs/own_mau_sac_L1_G15.json",
     "data/content/questions/L1_G15.json"
    ],
    "mode": "custom",
@@ -924,7 +935,7 @@
   },
   "L1_G16": {
    "files": [
-    "data/content/packs/bip_mau_sac_L1_G16.json",
+    "data/content/packs/own_mau_sac_L1_G16.json",
     "data/content/questions/L1_G16.json"
    ],
    "mode": "custom",
@@ -951,7 +962,7 @@
   },
   "L1_G17": {
    "files": [
-    "data/content/packs/bip_mau_sac_L1_G17.json",
+    "data/content/packs/own_mau_sac_L1_G17.json",
     "data/content/questions/L1_G17.json"
    ],
    "mode": "custom",
@@ -972,7 +983,7 @@
   },
   "L2_G01": {
    "files": [
-    "data/content/packs/bip_mau_sac_L2_G01.json",
+    "data/content/packs/own_mau_sac_L2_G01.json",
     "data/content/questions/L2_G01.json"
    ],
    "mode": "mix",
@@ -987,7 +998,7 @@
   },
   "L2_G02": {
    "files": [
-    "data/content/packs/bip_tro_choi_L2_G02.json",
+    "data/content/packs/own_tro_choi_L2_G02.json",
     "data/content/questions/L2_G02.json"
    ],
    "mode": "mix",
@@ -1008,18 +1019,10 @@
   },
   "L2_G03": {
    "files": [
-    "data/content/packs/bip_phan_con_thieu_L2_G03.json",
     "data/content/questions/L2_G03.json"
    ],
-   "mode": "mix",
-   "n": [
-    [
-     "vi",
-     null,
-     2,
-     4
-    ]
-   ]
+   "mode": "generated",
+   "n": []
   },
   "L2_G04": {
    "files": [
@@ -1030,7 +1033,7 @@
   },
   "L2_G05": {
    "files": [
-    "data/content/packs/bip_tro_choi_L2_G05.json",
+    "data/content/packs/own_tro_choi_L2_G05.json",
     "data/content/questions/L2_G05.json"
    ],
    "mode": "mix",
@@ -1058,7 +1061,7 @@
   },
   "L2_G07": {
    "files": [
-    "data/content/packs/bip_tro_choi_L2_G07.json",
+    "data/content/packs/own_tro_choi_L2_G07.json",
     "data/content/questions/L2_G07.json"
    ],
    "mode": "mix",
@@ -1100,7 +1103,7 @@
   },
   "L2_G11": {
    "files": [
-    "data/content/packs/bip_tro_choi_L2_G11.json",
+    "data/content/packs/own_tro_choi_L2_G11.json",
     "data/content/questions/L2_G11.json"
    ],
    "mode": "custom",
@@ -1121,7 +1124,7 @@
   },
   "L2_G12": {
    "files": [
-    "data/content/packs/bip_tro_choi_L2_G12.json",
+    "data/content/packs/own_tro_choi_L2_G12.json",
     "data/content/questions/L2_G12.json"
    ],
    "mode": "custom",
@@ -1130,19 +1133,19 @@
      "vi",
      "quan_sat",
      1,
-     87
+     114
     ],
     [
      "vi",
      "quan_sat",
      2,
-     87
+     114
     ]
    ]
   },
   "L2_G13": {
    "files": [
-    "data/content/packs/bip_tro_choi_L2_G13.json",
+    "data/content/packs/own_tro_choi_L2_G13.json",
     "data/content/questions/L2_G13.json"
    ],
    "mode": "custom",
@@ -1151,20 +1154,19 @@
      "vi",
      "khong_gian",
      1,
-     44
+     57
     ],
     [
      "vi",
      "khong_gian",
      2,
-     43
+     57
     ]
    ]
   },
   "L2_G14": {
    "files": [
-    "data/content/packs/bip_tim_bong2_L2_G14.json",
-    "data/content/packs/bip_tim_bong_L2_G14.json",
+    "data/content/packs/own_tim_bong_L2_G14.json",
     "data/content/questions/L2_G14.json"
    ],
    "mode": "custom",
@@ -1173,19 +1175,19 @@
      "vi",
      null,
      1,
-     5
+     30
     ],
     [
      "vi",
      null,
      2,
-     61
+     30
     ]
    ]
   },
   "L2_G15": {
    "files": [
-    "data/content/packs/bip_mau_sac_L2_G15.json",
+    "data/content/packs/own_mau_sac_L2_G15.json",
     "data/content/questions/L2_G15.json"
    ],
    "mode": "custom",
@@ -1206,7 +1208,7 @@
   },
   "L2_G16": {
    "files": [
-    "data/content/packs/bip_mau_sac_L2_G16.json",
+    "data/content/packs/own_mau_sac_L2_G16.json",
     "data/content/questions/L2_G16.json"
    ],
    "mode": "custom",
@@ -1233,7 +1235,7 @@
   },
   "L2_G17": {
    "files": [
-    "data/content/packs/bip_mau_sac_L2_G17.json",
+    "data/content/packs/own_mau_sac_L2_G17.json",
     "data/content/questions/L2_G17.json"
    ],
    "mode": "custom",
@@ -1254,7 +1256,7 @@
   },
   "L2_G18": {
    "files": [
-    "data/content/packs/bip_mau_sac_L2_G18.json",
+    "data/content/packs/own_mau_sac_L2_G18.json",
     "data/content/questions/L2_G18.json"
    ],
    "mode": "custom",
@@ -1263,25 +1265,25 @@
      "vi",
      "khac_biet",
      1,
-     51
+     52
     ],
     [
      "vi",
      "khac_biet",
      2,
-     45
+     47
     ],
     [
      "vi",
      "khac_biet",
      3,
-     39
+     43
     ]
    ]
   },
   "L3_G01": {
    "files": [
-    "data/content/packs/bip_tro_choi_L3_G01.json",
+    "data/content/packs/own_tro_choi_L3_G01.json",
     "data/content/questions/L3_G01.json"
    ],
    "mode": "mix",
@@ -1290,7 +1292,7 @@
      "vi",
      "nghe_goi_ten",
      2,
-     163
+     176
     ]
    ]
   },
@@ -1352,7 +1354,7 @@
   },
   "L3_G10": {
    "files": [
-    "data/content/packs/bip_tro_choi_L3_G10.json",
+    "data/content/packs/own_tro_choi_L3_G10.json",
     "data/content/questions/L3_G10.json"
    ],
    "mode": "mix",
@@ -1367,7 +1369,7 @@
   },
   "L3_G11": {
    "files": [
-    "data/content/packs/bip_tro_choi_L3_G11.json",
+    "data/content/packs/own_tro_choi_L3_G11.json",
     "data/content/questions/L3_G11.json"
    ],
    "mode": "custom",
@@ -1382,7 +1384,7 @@
   },
   "L3_G12": {
    "files": [
-    "data/content/packs/bip_tro_choi_L3_G12.json",
+    "data/content/packs/own_tro_choi_L3_G12.json",
     "data/content/questions/L3_G12.json"
    ],
    "mode": "custom",
@@ -1391,7 +1393,7 @@
      "vi",
      "nghe_goi_ten",
      3,
-     163
+     175
     ]
    ]
   },
@@ -1544,7 +1546,7 @@
   },
   "L6_G02": {
    "files": [
-    "data/content/packs/bip_tro_choi_L6_G02.json",
+    "data/content/packs/own_tro_choi_L6_G02.json",
     "data/content/questions/L6_G02.json"
    ],
    "mode": "mix",
@@ -1627,7 +1629,7 @@
   },
   "L7_G01": {
    "files": [
-    "data/content/packs/bip_quy_luat_L7_G01.json",
+    "data/content/packs/own_quy_luat_L7_G01.json",
     "data/content/questions/L7_G01.json"
    ],
    "mode": "mix",
@@ -1636,13 +1638,13 @@
      "vi",
      null,
      1,
-     43
+     27
     ]
    ]
   },
   "L7_G02": {
    "files": [
-    "data/content/packs/bip_quy_luat_L7_G02.json",
+    "data/content/packs/own_quy_luat_L7_G02.json",
     "data/content/questions/L7_G02.json"
    ],
    "mode": "mix",
@@ -1651,13 +1653,13 @@
      "vi",
      null,
      2,
-     89
+     81
     ],
     [
      "vi",
      null,
      3,
-     28
+     52
     ]
    ]
   },
@@ -1684,7 +1686,7 @@
   },
   "L7_G06": {
    "files": [
-    "data/content/packs/bip_quy_luat_L7_G06.json",
+    "data/content/packs/own_quy_luat_L7_G06.json",
     "data/content/questions/L7_G06.json"
    ],
    "mode": "mix",
@@ -1693,13 +1695,13 @@
      "vi",
      null,
      2,
-     22
+     27
     ],
     [
      "vi",
      null,
      3,
-     50
+     133
     ]
    ]
   },
@@ -1726,18 +1728,10 @@
   },
   "L7_G10": {
    "files": [
-    "data/content/packs/bip_iq542_L7_G10.json",
     "data/content/questions/L7_G10.json"
    ],
-   "mode": "mix",
-   "n": [
-    [
-     "vi",
-     null,
-     3,
-     3
-    ]
-   ]
+   "mode": "generated",
+   "n": []
   },
   "L8_G01": {
    "files": [
@@ -1839,7 +1833,7 @@
   },
   "L9_G05": {
    "files": [
-    "data/content/packs/bip_tro_choi_L9_G05.json",
+    "data/content/packs/own_tro_choi_L9_G05.json",
     "data/content/questions/L9_G05.json"
    ],
    "mode": "mix",
@@ -1848,7 +1842,7 @@
      "vi",
      "quan_sat",
      3,
-     87
+     114
     ]
    ]
   },
@@ -1861,7 +1855,7 @@
   },
   "L9_G07": {
    "files": [
-    "data/content/packs/bip_tro_choi_L9_G07.json",
+    "data/content/packs/own_tro_choi_L9_G07.json",
     "data/content/questions/L9_G07.json"
    ],
    "mode": "mix",
@@ -1903,8 +1897,8 @@
   },
   "L9_G11": {
    "files": [
-    "data/content/packs/bip_mau_sac_L9_G11.json",
-    "data/content/packs/bip_tro_choi_L9_G11.json",
+    "data/content/packs/own_mau_sac_L9_G11.json",
+    "data/content/packs/own_tro_choi_L9_G11.json",
     "data/content/questions/L9_G11.json"
    ],
    "mode": "custom",
@@ -1931,7 +1925,7 @@
   },
   "L9_G12": {
    "files": [
-    "data/content/packs/bip_tro_choi_L9_G12.json",
+    "data/content/packs/own_tro_choi_L9_G12.json",
     "data/content/questions/L9_G12.json"
    ],
    "mode": "custom",
@@ -1952,7 +1946,7 @@
   },
   "L9_G13": {
    "files": [
-    "data/content/packs/bip_tro_choi_L9_G13.json",
+    "data/content/packs/own_tro_choi_L9_G13.json",
     "data/content/questions/L9_G13.json"
    ],
    "mode": "custom",
@@ -1967,7 +1961,7 @@
   },
   "L9_G14": {
    "files": [
-    "data/content/packs/bip_tro_choi_L9_G14.json",
+    "data/content/packs/own_tro_choi_L9_G14.json",
     "data/content/questions/L9_G14.json"
    ],
    "mode": "custom",

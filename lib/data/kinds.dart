@@ -25,6 +25,28 @@ class QuestionKind {
   }
 
   static QuestionKind ofGame(String code) => allKinds.firstWhere((k) => k.games.contains(code));
+
+  /// Kind id of a game, or null for a game in no kind.
+  static String? idOfGame(String code) {
+    for (final k in allKinds) {
+      if (k.games.contains(code)) return k.id;
+    }
+    return null;
+  }
+
+  /// Skills of the free-play activities (not question kinds), for reports.
+  static const extraSkills = {
+    'van_hoa': ('Văn hóa Việt', '🏮'),
+    'dan_gian': ('Trò chơi dân gian', '🎲'),
+    'sang_tao': ('Sáng tạo', '🎨'),
+  };
+
+  /// Name and icon of any skill id (question kind or extra skill).
+  static (String, String)? skillName(String id) {
+    final k = byId(id);
+    if (k != null) return (k.name, k.icon);
+    return extraSkills[id];
+  }
 }
 
 const allKinds = [

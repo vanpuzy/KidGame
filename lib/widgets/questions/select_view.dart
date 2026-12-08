@@ -26,6 +26,9 @@ class _SelectViewState extends QuestionViewState<SelectView> {
   SelectQuestion get q => widget.question;
 
   @override
+  bool get complete => q.anyOne ? _sel.length == 1 : _sel.length == q.targets.length;
+
+  @override
   bool evaluate() {
     setState(() {});
     if (q.anyOne) return _sel.length == 1 && q.targets.contains(_sel.first);

@@ -114,7 +114,8 @@ class ChunkyButton extends StatelessWidget {
           style: TextStyle(
             color: fg,
             fontWeight: FontWeight.w800,
-            fontSize: 17,
+            // A picture-only button (for children who cannot read yet) is big.
+            fontSize: isEmojiText(label) ? 30 : 17,
             letterSpacing: 0.8,
           ),
         ),

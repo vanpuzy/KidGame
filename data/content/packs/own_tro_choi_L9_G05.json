@@ -1,0 +1,2296 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Câu hỏi sinh tự động từ kho hình emoji (lật thẻ, đèn pin, đếm, phân loại, sudoku, mê cung, ghép hình...).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L9_G05",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/000.webp",
+    "img:images/own/tro_choi/nguoc/000.webp",
+    "img:images/own/hinh/1f985.webp",
+    "img:images/own/hinh/1f992.webp",
+    "img:images/own/hinh/1f41d.webp",
+    "img:images/own/hinh/1f41d.webp"
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f408.webp",
+    "img:images/own/hinh/1f416.webp",
+    "img:images/own/hinh/1f99b.webp",
+    "img:images/own/tro_choi/nguoc/001.webp",
+    "img:images/own/tro_choi/nguoc/001.webp",
+    "img:images/own/hinh/1f408.webp"
+   ],
+   "targets": [
+    5,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f418.webp",
+    "img:images/own/hinh/1f418.webp",
+    "img:images/own/hinh/1f426.webp",
+    "img:images/own/tro_choi/nguoc/002.webp",
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/tro_choi/nguoc/002.webp"
+   ],
+   "targets": [
+    1,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/tro_choi/nguoc/003.webp",
+    "img:images/own/tro_choi/nguoc/003.webp",
+    "img:images/own/hinh/1f401.webp",
+    "img:images/own/hinh/1f407.webp"
+   ],
+   "targets": [
+    0,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f405.webp",
+    "img:images/own/hinh/1f405.webp",
+    "img:images/own/hinh/1f993.webp",
+    "img:images/own/hinh/1f404.webp",
+    "img:images/own/tro_choi/nguoc/004.webp",
+    "img:images/own/tro_choi/nguoc/004.webp"
+   ],
+   "targets": [
+    0,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/005.webp",
+    "img:images/own/hinh/1f40b.webp",
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/tro_choi/nguoc/005.webp",
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/hinh/1f40b.webp"
+   ],
+   "targets": [
+    5,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/tro_choi/nguoc/006.webp",
+    "img:images/own/hinh/1f414.webp",
+    "img:images/own/hinh/1f41c.webp",
+    "img:images/own/tro_choi/nguoc/006.webp",
+    "img:images/own/hinh/1f414.webp"
+   ],
+   "targets": [
+    2,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f40a.webp",
+    "img:images/own/tro_choi/nguoc/007.webp",
+    "img:images/own/hinh/1f98c.webp",
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/tro_choi/nguoc/007.webp"
+   ],
+   "targets": [
+    4,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/008.webp",
+    "img:images/own/hinh/1f42a.webp",
+    "img:images/own/tro_choi/nguoc/008.webp",
+    "img:images/own/hinh/1f422.webp",
+    "img:images/own/hinh/1f9a5.webp",
+    "img:images/own/hinh/1f422.webp"
+   ],
+   "targets": [
+    5,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f40d.webp",
+    "img:images/own/hinh/1f416.webp",
+    "img:images/own/tro_choi/nguoc/009.webp",
+    "img:images/own/hinh/1f40d.webp",
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/tro_choi/nguoc/009.webp"
+   ],
+   "targets": [
+    0,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f9a5.webp",
+    "img:images/own/hinh/1f40c.webp",
+    "img:images/own/hinh/1f43b.webp",
+    "img:images/own/tro_choi/nguoc/010.webp",
+    "img:images/own/tro_choi/nguoc/010.webp",
+    "img:images/own/hinh/1f40c.webp"
+   ],
+   "targets": [
+    1,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f40e.webp",
+    "img:images/own/hinh/1f40e.webp",
+    "img:images/own/hinh/1f42a.webp",
+    "img:images/own/hinh/1f415.webp",
+    "img:images/own/tro_choi/nguoc/011.webp",
+    "img:images/own/tro_choi/nguoc/011.webp"
+   ],
+   "targets": [
+    1,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f411.webp",
+    "img:images/own/tro_choi/nguoc/012.webp",
+    "img:images/own/hinh/1f411.webp",
+    "img:images/own/hinh/1f428.webp",
+    "img:images/own/hinh/1f401.webp",
+    "img:images/own/tro_choi/nguoc/012.webp"
+   ],
+   "targets": [
+    2,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f987.webp",
+    "img:images/own/tro_choi/nguoc/013.webp",
+    "img:images/own/hinh/1f990.webp",
+    "img:images/own/tro_choi/nguoc/013.webp",
+    "img:images/own/hinh/1f412.webp",
+    "img:images/own/hinh/1f412.webp"
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/014.webp",
+    "img:images/own/tro_choi/nguoc/014.webp",
+    "img:images/own/hinh/1f433.webp",
+    "img:images/own/hinh/1f401.webp",
+    "img:images/own/hinh/1f426.webp",
+    "img:images/own/hinh/1f401.webp"
+   ],
+   "targets": [
+    5,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f42c.webp",
+    "img:images/own/hinh/1f439.webp",
+    "img:images/own/hinh/1f990.webp",
+    "img:images/own/tro_choi/nguoc/015.webp",
+    "img:images/own/hinh/1f42c.webp",
+    "img:images/own/tro_choi/nguoc/015.webp"
+   ],
+   "targets": [
+    0,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f43c.webp",
+    "img:images/own/tro_choi/nguoc/016.webp",
+    "img:images/own/hinh/1f404.webp",
+    "img:images/own/hinh/1f404.webp",
+    "img:images/own/tro_choi/nguoc/016.webp",
+    "img:images/own/hinh/1f40e.webp"
+   ],
+   "targets": [
+    3,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f42a.webp",
+    "img:images/own/hinh/1f9ad.webp",
+    "img:images/own/tro_choi/nguoc/017.webp",
+    "img:images/own/hinh/1f41f.webp",
+    "img:images/own/tro_choi/nguoc/017.webp",
+    "img:images/own/hinh/1f41f.webp"
+   ],
+   "targets": [
+    5,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/018.webp",
+    "img:images/own/hinh/1f980.webp",
+    "img:images/own/hinh/1f994.webp",
+    "img:images/own/tro_choi/nguoc/018.webp",
+    "img:images/own/hinh/1f41e.webp",
+    "img:images/own/hinh/1f41e.webp"
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f98a.webp",
+    "img:images/own/hinh/1f40a.webp",
+    "img:images/own/tro_choi/nguoc/019.webp",
+    "img:images/own/hinh/1f422.webp",
+    "img:images/own/tro_choi/nguoc/019.webp",
+    "img:images/own/hinh/1f40a.webp"
+   ],
+   "targets": [
+    5,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f98e.webp",
+    "img:images/own/hinh/1f986.webp",
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/hinh/1f98e.webp",
+    "img:images/own/tro_choi/nguoc/020.webp",
+    "img:images/own/tro_choi/nguoc/020.webp"
+   ],
+   "targets": [
+    0,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f43c.webp",
+    "img:images/own/tro_choi/nguoc/021.webp",
+    "img:images/own/tro_choi/nguoc/021.webp",
+    "img:images/own/hinh/1f998.webp",
+    "img:images/own/hinh/1f98c.webp",
+    "img:images/own/hinh/1f98c.webp"
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/022.webp",
+    "img:images/own/hinh/1f983.webp",
+    "img:images/own/hinh/1f99b.webp",
+    "img:images/own/hinh/1f416.webp",
+    "img:images/own/tro_choi/nguoc/022.webp",
+    "img:images/own/hinh/1f99b.webp"
+   ],
+   "targets": [
+    5,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/023.webp",
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/tro_choi/nguoc/023.webp",
+    "img:images/own/hinh/1f9ad.webp",
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/hinh/1f9ad.webp"
+   ],
+   "targets": [
+    3,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f43f.webp",
+    "img:images/own/tro_choi/nguoc/024.webp",
+    "img:images/own/hinh/1f9a6.webp",
+    "img:images/own/hinh/1f43b_200d_2744.webp",
+    "img:images/own/tro_choi/nguoc/024.webp",
+    "img:images/own/hinh/1f43f.webp"
+   ],
+   "targets": [
+    0,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/025.webp",
+    "img:images/own/hinh/1f40b.webp",
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/tro_choi/nguoc/025.webp",
+    "img:images/own/hinh/1f989.webp"
+   ],
+   "targets": [
+    2,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f413.webp",
+    "img:images/own/tro_choi/nguoc/026.webp",
+    "img:images/own/tro_choi/nguoc/026.webp",
+    "img:images/own/hinh/1f41e.webp",
+    "img:images/own/hinh/1f41d.webp",
+    "img:images/own/hinh/1f413.webp"
+   ],
+   "targets": [
+    5,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f983.webp",
+    "img:images/own/hinh/1f9ad.webp",
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/tro_choi/nguoc/027.webp",
+    "img:images/own/tro_choi/nguoc/027.webp"
+   ],
+   "targets": [
+    3,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f983.webp",
+    "img:images/own/hinh/1f43a.webp",
+    "img:images/own/tro_choi/nguoc/028.webp",
+    "img:images/own/tro_choi/nguoc/028.webp",
+    "img:images/own/hinh/1f992.webp",
+    "img:images/own/hinh/1f983.webp"
+   ],
+   "targets": [
+    5,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f995.webp",
+    "img:images/own/tro_choi/nguoc/029.webp",
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/hinh/1f9a5.webp",
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/tro_choi/nguoc/029.webp"
+   ],
+   "targets": [
+    4,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f985.webp",
+    "img:images/own/tro_choi/nguoc/030.webp",
+    "img:images/own/hinh/1f983.webp",
+    "img:images/own/hinh/1f985.webp",
+    "img:images/own/tro_choi/nguoc/030.webp",
+    "img:images/own/hinh/1f997.webp"
+   ],
+   "targets": [
+    3,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f98c.webp",
+    "img:images/own/tro_choi/nguoc/031.webp",
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/hinh/1f98d.webp",
+    "img:images/own/tro_choi/nguoc/031.webp",
+    "img:images/own/hinh/1f98d.webp"
+   ],
+   "targets": [
+    3,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f998.webp",
+    "img:images/own/hinh/1f998.webp",
+    "img:images/own/tro_choi/nguoc/032.webp",
+    "img:images/own/tro_choi/nguoc/032.webp",
+    "img:images/own/hinh/1f414.webp",
+    "img:images/own/hinh/1f419.webp"
+   ],
+   "targets": [
+    0,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f985.webp",
+    "img:images/own/tro_choi/nguoc/033.webp",
+    "img:images/own/tro_choi/nguoc/033.webp",
+    "img:images/own/hinh/1f438.webp",
+    "img:images/own/hinh/1f986.webp",
+    "img:images/own/hinh/1f986.webp"
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/034.webp",
+    "img:images/own/tro_choi/nguoc/034.webp",
+    "img:images/own/hinh/1f997.webp",
+    "img:images/own/hinh/1f426.webp",
+    "img:images/own/hinh/1f40e.webp",
+    "img:images/own/hinh/1f997.webp"
+   ],
+   "targets": [
+    2,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f420.webp",
+    "img:images/own/hinh/1fab2.webp",
+    "img:images/own/hinh/1fab2.webp",
+    "img:images/own/tro_choi/nguoc/035.webp",
+    "img:images/own/tro_choi/nguoc/035.webp",
+    "img:images/own/hinh/1f401.webp"
+   ],
+   "targets": [
+    2,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/036.webp",
+    "img:images/own/hinh/1f416.webp",
+    "img:images/own/hinh/1f40a.webp",
+    "img:images/own/tro_choi/nguoc/036.webp",
+    "img:images/own/hinh/1f416.webp",
+    "img:images/own/hinh/1f40c.webp"
+   ],
+   "targets": [
+    1,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/037.webp",
+    "img:images/own/hinh/1f985.webp",
+    "img:images/own/hinh/1f41c.webp",
+    "img:images/own/tro_choi/nguoc/037.webp",
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/hinh/1f41c.webp"
+   ],
+   "targets": [
+    5,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f992.webp",
+    "img:images/own/tro_choi/nguoc/038.webp",
+    "img:images/own/hinh/1f40e.webp",
+    "img:images/own/hinh/1f992.webp",
+    "img:images/own/tro_choi/nguoc/038.webp",
+    "img:images/own/hinh/1f987.webp"
+   ],
+   "targets": [
+    3,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/1f408.webp",
+    "img:images/own/tro_choi/nguoc/039.webp",
+    "img:images/own/hinh/1f419.webp",
+    "img:images/own/hinh/1f419.webp",
+    "img:images/own/tro_choi/nguoc/039.webp"
+   ],
+   "targets": [
+    3,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f426.webp",
+    "img:images/own/hinh/1f415.webp",
+    "img:images/own/tro_choi/nguoc/040.webp",
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/hinh/1f426.webp",
+    "img:images/own/tro_choi/nguoc/040.webp"
+   ],
+   "targets": [
+    4,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f43b_200d_2744.webp",
+    "img:images/own/hinh/1f98f.webp",
+    "img:images/own/hinh/1f9ad.webp",
+    "img:images/own/tro_choi/nguoc/041.webp",
+    "img:images/own/tro_choi/nguoc/041.webp",
+    "img:images/own/hinh/1f98f.webp"
+   ],
+   "targets": [
+    1,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/tro_choi/nguoc/042.webp",
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/1f997.webp",
+    "img:images/own/tro_choi/nguoc/042.webp",
+    "img:images/own/hinh/1f410.webp"
+   ],
+   "targets": [
+    2,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/043.webp",
+    "img:images/own/tro_choi/nguoc/043.webp",
+    "img:images/own/hinh/1f415.webp",
+    "img:images/own/hinh/1f43c.webp",
+    "img:images/own/hinh/1f415.webp",
+    "img:images/own/hinh/1f99c.webp"
+   ],
+   "targets": [
+    4,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/044.webp",
+    "img:images/own/hinh/1f42a.webp",
+    "img:images/own/tro_choi/nguoc/044.webp",
+    "img:images/own/hinh/1f989.webp",
+    "img:images/own/hinh/1f416.webp",
+    "img:images/own/hinh/1f42a.webp"
+   ],
+   "targets": [
+    5,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/045.webp",
+    "img:images/own/tro_choi/nguoc/045.webp",
+    "img:images/own/hinh/1f981.webp",
+    "img:images/own/hinh/1f998.webp",
+    "img:images/own/hinh/1f993.webp",
+    "img:images/own/hinh/1f993.webp"
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/046.webp",
+    "img:images/own/hinh/1fab2.webp",
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/tro_choi/nguoc/046.webp",
+    "img:images/own/hinh/1f988.webp",
+    "img:images/own/hinh/1f988.webp"
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f43a.webp",
+    "img:images/own/tro_choi/nguoc/047.webp",
+    "img:images/own/hinh/1f990.webp",
+    "img:images/own/tro_choi/nguoc/047.webp",
+    "img:images/own/hinh/1f990.webp",
+    "img:images/own/hinh/1f411.webp"
+   ],
+   "targets": [
+    4,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/048.webp",
+    "img:images/own/hinh/1f98d.webp",
+    "img:images/own/tro_choi/nguoc/048.webp",
+    "img:images/own/hinh/1f98a.webp",
+    "img:images/own/hinh/1f9a9.webp",
+    "img:images/own/hinh/1f9a9.webp"
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/049.webp",
+    "img:images/own/hinh/1f413.webp",
+    "img:images/own/hinh/1f995.webp",
+    "img:images/own/tro_choi/nguoc/049.webp",
+    "img:images/own/hinh/1f412.webp",
+    "img:images/own/hinh/1f995.webp"
+   ],
+   "targets": [
+    2,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f433.webp",
+    "img:images/own/tro_choi/nguoc/050.webp",
+    "img:images/own/tro_choi/nguoc/050.webp",
+    "img:images/own/hinh/1f433.webp",
+    "img:images/own/hinh/1f998.webp",
+    "img:images/own/hinh/1f990.webp"
+   ],
+   "targets": [
+    0,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f415.webp",
+    "img:images/own/hinh/1f9a6.webp",
+    "img:images/own/tro_choi/nguoc/051.webp",
+    "img:images/own/tro_choi/nguoc/051.webp",
+    "img:images/own/hinh/1f9a6.webp",
+    "img:images/own/hinh/1f983.webp"
+   ],
+   "targets": [
+    1,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f98d.webp",
+    "img:images/own/hinh/1f415.webp",
+    "img:images/own/tro_choi/nguoc/052.webp",
+    "img:images/own/hinh/1f9a5.webp",
+    "img:images/own/tro_choi/nguoc/052.webp",
+    "img:images/own/hinh/1f9a5.webp"
+   ],
+   "targets": [
+    3,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f40b.webp",
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/hinh/1f413.webp",
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/tro_choi/nguoc/053.webp",
+    "img:images/own/tro_choi/nguoc/053.webp"
+   ],
+   "targets": [
+    1,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f992.webp",
+    "img:images/own/tro_choi/nguoc/054.webp",
+    "img:images/own/hinh/1f420.webp",
+    "img:images/own/hinh/1f420.webp",
+    "img:images/own/tro_choi/nguoc/054.webp",
+    "img:images/own/hinh/1f98f.webp"
+   ],
+   "targets": [
+    3,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f369.webp",
+    "img:images/own/hinh/1f955.webp",
+    "img:images/own/tro_choi/nguoc/055.webp",
+    "img:images/own/tro_choi/nguoc/055.webp"
+   ],
+   "targets": [
+    0,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f952.webp",
+    "img:images/own/hinh/1f952.webp",
+    "img:images/own/tro_choi/nguoc/056.webp",
+    "img:images/own/hinh/1f359.webp",
+    "img:images/own/tro_choi/nguoc/056.webp",
+    "img:images/own/hinh/1f369.webp"
+   ],
+   "targets": [
+    0,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/057.webp",
+    "img:images/own/hinh/2615.webp",
+    "img:images/own/hinh/1f353.webp",
+    "img:images/own/tro_choi/nguoc/057.webp",
+    "img:images/own/hinh/1f353.webp",
+    "img:images/own/hinh/1f95b.webp"
+   ],
+   "targets": [
+    2,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f36e.webp",
+    "img:images/own/hinh/1f9c0.webp",
+    "img:images/own/tro_choi/nguoc/058.webp",
+    "img:images/own/tro_choi/nguoc/058.webp",
+    "img:images/own/hinh/1f955.webp",
+    "img:images/own/hinh/1f955.webp"
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f95a.webp",
+    "img:images/own/hinh/1f950.webp",
+    "img:images/own/hinh/1f954.webp",
+    "img:images/own/tro_choi/nguoc/059.webp",
+    "img:images/own/tro_choi/nguoc/059.webp",
+    "img:images/own/hinh/1f954.webp"
+   ],
+   "targets": [
+    2,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/060.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f36f.webp",
+    "img:images/own/tro_choi/nguoc/060.webp",
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f34c.webp"
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f354.webp",
+    "img:images/own/tro_choi/nguoc/061.webp",
+    "img:images/own/hinh/1f9c0.webp",
+    "img:images/own/hinh/1f36a.webp",
+    "img:images/own/tro_choi/nguoc/061.webp",
+    "img:images/own/hinh/1f9c0.webp"
+   ],
+   "targets": [
+    2,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/tro_choi/nguoc/062.webp",
+    "img:images/own/tro_choi/nguoc/062.webp",
+    "img:images/own/hinh/1f355.webp",
+    "img:images/own/hinh/1f355.webp",
+    "img:images/own/hinh/1f95a.webp"
+   ],
+   "targets": [
+    4,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/063.webp",
+    "img:images/own/hinh/2615.webp",
+    "img:images/own/hinh/1f33d.webp",
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/tro_choi/nguoc/063.webp",
+    "img:images/own/hinh/2615.webp"
+   ],
+   "targets": [
+    1,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/064.webp",
+    "img:images/own/hinh/1f32d.webp",
+    "img:images/own/hinh/1f966.webp",
+    "img:images/own/tro_choi/nguoc/064.webp",
+    "img:images/own/hinh/1f33d.webp",
+    "img:images/own/hinh/1f32d.webp"
+   ],
+   "targets": [
+    5,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f346.webp",
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/tro_choi/nguoc/065.webp",
+    "img:images/own/hinh/1f35f.webp",
+    "img:images/own/tro_choi/nguoc/065.webp"
+   ],
+   "targets": [
+    0,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f346.webp",
+    "img:images/own/hinh/1f36f.webp",
+    "img:images/own/hinh/1f36d.webp",
+    "img:images/own/tro_choi/nguoc/066.webp",
+    "img:images/own/tro_choi/nguoc/066.webp",
+    "img:images/own/hinh/1f36d.webp"
+   ],
+   "targets": [
+    2,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/067.webp",
+    "img:images/own/hinh/1f33d.webp",
+    "img:images/own/tro_choi/nguoc/067.webp",
+    "img:images/own/hinh/1f35e.webp",
+    "img:images/own/hinh/1f950.webp",
+    "img:images/own/hinh/1f33d.webp"
+   ],
+   "targets": [
+    1,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1fad1.webp",
+    "img:images/own/hinh/1f346.webp",
+    "img:images/own/tro_choi/nguoc/068.webp",
+    "img:images/own/hinh/1f36d.webp",
+    "img:images/own/hinh/1f346.webp",
+    "img:images/own/tro_choi/nguoc/068.webp"
+   ],
+   "targets": [
+    4,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/069.webp",
+    "img:images/own/hinh/1f352.webp",
+    "img:images/own/tro_choi/nguoc/069.webp",
+    "img:images/own/hinh/1f36e.webp",
+    "img:images/own/hinh/1f36f.webp",
+    "img:images/own/hinh/1f352.webp"
+   ],
+   "targets": [
+    1,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f966.webp",
+    "img:images/own/hinh/1f9c0.webp",
+    "img:images/own/tro_choi/nguoc/070.webp",
+    "img:images/own/tro_choi/nguoc/070.webp",
+    "img:images/own/hinh/1f966.webp",
+    "img:images/own/hinh/1f34b.webp"
+   ],
+   "targets": [
+    0,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f32d.webp",
+    "img:images/own/tro_choi/nguoc/071.webp",
+    "img:images/own/hinh/1f955.webp",
+    "img:images/own/hinh/1f34b.webp",
+    "img:images/own/hinh/1f34b.webp",
+    "img:images/own/tro_choi/nguoc/071.webp"
+   ],
+   "targets": [
+    4,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f965.webp",
+    "img:images/own/hinh/1f965.webp",
+    "img:images/own/hinh/1f36e.webp",
+    "img:images/own/hinh/1f95a.webp",
+    "img:images/own/tro_choi/nguoc/072.webp",
+    "img:images/own/tro_choi/nguoc/072.webp"
+   ],
+   "targets": [
+    1,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/tro_choi/nguoc/073.webp",
+    "img:images/own/hinh/1f951.webp",
+    "img:images/own/hinh/1f951.webp",
+    "img:images/own/hinh/1f37f.webp",
+    "img:images/own/tro_choi/nguoc/073.webp"
+   ],
+   "targets": [
+    3,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/074.webp",
+    "img:images/own/hinh/1f345.webp",
+    "img:images/own/hinh/1f96d.webp",
+    "img:images/own/hinh/1f952.webp",
+    "img:images/own/tro_choi/nguoc/074.webp",
+    "img:images/own/hinh/1f96d.webp"
+   ],
+   "targets": [
+    2,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/tro_choi/nguoc/075.webp",
+    "img:images/own/hinh/1f370.webp",
+    "img:images/own/hinh/1f370.webp",
+    "img:images/own/hinh/1fad1.webp",
+    "img:images/own/tro_choi/nguoc/075.webp"
+   ],
+   "targets": [
+    2,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/076.webp",
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1f9c3.webp",
+    "img:images/own/hinh/1f9c3.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/tro_choi/nguoc/076.webp"
+   ],
+   "targets": [
+    2,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f353.webp",
+    "img:images/own/tro_choi/nguoc/077.webp",
+    "img:images/own/hinh/1f950.webp",
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/tro_choi/nguoc/077.webp",
+    "img:images/own/hinh/1f950.webp"
+   ],
+   "targets": [
+    5,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f9e6.webp",
+    "img:images/own/tro_choi/nguoc/078.webp",
+    "img:images/own/tro_choi/nguoc/078.webp",
+    "img:images/own/hinh/1f462.webp",
+    "img:images/own/hinh/1f457.webp",
+    "img:images/own/hinh/1f457.webp"
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/079.webp",
+    "img:images/own/tro_choi/nguoc/079.webp",
+    "img:images/own/hinh/1f9e2.webp",
+    "img:images/own/hinh/1f457.webp",
+    "img:images/own/hinh/1f45f.webp",
+    "img:images/own/hinh/1f9e2.webp"
+   ],
+   "targets": [
+    5,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f462.webp",
+    "img:images/own/hinh/2602.webp",
+    "img:images/own/tro_choi/nguoc/080.webp",
+    "img:images/own/hinh/1f9e2.webp",
+    "img:images/own/hinh/1f462.webp",
+    "img:images/own/tro_choi/nguoc/080.webp"
+   ],
+   "targets": [
+    4,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f9e4.webp",
+    "img:images/own/hinh/1f9e4.webp",
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/tro_choi/nguoc/081.webp",
+    "img:images/own/tro_choi/nguoc/081.webp"
+   ],
+   "targets": [
+    1,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/082.webp",
+    "img:images/own/hinh/1f9e6.webp",
+    "img:images/own/hinh/1f452.webp",
+    "img:images/own/tro_choi/nguoc/082.webp",
+    "img:images/own/hinh/1f455.webp",
+    "img:images/own/hinh/1f9e6.webp"
+   ],
+   "targets": [
+    5,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/083.webp",
+    "img:images/own/hinh/1f462.webp",
+    "img:images/own/hinh/2602.webp",
+    "img:images/own/hinh/1f9e3.webp",
+    "img:images/own/tro_choi/nguoc/083.webp",
+    "img:images/own/hinh/1f9e3.webp"
+   ],
+   "targets": [
+    3,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f452.webp",
+    "img:images/own/hinh/1f452.webp",
+    "img:images/own/hinh/1f456.webp",
+    "img:images/own/tro_choi/nguoc/084.webp",
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/tro_choi/nguoc/084.webp"
+   ],
+   "targets": [
+    1,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f45f.webp",
+    "img:images/own/hinh/1f392.webp",
+    "img:images/own/tro_choi/nguoc/085.webp",
+    "img:images/own/hinh/1f9e6.webp",
+    "img:images/own/hinh/1f45f.webp",
+    "img:images/own/tro_choi/nguoc/085.webp"
+   ],
+   "targets": [
+    4,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f455.webp",
+    "img:images/own/tro_choi/nguoc/086.webp",
+    "img:images/own/hinh/1f457.webp",
+    "img:images/own/hinh/1f392.webp",
+    "img:images/own/tro_choi/nguoc/086.webp",
+    "img:images/own/hinh/1f392.webp"
+   ],
+   "targets": [
+    5,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/087.webp",
+    "img:images/own/hinh/1f9f8.webp",
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/tro_choi/nguoc/087.webp",
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/hinh/26bd.webp"
+   ],
+   "targets": [
+    4,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/088.webp",
+    "img:images/own/hinh/1fa80.webp",
+    "img:images/own/hinh/1fab4.webp",
+    "img:images/own/hinh/1fab4.webp",
+    "img:images/own/tro_choi/nguoc/088.webp",
+    "img:images/own/hinh/270f.webp"
+   ],
+   "targets": [
+    2,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f682.webp",
+    "img:images/own/hinh/2702.webp",
+    "img:images/own/hinh/1f3e0.webp",
+    "img:images/own/tro_choi/nguoc/089.webp",
+    "img:images/own/tro_choi/nguoc/089.webp",
+    "img:images/own/hinh/1f682.webp"
+   ],
+   "targets": [
+    5,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/090.webp",
+    "img:images/own/hinh/1f681.webp",
+    "img:images/own/hinh/23f0.webp",
+    "img:images/own/hinh/1f381.webp",
+    "img:images/own/hinh/1f681.webp",
+    "img:images/own/tro_choi/nguoc/090.webp"
+   ],
+   "targets": [
+    4,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/1f69c.webp",
+    "img:images/own/hinh/1f69c.webp",
+    "img:images/own/tro_choi/nguoc/091.webp",
+    "img:images/own/hinh/1f511.webp",
+    "img:images/own/tro_choi/nguoc/091.webp"
+   ],
+   "targets": [
+    2,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/1f697.webp",
+    "img:images/own/hinh/1fa80.webp",
+    "img:images/own/tro_choi/nguoc/092.webp",
+    "img:images/own/hinh/1fa80.webp",
+    "img:images/own/tro_choi/nguoc/092.webp"
+   ],
+   "targets": [
+    2,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/tro_choi/nguoc/093.webp",
+    "img:images/own/hinh/1fad6.webp",
+    "img:images/own/tro_choi/nguoc/093.webp",
+    "img:images/own/hinh/1f681.webp",
+    "img:images/own/hinh/1fad6.webp"
+   ],
+   "targets": [
+    5,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/094.webp",
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/tro_choi/nguoc/094.webp",
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/270f.webp",
+    "img:images/own/hinh/1f682.webp"
+   ],
+   "targets": [
+    1,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1fa86.webp",
+    "img:images/own/hinh/1fa81.webp",
+    "img:images/own/tro_choi/nguoc/095.webp",
+    "img:images/own/tro_choi/nguoc/095.webp",
+    "img:images/own/hinh/1f9f8.webp",
+    "img:images/own/hinh/1fa81.webp"
+   ],
+   "targets": [
+    1,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f681.webp",
+    "img:images/own/hinh/1f6b2.webp",
+    "img:images/own/hinh/1f6b2.webp",
+    "img:images/own/tro_choi/nguoc/096.webp",
+    "img:images/own/tro_choi/nguoc/096.webp",
+    "img:images/own/hinh/1f680.webp"
+   ],
+   "targets": [
+    1,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/097.webp",
+    "img:images/own/tro_choi/nguoc/097.webp",
+    "img:images/own/hinh/1f511.webp",
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/270f.webp",
+    "img:images/own/hinh/270f.webp"
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/2708.webp",
+    "img:images/own/hinh/1f4da.webp",
+    "img:images/own/tro_choi/nguoc/098.webp",
+    "img:images/own/hinh/1f4da.webp",
+    "img:images/own/hinh/1f941.webp",
+    "img:images/own/tro_choi/nguoc/098.webp"
+   ],
+   "targets": [
+    3,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/099.webp",
+    "img:images/own/hinh/2708.webp",
+    "img:images/own/hinh/26bd.webp",
+    "img:images/own/hinh/1f511.webp",
+    "img:images/own/hinh/1f511.webp",
+    "img:images/own/tro_choi/nguoc/099.webp"
+   ],
+   "targets": [
+    3,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f697.webp",
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/tro_choi/nguoc/100.webp",
+    "img:images/own/hinh/2702.webp",
+    "img:images/own/tro_choi/nguoc/100.webp"
+   ],
+   "targets": [
+    1,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f680.webp",
+    "img:images/own/tro_choi/nguoc/101.webp",
+    "img:images/own/hinh/1f68c.webp",
+    "img:images/own/tro_choi/nguoc/101.webp",
+    "img:images/own/hinh/1f680.webp",
+    "img:images/own/hinh/1f697.webp"
+   ],
+   "targets": [
+    4,
+    0
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/102.webp",
+    "img:images/own/hinh/2708.webp",
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/tro_choi/nguoc/102.webp",
+    "img:images/own/hinh/1f68c.webp",
+    "img:images/own/hinh/2708.webp"
+   ],
+   "targets": [
+    1,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f511.webp",
+    "img:images/own/hinh/1f3e0.webp",
+    "img:images/own/hinh/1f6f4.webp",
+    "img:images/own/hinh/1f6f4.webp",
+    "img:images/own/tro_choi/nguoc/103.webp",
+    "img:images/own/tro_choi/nguoc/103.webp"
+   ],
+   "targets": [
+    2,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/104.webp",
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/hinh/1f526.webp",
+    "img:images/own/hinh/1f526.webp",
+    "img:images/own/tro_choi/nguoc/104.webp"
+   ],
+   "targets": [
+    3,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f333.webp",
+    "img:images/own/hinh/1f308.webp",
+    "img:images/own/tro_choi/nguoc/105.webp",
+    "img:images/own/hinh/1f343.webp",
+    "img:images/own/tro_choi/nguoc/105.webp",
+    "img:images/own/hinh/1f343.webp"
+   ],
+   "targets": [
+    3,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/106.webp",
+    "img:images/own/tro_choi/nguoc/106.webp",
+    "img:images/own/hinh/2601.webp",
+    "img:images/own/hinh/2601.webp",
+    "img:images/own/hinh/1f343.webp",
+    "img:images/own/hinh/1f334.webp"
+   ],
+   "targets": [
+    2,
+    3
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/107.webp",
+    "img:images/own/hinh/1f331.webp",
+    "img:images/own/hinh/1f331.webp",
+    "img:images/own/tro_choi/nguoc/107.webp",
+    "img:images/own/hinh/1f33b.webp",
+    "img:images/own/hinh/1f308.webp"
+   ],
+   "targets": [
+    2,
+    1
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/108.webp",
+    "img:images/own/hinh/1f335.webp",
+    "img:images/own/hinh/1f335.webp",
+    "img:images/own/hinh/1f334.webp",
+    "img:images/own/tro_choi/nguoc/108.webp",
+    "img:images/own/hinh/1f331.webp"
+   ],
+   "targets": [
+    1,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/109.webp",
+    "img:images/own/tro_choi/nguoc/109.webp",
+    "img:images/own/hinh/1f308.webp",
+    "img:images/own/hinh/1f341.webp",
+    "img:images/own/hinh/1f33b.webp",
+    "img:images/own/hinh/1f33b.webp"
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f334.webp",
+    "img:images/own/hinh/1f344.webp",
+    "img:images/own/tro_choi/nguoc/110.webp",
+    "img:images/own/tro_choi/nguoc/110.webp",
+    "img:images/own/hinh/1f319.webp",
+    "img:images/own/hinh/1f319.webp"
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f333.webp",
+    "img:images/own/hinh/1f334.webp",
+    "img:images/own/hinh/1f308.webp",
+    "img:images/own/tro_choi/nguoc/111.webp",
+    "img:images/own/tro_choi/nguoc/111.webp",
+    "img:images/own/hinh/1f308.webp"
+   ],
+   "targets": [
+    5,
+    2
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/hinh/1f308.webp",
+    "img:images/own/tro_choi/nguoc/112.webp",
+    "img:images/own/hinh/1f331.webp",
+    "img:images/own/tro_choi/nguoc/112.webp",
+    "img:images/own/hinh/1f337.webp",
+    "img:images/own/hinh/1f337.webp"
+   ],
+   "targets": [
+    4,
+    5
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "select",
+   "prompt": "Tìm 2 hình giống hệt nhau",
+   "cells": [
+    "img:images/own/tro_choi/nguoc/113.webp",
+    "img:images/own/tro_choi/nguoc/113.webp",
+    "img:images/own/hinh/1f331.webp",
+    "img:images/own/hinh/1f343.webp",
+    "img:images/own/hinh/1f334.webp",
+    "img:images/own/hinh/1f334.webp"
+   ],
+   "targets": [
+    5,
+    4
+   ],
+   "cols": 3,
+   "explain": "Hình bị lật ngược chiều thì không giống hệt.",
+   "do_kho": 3,
+   "loai": "quan_sat"
+  }
+ ]
+}

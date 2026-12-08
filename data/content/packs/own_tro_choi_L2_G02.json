@@ -1,0 +1,916 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Câu hỏi sinh tự động từ kho hình emoji (lật thẻ, đèn pin, đếm, phân loại, sudoku, mê cung, ghép hình...).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L2_G02",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/000.webp",
+   "options": [
+    "img:images/own/hinh/1f319.webp",
+    "img:images/own/hinh/1f951.webp",
+    "img:images/own/hinh/1f40d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 mặt trăng, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/001.webp",
+   "options": [
+    "img:images/own/hinh/1f966.webp",
+    "img:images/own/hinh/1f439.webp",
+    "img:images/own/hinh/1f36a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 súp lơ xanh, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/002.webp",
+   "options": [
+    "img:images/own/hinh/1f983.webp",
+    "img:images/own/hinh/1f408.webp",
+    "img:images/own/hinh/1f404.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 gà tây, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/003.webp",
+   "options": [
+    "img:images/own/hinh/1faa3.webp",
+    "img:images/own/hinh/2602.webp",
+    "img:images/own/hinh/1f412.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 7 cái xô, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/004.webp",
+   "options": [
+    "img:images/own/hinh/1f4da.webp",
+    "img:images/own/hinh/1f9ad.webp",
+    "img:images/own/hinh/1fa86.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 quyển sách, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/005.webp",
+   "options": [
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/hinh/1f381.webp",
+    "img:images/own/hinh/1f9ad.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 con bướm, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/006.webp",
+   "options": [
+    "img:images/own/hinh/1f338.webp",
+    "img:images/own/hinh/1f45f.webp",
+    "img:images/own/hinh/1f966.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 bông hoa, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/007.webp",
+   "options": [
+    "img:images/own/hinh/1f98f.webp",
+    "img:images/own/hinh/1f68c.webp",
+    "img:images/own/hinh/1f3eb.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 tê giác, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/008.webp",
+   "options": [
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f99b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 quả cam, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/009.webp",
+   "options": [
+    "img:images/own/hinh/1f954.webp",
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/hinh/1fa80.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 7 củ khoai tây, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/010.webp",
+   "options": [
+    "img:images/own/hinh/1f526.webp",
+    "img:images/own/hinh/1f381.webp",
+    "img:images/own/hinh/1f988.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 đèn pin, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/011.webp",
+   "options": [
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1f43c.webp",
+    "img:images/own/hinh/1f359.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 quả dứa, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/012.webp",
+   "options": [
+    "img:images/own/hinh/1f351.webp",
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/hinh/1f36a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 quả đào, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/013.webp",
+   "options": [
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f988.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 7 áo gile, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/014.webp",
+   "options": [
+    "img:images/own/hinh/1f43f.webp",
+    "img:images/own/hinh/1f34b.webp",
+    "img:images/own/hinh/1f383.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 con sóc, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/015.webp",
+   "options": [
+    "img:images/own/hinh/1f98c.webp",
+    "img:images/own/hinh/1f681.webp",
+    "img:images/own/hinh/1f411.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 7 con hươu, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/016.webp",
+   "options": [
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f9a6.webp",
+    "img:images/own/hinh/1f428.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 chùm nho, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/017.webp",
+   "options": [
+    "img:images/own/hinh/1f344.webp",
+    "img:images/own/hinh/1f954.webp",
+    "img:images/own/hinh/2615.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 7 cây nấm, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/018.webp",
+   "options": [
+    "img:images/own/hinh/1f6f4.webp",
+    "img:images/own/hinh/1f405.webp",
+    "img:images/own/hinh/1f9a5.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 xe trượt, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/019.webp",
+   "options": [
+    "img:images/own/hinh/1f994.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f401.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 con nhím, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/020.webp",
+   "options": [
+    "img:images/own/hinh/1f682.webp",
+    "img:images/own/hinh/2708.webp",
+    "img:images/own/hinh/1f966.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 tàu hỏa, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/021.webp",
+   "options": [
+    "img:images/own/hinh/1f9e6.webp",
+    "img:images/own/hinh/1f352.webp",
+    "img:images/own/hinh/1f34b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 đôi tất, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/022.webp",
+   "options": [
+    "img:images/own/hinh/1f33d.webp",
+    "img:images/own/hinh/1f988.webp",
+    "img:images/own/hinh/1f3e0.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 bắp ngô, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/023.webp",
+   "options": [
+    "img:images/own/hinh/1f41c.webp",
+    "img:images/own/hinh/1f682.webp",
+    "img:images/own/hinh/1f40a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 con kiến, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/024.webp",
+   "options": [
+    "img:images/own/hinh/1f987.webp",
+    "img:images/own/hinh/1f369.webp",
+    "img:images/own/hinh/1f980.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 con dơi, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/025.webp",
+   "options": [
+    "img:images/own/hinh/1f952.webp",
+    "img:images/own/hinh/1f36f.webp",
+    "img:images/own/hinh/1f455.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 quả dưa chuột, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/026.webp",
+   "options": [
+    "img:images/own/hinh/1f980.webp",
+    "img:images/own/hinh/1f9e5.webp",
+    "img:images/own/hinh/1f42a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 con cua, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/027.webp",
+   "options": [
+    "img:images/own/hinh/1f439.webp",
+    "img:images/own/hinh/23f0.webp",
+    "img:images/own/hinh/1f45f.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 chuột hamster, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/028.webp",
+   "options": [
+    "img:images/own/hinh/1f42c.webp",
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/hinh/1f338.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 cá heo, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/029.webp",
+   "options": [
+    "img:images/own/hinh/1f381.webp",
+    "img:images/own/hinh/1f9a6.webp",
+    "img:images/own/hinh/1f43c.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 hộp quà, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/030.webp",
+   "options": [
+    "img:images/own/hinh/1f9a6.webp",
+    "img:images/own/hinh/2601.webp",
+    "img:images/own/hinh/1f392.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 rái cá, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/031.webp",
+   "options": [
+    "img:images/own/hinh/1f41d.webp",
+    "img:images/own/hinh/1f345.webp",
+    "img:images/own/hinh/1f966.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 con ong, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/032.webp",
+   "options": [
+    "img:images/own/hinh/1f98e.webp",
+    "img:images/own/hinh/1f45f.webp",
+    "img:images/own/hinh/1f951.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 kỳ nhông, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/033.webp",
+   "options": [
+    "img:images/own/hinh/1f42a.webp",
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f983.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 7 lạc đà, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/034.webp",
+   "options": [
+    "img:images/own/hinh/1f682.webp",
+    "img:images/own/hinh/1f408.webp",
+    "img:images/own/hinh/1f411.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 tàu hỏa, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/035.webp",
+   "options": [
+    "img:images/own/hinh/1f98c.webp",
+    "img:images/own/hinh/270f.webp",
+    "img:images/own/hinh/1f36a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 con hươu, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/036.webp",
+   "options": [
+    "img:images/own/hinh/1f353.webp",
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/hinh/1f955.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 4 quả dâu tây, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/037.webp",
+   "options": [
+    "img:images/own/hinh/1f415.webp",
+    "img:images/own/hinh/1f428.webp",
+    "img:images/own/hinh/1f411.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 con chó, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/038.webp",
+   "options": [
+    "img:images/own/hinh/1f32d.webp",
+    "img:images/own/hinh/1f433.webp",
+    "img:images/own/hinh/1f951.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 xúc xích, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/039.webp",
+   "options": [
+    "img:images/own/hinh/1f99b.webp",
+    "img:images/own/hinh/1fab2.webp",
+    "img:images/own/hinh/1f433.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 hà mã, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/040.webp",
+   "options": [
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/hinh/1f9e5.webp",
+    "img:images/own/hinh/26f5.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 chim cánh cụt, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/041.webp",
+   "options": [
+    "img:images/own/hinh/1f308.webp",
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f33b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 7 cầu vồng, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/042.webp",
+   "options": [
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/hinh/1f343.webp",
+    "img:images/own/hinh/1f9a9.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 thiên nga, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/043.webp",
+   "options": [
+    "img:images/own/hinh/1f681.webp",
+    "img:images/own/hinh/2702.webp",
+    "img:images/own/hinh/1f41d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 trực thăng, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/044.webp",
+   "options": [
+    "img:images/own/hinh/1f680.webp",
+    "img:images/own/hinh/1f697.webp",
+    "img:images/own/hinh/1f36e.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 tên lửa, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/045.webp",
+   "options": [
+    "img:images/own/hinh/1f986.webp",
+    "img:images/own/hinh/1f456.webp",
+    "img:images/own/hinh/1f98b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 con vịt, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/046.webp",
+   "options": [
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/hinh/1f68c.webp",
+    "img:images/own/hinh/1f333.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 vẹt, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/047.webp",
+   "options": [
+    "img:images/own/hinh/1f9e3.webp",
+    "img:images/own/hinh/1f95b.webp",
+    "img:images/own/hinh/1f951.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 khăn quàng, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/048.webp",
+   "options": [
+    "img:images/own/hinh/1f6b2.webp",
+    "img:images/own/hinh/1f43f.webp",
+    "img:images/own/hinh/1f416.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 3 xe đạp, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/049.webp",
+   "options": [
+    "img:images/own/hinh/1f511.webp",
+    "img:images/own/hinh/1f9c3.webp",
+    "img:images/own/hinh/1f422.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 chìa khóa, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/050.webp",
+   "options": [
+    "img:images/own/hinh/1f511.webp",
+    "img:images/own/hinh/1f966.webp",
+    "img:images/own/hinh/1f98d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 4 chìa khóa, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/051.webp",
+   "options": [
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/1f351.webp",
+    "img:images/own/hinh/1f353.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 đàn ghi ta, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/052.webp",
+   "options": [
+    "img:images/own/hinh/23f0.webp",
+    "img:images/own/hinh/2601.webp",
+    "img:images/own/hinh/1f43b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 đồng hồ, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/053.webp",
+   "options": [
+    "img:images/own/hinh/1f993.webp",
+    "img:images/own/hinh/1f422.webp",
+    "img:images/own/hinh/1f95b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 7 ngựa vằn, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/054.webp",
+   "options": [
+    "img:images/own/hinh/1f69c.webp",
+    "img:images/own/hinh/1f53a.webp",
+    "img:images/own/hinh/1f985.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 máy cày, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/055.webp",
+   "options": [
+    "img:images/own/hinh/1f980.webp",
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/hinh/1f36e.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 8 con cua, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/056.webp",
+   "options": [
+    "img:images/own/hinh/1f43a.webp",
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/2602.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 3 con sói, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/057.webp",
+   "options": [
+    "img:images/own/hinh/1f352.webp",
+    "img:images/own/hinh/1f404.webp",
+    "img:images/own/hinh/1f941.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 6 quả anh đào, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/058.webp",
+   "options": [
+    "img:images/own/hinh/1f997.webp",
+    "img:images/own/hinh/1f995.webp",
+    "img:images/own/hinh/1f3b8.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 5 châu chấu, nhiều hơn các hình khác.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào xuất hiện nhiều nhất?",
+   "image": "images/own/tro_choi/nhieu/059.webp",
+   "options": [
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/hinh/1f9e6.webp",
+    "img:images/own/hinh/1f370.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Có 7 thiên nga, nhiều hơn các hình khác.",
+   "do_kho": 2,
+   "loai": "dem"
+  }
+ ]
+}

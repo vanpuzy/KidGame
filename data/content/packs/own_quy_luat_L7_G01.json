@@ -1,0 +1,421 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Dãy quy luật",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Dãy hình emoji lặp theo nhóm AB, ABC, AAB, ABB, AABB, ABCD.",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L7_G01",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/000.webp",
+   "options": [
+    "img:images/own/hinh/1f3eb.webp",
+    "img:images/own/hinh/1fad1.webp",
+    "img:images/own/hinh/1f36d.webp",
+    "img:images/own/hinh/1f9a2.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/006.webp",
+   "options": [
+    "img:images/own/hinh/1f986.webp",
+    "img:images/own/hinh/2601.webp",
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f98e.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/012.webp",
+   "options": [
+    "img:images/own/hinh/1f941.webp",
+    "img:images/own/hinh/1f9a5.webp",
+    "img:images/own/hinh/1f43f.webp",
+    "img:images/own/hinh/1f98a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/018.webp",
+   "options": [
+    "img:images/own/hinh/1f990.webp",
+    "img:images/own/hinh/1f9c0.webp",
+    "img:images/own/hinh/1f69c.webp",
+    "img:images/own/hinh/2601.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/024.webp",
+   "options": [
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/hinh/1f98c.webp",
+    "img:images/own/hinh/1f6b2.webp",
+    "img:images/own/hinh/1f965.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/030.webp",
+   "options": [
+    "img:images/own/hinh/1f994.webp",
+    "img:images/own/hinh/1fa73.webp",
+    "img:images/own/hinh/1f41c.webp",
+    "img:images/own/hinh/1f511.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/036.webp",
+   "options": [
+    "img:images/own/hinh/1f415.webp",
+    "img:images/own/hinh/1f36a.webp",
+    "img:images/own/hinh/1f343.webp",
+    "img:images/own/hinh/1f331.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/042.webp",
+   "options": [
+    "img:images/own/hinh/1f422.webp",
+    "img:images/own/hinh/1f980.webp",
+    "img:images/own/hinh/23f0.webp",
+    "img:images/own/hinh/1f681.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/048.webp",
+   "options": [
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/hinh/1f9ba.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/054.webp",
+   "options": [
+    "img:images/own/hinh/1f987.webp",
+    "img:images/own/hinh/1f9e2.webp",
+    "img:images/own/hinh/1fa81.webp",
+    "img:images/own/hinh/1f349.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/060.webp",
+   "options": [
+    "img:images/own/hinh/1f344.webp",
+    "img:images/own/hinh/1f338.webp",
+    "img:images/own/hinh/1f989.webp",
+    "img:images/own/hinh/1f99b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/066.webp",
+   "options": [
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f9c3.webp",
+    "img:images/own/hinh/1f42a.webp",
+    "img:images/own/hinh/1f98a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/072.webp",
+   "options": [
+    "img:images/own/hinh/1f9e4.webp",
+    "img:images/own/hinh/1f345.webp",
+    "img:images/own/hinh/1f69c.webp",
+    "img:images/own/hinh/1f40e.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/078.webp",
+   "options": [
+    "img:images/own/hinh/1f308.webp",
+    "img:images/own/hinh/1f9e2.webp",
+    "img:images/own/hinh/1fad1.webp",
+    "img:images/own/hinh/1f9c1.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/084.webp",
+   "options": [
+    "img:images/own/hinh/1f350.webp",
+    "img:images/own/hinh/1f96d.webp",
+    "img:images/own/hinh/1fa71.webp",
+    "img:images/own/hinh/1f414.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/090.webp",
+   "options": [
+    "img:images/own/hinh/1f98a.webp",
+    "img:images/own/hinh/1f40c.webp",
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/hinh/1f401.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/096.webp",
+   "options": [
+    "img:images/own/hinh/1f9ad.webp",
+    "img:images/own/hinh/1f9e6.webp",
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/hinh/1f355.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/102.webp",
+   "options": [
+    "img:images/own/hinh/1f96d.webp",
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/hinh/1fab4.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/108.webp",
+   "options": [
+    "img:images/own/hinh/1f989.webp",
+    "img:images/own/hinh/1f319.webp",
+    "img:images/own/hinh/1f462.webp",
+    "img:images/own/hinh/1f40d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/114.webp",
+   "options": [
+    "img:images/own/hinh/1f344.webp",
+    "img:images/own/hinh/1faa3.webp",
+    "img:images/own/hinh/1f41c.webp",
+    "img:images/own/hinh/1fad6.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/120.webp",
+   "options": [
+    "img:images/own/hinh/1f34d.webp",
+    "img:images/own/hinh/1fab4.webp",
+    "img:images/own/hinh/1f98e.webp",
+    "img:images/own/hinh/1f40c.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/126.webp",
+   "options": [
+    "img:images/own/hinh/1f42c.webp",
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/1fa80.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/132.webp",
+   "options": [
+    "img:images/own/hinh/2602.webp",
+    "img:images/own/hinh/1f9e2.webp",
+    "img:images/own/hinh/1f359.webp",
+    "img:images/own/hinh/1f576.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/138.webp",
+   "options": [
+    "img:images/own/hinh/1f98f.webp",
+    "img:images/own/hinh/1f412.webp",
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f34b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/144.webp",
+   "options": [
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f34a.webp",
+    "img:images/own/hinh/1f36e.webp",
+    "img:images/own/hinh/1fad1.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/150.webp",
+   "options": [
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1fa71.webp",
+    "img:images/own/hinh/1f35e.webp",
+    "img:images/own/hinh/23f0.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  },
+  {
+   "type": "choice",
+   "prompt": "Hình nào đến tiếp theo?",
+   "image": "images/own/quy_luat/156.webp",
+   "options": [
+    "img:images/own/hinh/1f438.webp",
+    "img:images/own/hinh/1fab4.webp",
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/hinh/1f69c.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Dãy lặp lại từng nhóm hai hình.",
+   "do_kho": 1
+  }
+ ]
+}

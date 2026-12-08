@@ -6,6 +6,8 @@ import 'screens/home_screen.dart';
 import 'services/audio.dart';
 import 'state/app_state.dart';
 import 'theme.dart';
+import 'widgets/cartoon.dart';
+import 'widgets/play_timer.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -28,14 +30,50 @@ Future<void> main() async {
   runApp(AppScope(state: state, child: const BeThongMinhApp()));
 }
 
-class BeThongMinhApp extends StatelessWidget {
+class BeThongMinhApp extends StatefulWidget {
   const BeThongMinhApp({super.key});
 
   @override
-  Widget build(BuildContext context) => MaterialApp(
-        title: 'Bé Thông Minh',
-        debugShowCheckedModeBanner: false,
-        theme: buildTheme(),
-        home: const HomeScreen(),
+  State<BeThongMinhApp> createState() => _BeThongMinhAppState();
+}
+
+class _BeThongMinhAppState extends State<BeThongMinhApp> with WidgetsBindingObserver {
+  final _navigator = GlobalKey<NavigatorState>();
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addObserver(this);
+  }
+
+  @override
+  void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.dispose();
+  }
+
+  /// No music while the app is in the background.
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState s) {
+    if (s == AppLifecycleState.paused || s == AppLifecycleState.hidden) Audio.instance.pauseMusic(true);
+    if (s == AppLifecycleState.resumed) Audio.instance.pauseMusic(false);
+  }
+
+  @override
+  Widget build(BuildContext context) => Listener(
+        // Browsers only allow sound after the first tap.
+        onPointerDown: (e) {
+          lastTap = e.position;
+          Audio.instance.unlock();
+        },
+        child: MaterialApp(
+          title: 'Bé Thông Minh',
+          debugShowCheckedModeBanner: false,
+          theme: buildTheme(),
+          navigatorKey: _navigator,
+          // Daily play limit set by the parents (Góc phụ huynh).
+          builder: (context, child) => PlayTimer(navigator: _navigator, child: child!),
+          home: const HomeScreen(stageFirst: true),
+        ),
       );
 }

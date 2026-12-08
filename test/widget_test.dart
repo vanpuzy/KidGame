@@ -93,6 +93,18 @@ void _validate(Question q, String where) {
       expect(q.cells.length, q.rows * q.cols, reason: why);
       expect(q.start != q.goal, isTrue, reason: why);
       expect(_pathSolvable(q), isTrue, reason: 'unsolvable path $why');
+    case MultiPathQuestion():
+      expect(q.pairs.length, greaterThanOrEqualTo(2), reason: why);
+      expect(q.solution.length, q.pairs.length, reason: why);
+      final used = <int>{};
+      for (var i = 0; i < q.pairs.length; i++) {
+        expect(q.solution[i].first, q.pairs[i].$1, reason: why);
+        expect(q.solution[i].last, q.pairs[i].$2, reason: why);
+        for (final c in q.solution[i]) {
+          expect(q.walls.contains(c), isFalse, reason: why);
+          expect(used.add(c), isTrue, reason: 'paths share a square $why');
+        }
+      }
     case GridFillQuestion():
       expect(q.given.length, q.n * q.n, reason: why);
       expect(q.symbols.length, q.n, reason: why);

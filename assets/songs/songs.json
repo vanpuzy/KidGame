@@ -1,0 +1,92 @@
+{
+  "_ghi_chu": "Bài hát cho Sân khấu. Mỗi nốt: 'chữ:nốt:số phách' (phách = nốt đen), '~:số phách' là nghỉ. Giai điệu dân gian quốc tế đã hết bản quyền, lời tiếng Việt viết riêng cho app. Sửa xong chạy: python tool/gen_songs.py",
+  "songs": [
+    {
+      "id": "sao",
+      "title": "Ngôi sao lấp lánh",
+      "credit": "Giai điệu dân gian · Lời: Bé Thông Minh",
+      "icon": "⭐",
+      "bpm": 96,
+      "bar": 4,
+      "lines": [
+        "Kìa:C4:1 xem:C4:1 ngôi:G4:1 sao:G4:1 nhỏ:A4:1 lấp:A4:1 lánh:G4:2",
+        "Trên:F4:1 trời:F4:1 cao:E4:1 sáng:E4:1 mãi:D4:1 không:D4:1 thôi:C4:2",
+        "Đêm:G4:1 đêm:G4:1 sao:F4:1 thức:F4:1 cùng:E4:1 ông:E4:1 trăng:D4:2",
+        "Soi:G4:1 đường:G4:1 cho:F4:1 bé:F4:1 ngủ:E4:1 thật:E4:1 ngoan:D4:2",
+        "Kìa:C4:1 xem:C4:1 ngôi:G4:1 sao:G4:1 nhỏ:A4:1 lấp:A4:1 lánh:G4:2",
+        "Ngủ:F4:1 ngon:F4:1 nhé,:E4:1 mai:E4:1 lại:D4:1 cùng:D4:1 chơi:C4:2"
+      ]
+    },
+    {
+      "id": "buom",
+      "title": "Bướm vàng bay xa",
+      "credit": "Giai điệu dân gian · Lời: Bé Thông Minh",
+      "icon": "🦋",
+      "bpm": 112,
+      "bar": 4,
+      "lines": [
+        "Bướm:C4:1 vàng:D4:1 bay:E4:1 xa,:C4:1 bướm:C4:1 vàng:D4:1 bay:E4:1 xa:C4:1",
+        "Qua:E4:1 vườn:F4:1 hoa,:G4:2 qua:E4:1 vườn:F4:1 hoa:G4:2",
+        "Bướm:G4:0.5 đậu:A4:0.5 lên:G4:0.5 bông:F4:0.5 hoa:E4:1 xinh:C4:1",
+        "Bé:G4:0.5 chạy:A4:0.5 theo:G4:0.5 bướm:F4:0.5 vui:E4:1 ghê:C4:1",
+        "Bay:C4:1 bay:G3:1 bay,:C4:2 bay:C4:1 bay:G3:1 bay:C4:2"
+      ]
+    },
+    {
+      "id": "trangtrai",
+      "title": "Trang trại vui vẻ",
+      "credit": "Giai điệu dân gian · Lời: Bé Thông Minh",
+      "icon": "🐮",
+      "bpm": 126,
+      "bar": 4,
+      "lines": [
+        "Bác:C4:1 nông:C4:1 dân:C4:1 có:G3:1 một:A3:1 trang:A3:1 trại:G3:2",
+        "Ê:E4:1 i:E4:1 ê:D4:1 i:D4:1 ô:C4:3",
+        "Và:G3:1 trong:C4:1 trang:C4:1 trại:C4:1 có:G3:1 một:A3:1 chú:A3:1 bò:G3:2",
+        "Ê:E4:1 i:E4:1 ê:D4:1 i:D4:1 ô:C4:3",
+        "Nghe:G3:0.5 bò:G3:0.5 kêu:C4:1 ò:C4:1 ò:C4:2 rồi:G3:0.5 bên:G3:0.5 kia:C4:1 ò:C4:1 ò:C4:2",
+        "Ò:C4:1 ò:C4:1 đây,:C4:2 ò:C4:1 ò:C4:1 kia:C4:2 khắp:C4:0.5 nơi:C4:0.5 đâu:C4:1 cũng:C4:0.5 ò:C4:0.5 ò:C4:1",
+        "Bác:C4:1 nông:C4:1 dân:C4:1 có:G3:1 một:A3:1 trang:A3:1 trại:G3:2",
+        "Ê:E4:1 i:E4:1 ê:D4:1 i:D4:1 ô:C4:3",
+        "Và:G3:1 trong:C4:1 trang:C4:1 trại:C4:1 có:G3:1 một:A3:1 con:A3:1 vịt:G3:2",
+        "Ê:E4:1 i:E4:1 ê:D4:1 i:D4:1 ô:C4:3",
+        "Nghe:G3:0.5 vịt:G3:0.5 kêu:C4:1 cạp:C4:1 cạp:C4:2 rồi:G3:0.5 bên:G3:0.5 kia:C4:1 cạp:C4:1 cạp:C4:2",
+        "Cạp:C4:1 cạp:C4:1 đây,:C4:2 cạp:C4:1 cạp:C4:1 kia:C4:2 khắp:C4:0.5 nơi:C4:0.5 đâu:C4:1 cũng:C4:0.5 cạp:C4:0.5 cạp:C4:1",
+        "Bác:C4:1 nông:C4:1 dân:C4:1 có:G3:1 một:A3:1 trang:A3:1 trại:G3:2",
+        "Ê:E4:1 i:E4:1 ê:D4:1 i:D4:1 ô:C4:4"
+      ]
+    },
+    {
+      "id": "thuyen",
+      "title": "Chèo thuyền",
+      "credit": "Giai điệu dân gian · Lời: Bé Thông Minh",
+      "icon": "🚣",
+      "bpm": 104,
+      "bar": 3,
+      "lines": [
+        "Chèo:C4:1.5 chèo:C4:1.5 chèo:C4:1 thuyền:D4:0.5 đi:E4:1.5",
+        "Xuôi:E4:1 theo:D4:0.5 dòng:E4:1 sông:F4:0.5 xanh:G4:3",
+        "La:C5:0.5 la:C5:0.5 la:C5:0.5 la:G4:0.5 la:G4:0.5 la:G4:0.5 la:E4:0.5 la:E4:0.5 la:E4:0.5 la:C4:0.5 la:C4:0.5 la:C4:0.5",
+        "Cùng:G4:1 nhau:F4:0.5 hát:E4:1 vang:D4:0.5 lên:C4:3",
+        "Chèo:C4:1.5 chèo:C4:1.5 chèo:C4:1 thuyền:D4:0.5 đi:E4:1.5",
+        "Ngắm:E4:1 đàn:D4:0.5 cá:E4:1 tung:F4:0.5 tăng:G4:3",
+        "La:C5:0.5 la:C5:0.5 la:C5:0.5 la:G4:0.5 la:G4:0.5 la:G4:0.5 la:E4:0.5 la:E4:0.5 la:E4:0.5 la:C4:0.5 la:C4:0.5 la:C4:0.5",
+        "Thuyền:G4:1 về:F4:0.5 bến:E4:1 bình:D4:0.5 an:C4:3"
+      ]
+    },
+    {
+      "id": "dihoc",
+      "title": "Bé vui đi học",
+      "credit": "Nhạc và lời: Bé Thông Minh",
+      "icon": "🎒",
+      "bpm": 112,
+      "bar": 4,
+      "lines": [
+        "Sáng:E4:0.5 nay:G4:0.5 bé:C5:1 đi:B4:0.5 học:C5:0.5 rồi:D5:1 vui:B4:1 quá:G4:1 đi:D5:1.5 ~:0.5",
+        "Ông:C5:0.5 mặt:B4:0.5 trời:A4:1 cười:E5:1 tươi:C5:1 chim:A4:1.5 hót:G4:0.5 líu:F4:1 lo:A4:1",
+        "Bạn:G4:0.5 bè:A4:0.5 ơi:G4:0.5 mau:E4:0.5 cùng:C5:1 đến:E5:1 cùng:D5:1 học:B4:0.5 cùng:D5:0.5 chơi:G5:1.5 ~:0.5",
+        "Một:F5:0.5 hai:E5:0.5 ba:D5:0.5 ta:C5:0.5 cùng:A4:1 hát:D5:1 la:D5:1 la:B4:1 la:G4:2"
+      ]
+    }
+  ]
+}

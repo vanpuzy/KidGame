@@ -1,0 +1,1275 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Tìm bóng - Nối bóng",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Bóng = hình emoji tô một màu tối; đáp án sai có đường viền khác rõ (trùng < 80%).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L2_G14",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f427.webp",
+     "img:images/own/tim_bong/003_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f308.webp",
+     "img:images/own/tim_bong/127_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f43c.webp",
+     "img:images/own/tim_bong/012_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f576.webp",
+     "img:images/own/tim_bong/097_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f42c.webp",
+     "img:images/own/tim_bong/017_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1faa3.webp",
+     "img:images/own/tim_bong/119_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f419.webp",
+     "img:images/own/tim_bong/038_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f95b.webp",
+     "img:images/own/tim_bong/066_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f349.webp",
+     "img:images/own/tim_bong/050_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f40e.webp",
+     "img:images/own/tim_bong/013_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f576.webp",
+     "img:images/own/tim_bong/097_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f980.webp",
+     "img:images/own/tim_bong/019_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f680.webp",
+     "img:images/own/tim_bong/117_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f350.webp",
+     "img:images/own/tim_bong/067_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f98b.webp",
+     "img:images/own/tim_bong/029_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9a2.webp",
+     "img:images/own/tim_bong/047_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f392.webp",
+     "img:images/own/tim_bong/096_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f335.webp",
+     "img:images/own/tim_bong/125_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/2702.webp",
+     "img:images/own/tim_bong/114_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36a.webp",
+     "img:images/own/tim_bong/062_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f99b.webp",
+     "img:images/own/tim_bong/025_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f9c3.webp",
+     "img:images/own/tim_bong/080_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f98b.webp",
+     "img:images/own/tim_bong/029_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f412.webp",
+     "img:images/own/tim_bong/015_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f69c.webp",
+     "img:images/own/tim_bong/104_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f99c.webp",
+     "img:images/own/tim_bong/031_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f37f.webp",
+     "img:images/own/tim_bong/064_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f526.webp",
+     "img:images/own/tim_bong/118_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f414.webp",
+     "img:images/own/tim_bong/005_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f981.webp",
+     "img:images/own/tim_bong/021_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f352.webp",
+     "img:images/own/tim_bong/072_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f419.webp",
+     "img:images/own/tim_bong/038_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/23f0.webp",
+     "img:images/own/tim_bong/112_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f42a.webp",
+     "img:images/own/tim_bong/042_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f415.webp",
+     "img:images/own/tim_bong/041_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f40c.webp",
+     "img:images/own/tim_bong/011_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f680.webp",
+     "img:images/own/tim_bong/117_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f412.webp",
+     "img:images/own/tim_bong/015_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f405.webp",
+     "img:images/own/tim_bong/004_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9a9.webp",
+     "img:images/own/tim_bong/044_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f344.webp",
+     "img:images/own/tim_bong/053_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f427.webp",
+     "img:images/own/tim_bong/003_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f343.webp",
+     "img:images/own/tim_bong/120_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f345.webp",
+     "img:images/own/tim_bong/048_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f455.webp",
+     "img:images/own/tim_bong/087_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f9e2.webp",
+     "img:images/own/tim_bong/083_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f96d.webp",
+     "img:images/own/tim_bong/077_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f41d.webp",
+     "img:images/own/tim_bong/000_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9ba.webp",
+     "img:images/own/tim_bong/088_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f41d.webp",
+     "img:images/own/tim_bong/000_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f69c.webp",
+     "img:images/own/tim_bong/104_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f986.webp",
+     "img:images/own/tim_bong/033_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f951.webp",
+     "img:images/own/tim_bong/076_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f576.webp",
+     "img:images/own/tim_bong/097_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9ad.webp",
+     "img:images/own/tim_bong/026_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f994.webp",
+     "img:images/own/tim_bong/027_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1fa73.webp",
+     "img:images/own/tim_bong/091_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f32d.webp",
+     "img:images/own/tim_bong/063_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f69c.webp",
+     "img:images/own/tim_bong/104_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f41b.webp",
+     "img:images/own/tim_bong/030_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f35f.webp",
+     "img:images/own/tim_bong/051_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f40e.webp",
+     "img:images/own/tim_bong/013_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f990.webp",
+     "img:images/own/tim_bong/043_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f438.webp",
+     "img:images/own/tim_bong/006_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f6b2.webp",
+     "img:images/own/tim_bong/109_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f511.webp",
+     "img:images/own/tim_bong/113_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f680.webp",
+     "img:images/own/tim_bong/117_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f352.webp",
+     "img:images/own/tim_bong/072_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f997.webp",
+     "img:images/own/tim_bong/035_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f308.webp",
+     "img:images/own/tim_bong/127_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f34c.webp",
+     "img:images/own/tim_bong/054_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34e.webp",
+     "img:images/own/tim_bong/049_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f308.webp",
+     "img:images/own/tim_bong/127_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f335.webp",
+     "img:images/own/tim_bong/125_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9c1.webp",
+     "img:images/own/tim_bong/052_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/2602.webp",
+     "img:images/own/tim_bong/081_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f454.webp",
+     "img:images/own/tim_bong/090_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/2602.webp",
+     "img:images/own/tim_bong/081_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f343.webp",
+     "img:images/own/tim_bong/120_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f335.webp",
+     "img:images/own/tim_bong/125_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f98a.webp",
+     "img:images/own/tim_bong/023_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f347.webp",
+     "img:images/own/tim_bong/069_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f355.webp",
+     "img:images/own/tim_bong/061_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f995.webp",
+     "img:images/own/tim_bong/045_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f989.webp",
+     "img:images/own/tim_bong/008_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e4.webp",
+     "img:images/own/tim_bong/089_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f576.webp",
+     "img:images/own/tim_bong/097_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f9e5.webp",
+     "img:images/own/tim_bong/086_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e4.webp",
+     "img:images/own/tim_bong/089_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f997.webp",
+     "img:images/own/tim_bong/035_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9ba.webp",
+     "img:images/own/tim_bong/088_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f405.webp",
+     "img:images/own/tim_bong/004_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f941.webp",
+     "img:images/own/tim_bong/115_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1fa81.webp",
+     "img:images/own/tim_bong/108_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f526.webp",
+     "img:images/own/tim_bong/118_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f576.webp",
+     "img:images/own/tim_bong/097_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e3.webp",
+     "img:images/own/tim_bong/093_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f344.webp",
+     "img:images/own/tim_bong/053_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f308.webp",
+     "img:images/own/tim_bong/127_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9c1.webp",
+     "img:images/own/tim_bong/052_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9ad.webp",
+     "img:images/own/tim_bong/026_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1fab4.webp",
+     "img:images/own/tim_bong/100_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f411.webp",
+     "img:images/own/tim_bong/014_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f41b.webp",
+     "img:images/own/tim_bong/030_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f347.webp",
+     "img:images/own/tim_bong/069_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f9a5.webp",
+     "img:images/own/tim_bong/046_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f526.webp",
+     "img:images/own/tim_bong/118_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f335.webp",
+     "img:images/own/tim_bong/125_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f34e.webp",
+     "img:images/own/tim_bong/049_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34b.webp",
+     "img:images/own/tim_bong/074_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1faa3.webp",
+     "img:images/own/tim_bong/119_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f951.webp",
+     "img:images/own/tim_bong/076_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f457.webp",
+     "img:images/own/tim_bong/082_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f347.webp",
+     "img:images/own/tim_bong/069_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e3.webp",
+     "img:images/own/tim_bong/093_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f43a.webp",
+     "img:images/own/tim_bong/034_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f404.webp",
+     "img:images/own/tim_bong/018_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34a.webp",
+     "img:images/own/tim_bong/055_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f98b.webp",
+     "img:images/own/tim_bong/029_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/2702.webp",
+     "img:images/own/tim_bong/114_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f344.webp",
+     "img:images/own/tim_bong/053_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f359.webp",
+     "img:images/own/tim_bong/079_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f986.webp",
+     "img:images/own/tim_bong/033_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f355.webp",
+     "img:images/own/tim_bong/061_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1fa81.webp",
+     "img:images/own/tim_bong/108_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f994.webp",
+     "img:images/own/tim_bong/027_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f404.webp",
+     "img:images/own/tim_bong/018_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f412.webp",
+     "img:images/own/tim_bong/015_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f951.webp",
+     "img:images/own/tim_bong/076_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f352.webp",
+     "img:images/own/tim_bong/072_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9a5.webp",
+     "img:images/own/tim_bong/046_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1fad6.webp",
+     "img:images/own/tim_bong/106_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f3e0.webp",
+     "img:images/own/tim_bong/098_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f4da.webp",
+     "img:images/own/tim_bong/111_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1faa3.webp",
+     "img:images/own/tim_bong/119_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e3.webp",
+     "img:images/own/tim_bong/093_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f34a.webp",
+     "img:images/own/tim_bong/055_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34c.webp",
+     "img:images/own/tim_bong/054_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f95b.webp",
+     "img:images/own/tim_bong/066_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f6b2.webp",
+     "img:images/own/tim_bong/109_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f404.webp",
+     "img:images/own/tim_bong/018_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/23f0.webp",
+     "img:images/own/tim_bong/112_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f951.webp",
+     "img:images/own/tim_bong/076_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f69c.webp",
+     "img:images/own/tim_bong/104_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f349.webp",
+     "img:images/own/tim_bong/050_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9a2.webp",
+     "img:images/own/tim_bong/047_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9a9.webp",
+     "img:images/own/tim_bong/044_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f438.webp",
+     "img:images/own/tim_bong/006_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f462.webp",
+     "img:images/own/tim_bong/085_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f965.webp",
+     "img:images/own/tim_bong/075_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f4da.webp",
+     "img:images/own/tim_bong/111_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f331.webp",
+     "img:images/own/tim_bong/124_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/2702.webp",
+     "img:images/own/tim_bong/114_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f994.webp",
+     "img:images/own/tim_bong/027_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f989.webp",
+     "img:images/own/tim_bong/008_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f418.webp",
+     "img:images/own/tim_bong/002_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/26bd.webp",
+     "img:images/own/tim_bong/107_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f3b8.webp",
+     "img:images/own/tim_bong/116_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f407.webp",
+     "img:images/own/tim_bong/007_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9ad.webp",
+     "img:images/own/tim_bong/026_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f951.webp",
+     "img:images/own/tim_bong/076_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1fad6.webp",
+     "img:images/own/tim_bong/106_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f3e0.webp",
+     "img:images/own/tim_bong/098_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f681.webp",
+     "img:images/own/tim_bong/103_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f951.webp",
+     "img:images/own/tim_bong/076_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f416.webp",
+     "img:images/own/tim_bong/036_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f454.webp",
+     "img:images/own/tim_bong/090_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f40e.webp",
+     "img:images/own/tim_bong/013_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f370.webp",
+     "img:images/own/tim_bong/078_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9e5.webp",
+     "img:images/own/tim_bong/086_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f359.webp",
+     "img:images/own/tim_bong/079_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f9e5.webp",
+     "img:images/own/tim_bong/086_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f401.webp",
+     "img:images/own/tim_bong/016_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f350.webp",
+     "img:images/own/tim_bong/067_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f457.webp",
+     "img:images/own/tim_bong/082_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f331.webp",
+     "img:images/own/tim_bong/124_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f6b2.webp",
+     "img:images/own/tim_bong/109_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1fad6.webp",
+     "img:images/own/tim_bong/106_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1fad6.webp",
+     "img:images/own/tim_bong/106_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f951.webp",
+     "img:images/own/tim_bong/076_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/270f.webp",
+     "img:images/own/tim_bong/110_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f349.webp",
+     "img:images/own/tim_bong/050_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f987.webp",
+     "img:images/own/tim_bong/022_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f43c.webp",
+     "img:images/own/tim_bong/012_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f4da.webp",
+     "img:images/own/tim_bong/111_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f99c.webp",
+     "img:images/own/tim_bong/031_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f9c0.webp",
+     "img:images/own/tim_bong/058_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1fa80.webp",
+     "img:images/own/tim_bong/105_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36d.webp",
+     "img:images/own/tim_bong/070_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f37f.webp",
+     "img:images/own/tim_bong/064_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f41c.webp",
+     "img:images/own/tim_bong/037_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f355.webp",
+     "img:images/own/tim_bong/061_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f941.webp",
+     "img:images/own/tim_bong/115_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f99c.webp",
+     "img:images/own/tim_bong/031_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f34b.webp",
+     "img:images/own/tim_bong/074_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f989.webp",
+     "img:images/own/tim_bong/008_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f951.webp",
+     "img:images/own/tim_bong/076_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f98a.webp",
+     "img:images/own/tim_bong/023_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f456.webp",
+     "img:images/own/tim_bong/084_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f411.webp",
+     "img:images/own/tim_bong/014_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1fab4.webp",
+     "img:images/own/tim_bong/100_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f3b8.webp",
+     "img:images/own/tim_bong/116_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36d.webp",
+     "img:images/own/tim_bong/070_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f997.webp",
+     "img:images/own/tim_bong/035_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36d.webp",
+     "img:images/own/tim_bong/070_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f330.webp",
+     "img:images/own/tim_bong/068_bong.webp"
+    ]
+   ],
+   "do_kho": 1
+  },
+  {
+   "type": "match",
+   "prompt": "Nối mỗi hình với cái bóng của nó",
+   "pairs": [
+    [
+     "img:images/own/hinh/1f986.webp",
+     "img:images/own/tim_bong/033_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f98a.webp",
+     "img:images/own/tim_bong/023_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f36e.webp",
+     "img:images/own/tim_bong/065_bong.webp"
+    ],
+    [
+     "img:images/own/hinh/1f3b8.webp",
+     "img:images/own/tim_bong/116_bong.webp"
+    ]
+   ],
+   "do_kho": 2
+  }
+ ]
+}

@@ -76,7 +76,7 @@ void main() {
     }
   });
 
-  group('packs/ (made by tool/bip/extract.py)', () {
+  group('packs/ (made by tool/own/build.py, tool/lop1.py)', () {
     final packDir = Directory(ContentPack.packsDir);
     final packFiles = packDir.existsSync()
         ? (packDir.listSync().whereType<File>().where((f) => f.path.endsWith('.json')).toList()

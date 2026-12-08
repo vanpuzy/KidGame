@@ -1,0 +1,1720 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Câu hỏi sinh tự động từ kho hình emoji (lật thẻ, đèn pin, đếm, phân loại, sudoku, mê cung, ghép hình...).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L1_G11",
+ "mode": "custom",
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/000.webp",
+   "options": [
+    "img:images/own/hinh/1f401.webp",
+    "img:images/own/hinh/1f370.webp",
+    "img:images/own/hinh/270f.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con chuột.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/001.webp",
+   "options": [
+    "img:images/own/hinh/1f35f.webp",
+    "img:images/own/hinh/1f36a.webp",
+    "img:images/own/hinh/1f346.webp",
+    "img:images/own/hinh/1f9c3.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là khoai tây chiên.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/002.webp",
+   "options": [
+    "img:images/own/hinh/1f33d.webp",
+    "img:images/own/hinh/1fa71.webp",
+    "img:images/own/hinh/26bd.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là bắp ngô.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/003.webp",
+   "options": [
+    "img:images/own/hinh/1f988.webp",
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/hinh/1f995.webp",
+    "img:images/own/hinh/1f98b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là cá mập.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/004.webp",
+   "options": [
+    "img:images/own/hinh/1f965.webp",
+    "img:images/own/hinh/2702.webp",
+    "img:images/own/hinh/1f43c.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là quả dừa.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/005.webp",
+   "options": [
+    "img:images/own/hinh/1f9c0.webp",
+    "img:images/own/hinh/1f36d.webp",
+    "img:images/own/hinh/1f34b.webp",
+    "img:images/own/hinh/1f351.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là phô mai.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/006.webp",
+   "options": [
+    "img:images/own/hinh/1f426.webp",
+    "img:images/own/hinh/1f98e.webp",
+    "img:images/own/hinh/2b50.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con chim.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/007.webp",
+   "options": [
+    "img:images/own/hinh/1f32d.webp",
+    "img:images/own/hinh/1f9c1.webp",
+    "img:images/own/hinh/1f966.webp",
+    "img:images/own/hinh/1f36d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là xúc xích.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/008.webp",
+   "options": [
+    "img:images/own/hinh/1f3eb.webp",
+    "img:images/own/hinh/2764.webp",
+    "img:images/own/hinh/1f40b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là trường học.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/009.webp",
+   "options": [
+    "img:images/own/hinh/1f352.webp",
+    "img:images/own/hinh/1f965.webp",
+    "img:images/own/hinh/1f95a.webp",
+    "img:images/own/hinh/1f34b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là quả anh đào.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/010.webp",
+   "options": [
+    "img:images/own/hinh/1f439.webp",
+    "img:images/own/hinh/1f98d.webp",
+    "img:images/own/hinh/1f426.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là chuột hamster.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/011.webp",
+   "options": [
+    "img:images/own/hinh/1f954.webp",
+    "img:images/own/hinh/1f36e.webp",
+    "img:images/own/hinh/1f352.webp",
+    "img:images/own/hinh/1f32d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là củ khoai tây.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/012.webp",
+   "options": [
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/hinh/1f9e4.webp",
+    "img:images/own/hinh/1f40a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là thiên nga.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/013.webp",
+   "options": [
+    "img:images/own/hinh/1f349.webp",
+    "img:images/own/hinh/1f370.webp",
+    "img:images/own/hinh/1f32d.webp",
+    "img:images/own/hinh/1f965.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là dưa hấu.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/014.webp",
+   "options": [
+    "img:images/own/hinh/1f99b.webp",
+    "img:images/own/hinh/1f951.webp",
+    "img:images/own/hinh/1f9e6.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là hà mã.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/015.webp",
+   "options": [
+    "img:images/own/hinh/1f433.webp",
+    "img:images/own/hinh/1f98a.webp",
+    "img:images/own/hinh/1f98d.webp",
+    "img:images/own/hinh/1f980.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là cá voi xanh.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/016.webp",
+   "options": [
+    "img:images/own/hinh/1f680.webp",
+    "img:images/own/hinh/1f997.webp",
+    "img:images/own/hinh/1f41d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là tên lửa.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/017.webp",
+   "options": [
+    "img:images/own/hinh/1f41b.webp",
+    "img:images/own/hinh/1f987.webp",
+    "img:images/own/hinh/1f405.webp",
+    "img:images/own/hinh/1f40b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là sâu xanh.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/018.webp",
+   "options": [
+    "img:images/own/hinh/1f992.webp",
+    "img:images/own/hinh/1fad6.webp",
+    "img:images/own/hinh/1f576.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là hươu cao cổ.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/019.webp",
+   "options": [
+    "img:images/own/hinh/1f994.webp",
+    "img:images/own/hinh/1f419.webp",
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/hinh/1f98c.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con nhím.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/020.webp",
+   "options": [
+    "img:images/own/hinh/1f96d.webp",
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/hinh/1f4da.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là quả xoài.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/021.webp",
+   "options": [
+    "img:images/own/hinh/1f36f.webp",
+    "img:images/own/hinh/1f966.webp",
+    "img:images/own/hinh/1f354.webp",
+    "img:images/own/hinh/1f345.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là mật ong.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/022.webp",
+   "options": [
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/1f9a9.webp",
+    "img:images/own/hinh/26bd.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con dê.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/023.webp",
+   "options": [
+    "img:images/own/hinh/1f681.webp",
+    "img:images/own/hinh/1f3eb.webp",
+    "img:images/own/hinh/1fab4.webp",
+    "img:images/own/hinh/1f3b8.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là trực thăng.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/024.webp",
+   "options": [
+    "img:images/own/hinh/1f990.webp",
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f343.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con tôm.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/025.webp",
+   "options": [
+    "img:images/own/hinh/1f98d.webp",
+    "img:images/own/hinh/1f426.webp",
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/hinh/1f404.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là khỉ đột.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/026.webp",
+   "options": [
+    "img:images/own/hinh/1fa80.webp",
+    "img:images/own/hinh/1f36f.webp",
+    "img:images/own/hinh/1fa73.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là cái yo-yo.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/027.webp",
+   "options": [
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/hinh/1f9ad.webp",
+    "img:images/own/hinh/1f992.webp",
+    "img:images/own/hinh/1f414.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con thỏ.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/028.webp",
+   "options": [
+    "img:images/own/hinh/1f455.webp",
+    "img:images/own/hinh/26f5.webp",
+    "img:images/own/hinh/1faa3.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là áo phông.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/029.webp",
+   "options": [
+    "img:images/own/hinh/1f998.webp",
+    "img:images/own/hinh/1f428.webp",
+    "img:images/own/hinh/1f9a2.webp",
+    "img:images/own/hinh/1f418.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là chuột túi.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/030.webp",
+   "options": [
+    "img:images/own/hinh/1f997.webp",
+    "img:images/own/hinh/1f346.webp",
+    "img:images/own/hinh/1f353.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là châu chấu.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/031.webp",
+   "options": [
+    "img:images/own/hinh/1f45f.webp",
+    "img:images/own/hinh/1f457.webp",
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/hinh/1f455.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là giày thể thao.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/032.webp",
+   "options": [
+    "img:images/own/hinh/1f983.webp",
+    "img:images/own/hinh/1f41e.webp",
+    "img:images/own/hinh/1f9c1.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là gà tây.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/033.webp",
+   "options": [
+    "img:images/own/hinh/1f366.webp",
+    "img:images/own/hinh/1f359.webp",
+    "img:images/own/hinh/1f954.webp",
+    "img:images/own/hinh/1f36a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là kem ốc quế.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/034.webp",
+   "options": [
+    "img:images/own/hinh/1f34b.webp",
+    "img:images/own/hinh/1f433.webp",
+    "img:images/own/hinh/1f40c.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là quả chanh.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/035.webp",
+   "options": [
+    "img:images/own/hinh/1f456.webp",
+    "img:images/own/hinh/1f9e5.webp",
+    "img:images/own/hinh/1fa71.webp",
+    "img:images/own/hinh/1f392.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là quần.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/036.webp",
+   "options": [
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f439.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là đàn ghi ta.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/037.webp",
+   "options": [
+    "img:images/own/hinh/1f98e.webp",
+    "img:images/own/hinh/1f981.webp",
+    "img:images/own/hinh/1f988.webp",
+    "img:images/own/hinh/1f99b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là kỳ nhông.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/038.webp",
+   "options": [
+    "img:images/own/hinh/1f526.webp",
+    "img:images/own/hinh/1f416.webp",
+    "img:images/own/hinh/1f455.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là đèn pin.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/039.webp",
+   "options": [
+    "img:images/own/hinh/1f9ba.webp",
+    "img:images/own/hinh/1f9e5.webp",
+    "img:images/own/hinh/1f9e6.webp",
+    "img:images/own/hinh/1f462.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là áo gile.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/040.webp",
+   "options": [
+    "img:images/own/hinh/1f347.webp",
+    "img:images/own/hinh/1f96d.webp",
+    "img:images/own/hinh/1f36e.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là chùm nho.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/041.webp",
+   "options": [
+    "img:images/own/hinh/1f9a6.webp",
+    "img:images/own/hinh/1f412.webp",
+    "img:images/own/hinh/1f413.webp",
+    "img:images/own/hinh/1f43b_200d_2744.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là rái cá.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/042.webp",
+   "options": [
+    "img:images/own/hinh/1f462.webp",
+    "img:images/own/hinh/1f426.webp",
+    "img:images/own/hinh/1f333.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là đôi ủng.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/043.webp",
+   "options": [
+    "img:images/own/hinh/1f68c.webp",
+    "img:images/own/hinh/1f4da.webp",
+    "img:images/own/hinh/1f697.webp",
+    "img:images/own/hinh/1f680.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là xe buýt.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/044.webp",
+   "options": [
+    "img:images/own/hinh/1f941.webp",
+    "img:images/own/hinh/1fad1.webp",
+    "img:images/own/hinh/1f426.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là cái trống.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/045.webp",
+   "options": [
+    "img:images/own/hinh/2615.webp",
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f32d.webp",
+    "img:images/own/hinh/1f952.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là cốc cà phê.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/046.webp",
+   "options": [
+    "img:images/own/hinh/1fad1.webp",
+    "img:images/own/hinh/1f965.webp",
+    "img:images/own/hinh/1f351.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là ớt chuông.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/047.webp",
+   "options": [
+    "img:images/own/hinh/1f413.webp",
+    "img:images/own/hinh/1f981.webp",
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/hinh/1f439.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là gà trống.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/048.webp",
+   "options": [
+    "img:images/own/hinh/1f9c3.webp",
+    "img:images/own/hinh/1f941.webp",
+    "img:images/own/hinh/1f511.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là hộp nước quả.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/049.webp",
+   "options": [
+    "img:images/own/hinh/1fa73.webp",
+    "img:images/own/hinh/1f452.webp",
+    "img:images/own/hinh/1f392.webp",
+    "img:images/own/hinh/2602.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là quần đùi.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/050.webp",
+   "options": [
+    "img:images/own/hinh/1f41c.webp",
+    "img:images/own/hinh/1f9e4.webp",
+    "img:images/own/hinh/1f41e.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con kiến.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/051.webp",
+   "options": [
+    "img:images/own/hinh/1f383.webp",
+    "img:images/own/hinh/1f95b.webp",
+    "img:images/own/hinh/1f359.webp",
+    "img:images/own/hinh/1f36a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là quả bí ngô.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/052.webp",
+   "options": [
+    "img:images/own/hinh/1f40a.webp",
+    "img:images/own/hinh/1f45f.webp",
+    "img:images/own/hinh/1f33d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là cá sấu.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/053.webp",
+   "options": [
+    "img:images/own/hinh/1f40c.webp",
+    "img:images/own/hinh/1f995.webp",
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/hinh/1f412.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là ốc sên.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/054.webp",
+   "options": [
+    "img:images/own/hinh/2708.webp",
+    "img:images/own/hinh/1f9a9.webp",
+    "img:images/own/hinh/1f350.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là máy bay.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/055.webp",
+   "options": [
+    "img:images/own/hinh/1f9a5.webp",
+    "img:images/own/hinh/1f993.webp",
+    "img:images/own/hinh/1f994.webp",
+    "img:images/own/hinh/1f998.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con lười.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/056.webp",
+   "options": [
+    "img:images/own/hinh/1f95a.webp",
+    "img:images/own/hinh/1fab2.webp",
+    "img:images/own/hinh/1f353.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là quả trứng.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/057.webp",
+   "options": [
+    "img:images/own/hinh/1f415.webp",
+    "img:images/own/hinh/1f40d.webp",
+    "img:images/own/hinh/1f98e.webp",
+    "img:images/own/hinh/1f405.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con chó.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/058.webp",
+   "options": [
+    "img:images/own/hinh/1f955.webp",
+    "img:images/own/hinh/1f456.webp",
+    "img:images/own/hinh/1f412.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là củ cà rốt.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/059.webp",
+   "options": [
+    "img:images/own/hinh/1f986.webp",
+    "img:images/own/hinh/1f411.webp",
+    "img:images/own/hinh/1f439.webp",
+    "img:images/own/hinh/1f98d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con vịt.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/060.webp",
+   "options": [
+    "img:images/own/hinh/1f37f.webp",
+    "img:images/own/hinh/1f98d.webp",
+    "img:images/own/hinh/1f452.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là bỏng ngô.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/061.webp",
+   "options": [
+    "img:images/own/hinh/1f950.webp",
+    "img:images/own/hinh/1f366.webp",
+    "img:images/own/hinh/1f354.webp",
+    "img:images/own/hinh/1f347.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là bánh sừng bò.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/062.webp",
+   "options": [
+    "img:images/own/hinh/1f987.webp",
+    "img:images/own/hinh/1f392.webp",
+    "img:images/own/hinh/1f95b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con dơi.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/063.webp",
+   "options": [
+    "img:images/own/hinh/1f9e4.webp",
+    "img:images/own/hinh/1f455.webp",
+    "img:images/own/hinh/1f9e3.webp",
+    "img:images/own/hinh/1f392.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là găng tay.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/064.webp",
+   "options": [
+    "img:images/own/hinh/1f98a.webp",
+    "img:images/own/hinh/1f9e2.webp",
+    "img:images/own/hinh/1f381.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con cáo.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/065.webp",
+   "options": [
+    "img:images/own/hinh/1f43f.webp",
+    "img:images/own/hinh/1f41f.webp",
+    "img:images/own/hinh/1f40c.webp",
+    "img:images/own/hinh/1f41c.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con sóc.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/066.webp",
+   "options": [
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/hinh/1f998.webp",
+    "img:images/own/hinh/1f990.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là vẹt.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/067.webp",
+   "options": [
+    "img:images/own/hinh/1faa3.webp",
+    "img:images/own/hinh/1f6b2.webp",
+    "img:images/own/hinh/1f511.webp",
+    "img:images/own/hinh/1f680.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là cái xô.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/068.webp",
+   "options": [
+    "img:images/own/hinh/1f69c.webp",
+    "img:images/own/hinh/1fad1.webp",
+    "img:images/own/hinh/26f5.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là máy cày.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/069.webp",
+   "options": [
+    "img:images/own/hinh/1f381.webp",
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/23f0.webp",
+    "img:images/own/hinh/1f9f8.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là hộp quà.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/070.webp",
+   "options": [
+    "img:images/own/hinh/1f576.webp",
+    "img:images/own/hinh/1f392.webp",
+    "img:images/own/hinh/1f3eb.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là kính râm.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/071.webp",
+   "options": [
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f351.webp",
+    "img:images/own/hinh/1f353.webp",
+    "img:images/own/hinh/1f951.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là quả chuối.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/072.webp",
+   "options": [
+    "img:images/own/hinh/1f452.webp",
+    "img:images/own/hinh/26bd.webp",
+    "img:images/own/hinh/2764.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là mũ rộng vành.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/073.webp",
+   "options": [
+    "img:images/own/hinh/1f388.webp",
+    "img:images/own/hinh/1f680.webp",
+    "img:images/own/hinh/1f681.webp",
+    "img:images/own/hinh/1f697.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là bóng bay.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/074.webp",
+   "options": [
+    "img:images/own/hinh/1f404.webp",
+    "img:images/own/hinh/1f9a9.webp",
+    "img:images/own/hinh/1f98d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con bò.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/075.webp",
+   "options": [
+    "img:images/own/hinh/1f98b.webp",
+    "img:images/own/hinh/1f438.webp",
+    "img:images/own/hinh/1fab2.webp",
+    "img:images/own/hinh/1f43b_200d_2744.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con bướm.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/076.webp",
+   "options": [
+    "img:images/own/hinh/1f980.webp",
+    "img:images/own/hinh/1f35e.webp",
+    "img:images/own/hinh/1f990.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con cua.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/077.webp",
+   "options": [
+    "img:images/own/hinh/1f359.webp",
+    "img:images/own/hinh/1f35f.webp",
+    "img:images/own/hinh/1f9c0.webp",
+    "img:images/own/hinh/1fad1.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là cơm nắm.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/078.webp",
+   "options": [
+    "img:images/own/hinh/1f98c.webp",
+    "img:images/own/hinh/1fa73.webp",
+    "img:images/own/hinh/1f3e0.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con hươu.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/079.webp",
+   "options": [
+    "img:images/own/hinh/1f42c.webp",
+    "img:images/own/hinh/1f998.webp",
+    "img:images/own/hinh/1f407.webp",
+    "img:images/own/hinh/1f98b.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là cá heo.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/080.webp",
+   "options": [
+    "img:images/own/hinh/1f9e2.webp",
+    "img:images/own/hinh/1f428.webp",
+    "img:images/own/hinh/1f32d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là mũ.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/081.webp",
+   "options": [
+    "img:images/own/hinh/1f682.webp",
+    "img:images/own/hinh/270f.webp",
+    "img:images/own/hinh/1f4da.webp",
+    "img:images/own/hinh/23f0.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là tàu hỏa.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/082.webp",
+   "options": [
+    "img:images/own/hinh/1f457.webp",
+    "img:images/own/hinh/1f99c.webp",
+    "img:images/own/hinh/1f43f.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là váy.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/083.webp",
+   "options": [
+    "img:images/own/hinh/1f412.webp",
+    "img:images/own/hinh/1f410.webp",
+    "img:images/own/hinh/1f41d.webp",
+    "img:images/own/hinh/1f989.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con khỉ.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/084.webp",
+   "options": [
+    "img:images/own/hinh/1f418.webp",
+    "img:images/own/hinh/1fab4.webp",
+    "img:images/own/hinh/1f4da.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con voi.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/085.webp",
+   "options": [
+    "img:images/own/hinh/1f330.webp",
+    "img:images/own/hinh/1f95b.webp",
+    "img:images/own/hinh/1f346.webp",
+    "img:images/own/hinh/1fad1.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là hạt dẻ.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/086.webp",
+   "options": [
+    "img:images/own/hinh/1fa86.webp",
+    "img:images/own/hinh/1f990.webp",
+    "img:images/own/hinh/1f34d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là búp bê.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/087.webp",
+   "options": [
+    "img:images/own/hinh/1f416.webp",
+    "img:images/own/hinh/1f40c.webp",
+    "img:images/own/hinh/1f987.webp",
+    "img:images/own/hinh/1f404.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con lợn.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/088.webp",
+   "options": [
+    "img:images/own/hinh/1f36e.webp",
+    "img:images/own/hinh/1f319.webp",
+    "img:images/own/hinh/1f343.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là bánh flan.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/089.webp",
+   "options": [
+    "img:images/own/hinh/1fa71.webp",
+    "img:images/own/hinh/1f455.webp",
+    "img:images/own/hinh/1f392.webp",
+    "img:images/own/hinh/1f9e4.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là đồ bơi.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/090.webp",
+   "options": [
+    "img:images/own/hinh/1f354.webp",
+    "img:images/own/hinh/1f330.webp",
+    "img:images/own/hinh/1f53a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là bánh hamburger.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/091.webp",
+   "options": [
+    "img:images/own/hinh/1f40d.webp",
+    "img:images/own/hinh/1f411.webp",
+    "img:images/own/hinh/1f41e.webp",
+    "img:images/own/hinh/1f998.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con rắn.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/092.webp",
+   "options": [
+    "img:images/own/hinh/1f697.webp",
+    "img:images/own/hinh/1f9e3.webp",
+    "img:images/own/hinh/1f987.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là ô tô.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/093.webp",
+   "options": [
+    "img:images/own/hinh/1f36d.webp",
+    "img:images/own/hinh/1f369.webp",
+    "img:images/own/hinh/1f34e.webp",
+    "img:images/own/hinh/1f34d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là kẹo mút.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/094.webp",
+   "options": [
+    "img:images/own/hinh/1f346.webp",
+    "img:images/own/hinh/1f40c.webp",
+    "img:images/own/hinh/1f355.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là quả cà tím.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/095.webp",
+   "options": [
+    "img:images/own/hinh/1f428.webp",
+    "img:images/own/hinh/1f98a.webp",
+    "img:images/own/hinh/1f439.webp",
+    "img:images/own/hinh/1f42a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là gấu koala.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/096.webp",
+   "options": [
+    "img:images/own/hinh/1f408.webp",
+    "img:images/own/hinh/1f308.webp",
+    "img:images/own/hinh/1f41d.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con mèo.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/097.webp",
+   "options": [
+    "img:images/own/hinh/1f9ad.webp",
+    "img:images/own/hinh/1f426.webp",
+    "img:images/own/hinh/1f41f.webp",
+    "img:images/own/hinh/1f989.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là hải cẩu.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/098.webp",
+   "options": [
+    "img:images/own/hinh/1f995.webp",
+    "img:images/own/hinh/1fad1.webp",
+    "img:images/own/hinh/1f330.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là khủng long.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/099.webp",
+   "options": [
+    "img:images/own/hinh/270f.webp",
+    "img:images/own/hinh/1f3b8.webp",
+    "img:images/own/hinh/1fab4.webp",
+    "img:images/own/hinh/1f526.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là bút chì.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/100.webp",
+   "options": [
+    "img:images/own/hinh/1f427.webp",
+    "img:images/own/hinh/1f3eb.webp",
+    "img:images/own/hinh/1f350.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là chim cánh cụt.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/101.webp",
+   "options": [
+    "img:images/own/hinh/1f40b.webp",
+    "img:images/own/hinh/1f439.webp",
+    "img:images/own/hinh/1f98f.webp",
+    "img:images/own/hinh/1f985.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là cá voi.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/102.webp",
+   "options": [
+    "img:images/own/hinh/1f41e.webp",
+    "img:images/own/hinh/1f333.webp",
+    "img:images/own/hinh/1f40a.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là bọ rùa.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/103.webp",
+   "options": [
+    "img:images/own/hinh/1f414.webp",
+    "img:images/own/hinh/1f981.webp",
+    "img:images/own/hinh/1f40a.webp",
+    "img:images/own/hinh/1f428.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là con gà.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/104.webp",
+   "options": [
+    "img:images/own/hinh/1f9e5.webp",
+    "img:images/own/hinh/1f34c.webp",
+    "img:images/own/hinh/1f319.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là áo khoác.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/105.webp",
+   "options": [
+    "img:images/own/hinh/2702.webp",
+    "img:images/own/hinh/1f3eb.webp",
+    "img:images/own/hinh/1fa86.webp",
+    "img:images/own/hinh/1f680.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là cái kéo.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/106.webp",
+   "options": [
+    "img:images/own/hinh/1f9e3.webp",
+    "img:images/own/hinh/1f418.webp",
+    "img:images/own/hinh/1f98e.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là khăn quàng.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/107.webp",
+   "options": [
+    "img:images/own/hinh/1f9a9.webp",
+    "img:images/own/hinh/1f9a6.webp",
+    "img:images/own/hinh/1f41e.webp",
+    "img:images/own/hinh/1f401.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là hồng hạc.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/108.webp",
+   "options": [
+    "img:images/own/hinh/1f370.webp",
+    "img:images/own/hinh/1f381.webp",
+    "img:images/own/hinh/1f511.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là bánh kem.",
+   "do_kho": 1,
+   "loai": "quan_sat"
+  },
+  {
+   "type": "choice",
+   "prompt": "Đèn pin soi thấy một phần. Đó là hình nào?",
+   "image": "images/own/tro_choi/den_pin/109.webp",
+   "options": [
+    "img:images/own/hinh/1f351.webp",
+    "img:images/own/hinh/1f355.webp",
+    "img:images/own/hinh/1f952.webp",
+    "img:images/own/hinh/1f359.webp"
+   ],
+   "answer": 0,
+   "grid": true,
+   "explain": "Đó là quả đào.",
+   "do_kho": 2,
+   "loai": "quan_sat"
+  }
+ ]
+}

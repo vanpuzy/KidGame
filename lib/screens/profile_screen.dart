@@ -13,6 +13,7 @@ import '../widgets/pressable.dart';
 import '../widgets/stats_bar.dart';
 import '../data/profile.dart';
 import 'onboarding_screen.dart';
+import 'parent_screen.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
@@ -42,8 +43,7 @@ class ProfileScreen extends StatelessWidget {
               ),
               const SizedBox(height: 12),
               Center(
-                child: Text(s.childName ?? 'Nhà thông thái nhí',
-                    style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800)),
+                child: Text(s.childName ?? 'Nhà thông thái nhí', style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800)),
               ),
               const SizedBox(height: 16),
               OptionTile(
@@ -57,14 +57,20 @@ class ProfileScreen extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(s.age == null ? 'Chọn tuổi của bé' : 'Bé ${s.age!.ages} · ${s.age!.name}',
-                              style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),
+                          Text(
+                            s.age == null ? 'Chọn tuổi của bé' : 'Bé ${s.age!.ages} · ${s.age!.name}',
+                            style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800),
+                          ),
                           if (s.interests.isNotEmpty)
-                            Text('Thích: ${[for (final i in s.interests) Interest.byId(i)?.icon ?? ''].join(' ')}',
-                                style: const TextStyle(fontSize: 13, color: AppColors.textLight, fontWeight: FontWeight.w600)),
+                            Text(
+                              'Thích: ${[for (final i in s.interests) Interest.byId(i)?.icon ?? ''].join(' ')}',
+                              style: const TextStyle(fontSize: 13, color: AppColors.textLight, fontWeight: FontWeight.w600),
+                            ),
                           if (s.skills.isNotEmpty)
-                            Text('Rèn thêm: ${[for (final i in s.skills) SkillFocus.byId(i)?.vi ?? ''].join(', ')}',
-                                style: const TextStyle(fontSize: 13, color: AppColors.textLight, fontWeight: FontWeight.w600)),
+                            Text(
+                              'Rèn thêm: ${[for (final i in s.skills) SkillFocus.byId(i)?.vi ?? ''].join(', ')}',
+                              style: const TextStyle(fontSize: 13, color: AppColors.textLight, fontWeight: FontWeight.w600),
+                            ),
                           const Text('Chạm để sửa thông tin của bé', style: TextStyle(fontSize: 13, color: AppColors.textLight)),
                         ],
                       ),
@@ -72,6 +78,20 @@ class ProfileScreen extends StatelessWidget {
                     const Icon(Icons.chevron_right_rounded, color: AppColors.blue, size: 30),
                   ],
                 ),
+              ),
+              const SizedBox(height: 16),
+              ChunkyButton(
+                key: const ValueKey('openParentCorner'),
+                label: '🔒 Góc phụ huynh',
+                color: AppColors.orange,
+                shadow: AppColors.orangeDark,
+                onPressed: () => openParentCorner(context),
+              ),
+              const SizedBox(height: 4),
+              const Text(
+                'Báo cáo tuần, lộ trình lớp 1, giới hạn giờ chơi',
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 13, color: AppColors.textLight),
               ),
               const SizedBox(height: 24),
               const _Title('Bạn đồng hành'),
@@ -115,7 +135,10 @@ class ProfileScreen extends StatelessWidget {
                         CircleAvatar(
                           radius: 18,
                           backgroundColor: l.color,
-                          child: Text('${l.level}', style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800)),
+                          child: Text(
+                            '${l.level}',
+                            style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800),
+                          ),
                         ),
                         const SizedBox(width: 12),
                         Expanded(
@@ -129,8 +152,10 @@ class ProfileScreen extends StatelessWidget {
                           ),
                         ),
                         const SizedBox(width: 10),
-                        Text('⭐ ${l.games.fold<int>(0, (a, g) => a + s.starsOf(g.code))}/${l.games.length * 3}',
-                            style: const TextStyle(color: AppColors.textLight, fontWeight: FontWeight.w700)),
+                        Text(
+                          '⭐ ${l.games.fold<int>(0, (a, g) => a + s.starsOf(g.code))}/${l.games.length * 3}',
+                          style: const TextStyle(color: AppColors.textLight, fontWeight: FontWeight.w700),
+                        ),
                       ],
                     ),
                   ),
@@ -168,12 +193,12 @@ class ProfileScreen extends StatelessWidget {
 }
 
 int _achievementValue(AppState s, Achievement a) => switch (a.stat) {
-      AchievementStat.streak => s.bestStreak,
-      AchievementStat.xp => s.xp,
-      AchievementStat.stars => s.totalStars,
-      AchievementStat.perfect => s.perfectLessons,
-      AchievementStat.levels => allLevels.where((l) => s.completed(l.id) >= l.games.length).length,
-    };
+  AchievementStat.streak => s.bestStreak,
+  AchievementStat.xp => s.xp,
+  AchievementStat.stars => s.totalStars,
+  AchievementStat.perfect => s.perfectLessons,
+  AchievementStat.levels => allLevels.where((l) => s.completed(l.id) >= l.games.length).length,
+};
 
 /// The cartoon friend who reads the questions and plays along.
 class _BuddyPicker extends StatelessWidget {
@@ -188,38 +213,78 @@ class _BuddyPicker extends StatelessWidget {
       runSpacing: 10,
       children: [
         for (final k in BuddyKind.values)
-          GestureDetector(
-            key: ValueKey('buddy_${k.name}'),
-            onTap: () {
-              s.chooseBuddy(k.name);
-              Audio.instance.say(s.lang == Lang.en ? 'Hi! I am ${k.en}!' : 'Chào ${s.callName}! Mình là ${k.vi}!');
-            },
-            child: Container(
-              width: 104,
-              padding: const EdgeInsets.fromLTRB(4, 6, 4, 8),
-              decoration: BoxDecoration(
-                color: s.buddy == k.name ? AppColors.blueLight : Colors.white,
-                borderRadius: BorderRadius.circular(18),
-                border: Border.all(color: s.buddy == k.name ? AppColors.blue : AppColors.grey, width: 3),
+          if (!s.buddyUnlocked(k))
+            // A hidden friend: only its shape, and the stars it needs.
+            GestureDetector(
+              key: ValueKey('buddy_${k.name}'),
+              onTap: () => Audio.instance.say(
+                s.lang == Lang.en
+                    ? 'A secret friend! ${k.unlock - s.totalStars} more stars to meet them.'
+                    : 'Bạn bí mật! Còn ${k.unlock - s.totalStars} ngôi sao nữa là gặp được bạn ấy.',
               ),
-              child: Column(
-                children: [
-                  // A new key when chosen, so the buddy waves hello.
-                  Buddy(
-                    key: ValueKey('${k.name}_${s.buddy == k.name}'),
-                    kind: k,
-                    size: 80,
-                    wave: s.buddy == k.name,
-                    mood: s.buddy == k.name ? BuddyMood.happy : BuddyMood.idle,
-                    listenToVoice: s.buddy == k.name,
-                  ),
-                  Text(k.vi,
+              child: Container(
+                width: 104,
+                padding: const EdgeInsets.fromLTRB(4, 6, 4, 8),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFF3F1F8),
+                  borderRadius: BorderRadius.circular(18),
+                  border: Border.all(color: AppColors.grey, width: 3),
+                ),
+                child: Column(
+                  children: [
+                    Stack(
+                      alignment: Alignment.center,
+                      children: [
+                        Buddy(kind: k, size: 80, silhouette: true, listenToVoice: false),
+                        const Text(
+                          '?',
+                          style: TextStyle(fontSize: 34, fontWeight: FontWeight.w900, color: Colors.white),
+                        ),
+                      ],
+                    ),
+                    Text(
+                      '🔒 ${k.unlock} ⭐',
+                      style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.textLight),
+                    ),
+                  ],
+                ),
+              ),
+            )
+          else
+            GestureDetector(
+              key: ValueKey('buddy_${k.name}'),
+              onTap: () {
+                s.chooseBuddy(k.name);
+                Audio.instance.say(s.lang == Lang.en ? 'Hi! I am ${k.en}!' : 'Chào ${s.callName}! Mình là ${k.vi}!');
+              },
+              child: Container(
+                width: 104,
+                padding: const EdgeInsets.fromLTRB(4, 6, 4, 8),
+                decoration: BoxDecoration(
+                  color: s.buddy == k.name ? AppColors.blueLight : Colors.white,
+                  borderRadius: BorderRadius.circular(18),
+                  border: Border.all(color: s.buddy == k.name ? AppColors.blue : AppColors.grey, width: 3),
+                ),
+                child: Column(
+                  children: [
+                    // A new key when chosen, so the buddy waves hello.
+                    Buddy(
+                      key: ValueKey('${k.name}_${s.buddy == k.name}'),
+                      kind: k,
+                      size: 80,
+                      wave: s.buddy == k.name,
+                      mood: s.buddy == k.name ? BuddyMood.happy : BuddyMood.idle,
+                      listenToVoice: s.buddy == k.name,
+                    ),
+                    Text(
+                      k.vi,
                       textAlign: TextAlign.center,
-                      style: TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: s.buddy == k.name ? AppColors.blueDark : AppColors.text)),
-                ],
+                      style: TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: s.buddy == k.name ? AppColors.blueDark : AppColors.text),
+                    ),
+                  ],
+                ),
               ),
             ),
-          ),
       ],
     );
   }
@@ -251,8 +316,14 @@ class _Achievement extends StatelessWidget {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Opacity(opacity: lv == 0 ? 0.4 : 1, child: Text(a.icon, style: const TextStyle(fontSize: 26))),
-                Text('Cấp $lv', style: TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: color)),
+                Opacity(
+                  opacity: lv == 0 ? 0.4 : 1,
+                  child: Text(a.icon, style: const TextStyle(fontSize: 26)),
+                ),
+                Text(
+                  'Cấp $lv',
+                  style: TextStyle(fontSize: 10, fontWeight: FontWeight.w800, color: color),
+                ),
               ],
             ),
           ),
@@ -262,8 +333,10 @@ class _Achievement extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(a.name, style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w800)),
-                Text(next == null ? 'Đã đạt cấp cao nhất!' : 'Đạt $next ${a.unit}',
-                    style: const TextStyle(fontSize: 14, color: AppColors.textLight, fontWeight: FontWeight.w600)),
+                Text(
+                  next == null ? 'Đã đạt cấp cao nhất!' : 'Đạt $next ${a.unit}',
+                  style: const TextStyle(fontSize: 14, color: AppColors.textLight, fontWeight: FontWeight.w600),
+                ),
                 if (next != null) ...[
                   const SizedBox(height: 6),
                   Row(
@@ -272,7 +345,10 @@ class _Achievement extends StatelessWidget {
                         child: ChunkyProgress(value: (value - prev) / (next - prev), color: AppColors.yellow, height: 12),
                       ),
                       const SizedBox(width: 8),
-                      Text('$value/$next', style: const TextStyle(color: AppColors.textLight, fontWeight: FontWeight.w700)),
+                      Text(
+                        '$value/$next',
+                        style: const TextStyle(color: AppColors.textLight, fontWeight: FontWeight.w700),
+                      ),
                     ],
                   ),
                 ],
@@ -348,7 +424,14 @@ class _AudioSettings extends StatelessWidget {
           value: state.sfxOn,
           onChanged: state.setSfx,
           title: const Text('🎵 Hiệu ứng âm thanh', style: TextStyle(fontWeight: FontWeight.w700)),
-          subtitle: const Text('Tiếng “ting” khi đúng, ngôi sao, chúc mừng'),
+          subtitle: const Text('Tiếng “ting” khi đúng, ngôi sao, chúc mừng. Tắt thì cả nhạc nền cũng tắt.'),
+        ),
+        SwitchListTile(
+          contentPadding: EdgeInsets.zero,
+          value: state.musicOn,
+          onChanged: state.sfxOn ? state.setMusic : null,
+          title: const Text('🎶 Nhạc nền', style: TextStyle(fontWeight: FontWeight.w700)),
+          subtitle: const Text('Nhạc vui nhẹ nhàng, tự nhỏ lại khi bạn nhân vật đọc câu hỏi'),
         ),
         if (piper.state != PiperState.unsupported) _PiperCard(status: piper),
         _ServerCard(state: state),
@@ -360,9 +443,9 @@ class _AudioSettings extends StatelessWidget {
             child: Text(
               state.lang == Lang.vi
                   ? (piper.state == PiperState.unsupported
-                      ? '⚠️ Trình duyệt này chưa có giọng tiếng Việt nên app sẽ không đọc. Hãy mở app bằng trình duyệt Microsoft Edge (có sẵn giọng Việt miễn phí), hoặc dùng app trên điện thoại.'
-                          '${Uri.base.host == 'localhost' ? '\n\nĐang chạy thử trên máy tính? Bật máy chủ giọng Piper (miễn phí): mở thư mục server, chạy “dart run bin/server.dart”, rồi tải lại trang.' : ''}'
-                      :'⚠️ Máy chưa có giọng tiếng Việt. Bấm “Tải giọng” ở trên (miễn phí) để bé nghe được câu hỏi.')
+                        ? '⚠️ Trình duyệt này chưa có giọng tiếng Việt nên app sẽ không đọc. Hãy mở app bằng trình duyệt Microsoft Edge (có sẵn giọng Việt miễn phí), hoặc dùng app trên điện thoại.'
+                              '${Uri.base.host == 'localhost' ? '\n\nĐang chạy thử trên máy tính? Bật máy chủ giọng Piper (miễn phí): mở thư mục server, chạy “dart run bin/server.dart”, rồi tải lại trang.' : ''}'
+                        : '⚠️ Máy chưa có giọng tiếng Việt. Bấm “Tải giọng” ở trên (miễn phí) để bé nghe được câu hỏi.')
                   : '⚠️ This device may not have an English voice installed.',
               style: const TextStyle(fontSize: 13),
             ),
@@ -391,30 +474,24 @@ class _PiperCard extends StatelessWidget {
     final piper = Audio.instance.piper;
     final (Widget action, String sub) = switch (status.state) {
       PiperState.ready => (
-          TextButton(
-            onPressed: () => piper.remove(),
-            child: const Text('Xóa', style: TextStyle(color: AppColors.textLight)),
-          ),
-          '✅ Đã cài · đọc tiếng Việt không cần mạng'
+        TextButton(
+          onPressed: () => piper.remove(),
+          child: const Text('Xóa', style: TextStyle(color: AppColors.textLight)),
         ),
-      PiperState.downloading => (
-          TextButton(onPressed: piper.cancelDownload, child: const Text('Hủy')),
-          'Đang tải… ${(status.progress * 100).round()}%'
-        ),
-      PiperState.error => (
-          TextButton(onPressed: () => piper.download(), child: const Text('Thử lại')),
-          'Tải chưa được, kiểm tra mạng rồi thử lại'
-        ),
+        '✅ Đã cài · đọc tiếng Việt không cần mạng',
+      ),
+      PiperState.downloading => (TextButton(onPressed: piper.cancelDownload, child: const Text('Hủy')), 'Đang tải… ${(status.progress * 100).round()}%'),
+      PiperState.error => (TextButton(onPressed: () => piper.download(), child: const Text('Thử lại')), 'Tải chưa được, kiểm tra mạng rồi thử lại'),
       _ => (
-          TextButton(
-            onPressed: () async {
-              await piper.download();
-              if (piper.ready && Audio.instance.lang == Lang.vi) Audio.instance.say('Xin chào! Giọng đọc tiếng Việt đã sẵn sàng.');
-            },
-            child: const Text('Tải giọng'),
-          ),
-          'Miễn phí · tải 1 lần ($piperModelMb MB, nên dùng Wi-Fi) · sau đó không cần mạng'
+        TextButton(
+          onPressed: () async {
+            await piper.download();
+            if (piper.ready && Audio.instance.lang == Lang.vi) Audio.instance.say('Xin chào! Giọng đọc tiếng Việt đã sẵn sàng.');
+          },
+          child: const Text('Tải giọng'),
         ),
+        'Miễn phí · tải 1 lần ($piperModelMb MB, nên dùng Wi-Fi) · sau đó không cần mạng',
+      ),
     };
     return Container(
       margin: const EdgeInsets.only(bottom: 10),
@@ -443,10 +520,7 @@ class _PiperCard extends StatelessWidget {
               action,
             ],
           ),
-          if (status.state == PiperState.downloading) ...[
-            const SizedBox(height: 8),
-            ChunkyProgress(value: status.progress, color: AppColors.blue, height: 10),
-          ],
+          if (status.state == PiperState.downloading) ...[const SizedBox(height: 8), ChunkyProgress(value: status.progress, color: AppColors.blue, height: 10)],
           const SizedBox(height: 6),
           const Text(
             'Giọng Piper “vais1000” (dữ liệu VAIS-1000, giấy phép CC BY 4.0), chạy bằng sherpa-onnx.',
@@ -464,9 +538,9 @@ class _Title extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-        padding: const EdgeInsets.only(bottom: 12),
-        child: Text(text, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800)),
-      );
+    padding: const EdgeInsets.only(bottom: 12),
+    child: Text(text, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800)),
+  );
 }
 
 class _Box extends StatelessWidget {
@@ -475,13 +549,13 @@ class _Box extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.all(16),
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: AppColors.grey, width: 2),
-        ),
-        child: child,
-      );
+    padding: const EdgeInsets.all(16),
+    decoration: BoxDecoration(
+      borderRadius: BorderRadius.circular(16),
+      border: Border.all(color: AppColors.grey, width: 2),
+    ),
+    child: child,
+  );
 }
 
 class _Tile extends StatelessWidget {
@@ -492,30 +566,35 @@ class _Tile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(16),
-          border: Border.all(color: AppColors.grey, width: 2),
-        ),
-        child: Row(
-          children: [
-            Text(icon, style: const TextStyle(fontSize: 28)),
-            const SizedBox(width: 10),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  FittedBox(fit: BoxFit.scaleDown, child: Text(value, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800))),
-                  Text(label,
-                      overflow: TextOverflow.ellipsis,
-                      style: const TextStyle(fontSize: 13, color: AppColors.textLight, fontWeight: FontWeight.w600)),
-                ],
+    padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+    decoration: BoxDecoration(
+      borderRadius: BorderRadius.circular(16),
+      border: Border.all(color: AppColors.grey, width: 2),
+    ),
+    child: Row(
+      children: [
+        Text(icon, style: const TextStyle(fontSize: 28)),
+        const SizedBox(width: 10),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              FittedBox(
+                fit: BoxFit.scaleDown,
+                child: Text(value, style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800)),
               ),
-            ),
-          ],
+              Text(
+                label,
+                overflow: TextOverflow.ellipsis,
+                style: const TextStyle(fontSize: 13, color: AppColors.textLight, fontWeight: FontWeight.w600),
+              ),
+            ],
+          ),
         ),
-      );
+      ],
+    ),
+  );
 }
 
 /// Home voice server (server/README.md): status, and an address box for the
@@ -572,20 +651,12 @@ class _ServerCardState extends State<_ServerCard> {
                   key: const ValueKey('serverField'),
                   controller: _ctrl,
                   keyboardType: TextInputType.url,
-                  decoration: const InputDecoration(
-                    isDense: true,
-                    hintText: 'Ví dụ 192.168.1.10',
-                    border: OutlineInputBorder(),
-                  ),
+                  decoration: const InputDecoration(isDense: true, hintText: 'Ví dụ 192.168.1.10', border: OutlineInputBorder()),
                   onSubmitted: (_) => _connect(),
                 ),
               ),
               const SizedBox(width: 8),
-              FilledButton(
-                key: const ValueKey('serverConnect'),
-                onPressed: _busy ? null : _connect,
-                child: Text(_busy ? '…' : 'Kết nối'),
-              ),
+              FilledButton(key: const ValueKey('serverConnect'), onPressed: _busy ? null : _connect, child: Text(_busy ? '…' : 'Kết nối')),
             ],
           ),
         ],

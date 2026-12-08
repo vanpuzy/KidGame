@@ -1,0 +1,1582 @@
+{
+ "_thong_tin": {
+  "bo_cau_hoi": "Trò chơi từ kho hình",
+  "nguon": [
+   "Hình emoji Noto (Apache License 2.0, xem data/content/images/own/NOTICE.txt)",
+   "Hình vẽ bằng code"
+  ],
+  "ghi_chu": "Câu hỏi sinh tự động từ kho hình emoji (lật thẻ, đèn pin, đếm, phân loại, sudoku, mê cung, ghép hình...).",
+  "tao_boi": "tool/own/build.py (chạy lại sẽ ghi đè file này)"
+ },
+ "code": "L6_G02",
+ "mode": "mix",
+ "per_lesson": 3,
+ "questions": [
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu bóng bay?",
+   "image": "images/own/tro_choi/dem/000.webp",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 3 bóng bay.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu lá phong?",
+   "image": "images/own/tro_choi/dem/001.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 9 lá phong.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu gấu bắc cực?",
+   "image": "images/own/tro_choi/dem/002.webp",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 8 gấu bắc cực.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu quả bí ngô?",
+   "image": "images/own/tro_choi/dem/003.webp",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 2 quả bí ngô.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con dơi?",
+   "image": "images/own/tro_choi/dem/004.webp",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 con dơi.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con hươu?",
+   "image": "images/own/tro_choi/dem/005.webp",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 9 con hươu.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con tàu?",
+   "image": "images/own/tro_choi/dem/006.webp",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 5 con tàu.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu xe buýt?",
+   "image": "images/own/tro_choi/dem/007.webp",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 4 xe buýt.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu quả cà tím?",
+   "image": "images/own/tro_choi/dem/008.webp",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 10 quả cà tím.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu chìa khóa?",
+   "image": "images/own/tro_choi/dem/009.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 4 chìa khóa.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu chìa khóa?",
+   "image": "images/own/tro_choi/dem/010.webp",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 4 chìa khóa.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu kính râm?",
+   "image": "images/own/tro_choi/dem/011.webp",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 7 kính râm.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con rùa?",
+   "image": "images/own/tro_choi/dem/012.webp",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 4 con rùa.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con chim?",
+   "image": "images/own/tro_choi/dem/013.webp",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 5 con chim.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu ngựa vằn?",
+   "image": "images/own/tro_choi/dem/014.webp",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 7 ngựa vằn.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu ốc sên?",
+   "image": "images/own/tro_choi/dem/015.webp",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 5 ốc sên.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu cá mập?",
+   "image": "images/own/tro_choi/dem/016.webp",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 4 cá mập.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con thỏ?",
+   "image": "images/own/tro_choi/dem/017.webp",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 11 con thỏ.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con hươu?",
+   "image": "images/own/tro_choi/dem/018.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 4 con hươu.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu quả cà chua?",
+   "image": "images/own/tro_choi/dem/019.webp",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 4 quả cà chua.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu máy cày?",
+   "image": "images/own/tro_choi/dem/020.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 8 máy cày.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu cầu vồng?",
+   "image": "images/own/tro_choi/dem/021.webp",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 3 cầu vồng.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu hạt dẻ?",
+   "image": "images/own/tro_choi/dem/022.webp",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 8 hạt dẻ.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu bạch tuộc?",
+   "image": "images/own/tro_choi/dem/023.webp",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 12 bạch tuộc.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con chó?",
+   "image": "images/own/tro_choi/dem/024.webp",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 3 con chó.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu tên lửa?",
+   "image": "images/own/tro_choi/dem/025.webp",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 4 tên lửa.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con cừu?",
+   "image": "images/own/tro_choi/dem/026.webp",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 12 con cừu.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu tàu hỏa?",
+   "image": "images/own/tro_choi/dem/027.webp",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 2 tàu hỏa.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu xe trượt?",
+   "image": "images/own/tro_choi/dem/028.webp",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 4 xe trượt.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu chùm nho?",
+   "image": "images/own/tro_choi/dem/029.webp",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 10 chùm nho.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu đôi tất?",
+   "image": "images/own/tro_choi/dem/030.webp",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 2 đôi tất.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu quả cà chua?",
+   "image": "images/own/tro_choi/dem/031.webp",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 6 quả cà chua.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con gà?",
+   "image": "images/own/tro_choi/dem/032.webp",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 10 con gà.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu cá voi xanh?",
+   "image": "images/own/tro_choi/dem/033.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 4 cá voi xanh.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu sâu xanh?",
+   "image": "images/own/tro_choi/dem/034.webp",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 4 sâu xanh.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con hổ?",
+   "image": "images/own/tro_choi/dem/035.webp",
+   "options": [
+    "11",
+    "12",
+    "13",
+    "14"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 12 con hổ.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu quả táo?",
+   "image": "images/own/tro_choi/dem/036.webp",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 5 quả táo.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu bọ cánh cứng?",
+   "image": "images/own/tro_choi/dem/037.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 9 bọ cánh cứng.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu khỉ đột?",
+   "image": "images/own/tro_choi/dem/038.webp",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 11 khỉ đột.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu bóng bay?",
+   "image": "images/own/tro_choi/dem/039.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 bóng bay.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu hộp quà?",
+   "image": "images/own/tro_choi/dem/040.webp",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 9 hộp quà.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu đồ bơi?",
+   "image": "images/own/tro_choi/dem/041.webp",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 8 đồ bơi.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con ngựa?",
+   "image": "images/own/tro_choi/dem/042.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 con ngựa.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con cáo?",
+   "image": "images/own/tro_choi/dem/043.webp",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 con cáo.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu máy bay?",
+   "image": "images/own/tro_choi/dem/044.webp",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 12 máy bay.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu áo sơ mi?",
+   "image": "images/own/tro_choi/dem/045.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 áo sơ mi.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu bắp ngô?",
+   "image": "images/own/tro_choi/dem/046.webp",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 6 bắp ngô.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu quả anh đào?",
+   "image": "images/own/tro_choi/dem/047.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 9 quả anh đào.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu mầm cây?",
+   "image": "images/own/tro_choi/dem/048.webp",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 5 mầm cây.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con gấu?",
+   "image": "images/own/tro_choi/dem/049.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 9 con gấu.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu hươu cao cổ?",
+   "image": "images/own/tro_choi/dem/050.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 8 hươu cao cổ.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu quả trứng?",
+   "image": "images/own/tro_choi/dem/051.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 quả trứng.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu cái diều?",
+   "image": "images/own/tro_choi/dem/052.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 9 cái diều.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu ngôi sao?",
+   "image": "images/own/tro_choi/dem/053.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 9 ngôi sao.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu khoai tây chiên?",
+   "image": "images/own/tro_choi/dem/054.webp",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 5 khoai tây chiên.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu máy cày?",
+   "image": "images/own/tro_choi/dem/055.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 8 máy cày.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con vịt?",
+   "image": "images/own/tro_choi/dem/056.webp",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 8 con vịt.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu chuột hamster?",
+   "image": "images/own/tro_choi/dem/057.webp",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 4 chuột hamster.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu chim cánh cụt?",
+   "image": "images/own/tro_choi/dem/058.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 8 chim cánh cụt.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu ốc sên?",
+   "image": "images/own/tro_choi/dem/059.webp",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 12 ốc sên.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu khăn quàng?",
+   "image": "images/own/tro_choi/dem/060.webp",
+   "options": [
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 5 khăn quàng.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu đám mây?",
+   "image": "images/own/tro_choi/dem/061.webp",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 đám mây.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con chuột?",
+   "image": "images/own/tro_choi/dem/062.webp",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 8 con chuột.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu ngôi nhà?",
+   "image": "images/own/tro_choi/dem/063.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 4 ngôi nhà.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con dê?",
+   "image": "images/own/tro_choi/dem/064.webp",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 9 con dê.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu ba lô?",
+   "image": "images/own/tro_choi/dem/065.webp",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 12 ba lô.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu quả cà tím?",
+   "image": "images/own/tro_choi/dem/066.webp",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 2 quả cà tím.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu quả cà tím?",
+   "image": "images/own/tro_choi/dem/067.webp",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 4 quả cà tím.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con cú?",
+   "image": "images/own/tro_choi/dem/068.webp",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 10 con cú.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu cái ô?",
+   "image": "images/own/tro_choi/dem/069.webp",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 4 cái ô.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu quả bơ?",
+   "image": "images/own/tro_choi/dem/070.webp",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 8 quả bơ.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu ấm trà?",
+   "image": "images/own/tro_choi/dem/071.webp",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "12"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 10 ấm trà.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con rắn?",
+   "image": "images/own/tro_choi/dem/072.webp",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 3 con rắn.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu kính râm?",
+   "image": "images/own/tro_choi/dem/073.webp",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 9 kính râm.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con sóc?",
+   "image": "images/own/tro_choi/dem/074.webp",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 7 con sóc.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu hạt dẻ?",
+   "image": "images/own/tro_choi/dem/075.webp",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 2 hạt dẻ.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu xe đạp?",
+   "image": "images/own/tro_choi/dem/076.webp",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 4 xe đạp.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con cáo?",
+   "image": "images/own/tro_choi/dem/077.webp",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 9 con cáo.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu ba lô?",
+   "image": "images/own/tro_choi/dem/078.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 ba lô.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu mầm cây?",
+   "image": "images/own/tro_choi/dem/079.webp",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 7 mầm cây.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con hổ?",
+   "image": "images/own/tro_choi/dem/080.webp",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 10 con hổ.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu sư tử?",
+   "image": "images/own/tro_choi/dem/081.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 4 sư tử.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu lạc đà?",
+   "image": "images/own/tro_choi/dem/082.webp",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 lạc đà.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu áo phông?",
+   "image": "images/own/tro_choi/dem/083.webp",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 10 áo phông.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con ngựa?",
+   "image": "images/own/tro_choi/dem/084.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 4 con ngựa.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu chuột hamster?",
+   "image": "images/own/tro_choi/dem/085.webp",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 4 chuột hamster.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con chuột?",
+   "image": "images/own/tro_choi/dem/086.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 9 con chuột.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu gấu koala?",
+   "image": "images/own/tro_choi/dem/087.webp",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 3 gấu koala.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu bánh sừng bò?",
+   "image": "images/own/tro_choi/dem/088.webp",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 bánh sừng bò.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu găng tay?",
+   "image": "images/own/tro_choi/dem/089.webp",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 8 găng tay.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu cầu vồng?",
+   "image": "images/own/tro_choi/dem/090.webp",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 4 cầu vồng.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con lười?",
+   "image": "images/own/tro_choi/dem/091.webp",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 con lười.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu cá voi?",
+   "image": "images/own/tro_choi/dem/092.webp",
+   "options": [
+    "8",
+    "9",
+    "10",
+    "11"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 10 cá voi.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu con ếch?",
+   "image": "images/own/tro_choi/dem/093.webp",
+   "options": [
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 4 con ếch.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu cái diều?",
+   "image": "images/own/tro_choi/dem/094.webp",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 7 cái diều.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu quyển sách?",
+   "image": "images/own/tro_choi/dem/095.webp",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 11 quyển sách.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu ba lô?",
+   "image": "images/own/tro_choi/dem/096.webp",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "shuffle": false,
+   "explain": "Có 2 ba lô.",
+   "do_kho": 1,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu giày thể thao?",
+   "image": "images/own/tro_choi/dem/097.webp",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 4 giày thể thao.",
+   "do_kho": 2,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu đại bàng?",
+   "image": "images/own/tro_choi/dem/098.webp",
+   "options": [
+    "7",
+    "8",
+    "9",
+    "10"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 9 đại bàng.",
+   "do_kho": 3,
+   "loai": "dem"
+  },
+  {
+   "type": "choice",
+   "prompt": "Trong tranh có bao nhiêu châu chấu?",
+   "image": "images/own/tro_choi/dem/099.webp",
+   "options": [
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "shuffle": false,
+   "explain": "Có 5 châu chấu.",
+   "do_kho": 1,
+   "loai": "dem"
+  }
+ ]
+}

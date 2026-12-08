@@ -105,9 +105,13 @@ const _names = <(String, String, String)>[
   ('🥖', 'bánh mì dài', 'baguette'), ('🐆', 'con báo', 'leopard'), ('🐄', 'bò sữa', 'dairy cow'),
   ('🖼️', 'bức tranh', 'picture'), ('🪴', 'chậu cây', 'potted plant'), ('🌺', 'hoa dâm bụt', 'hibiscus'),
   ('🎠', 'đu quay', 'carousel'), ('🐿️', 'con sóc', 'squirrel'), ('🚃', 'toa tàu', 'train car'),
-  ('😀', 'vui', 'happy'), ('😢', 'buồn', 'sad'), ('🍕', 'bánh pizza', 'pizza'),
+  ('😀', 'vui', 'happy'), ('😢', 'buồn', 'sad'), ('😠', 'tức giận', 'angry'), ('😨', 'sợ hãi', 'scared'), ('🍕', 'bánh pizza', 'pizza'),
   ('⬆️', 'mũi tên lên', 'up arrow'), ('➡️', 'mũi tên sang phải', 'right arrow'),
   ('⬇️', 'mũi tên xuống', 'down arrow'), ('⬅️', 'mũi tên sang trái', 'left arrow'),
+  // Văn hóa Việt (activities/culture.dart)
+  ('🧧', 'bao lì xì', 'red envelope'), ('🏮', 'đèn lồng', 'lantern'), ('🥮', 'bánh trung thu', 'mooncake'),
+  ('🎆', 'pháo hoa', 'fireworks'), ('🎃', 'quả bí ngô', 'pumpkin'), ('🔦', 'đèn pin', 'flashlight'),
+  ('🦐', 'con tôm', 'shrimp'), ('🍗', 'đùi gà', 'chicken leg'),
 ];
 
 final Map<String, (String, String)> emojiNames = {

@@ -9,9 +9,11 @@ import '../data/levels.dart';
 import '../data/profile.dart';
 import '../state/app_state.dart';
 import '../theme.dart';
+import '../widgets/cartoon.dart';
 import '../widgets/pressable.dart';
 import 'lesson_screen.dart';
 import 'onboarding_screen.dart';
+import 'parent_screen.dart';
 
 /// "Khám phá": every game as a library, by topic and age, next to the
 /// learning path. Free-play activities (colouring, tracing) first, then the
@@ -55,8 +57,8 @@ class _ExploreScreenState extends State<ExploreScreen> {
     final questions = buildKindLesson(kind, s.gen(Random()));
     if (questions.isEmpty) return;
     Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        builder: (_) => LessonScreen(questions: questions, color: AppColors.green, title: '${kind.icon} ${kind.name}'),
+      CartoonRoute<void>(
+        builder: (_) => LessonScreen(questions: questions, color: AppColors.green, title: '${kind.icon} ${kind.name}', skill: kind.id),
       ),
     );
   }
@@ -68,23 +70,27 @@ class _ExploreScreenState extends State<ExploreScreen> {
     final focus = s.focusKinds;
 
     final sections = <(String, String, String, String, List<_Card>)>[];
-    final creative = [
-      for (final a in allActivities)
-        if (a.minAge <= maxAge)
-          _Card(
-            id: a.id,
-            icon: a.icon,
-            title: a.title,
-            description: a.description,
-            age: a.minAge,
-            color: a.color,
-            plays: s.activityPlays(a.id),
-            onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => a.open())),
-          ),
-    ];
-    if (creative.isNotEmpty) {
-      const t = ActivityTopic.creative;
-      sections.add((t.id, t.icon, t.name, t.blurb, creative));
+    final season = seasonalActivity();
+    final topics = [...ActivityTopic.all];
+    // In season (Tết, Trung thu), Văn hóa Việt comes first.
+    if (season != null) topics.sort((a, b) => (b == ActivityTopic.culture ? 1 : 0) - (a == ActivityTopic.culture ? 1 : 0));
+    for (final t in topics) {
+      final cards = [
+        for (final a in allActivities)
+          if (a.topic == t && a.minAge <= maxAge)
+            _Card(
+              id: a.id,
+              icon: a.icon,
+              title: a.title,
+              description: a.id == season ? '🎉 Đang mùa! ${a.description}' : a.description,
+              age: a.minAge,
+              color: a.color,
+              star: a.id == season,
+              plays: s.activityPlays(a.id),
+              onTap: () => Navigator.of(context).push(CartoonRoute<void>(builder: (_) => a.open())),
+            ),
+      ]..sort((a, b) => (b.star ? 1 : 0) - (a.star ? 1 : 0));
+      if (cards.isNotEmpty) sections.add((t.id, t.icon, t.name, t.blurb, cards));
     }
     final colors = [AppColors.green, AppColors.blue, AppColors.orange, AppColors.purple, AppColors.teal, AppColors.pink];
     var ci = 0;
@@ -359,6 +365,14 @@ class _ParentCorner extends StatelessWidget {
           tip('💬', 'Khen sự cố gắng', 'Khen "Con đã thử rất chăm" thay vì chỉ khen đúng. Bé sai cũng không sao, app cho làm lại.'),
           tip('✏️', 'Kết hợp giấy bút', 'Sau khi tô nét trên máy, cho bé viết lại trên giấy để nhớ lâu hơn.'),
           const SizedBox(height: 6),
+          ChunkyButton(
+            key: const ValueKey('exploreParentCorner'),
+            label: '🔒 Báo cáo tuần & giờ chơi',
+            color: AppColors.orange,
+            shadow: AppColors.orangeDark,
+            onPressed: () => openParentCorner(context),
+          ),
+          const SizedBox(height: 10),
           ChunkyButton(
             key: const ValueKey('editChild'),
             label: 'Sửa thông tin của ${s.callName}',

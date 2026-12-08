@@ -3,7 +3,7 @@ import '../../models/question.dart';
 import '../../theme.dart';
 import '../content.dart';
 import '../gen.dart';
-import 'level02.dart' show maze;
+import '../maze.dart';
 
 // L9: Tư duy logic, suy luận & đố mẹo
 
@@ -214,6 +214,21 @@ final level09 = LevelDef(
     GameDef(code: 'L9_G11', title: 'Sắp xếp theo mẫu', chapter: chapterLogic, how: 'Xếp các hình đúng thứ tự như mẫu', make: _timeline),
     GameDef(code: 'L9_G12', title: 'Sudoku hình 4×4', chapter: chapterLogic, how: 'Mỗi hàng, mỗi cột có đủ 4 hình khác nhau', make: (g) => sudoku(g, n: 4), count: 2),
     GameDef(code: 'L9_G13', title: 'Ghép tranh 4 mảnh', chapter: chapterLogic, how: 'Xếp 4 mảnh theo thứ tự thành bức tranh', make: _timeline),
-    GameDef(code: 'L9_G14', title: 'Mê cung lớn', chapter: chapterLogic, how: 'Tìm đường đi trong mê cung 6×6', make: (g) => maze(g, rows: 6, cols: 6), count: 3),
+    GameDef(
+      code: 'L9_G14',
+      title: 'Mê cung lớn',
+      chapter: chapterLogic,
+      how: 'Mê cung 5×5 tới 8×8, đưa 2–3 bạn về đích mà không cắt đường nhau',
+      make: (g) => mazeFor(g, minSize: 5, maxSize: 8, multi: 0.45),
+      lesson: (g) => [
+        corridorMaze(g, 5, 5),
+        corridorMaze(g, 6, 6),
+        multiMaze(g, 5, 2),
+        corridorMaze(g, 7, 7),
+        multiMaze(g, 6, 3),
+        corridorMaze(g, 8, 8),
+      ],
+      count: 6,
+    ),
   ],
 );

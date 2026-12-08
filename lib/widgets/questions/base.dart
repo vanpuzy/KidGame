@@ -14,6 +14,7 @@ import 'fill_blank_view.dart';
 import 'grid_fill_view.dart';
 import 'match_view.dart';
 import 'memory_view.dart';
+import 'multi_path_view.dart';
 import 'path_view.dart';
 import 'select_view.dart';
 import 'sort_view.dart';
@@ -26,6 +27,15 @@ abstract class QuestionViewState<T extends StatefulWidget> extends State<T> {
 
   /// Grades the current answer and switches the view into "result" mode.
   bool evaluate();
+
+  /// The answer is finished, so the lesson can grade it by itself (no
+  /// "Kiểm tra" button). Views where a partial answer can look "ready"
+  /// (building a sentence, tapping several cells) override this.
+  bool get complete => true;
+
+  /// How long the answer must stay unchanged before it is graded. Views the
+  /// child adjusts step by step (counters) wait longer while it is wrong.
+  Duration get settle => const Duration(milliseconds: 700);
 }
 
 /// Stars for one question: 0 wrong, 3 perfect, fewer with more fumbles.
@@ -51,6 +61,7 @@ Widget buildQuestionView(
       SelectQuestion() => SelectView(key: key, question: q, locked: locked, onReady: onReady),
       TapOrderQuestion() => TapOrderView(key: key, question: q, locked: locked, onReady: onReady),
       PathQuestion() => PathView(key: key, question: q, locked: locked, onReady: onReady),
+      MultiPathQuestion() => MultiPathView(key: key, question: q, locked: locked, onReady: onReady),
       GridFillQuestion() => GridFillView(key: key, question: q, locked: locked, onReady: onReady),
       MemoryQuestion() => MemoryView(key: key, question: q, locked: locked, onReady: onReady),
       CounterQuestion() => CounterView(key: key, question: q, locked: locked, onReady: onReady),
